@@ -2,7 +2,7 @@ name: Registry validation
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'workspace/**']
   pull_request:
     branches: [main]
   workflow_dispatch:
