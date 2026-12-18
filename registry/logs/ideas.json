@@ -1,5 +1,74 @@
 {
   "log_type": "ideas_scratchpad",
   "schema_version": "1.0.0",
-  "entries": []
+  "entries": [
+    {
+      "idea_id": "IDEA-REG-001",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "origin": "Cross-project review synthesis",
+      "source_refs": [
+        "CMP-RP-EPI-001",
+        "REV-MEMORY-CITY-2026-12-18-01"
+      ],
+      "affected_projects": [
+        "Memory-City",
+        "Nexus-Contextual-Knowledge-Graph-Engine",
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Explore a shared source-claim-evidence-actionability vocabulary while retaining project-specific schemas and avoiding a single aggregate trust score.",
+      "confidence": "medium",
+      "maturity": "concept",
+      "validation_needed": [
+        "Compare existing schemas and terminology",
+        "Define interoperability mappings",
+        "Test whether shared vocabulary reduces duplication"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-REG-002",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "origin": "Research Papers OCR/EXIF review",
+      "source_refs": [
+        "CMP-RP-OBS-001"
+      ],
+      "affected_projects": [
+        "Records-Search-Engine",
+        "Nexus-Contextual-Knowledge-Graph-Engine"
+      ],
+      "idea": "Represent raw OCR and EXIF observations as separate provenance-bearing records, with normalized coordinates and derived representations stored as explicit transformations.",
+      "confidence": "medium",
+      "maturity": "design_hypothesis",
+      "validation_needed": [
+        "Inspect target data models",
+        "Test datum handling and DMS validation",
+        "Define sensitive-metadata retention controls"
+      ],
+      "status": "scratchpad_only",
+      "speculative": false
+    },
+    {
+      "idea_id": "IDEA-REG-003",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "origin": "State-machine and ASTA-TP paper review",
+      "source_refs": [
+        "CMP-RP-ASTA-001",
+        "REV-STATE-MACHINE-2026-12-18-01"
+      ],
+      "affected_projects": [
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Consider a reusable state inventory and transition-threat review template, but only after resolving source state inconsistencies and mapping controls to verifiable tests.",
+      "confidence": "low",
+      "maturity": "unvalidated",
+      "validation_needed": [
+        "Resolve SUBSTITUTED and REAUTHENTICATING inconsistencies",
+        "Map mitigations to authoritative sources",
+        "Define executable verification tests"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    }
+  ]
 }
