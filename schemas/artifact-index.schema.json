@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Artifact Index",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "source_repository",
+    "source_ref",
+    "observed_at",
+    "artifacts"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "source_repository": {
+      "type": "string"
+    },
+    "source_ref": {
+      "type": "string"
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "artifact_id",
+          "repository_full_name",
+          "path",
+          "blob_sha",
+          "format",
+          "inventory_status"
+        ],
+        "properties": {
+          "artifact_id": {
+            "type": "string"
+          },
+          "repository_id": {
+            "type": "string"
+          },
+          "repository_full_name": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "blob_sha": {
+            "type": "string"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "format": {
+            "type": "string"
+          },
+          "inventory_status": {
+            "type": "string"
+          },
+          "source_ref": {
+            "type": "string"
+          },
+          "observed_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}
