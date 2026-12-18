@@ -10,7 +10,7 @@ The registry tracks repositories, components and artifacts, repository relations
 
 - The repository was initially empty.
 - The first inventory includes owner-filtered GitHub repository records plus individually confirmed records for known projects.
-- The initial listing returned 100 repositories at offset 0 and none at offset 100, while several individually verified repositories were not present in that list. The initial snapshot is therefore explicitly **partial**, not a complete owner-wide inventory.
+- The connected repository-list operation returned 100 owner-filtered records at offset 0 and none at offset 100. A separate owner-scoped GitHub search returned 191 public repositories (100 on page 1, 91 on page 2, zero on page 3). The registry therefore has a 191-record public baseline, but private repository coverage and search-index completeness remain unverified; the inventory is explicitly **partial**.
 - Research-Papers currently has 293 tracked files in its Git tree. The artifact index records paths, blob SHAs, formats, and sizes; this is an inventory, not a content review.
 
 ## Structure
