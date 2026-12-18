@@ -21,3 +21,7 @@ Every observed metadata value should retain source and observed_at. Inferred dom
 ## Versioning
 
 Inventory snapshots are additive. Do not overwrite historical snapshots. The current registry is a convenient projection and may be regenerated from observations and decisions. Decisions and review outcomes remain append-only.
+
+## Component catalog
+
+A **component** is a reusable logical unit extracted from one or more artifacts. It is not the same as a file: one artifact can contain multiple components, and one component can be supported by multiple artifacts. Component records identify maturity, validation status, potential target repositories, reuse constraints, and exact source artifact IDs. Candidate components are not approved implementations. A contribution candidate records the proposed source-to-target adaptation and its disposition.
