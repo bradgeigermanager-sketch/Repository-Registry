@@ -28,3 +28,15 @@ def test_repository_ids_and_names_are_unique():
 def test_research_papers_artifact_records_have_blob_identity():
     data = read("registry/artifacts/research-papers-index.json")
     assert all(a["blob_sha"] and a["path"] for a in data["artifacts"])
+
+def test_artifact_ids_are_unique():
+    artifacts = read("registry/registry.json")["artifacts"]
+    assert len({a["artifact_id"] for a in artifacts}) == len(artifacts)
+
+def test_contribution_candidates_resolve_source_and_target():
+    registry = read("registry/registry.json")
+    repo_ids = {r["repository_id"] for r in registry["repositories"]}
+    artifact_ids = {a["artifact_id"] for a in registry["artifacts"]}
+    for candidate in registry["contribution_candidates"]:
+        assert candidate["target_repository_id"] in repo_ids
+        assert candidate["source_artifact_id"] in artifact_ids
