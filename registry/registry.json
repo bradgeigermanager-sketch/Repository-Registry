@@ -3,7 +3,7 @@
   "registry_id": "registry:bradgeigermanager-sketch",
   "owner": "bradgeigermanager-sketch",
   "created_at": "2026-12-18T05:49:59.854Z",
-  "updated_at": "2026-12-18T05:54:01.238Z",
+  "updated_at": "2026-12-18T05:54:46.644Z",
   "repositories": [
     {
       "repository_id": "github:1429103756",
@@ -5088,7 +5088,7 @@
       "format": "txt",
       "title": "ASTA-TP_Implementation_Guide.txt",
       "description": "ASTA-TP implementation guide; not yet deeply reviewed.",
-      "review_status": "inventory_only",
+      "review_status": "initial_content_reviewed",
       "inventory_status": "indexed",
       "source_ref": "main",
       "observed_at": "2026-12-18T05:51:16.162Z"
@@ -5138,7 +5138,7 @@
       "blob_sha": "082e8eba70241a30b15ab0dad6faaa0f09e9f0f3",
       "format": "txt",
       "title": "ASTA-TP Formal Threat Model Matrix",
-      "review_status": "initial_content_reviewed",
+      "review_status": "partial_content_reviewed",
       "inventory_status": "indexed",
       "source_ref": "main",
       "observed_at": "2026-12-18T05:54:01.238Z"
@@ -5341,13 +5341,45 @@
         "False precision and unsupported causal claims if illustrative values are treated as empirical."
       ],
       "recommended_next_step": "Defer production use; complete and independently review the mathematical specification first."
+    },
+    {
+      "candidate_id": "CC-RP-SM-002",
+      "source_artifact_id": "github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316",
+      "target_repository_id": "github:1500192889",
+      "status": "candidate",
+      "rationale": "The source separates claim correctness from actionability and proposes considering error consequences, reversibility, urgency, verification cost, harm, scope, and provenance before acting.",
+      "adaptation_required": "Introduce an explicit ActionabilityAssessment contract as decision context, separate from truth verdict, probability estimate, and workflow permission. Require transparent factors and human policy ownership; do not derive universal numeric thresholds from the conceptual document.",
+      "evidence_status": "conceptual specification inspected; no calibrated decision function supplied",
+      "conflicts": [
+        "Do not collapse probability, severity, source integrity, and actionability into one score."
+      ],
+      "risks": [
+        "Uncalibrated thresholds could block benign actions or authorize harmful ones."
+      ],
+      "recommended_next_step": "Compare with existing risk, uncertainty, and HumanInLoop engines; specify test cases before implementation."
+    },
+    {
+      "candidate_id": "CC-RP-STAT-002",
+      "source_artifact_id": "github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316",
+      "target_repository_id": "github:1488122264",
+      "status": "candidate",
+      "rationale": "The source calls for longitudinal source-accuracy tracking, calibration, completeness, timeliness, and verification history; these dimensions may motivate statistical evaluation utilities.",
+      "adaptation_required": "Develop separately specified calibration and reliability metrics with sample-size requirements, uncertainty intervals, missingness handling, temporal drift, and dependence-aware aggregation.",
+      "evidence_status": "design requirements observed; no operational statistical method or empirical validation supplied",
+      "conflicts": [
+        "Avoid equating source-level historical accuracy with truth of an individual claim."
+      ],
+      "risks": [
+        "Small or selected verification samples can bias source performance estimates."
+      ],
+      "recommended_next_step": "Review the toolkit's existing statistical components before designing any new tests."
     }
   ],
   "reviews": [
     {
       "review_id": "REV-RESEARCH-PAPERS-2026-12-18-01",
       "repository_id": "github:1253860515",
-      "reviewed_at": "2026-12-18T05:54:01.238Z",
+      "reviewed_at": "2026-12-18T05:54:46.644Z",
       "scope": "Initial repository inventory and first content-review batch: README.md, cli.py, main.py, parser.py, pipeline.py, exif.py, ocr.py, kml.py, w3w.py, ASTA-TP_Formal_Specification_Standard.txt.; additional artifacts: Asset/Agent Information Evaluation..., ASTA-TP_Implementation_Guide.txt, ASTA-TP_Formal_Threat_Model_Matrix.txt, Informant_Handler_Game/main.tex and selected sections/bibliography.",
       "status": "partial_review_in_progress",
       "commit_sha": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
@@ -5362,7 +5394,11 @@
         "The Agent Information Evaluation specification makes a strong conceptual distinction between source reliability/integrity and individual claim accuracy; it also models provenance, derivative corroboration, feedback loops, uncertainty, and actionability. These are candidate design ideas, not validated algorithms.",
         "The ASTA-TP guide and threat matrix provide a reusable threat-modeling checklist structure (component, STRIDE category, threat, impact, mitigation), but many controls are asserted generically and require mapping to authoritative standards, explicit threat assumptions, and testable requirements.",
         "The Informant–Handler Game TeX project is modular, but its inspected model definition, payoff functions, comparative statics, and numerical examples are not yet sufficient to reproduce the claimed equilibria: type distributions, parameter functions, action spaces, beliefs, and derivations are underspecified.",
-        "The TeX model's bibliography requires source-level verification; one key label and publication year are inconsistent (gill2012sources entry reports 2014), and the current numerical examples do not document their parameter derivations."
+        "The TeX model's bibliography requires source-level verification; one key label and publication year are inconsistent (gill2012sources entry reports 2014), and the current numerical examples do not document their parameter derivations.",
+        "The ASTA-TP implementation guide expands the formal specification into identity anchoring, transition enforcement, distributed synchronization, session controls, and audit/recovery subsystems. Its broad requirements are design assertions, not conformance evidence; references to NIST/ISO need precise control mappings.",
+        "The ASTA-TP threat matrix applies a STRIDE-style component/threat/impact/mitigation table. This is a useful documentation template, but proposed mitigations such as immediate global revocation, blockchain-like log replication, and fail-closed behavior require threat-specific feasibility, availability, and failure-mode analysis.",
+        "The Agent Information Evaluation document is a broad design specification rather than an implemented or empirically validated evaluation algorithm; its strongest reusable contribution is its ontology and separation of epistemic dimensions.",
+        "The Informant–Handler Game currently has a model outline and illustrative payoffs, but not enough explicit primitives to derive or reproduce a Perfect Bayesian Equilibrium. It should remain a research draft until formally completed."
       ],
       "next_actions": [
         "Review complete dependency/configuration and test status for the OCR/EXIF project.",
@@ -5372,7 +5408,9 @@
         "Compare provenance and state-machine candidate ideas against target repositories before proposing implementation.",
         "Compare the Agent Information Evaluation ontology against Memory City and Nexus schemas to isolate genuinely missing concepts.",
         "Review the complete ASTA-TP threat matrix and implementation architecture; map every security control to a source standard and a verification test before reuse.",
-        "Formalize the Informant–Handler Game's strategy spaces, priors, payoffs, and equilibrium derivation before using it in statistical or decision-engine components."
+        "Formalize the Informant–Handler Game's strategy spaces, priors, payoffs, and equilibrium derivation before using it in statistical or decision-engine components.",
+        "Add a state-engine actionability contract candidate that keeps claim truth, probability, risk, and actionability separate.",
+        "Review STRIDE threat-model format for possible reuse as a template only after adding threat assumptions, assets, trust boundaries, attack trees, controls, verification evidence, and residual risk."
       ]
     }
   ],
