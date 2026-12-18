@@ -16,7 +16,8 @@
     "contribution_candidates",
     "reviews",
     "decisions",
-    "blockers"
+    "blockers",
+    "components"
   ],
   "properties": {
     "schema_version": {
@@ -76,6 +77,12 @@
       "type": "array",
       "items": {
         "type": "object"
+      }
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/component"
       }
     }
   },
@@ -405,6 +412,69 @@
         }
       },
       "additionalProperties": true
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "component_id",
+        "name",
+        "component_type",
+        "source_artifact_ids",
+        "maturity",
+        "validation_status",
+        "potential_target_repository_ids",
+        "review_status"
+      ],
+      "properties": {
+        "component_id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "component_type": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "source_artifact_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "maturity": {
+          "enum": [
+            "conceptual_specification",
+            "prototype_code",
+            "illustrative_model",
+            "template",
+            "validated_component",
+            "unknown"
+          ]
+        },
+        "validation_status": {
+          "type": "string"
+        },
+        "potential_target_repository_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reuse_constraints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_status": {
+          "type": "string"
+        }
+      }
     }
   }
 }
