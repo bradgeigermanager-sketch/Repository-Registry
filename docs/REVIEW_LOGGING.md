@@ -21,7 +21,7 @@ The Registry keeps four distinct append-only ledgers under `registry/logs/`:
 6. Link recommendations and ideas to exact source repository revisions, artifact paths/blob SHAs, review IDs, and implementation commits where available.
 7. Distinguish observed facts, inference, hypothesis, and externally verified evidence. Scratchpad items are not approved decisions.
 8. Check existing IDs and source/revision pairs before appending to avoid duplicate records.
-9. Update schemas and semantic validation when entry contracts change. CI must validate JSON shape, unique IDs, required references, allowed statuses, and append-only history conventions.
+9. Update schemas and semantic validation when entry contracts change. The current validator checks each log envelope, type, stable-ID presence and uniqueness, and correction rationale. Extend semantic reference and status validation as the log contracts mature.
 
 ## Scheduled execution
 
