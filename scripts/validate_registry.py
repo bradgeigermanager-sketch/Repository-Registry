@@ -23,6 +23,7 @@ def main() -> int:
     indexes = sorted((ROOT / "registry/artifacts").glob("*.json"))
     for path in indexes: ok &= validate_schema(load(path), ROOT / "schemas/artifact-index.schema.json", f"artifact-index:{path.name}")
     repositories = registry["repositories"]
+    components = registry["components"]
     ids = [r["repository_id"] for r in repositories]
     names = [r["full_name"].casefold() for r in repositories]
     if len(ids) != len(set(ids)): print("registry: duplicate repository_id"); ok = False
@@ -36,11 +37,16 @@ def main() -> int:
     if len(artifact_id_list) != len(artifact_ids): print("registry: duplicate artifact_id"); ok = False
     for artifact in registry["artifacts"]:
         if artifact["repository_id"] not in repo_ids: print(f"artifact {artifact['artifact_id']}: unknown repository"); ok = False
+    component_ids = [c["component_id"] for c in components]
+    if len(component_ids) != len(set(component_ids)): print("registry: duplicate component_id"); ok = False
+    for component in components:
+        if any(aid not in artifact_ids for aid in component["source_artifact_ids"]): print(f"component {component['component_id']}: unknown source artifact"); ok = False
+        if any(target not in repo_ids for target in component["potential_target_repository_ids"]): print(f"component {component['component_id']}: unknown target repository"); ok = False
     for candidate in registry["contribution_candidates"]:
         if candidate["target_repository_id"] not in repo_ids: print(f"candidate {candidate['candidate_id']}: unknown target"); ok = False
         if candidate["source_artifact_id"] not in artifact_ids: print(f"candidate {candidate['candidate_id']}: unknown source artifact"); ok = False
     print(f"repositories={len(repositories)} snapshots={len(snapshots)} artifact_indexes={len(indexes)}")
-    print(f"reviewed_artifacts={len(registry['artifacts'])} contribution_candidates={len(registry['contribution_candidates'])}")
+    print(f"reviewed_artifacts={len(registry['artifacts'])} components={len(components)} contribution_candidates={len(registry['contribution_candidates'])}")
     print("validation=PASS" if ok else "validation=FAIL")
     return 0 if ok else 1
 if __name__ == "__main__": sys.exit(main())
