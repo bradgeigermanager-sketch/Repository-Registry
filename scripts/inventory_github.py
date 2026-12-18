@@ -30,7 +30,7 @@ def parse_next_link(header: str | None) -> str | None:
     if not header:
         return None
     for part in header.split(","):
-        match = re.match(r'\\s*<([^>]+)>\\s*;\\s*rel="([^"]+)"', part)
+        match = re.match(r'\s*<([^>]+)>\s*;\s*rel="([^"]+)"', part)
         if match and match.group(2) == "next":
             return match.group(1)
     return None
