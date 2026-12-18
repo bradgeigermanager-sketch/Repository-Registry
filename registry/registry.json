@@ -3,7 +3,7 @@
   "registry_id": "registry:bradgeigermanager-sketch",
   "owner": "bradgeigermanager-sketch",
   "created_at": "2026-12-18T05:49:59.854Z",
-  "updated_at": "2026-12-18T05:53:22.440Z",
+  "updated_at": "2026-12-18T05:54:01.238Z",
   "repositories": [
     {
       "repository_id": "github:1429103756",
@@ -4965,6 +4965,40 @@
         "github:1253860515:main:Informant_Handler_Game/main.tex:9478072bdc1869bb210ee09db1013b2e6b561983",
         "github:1253860515:main:Informant_Handler_Game/tikz_stage_game.tex:fe66fe4542637a41781b516eac8ed2a3aa3775af"
       ]
+    },
+    {
+      "relationship_id": "REL-RP-MC-002",
+      "from_repository_id": "github:1253860515",
+      "to_repository_id": "github:1485325778",
+      "relationship_type": "potential_conceptual_model_source_for",
+      "status": "candidate",
+      "rationale": "The source/claim distinction, evidence-dependency graph, circular corroboration, feedback-loop, and actionability concepts may complement the existing Memory City evidence/provenance architecture.",
+      "evidence_refs": [
+        "github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316"
+      ]
+    },
+    {
+      "relationship_id": "REL-RP-NX-001",
+      "from_repository_id": "github:1253860515",
+      "to_repository_id": "github:1437813835",
+      "relationship_type": "potential_graph_model_source_for",
+      "status": "candidate",
+      "rationale": "The proposed source-to-claim-to-evidence-to-decision lineage and dependency/cycle representation may inform graph edge types and traversal semantics.",
+      "evidence_refs": [
+        "github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316"
+      ]
+    },
+    {
+      "relationship_id": "REL-RP-STAT-001",
+      "from_repository_id": "github:1253860515",
+      "to_repository_id": "github:1488122264",
+      "relationship_type": "potential_method_source_for",
+      "status": "candidate",
+      "rationale": "The informant-handler game introduces parameterized incentive/payoff assumptions that could motivate sensitivity and scenario analysis, but the model is not yet mathematically complete.",
+      "evidence_refs": [
+        "github:1253860515:main:Informant_Handler_Game/main.tex:9478072bdc1869bb210ee09db1013b2e6b561983",
+        "github:1253860515:main:Informant_Handler_Game/sections/06_comparative_statics.tex:3254d2fbdcfc25cd1d725b25348347e99016ca7a"
+      ]
     }
   ],
   "artifacts": [
@@ -5084,6 +5118,114 @@
       "inventory_status": "indexed",
       "source_ref": "main",
       "observed_at": "2026-12-18T05:51:16.162Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316",
+      "repository_id": "github:1253860515",
+      "path": "Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System",
+      "blob_sha": "817837630e501a2a666719fce70c3b5df2c52316",
+      "format": "txt",
+      "title": "Agent Information Evaluation, Provenance, Reliability, and Actionability System",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:54:01.238Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:ASTA-TP_Formal_Threat_Model_Matrix.txt:082e8eba70241a30b15ab0dad6faaa0f09e9f0f3",
+      "repository_id": "github:1253860515",
+      "path": "ASTA-TP_Formal_Threat_Model_Matrix.txt",
+      "blob_sha": "082e8eba70241a30b15ab0dad6faaa0f09e9f0f3",
+      "format": "txt",
+      "title": "ASTA-TP Formal Threat Model Matrix",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:54:01.238Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:Informant_Handler_Game/main.tex:9478072bdc1869bb210ee09db1013b2e6b561983",
+      "repository_id": "github:1253860515",
+      "path": "Informant_Handler_Game/main.tex",
+      "blob_sha": "9478072bdc1869bb210ee09db1013b2e6b561983",
+      "format": "tex",
+      "title": "The Informant–Handler Game",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:54:01.238Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:Informant_Handler_Game/sections/02_model_definition.tex:556d2f14779186e11ca178658417541bb5d1b112",
+      "repository_id": "github:1253860515",
+      "path": "Informant_Handler_Game/sections/02_model_definition.tex",
+      "blob_sha": "556d2f14779186e11ca178658417541bb5d1b112",
+      "format": "tex",
+      "title": "Informant–Handler Game: Model Definition",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:54:01.238Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:Informant_Handler_Game/sections/04_payoffs.tex:2c39a688aff4b770ad1b4d66e181cd5508a7aeb1",
+      "repository_id": "github:1253860515",
+      "path": "Informant_Handler_Game/sections/04_payoffs.tex",
+      "blob_sha": "2c39a688aff4b770ad1b4d66e181cd5508a7aeb1",
+      "format": "tex",
+      "title": "Informant–Handler Game: Payoff Functions",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:54:01.238Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:Informant_Handler_Game/sections/05_equilibrium.tex:79d0127bb48b7ba3832264bdd7001aaab366654c",
+      "repository_id": "github:1253860515",
+      "path": "Informant_Handler_Game/sections/05_equilibrium.tex",
+      "blob_sha": "79d0127bb48b7ba3832264bdd7001aaab366654c",
+      "format": "tex",
+      "title": "Informant–Handler Game: Strategies and Equilibrium",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:54:01.238Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:Informant_Handler_Game/sections/06_comparative_statics.tex:3254d2fbdcfc25cd1d725b25348347e99016ca7a",
+      "repository_id": "github:1253860515",
+      "path": "Informant_Handler_Game/sections/06_comparative_statics.tex",
+      "blob_sha": "3254d2fbdcfc25cd1d725b25348347e99016ca7a",
+      "format": "tex",
+      "title": "Informant–Handler Game: Comparative Statics",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:54:01.238Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:Informant_Handler_Game/sections/07_numerical_examples.tex:c74f75d434e63421834e220387cebd648aac8e1f",
+      "repository_id": "github:1253860515",
+      "path": "Informant_Handler_Game/sections/07_numerical_examples.tex",
+      "blob_sha": "c74f75d434e63421834e220387cebd648aac8e1f",
+      "format": "tex",
+      "title": "Informant–Handler Game: Numerical Examples",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:54:01.238Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:Informant_Handler_Game/references.bib:589192cdf30a253f672c891eec17b8bae69f312a",
+      "repository_id": "github:1253860515",
+      "path": "Informant_Handler_Game/references.bib",
+      "blob_sha": "589192cdf30a253f672c891eec17b8bae69f312a",
+      "format": "bib",
+      "title": "Informant–Handler Game: Bibliography",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:54:01.238Z"
     }
   ],
   "contribution_candidates": [
@@ -5150,14 +5292,63 @@
         "Template may encode project-specific assumptions and dependencies."
       ],
       "recommended_next_step": "Inspect complete TeX project and identify generic diagram primitives."
+    },
+    {
+      "candidate_id": "CC-RP-MC-002",
+      "source_artifact_id": "github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316",
+      "target_repository_id": "github:1485325778",
+      "status": "candidate",
+      "rationale": "The document separates source identity/capability/reliability/integrity from individual claim accuracy, tracks support and counterevidence, and models circular corroboration and feedback loops.",
+      "adaptation_required": "Map concepts to separate source, claim, observation, evidence, dependency, assessment, actionability, decision, and outcome entities. Avoid a single trust score; represent dimensions and evidence separately.",
+      "evidence_status": "design specification inspected; conceptual design only, no empirical validation",
+      "conflicts": [
+        "Check for overlap with existing Memory City provenance/evidence/accuracy assessment models before adding entities."
+      ],
+      "risks": [
+        "Overly broad source behavior scoring can create unsupported accusations; keep neutral labels and evidence thresholds."
+      ],
+      "recommended_next_step": "Compare every proposed entity and relationship to Memory City v3.2 contracts; identify only missing concepts."
+    },
+    {
+      "candidate_id": "CC-RP-NX-001",
+      "source_artifact_id": "github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316",
+      "target_repository_id": "github:1437813835",
+      "status": "candidate",
+      "rationale": "The source proposes explicit dependency links, provenance traversal, circular corroboration detection, and feedback-loop structures.",
+      "adaptation_required": "Define typed edge semantics, directionality, provenance, temporal validity, and cycle interpretation. A graph cycle is not automatically a causal feedback loop.",
+      "evidence_status": "conceptual ontology inspected; no graph algorithms or validation evidence supplied",
+      "conflicts": [
+        "Avoid conflating dependency cycles with causal cycles."
+      ],
+      "risks": [
+        "False positives if any graph cycle is labeled self-confirmation."
+      ],
+      "recommended_next_step": "Compare with Nexus node/edge contract and propose testable graph patterns."
+    },
+    {
+      "candidate_id": "CC-RP-STAT-001",
+      "source_artifact_id": "github:1253860515:main:Informant_Handler_Game/main.tex:9478072bdc1869bb210ee09db1013b2e6b561983",
+      "target_repository_id": "github:1488122264",
+      "status": "deferred",
+      "rationale": "The game-theoretic model may provide a useful example of sensitivity analysis over incentives, verification capacity, institutional pressure, and sanction credibility.",
+      "adaptation_required": "Before any numerical analysis, define type distributions, functional forms, action spaces, beliefs, parameter domains, equilibrium existence/selection, and reproducible payoff derivations.",
+      "evidence_status": "incomplete mathematical model; no independently reproducible equilibrium derivation or calibrated data",
+      "conflicts": [
+        "Comparative-statics claims are asserted but not derived from explicit functional forms.",
+        "Numerical payoff examples lack documented parameter derivations."
+      ],
+      "risks": [
+        "False precision and unsupported causal claims if illustrative values are treated as empirical."
+      ],
+      "recommended_next_step": "Defer production use; complete and independently review the mathematical specification first."
     }
   ],
   "reviews": [
     {
       "review_id": "REV-RESEARCH-PAPERS-2026-12-18-01",
       "repository_id": "github:1253860515",
-      "reviewed_at": "2026-12-18T05:51:16.162Z",
-      "scope": "Initial repository inventory and first content-review batch: README.md, cli.py, main.py, parser.py, pipeline.py, exif.py, ocr.py, kml.py, w3w.py, ASTA-TP_Formal_Specification_Standard.txt.",
+      "reviewed_at": "2026-12-18T05:54:01.238Z",
+      "scope": "Initial repository inventory and first content-review batch: README.md, cli.py, main.py, parser.py, pipeline.py, exif.py, ocr.py, kml.py, w3w.py, ASTA-TP_Formal_Specification_Standard.txt.; additional artifacts: Asset/Agent Information Evaluation..., ASTA-TP_Implementation_Guide.txt, ASTA-TP_Formal_Threat_Model_Matrix.txt, Informant_Handler_Game/main.tex and selected sections/bibliography.",
       "status": "partial_review_in_progress",
       "commit_sha": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
       "findings": [
@@ -5167,14 +5358,21 @@
         "README command paths do not match the inspected root-level module paths; README refers to app/cli.py and app.main while actual modules are root-level cli.py and main.py.",
         "The FastAPI handler writes uploaded content to a temporary file and has a finally block that does not remove the temporary image or generated KML; cleanup/streaming should be fixed before production use.",
         "Coordinate parser returns the first match per parser rather than enumerating all coordinate candidates; this may omit multiple observations in one OCR text.",
-        "ASTA-TP formal specification has state inventory inconsistencies: SUBSTITUTED and REAUTHENTICATING appear in definitions/rules but are not consistently represented in the state diagram; the transition table and prose also need conformance checks."
+        "ASTA-TP formal specification has state inventory inconsistencies: SUBSTITUTED and REAUTHENTICATING appear in definitions/rules but are not consistently represented in the state diagram; the transition table and prose also need conformance checks.",
+        "The Agent Information Evaluation specification makes a strong conceptual distinction between source reliability/integrity and individual claim accuracy; it also models provenance, derivative corroboration, feedback loops, uncertainty, and actionability. These are candidate design ideas, not validated algorithms.",
+        "The ASTA-TP guide and threat matrix provide a reusable threat-modeling checklist structure (component, STRIDE category, threat, impact, mitigation), but many controls are asserted generically and require mapping to authoritative standards, explicit threat assumptions, and testable requirements.",
+        "The Informant–Handler Game TeX project is modular, but its inspected model definition, payoff functions, comparative statics, and numerical examples are not yet sufficient to reproduce the claimed equilibria: type distributions, parameter functions, action spaces, beliefs, and derivations are underspecified.",
+        "The TeX model's bibliography requires source-level verification; one key label and publication year are inconsistent (gill2012sources entry reports 2014), and the current numerical examples do not document their parameter derivations."
       ],
       "next_actions": [
         "Review complete dependency/configuration and test status for the OCR/EXIF project.",
         "Check coordinate parser edge cases, coordinate confidence calibration, datum assumptions, and multi-candidate behavior.",
         "Review ASTA-TP implementation guide, threat model, and reference code as a separate security-focused batch.",
         "Review the game-theory TeX/TikZ project and additional cross-cutting papers.",
-        "Compare provenance and state-machine candidate ideas against target repositories before proposing implementation."
+        "Compare provenance and state-machine candidate ideas against target repositories before proposing implementation.",
+        "Compare the Agent Information Evaluation ontology against Memory City and Nexus schemas to isolate genuinely missing concepts.",
+        "Review the complete ASTA-TP threat matrix and implementation architecture; map every security control to a source standard and a verification test before reuse.",
+        "Formalize the Informant–Handler Game's strategy spaces, priors, payoffs, and equilibrium derivation before using it in statistical or decision-engine components."
       ]
     }
   ],
