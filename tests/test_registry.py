@@ -40,3 +40,13 @@ def test_contribution_candidates_resolve_source_and_target():
     for candidate in registry["contribution_candidates"]:
         assert candidate["target_repository_id"] in repo_ids
         assert candidate["source_artifact_id"] in artifact_ids
+
+def test_component_ids_are_unique_and_references_resolve():
+    registry = read("registry/registry.json")
+    repo_ids = {r["repository_id"] for r in registry["repositories"]}
+    artifact_ids = {a["artifact_id"] for a in registry["artifacts"]}
+    components = registry["components"]
+    assert len({c["component_id"] for c in components}) == len(components)
+    for component in components:
+        assert set(component["source_artifact_ids"]) <= artifact_ids
+        assert set(component["potential_target_repository_ids"]) <= repo_ids
