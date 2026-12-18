@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Inventory Snapshot",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "inventory_id",
+    "observed_at",
+    "owner",
+    "source",
+    "completeness",
+    "repositories"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "inventory_id": {
+      "type": "string"
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "requested_page_size": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "page_offsets_attempted": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "returned_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "second_page_returned_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "completeness": {
+      "enum": [
+        "complete",
+        "partial",
+        "unknown"
+      ]
+    },
+    "completeness_note": {
+      "type": "string"
+    },
+    "repositories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "repository_id",
+          "full_name"
+        ],
+        "properties": {
+          "repository_id": {
+            "type": "string"
+          },
+          "full_name": {
+            "type": "string"
+          },
+          "metadata_source": {
+            "type": "string"
+          },
+          "metadata_completeness": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}
