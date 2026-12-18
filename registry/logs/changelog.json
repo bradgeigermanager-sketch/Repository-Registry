@@ -20,7 +20,7 @@
         "docs/REVIEW_LOGGING.md"
       ],
       "validation": "Pending CI after commit",
-      "commit_sha": null,
+      "commit_sha": "a2a72738d27573cc1a95e08d24552f4779121f3e",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ]
