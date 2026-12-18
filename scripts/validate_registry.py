@@ -31,7 +31,9 @@ def main() -> int:
     for rel in registry["relationships"]:
         for key in ("from_repository_id", "to_repository_id"):
             if rel[key] not in repo_ids: print(f"relationship {rel['relationship_id']}: unknown {key}"); ok = False
-    artifact_ids = {a["artifact_id"] for a in registry["artifacts"]}
+    artifact_id_list = [a["artifact_id"] for a in registry["artifacts"]]
+    artifact_ids = set(artifact_id_list)
+    if len(artifact_id_list) != len(artifact_ids): print("registry: duplicate artifact_id"); ok = False
     for artifact in registry["artifacts"]:
         if artifact["repository_id"] not in repo_ids: print(f"artifact {artifact['artifact_id']}: unknown repository"); ok = False
     for candidate in registry["contribution_candidates"]:
