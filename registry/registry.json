@@ -3,7 +3,7 @@
   "registry_id": "registry:bradgeigermanager-sketch",
   "owner": "bradgeigermanager-sketch",
   "created_at": "2026-12-18T05:49:59.854Z",
-  "updated_at": "2026-12-18T05:55:01.876Z",
+  "updated_at": "2026-12-18T05:55:33.090Z",
   "repositories": [
     {
       "repository_id": "github:1429103756",
@@ -5409,6 +5409,150 @@
       "description": "Repository-list connector is capped at 100 results and ignores nonzero offsets. Owner-scoped repository search returns 191 public repositories across pages 1 and 2, with page 3 empty. Private repository coverage and search-index completeness remain unverified; the inventory remains partial.",
       "created_at": "2026-12-18T05:53:22.440Z",
       "source": "owner_scoped_repository_search"
+    }
+  ],
+  "components": [
+    {
+      "component_id": "CMP-RP-OBS-001",
+      "name": "Multi-source observation and coordinate derivation lineage",
+      "component_type": "provenance_pattern",
+      "summary": "Keep OCR and EXIF as separate observations, preserve raw inputs and source fields, then store normalized WGS84 and derived coordinate formats as a distinct derived layer.",
+      "source_artifact_ids": [
+        "github:1253860515:main:README.md:a3a2c535b2ba663284449243fa511acf9a9f10a6",
+        "github:1253860515:main:pipeline.py:57ae4fe4e4594aee0a64f13ef31a41e85db988da",
+        "github:1253860515:main:exif.py:f8cf3cf8cf66485dea82b494e5ae848c3331dccb",
+        "github:1253860515:main:parser.py:7c9fcc66bcd0677342b66eeba7f490387a8bfbff"
+      ],
+      "maturity": "prototype_code",
+      "validation_status": "implementation inspected; parser behavior and accuracy not yet tested; reconciliation stage is described but absent",
+      "potential_target_repository_ids": [
+        "github:1485325778",
+        "github:1435185920",
+        "github:1268778874"
+      ],
+      "reuse_constraints": [
+        "Do not assume OCR and EXIF are independent evidence in all acquisition contexts.",
+        "Do not equate parser confidence with factual truth.",
+        "Preserve raw observations and transformation versions.",
+        "Protect sensitive image metadata."
+      ],
+      "review_status": "initial_content_reviewed"
+    },
+    {
+      "component_id": "CMP-RP-EPI-001",
+      "name": "Source-claim-evidence-actionability ontology",
+      "component_type": "epistemic_data_model",
+      "summary": "Separate source identity, capability, reliability, integrity, claim accuracy, evidence, counterevidence, provenance, uncertainty, actionability, decisions, and outcomes.",
+      "source_artifact_ids": [
+        "github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316"
+      ],
+      "maturity": "conceptual_specification",
+      "validation_status": "conceptual specification inspected; no executable schema or empirical validation",
+      "potential_target_repository_ids": [
+        "github:1485325778",
+        "github:1437813835",
+        "github:1500192889",
+        "github:1435185920"
+      ],
+      "reuse_constraints": [
+        "Compare against existing domain schemas before adding entities.",
+        "Do not infer malicious intent from inaccurate claims.",
+        "Avoid a single aggregate trust score.",
+        "Treat graph cycles as candidates for analysis, not proof of causal feedback."
+      ],
+      "review_status": "initial_content_reviewed"
+    },
+    {
+      "component_id": "CMP-RP-ACT-001",
+      "name": "Consequence-sensitive actionability assessment",
+      "component_type": "decision_support_framework",
+      "summary": "Assess whether information is actionable separately from whether it is probably true, considering consequences, reversibility, urgency, verification cost, harm, provenance, and uncertainty.",
+      "source_artifact_ids": [
+        "github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316"
+      ],
+      "maturity": "conceptual_specification",
+      "validation_status": "factor list described; no calibrated function or threshold method supplied",
+      "potential_target_repository_ids": [
+        "github:1500192889",
+        "github:1485325778"
+      ],
+      "reuse_constraints": [
+        "Keep actionability separate from truth verdict and probability.",
+        "Require policy ownership for thresholds.",
+        "Evaluate false-positive and false-negative consequences."
+      ],
+      "review_status": "initial_content_reviewed"
+    },
+    {
+      "component_id": "CMP-RP-ASTA-001",
+      "name": "Authentication-state transition and threat-matrix specification pattern",
+      "component_type": "security_architecture_template",
+      "summary": "Document explicit states, guarded transitions, enforcement requirements, system components, STRIDE threat categories, impacts, and mitigations.",
+      "source_artifact_ids": [
+        "github:1253860515:main:ASTA-TP_Formal_Specification_Standard.txt:6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a",
+        "github:1253860515:main:ASTA-TP_Implementation_Guide.txt:5ac428ff1382c498d7e8d7311854b2681b27db92",
+        "github:1253860515:main:ASTA-TP_Formal_Threat_Model_Matrix.txt:082e8eba70241a30b15ab0dad6faaa0f09e9f0f3"
+      ],
+      "maturity": "conceptual_specification",
+      "validation_status": "partial internal review; state inventory inconsistencies and unverified security claims remain",
+      "potential_target_repository_ids": [
+        "github:1500192889",
+        "github:1260803546"
+      ],
+      "reuse_constraints": [
+        "Do not treat the document as an authoritative security standard.",
+        "Map controls to authoritative sources and tests.",
+        "Model network partitions, revocation latency, and availability trade-offs.",
+        "Resolve inconsistent state definitions."
+      ],
+      "review_status": "partial_content_reviewed"
+    },
+    {
+      "component_id": "CMP-RP-GAME-001",
+      "name": "Bayesian informant-handler incentive model",
+      "component_type": "game_theoretic_model",
+      "summary": "A proposed repeated Bayesian signaling/game model of source fabrication and handler verification incentives.",
+      "source_artifact_ids": [
+        "github:1253860515:main:Informant_Handler_Game/main.tex:9478072bdc1869bb210ee09db1013b2e6b561983",
+        "github:1253860515:main:Informant_Handler_Game/sections/02_model_definition.tex:556d2f14779186e11ca178658417541bb5d1b112",
+        "github:1253860515:main:Informant_Handler_Game/sections/04_payoffs.tex:2c39a688aff4b770ad1b4d66e181cd5508a7aeb1",
+        "github:1253860515:main:Informant_Handler_Game/sections/05_equilibrium.tex:79d0127bb48b7ba3832264bdd7001aaab366654c",
+        "github:1253860515:main:Informant_Handler_Game/sections/06_comparative_statics.tex:3254d2fbdcfc25cd1d725b25348347e99016ca7a",
+        "github:1253860515:main:Informant_Handler_Game/sections/07_numerical_examples.tex:c74f75d434e63421834e220387cebd648aac8e1f"
+      ],
+      "maturity": "illustrative_model",
+      "validation_status": "not reproducible from current specification; type distributions, action spaces, payoff functions, beliefs, and derivations are underspecified",
+      "potential_target_repository_ids": [
+        "github:1488122264",
+        "github:1500192889"
+      ],
+      "reuse_constraints": [
+        "Do not treat illustrative payoffs as empirical estimates.",
+        "Complete formal primitives and equilibrium derivation before computation.",
+        "Check bibliography metadata and source claims."
+      ],
+      "review_status": "initial_content_reviewed"
+    },
+    {
+      "component_id": "CMP-RP-TEX-001",
+      "name": "Modular LaTeX and TikZ formal-document template",
+      "component_type": "documentation_template",
+      "summary": "A project layout separating model exposition into sections, reusable macros, bibliography, and separate TikZ diagram sources.",
+      "source_artifact_ids": [
+        "github:1253860515:main:Informant_Handler_Game/main.tex:9478072bdc1869bb210ee09db1013b2e6b561983",
+        "github:1253860515:main:Informant_Handler_Game/tikz_stage_game.tex:fe66fe4542637a41781b516eac8ed2a3aa3775af"
+      ],
+      "maturity": "template",
+      "validation_status": "source structure inspected; build workflow and reproducible compilation not yet checked",
+      "potential_target_repository_ids": [
+        "github:1439221593",
+        "github:1488122264"
+      ],
+      "reuse_constraints": [
+        "Generalize document and diagram components rather than copying project-specific notation.",
+        "Pin toolchain and dependencies for reproducible builds."
+      ],
+      "review_status": "partial_content_reviewed"
     }
   ]
 }
