@@ -3,7 +3,7 @@
   "registry_id": "registry:bradgeigermanager-sketch",
   "owner": "bradgeigermanager-sketch",
   "created_at": "2026-12-18T05:49:59.854Z",
-  "updated_at": "2026-12-18T05:55:33.090Z",
+  "updated_at": "2026-12-18T06:04:36.401Z",
   "repositories": [
     {
       "repository_id": "github:1429103756",
@@ -5398,6 +5398,83 @@
         "Formalize the Informant–Handler Game's strategy spaces, priors, payoffs, and equilibrium derivation before using it in statistical or decision-engine components.",
         "Add a state-engine actionability contract candidate that keeps claim truth, probability, risk, and actionability separate.",
         "Review STRIDE threat-model format for possible reuse as a template only after adding threat assumptions, assets, trust boundaries, attack trees, controls, verification evidence, and residual risk."
+      ]
+    },
+    {
+      "review_id": "REV-ULOP-2026-12-18-01",
+      "repository_id": "github:1480034543",
+      "reviewed_at": "2026-12-18T06:04:36.401Z",
+      "scope": "Default-branch governance, README, machine-readable canonical manifest, and repository tree; canonical principle source text not available.",
+      "status": "partial_review_blocked_on_source_import",
+      "commit_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+      "findings": [
+        "Canonical baseline 1–100 is declared established, but data/principles.json has an empty principles array and source_text_status awaiting_exact_source_import.",
+        "No exact semantic review of duplication, contradiction, or overlap can be completed without the original text; no principles were synthesized or changed.",
+        "Governance preserves stable identifiers and proposal/canonical separation; proposals remain unaccepted."
+      ],
+      "next_actions": [
+        "Import exact original text of principles 1–100 and proposals 101–112 from the authoritative originating source.",
+        "Then perform item-level semantic comparison and relationship analysis; do not add more numbered principles before source recovery."
+      ]
+    },
+    {
+      "review_id": "REV-MEMORY-CITY-2026-12-18-01",
+      "repository_id": "github:1485325778",
+      "reviewed_at": "2026-12-18T06:04:36.401Z",
+      "scope": "v3.2 branch README, core models, serialization, serialization tests, CI workflow, draft PR metadata, and PR-head checks.",
+      "status": "draft_implementation_reviewed",
+      "commit_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "findings": [
+        "v3.2 remains isolated on memory-city-v3.2-core-interchange; draft PR #1 is open and unmerged.",
+        "Current PR-head GitHub Actions checks passed (2 check runs).",
+        "Domain separation between Engram identity/version, sources/source versions, provenance, evidence, accuracy assessment, events, retrieval, FSRS, traces, and adapters is coherent.",
+        "Referential integrity and transactional invariants remain service/persistence-layer responsibilities; JSON Schema alone cannot enforce cross-record existence or ownership.",
+        "CI currently tests Python 3.11 while pyproject declares Python 3.10 or later; add a supported-version matrix before claiming full declared-version coverage.",
+        "Legacy numbered files remain preserved and no migration or production persistence is established."
+      ],
+      "next_actions": [
+        "Add Python-version CI coverage consistent with the declared support range.",
+        "Add repository/service-layer referential integrity, uniqueness, and transaction tests.",
+        "Review schema/model parity and FSRS behavior; keep PR draft until reviewed and approved."
+      ]
+    },
+    {
+      "review_id": "REV-STATE-MACHINE-2026-12-18-01",
+      "repository_id": "github:1500192889",
+      "reviewed_at": "2026-12-18T06:04:36.401Z",
+      "scope": "Executable-core branch source tree, evaluator, in-memory event store, draft PR metadata, and PR-head CI checks.",
+      "status": "draft_mvp_reviewed_not_production_ready",
+      "commit_sha": "e87dd8844f2f1635b6aa229791e198b5dd17519d",
+      "findings": [
+        "feature/executable-state-machine-core is isolated in draft PR #1; latest two GitHub Actions checks passed.",
+        "Lifecycle state and decision outcome are separate; transition evaluation is pure and guarded by expected aggregate version and trusted context.",
+        "Correction events append rather than rewrite history; event store supports sequencing, idempotency, and replay in memory.",
+        "The in-memory event store is non-durable; TransitionContext role fields are not authentication and must be populated by a trusted authorization adapter.",
+        "Durable transactional append, compare-and-swap, concurrency behavior, persisted replay, and cryptographic tamper evidence remain unimplemented."
+      ],
+      "next_actions": [
+        "Implement a durable persistence adapter with transaction and optimistic concurrency tests.",
+        "Define and test the authentication/authorization adapter boundary; do not trust caller-supplied roles.",
+        "Add replay, idempotency, correction, and concurrent append property tests against durable storage."
+      ]
+    },
+    {
+      "review_id": "REV-REGISTRY-2026-12-18-01",
+      "repository_id": "github:1501606606",
+      "reviewed_at": "2026-12-18T06:04:36.401Z",
+      "scope": "main registry data model, schemas, inventory script, snapshots, Research Papers index, tests, CI workflow, and workspace branch implementation.",
+      "status": "workspace_improvement_in_progress",
+      "commit_sha": "e2d1fd22583251d8cd2ce5005f56c4c5eee6197f",
+      "findings": [
+        "main contains 191 repository records, 7 repository relationships, 17 top-level artifact records, 9 contribution candidates, 6 components, 1 review record, and 1 open inventory blocker.",
+        "Research-Papers index tracks 293 file artifacts at the inspected main tree revision; inventory does not mean all contents have been reviewed.",
+        "Current connected repository listing returns 100 owner-affiliated entries and zero at offset 100; public repository search returns 191 results over two pages. Private and collaborator/organization-member scope is not proven complete.",
+        "Existing inventory script used authenticated owner-only scope and could mark anonymous public-only results complete; workspace branch changes address both issues by requesting owner/collaborator/organization_member and marking anonymous scope partial."
+      ],
+      "next_actions": [
+        "Validate the workspace branch and draft PR #1 CI; preserve partial status until authenticated pagination across the intended affiliations is verified.",
+        "Run an authenticated inventory snapshot with repository metadata read permissions and reconcile stable repository IDs.",
+        "Expand semantic registry validation for review/decision/blocker references and inventory deltas."
       ]
     }
   ],
