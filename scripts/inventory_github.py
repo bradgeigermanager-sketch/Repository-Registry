@@ -75,7 +75,12 @@ def fetch_page(url: str, token: str | None) -> tuple[list[dict[str, Any]], str |
 
 def collect(owner: str, token: str | None, api_url: str = API) -> dict[str, Any]:
     observed_at = utc_now().isoformat()
-    url = f"{api_url}/users/{owner}/repos?type=all&sort=full_name&direction=asc&per_page=100"
+    if token:
+        # Authenticated owner-only scope includes private repositories visible to the token.
+        url = f"{api_url}/user/repos?visibility=all&affiliation=owner&sort=full_name&direction=asc&per_page=100"
+    else:
+        # Anonymous fallback can only enumerate public repositories.
+        url = f"{api_url}/users/{owner}/repos?type=public&sort=full_name&direction=asc&per_page=100"
     records: list[dict[str, Any]] = []
     pages: list[str] = []
     errors: list[str] = []
@@ -97,7 +102,7 @@ def collect(owner: str, token: str | None, api_url: str = API) -> dict[str, Any]
         "inventory_id": f"inventory:{owner}:{observed_at}",
         "observed_at": observed_at,
         "owner": owner,
-        "source": "GitHub REST API /users/{owner}/repos?type=all",
+        "source": "GitHub REST API /user/repos?visibility=all&affiliation=owner (authenticated) or /users/{owner}/repos (anonymous)",
         "authenticated": bool(token),
         "pages_retrieved": len(pages) - (1 if errors else 0),
         "page_size": 100,
