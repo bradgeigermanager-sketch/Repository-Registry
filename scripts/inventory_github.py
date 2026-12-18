@@ -82,16 +82,18 @@ def collect(owner: str, token: str | None, api_url: str = API) -> dict[str, Any]
         # Anonymous fallback can only enumerate public repositories.
         url = f"{api_url}/users/{owner}/repos?type=public&sort=full_name&direction=asc&per_page=100"
     records: list[dict[str, Any]] = []
-    pages: list[str] = []
+    pages_attempted: list[str] = []
+    pages_retrieved = 0
     errors: list[str] = []
     while url:
-        pages.append(url.split("?")[0] + "?" + url.split("?", 1)[1].split("&page=")[-1] if "?" in url else url)
+        pages_attempted.append(url)
         try:
             batch, next_url = fetch_page(url, token)
             records.extend(normalize_repository(item, observed_at) for item in batch)
+            pages_retrieved += 1
             url = next_url
         except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, ValueError, json.JSONDecodeError) as exc:
-            errors.append(f"page_{len(pages)}: {type(exc).__name__}: {exc}")
+            errors.append(f"page_{len(pages_attempted)}: {type(exc).__name__}: {exc}")
             break
     ids = [r["repository_id"] for r in records]
     names = [r["full_name"].casefold() for r in records if r["full_name"]]
@@ -104,7 +106,8 @@ def collect(owner: str, token: str | None, api_url: str = API) -> dict[str, Any]
         "owner": owner,
         "source": "GitHub REST API /user/repos?visibility=all&affiliation=owner (authenticated) or /users/{owner}/repos (anonymous)",
         "authenticated": bool(token),
-        "pages_retrieved": len(pages) - (1 if errors else 0),
+        "pages_attempted": len(pages_attempted),
+        "pages_retrieved": pages_retrieved,
         "page_size": 100,
         "returned_count": len(records),
         "completeness": "partial" if errors else "complete",
