@@ -1,5 +1,137 @@
 {
   "log_type": "recommendations",
   "schema_version": "1.0.0",
-  "entries": []
+  "entries": [
+    {
+      "recommendation_id": "REC-ULOP-001",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "A",
+      "source": "REV-ULOP-2026-12-18-01",
+      "source_revision": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+      "target_repository": "bradgeigermanager-sketch/universal-llm-operating-principles",
+      "title": "Import exact canonical principles 1–100 and proposal text",
+      "rationale": "The manifest declares an established baseline but the canonical principles array is empty; semantic review is blocked without exact wording.",
+      "priority": "critical",
+      "impact": "Restores the source needed for reliable overlap, contradiction, and coverage analysis.",
+      "effort": "medium",
+      "dependencies": [
+        "Authoritative originating conversation/source text"
+      ],
+      "risks": [
+        "Accidental paraphrase or status promotion"
+      ],
+      "status": "blocked",
+      "disposition_rationale": "Await exact source text; do not reconstruct.",
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-MEM-001",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "B",
+      "source": "REV-MEMORY-CITY-2026-12-18-01",
+      "source_revision": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "target_repository": "bradgeigermanager-sketch/Memory-City",
+      "title": "Align CI Python matrix with declared support range",
+      "rationale": "Project metadata declares Python 3.10+ while current CI coverage observed only Python 3.11.",
+      "priority": "high",
+      "impact": "Detects compatibility regressions across declared interpreter support.",
+      "effort": "low",
+      "dependencies": [],
+      "risks": [
+        "Additional CI runtime"
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-MEM-002",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "B",
+      "source": "REV-MEMORY-CITY-2026-12-18-01",
+      "source_revision": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "target_repository": "bradgeigermanager-sketch/Memory-City",
+      "title": "Add service-layer referential integrity and transaction tests",
+      "rationale": "Cross-record existence, ownership, uniqueness, and transactional invariants cannot be guaranteed by JSON Schema alone.",
+      "priority": "high",
+      "impact": "Strengthens correctness at persistence boundaries.",
+      "effort": "medium",
+      "dependencies": [
+        "Persistence/service contract"
+      ],
+      "risks": [
+        "Premature coupling to a storage implementation"
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-SME-001",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-01",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Define trusted authorization adapter boundary",
+      "rationale": "Caller-supplied role fields are context, not authentication; authorization must be populated by a trusted adapter.",
+      "priority": "critical",
+      "impact": "Prevents trusting unverified caller claims for privileged transitions.",
+      "effort": "medium",
+      "dependencies": [
+        "Authentication integration contract"
+      ],
+      "risks": [
+        "Security claims overstated if adapter absent"
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-SME-002",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-01",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Add durable transactional event persistence and concurrency tests",
+      "rationale": "Current event store is in-memory; durable append, compare-and-swap, persisted replay, and concurrent append guarantees remain incomplete.",
+      "priority": "high",
+      "impact": "Moves event history toward restart-safe, concurrency-safe operation.",
+      "effort": "high",
+      "dependencies": [
+        "Storage adapter contract"
+      ],
+      "risks": [
+        "Storage-specific semantics and migration complexity"
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-REG-001",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "F",
+      "source": "BLK-INV-002",
+      "source_revision": "e2d1fd22583251d8cd2ce5005f56c4c5eee6197f",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Run authenticated paginated inventory across owner, collaborator, and organization-member scopes",
+      "rationale": "Current connector results do not prove complete private/collaborator inventory; the current snapshot remains partial.",
+      "priority": "critical",
+      "impact": "Improves coverage and confidence in owner-wide inventory.",
+      "effort": "medium",
+      "dependencies": [
+        "GitHub metadata read permissions",
+        "Connector pagination support"
+      ],
+      "risks": [
+        "Rate limits and access scope differences"
+      ],
+      "status": "blocked",
+      "disposition_rationale": "Prior connected listing capped at 100 and ignored nonzero offsets; retry with verified pagination and report actual scope.",
+      "implementation_refs": []
+    }
+  ]
 }
