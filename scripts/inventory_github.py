@@ -192,7 +192,7 @@ def main() -> int:
     output_path = output_dir / f"inventory-{timestamp}.json"
     if output_path.exists():
         raise FileExistsError(f"Refusing to overwrite existing snapshot: {output_path}")
-    output_path.write_text(json.dumps(snapshot, indent=2) + "\\n", encoding="utf-8")
+    output_path.write_text(json.dumps(snapshot, indent=2) + "\n", encoding="utf-8")
     print(
         f"snapshot={output_path} repositories={snapshot['returned_count']} "
         f"completeness={snapshot['completeness']} scope={snapshot['scope']}"
