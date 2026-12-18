@@ -50,3 +50,26 @@ def test_component_ids_are_unique_and_references_resolve():
     for component in components:
         assert set(component["source_artifact_ids"]) <= artifact_ids
         assert set(component["potential_target_repository_ids"]) <= repo_ids
+
+
+def test_review_ledgers_exist_and_have_unique_stable_ids():
+    specs = [
+        ("registry/logs/changelog.json", "changelog", "entry_id"),
+        ("registry/logs/recommendations.json", "recommendations", "recommendation_id"),
+        ("registry/logs/ideas.json", "ideas_scratchpad", "idea_id"),
+        ("registry/logs/runs.json", "review_runs", "run_id"),
+    ]
+    for path, log_type, id_field in specs:
+        payload = read(path)
+        assert payload["log_type"] == log_type
+        ids = [entry[id_field] for entry in payload["entries"]]
+        assert all(ids)
+        assert len(ids) == len(set(ids))
+
+
+def test_registry_points_to_all_review_ledgers():
+    index = read("registry/registry.json")["log_index"]
+    assert index["changelog"] == "registry/logs/changelog.json"
+    assert index["recommendations"] == "registry/logs/recommendations.json"
+    assert index["ideas_scratchpad"] == "registry/logs/ideas.json"
+    assert index["review_runs"] == "registry/logs/runs.json"
