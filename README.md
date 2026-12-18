@@ -1,0 +1,62 @@
+# Repository Registry
+
+Canonical inventory and cross-project knowledge layer for the `bradgeigermanager-sketch` GitHub ecosystem.
+
+## Purpose
+
+The registry tracks repositories, components and artifacts, repository relationships, research-paper idea mining, review records, decisions, dependencies, and cross-project contribution candidates. It is intended to support discovery and coordinated improvement across projects without forcing them into a single codebase.
+
+## Initial status
+
+- The repository was initially empty.
+- The first inventory includes owner-filtered GitHub repository records plus individually confirmed records for known projects.
+- The initial listing returned 100 repositories at offset 0 and none at offset 100, while several individually verified repositories were not present in that list. The initial snapshot is therefore explicitly **partial**, not a complete owner-wide inventory.
+- Research-Papers currently has 293 tracked files in its Git tree. The artifact index records paths, blob SHAs, formats, and sizes; this is an inventory, not a content review.
+
+## Structure
+
+```text
+registry/
+  registry.json
+  inventory/
+    snapshots/
+      2026-12-18-initial.json
+  artifacts/
+    research-papers-index.json
+schemas/
+  registry.schema.json
+  inventory-snapshot.schema.json
+  artifact-index.schema.json
+scripts/
+  validate_registry.py
+docs/
+  DATA_MODEL.md
+  INVENTORY_METHOD.md
+  RESEARCH_PAPER_MINING.md
+tests/
+.github/workflows/ci.yml
+```
+
+## Validate
+
+Python 3.11+:
+
+```bash
+python -m pip install -e '.[test]'
+python scripts/validate_registry.py
+pytest
+```
+
+## Design principles
+
+1. Stable IDs; repository names and URLs may change.
+2. Observed metadata is distinct from inferred classifications and user-confirmed intent.
+3. Inventory snapshots are additive and never silently overwritten.
+4. Missing metadata remains unknown; partial access is not completeness.
+5. Artifact records point to exact source paths and revisions; papers are not copied into the registry.
+6. Contribution candidates require source attribution, target fit, evidence/validation status, adaptation notes, and explicit disposition.
+7. Repository records, artifact records, relationships, reviews, and decisions have separate lifecycles.
+
+## Review cadence
+
+The coordinated review automation checks the registry, Research-Papers, and related projects every 24 hours. This CI workflow validates repository changes; it does not claim that a complete inventory or full paper review has occurred.
