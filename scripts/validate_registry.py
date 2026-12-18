@@ -11,7 +11,7 @@ def validate_schema(data, schema_path: Path, label: str):
     schema = load(schema_path)
     errors = sorted(Draft202012Validator(schema).iter_errors(data), key=lambda e: list(map(str, e.path)))
     if errors:
-        for error in errors: print(f"{label}: {"/".join(map(str, error.path))}: {error.message}")
+        for error in errors: print("{}: {}: {}".format(label, "/".join(map(str, error.path)), error.message))
         return False
     return True
 def main() -> int:
