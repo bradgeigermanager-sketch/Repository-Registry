@@ -3,7 +3,7 @@
   "registry_id": "registry:bradgeigermanager-sketch",
   "owner": "bradgeigermanager-sketch",
   "created_at": "2026-12-18T05:49:59.854Z",
-  "updated_at": "2026-12-18T05:49:59.854Z",
+  "updated_at": "2026-12-18T05:51:16.162Z",
   "repositories": [
     {
       "repository_id": "github:1247066866",
@@ -2329,10 +2329,266 @@
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred."
     }
   ],
-  "relationships": [],
-  "artifacts": [],
-  "contribution_candidates": [],
-  "reviews": [],
+  "relationships": [
+    {
+      "relationship_id": "REL-RP-MC-001",
+      "from_repository_id": "github:1253860515",
+      "to_repository_id": "github:1485325778",
+      "relationship_type": "potential_component_source_for",
+      "status": "candidate",
+      "rationale": "The OCR/EXIF coordinate parser keeps independent source observations separate from normalized derived coordinates; this pattern may inform provenance/evidence/derivation records.",
+      "evidence_refs": [
+        "github:1253860515:main:README.md:a3a2c535b2ba663284449243fa511acf9a9f10a6",
+        "github:1253860515:main:pipeline.py:57ae4fe4e4594aee0a64f13ef31a41e85db988da"
+      ]
+    },
+    {
+      "relationship_id": "REL-RP-RSE-001",
+      "from_repository_id": "github:1253860515",
+      "to_repository_id": "github:1435185920",
+      "relationship_type": "potential_component_source_for",
+      "status": "candidate",
+      "rationale": "Source-specific observations and their derivations may inform document/source extraction records and reconciliation.",
+      "evidence_refs": [
+        "github:1253860515:main:README.md:a3a2c535b2ba663284449243fa511acf9a9f10a6",
+        "github:1253860515:main:parser.py:7c9fcc66bcd0677342b66eeba7f490387a8bfbff"
+      ]
+    },
+    {
+      "relationship_id": "REL-RP-SM-001",
+      "from_repository_id": "github:1253860515",
+      "to_repository_id": "github:1500192889",
+      "relationship_type": "potential_specification_source_for",
+      "status": "candidate",
+      "rationale": "ASTA-TP contains explicit state, transition, and enforcement requirements; reuse requires independent threat-model and security validation.",
+      "evidence_refs": [
+        "github:1253860515:main:ASTA-TP_Formal_Specification_Standard.txt:6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a"
+      ]
+    },
+    {
+      "relationship_id": "REL-RP-TL-001",
+      "from_repository_id": "github:1253860515",
+      "to_repository_id": "github:1439221593",
+      "relationship_type": "potential_template_source_for",
+      "status": "candidate",
+      "rationale": "The modular LaTeX/TikZ project may provide a reusable pattern for formal mathematical documents and diagrams.",
+      "evidence_refs": [
+        "github:1253860515:main:Informant_Handler_Game/main.tex:9478072bdc1869bb210ee09db1013b2e6b561983",
+        "github:1253860515:main:Informant_Handler_Game/tikz_stage_game.tex:fe66fe4542637a41781b516eac8ed2a3aa3775af"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "github:1253860515:main:README.md:a3a2c535b2ba663284449243fa511acf9a9f10a6",
+      "repository_id": "github:1253860515",
+      "path": "README.md",
+      "blob_sha": "a3a2c535b2ba663284449243fa511acf9a9f10a6",
+      "format": "md",
+      "title": "README.md",
+      "description": "OCR/EXIF coordinate parser README; provenance model and reconciliation design.",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:51:16.162Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:parser.py:7c9fcc66bcd0677342b66eeba7f490387a8bfbff",
+      "repository_id": "github:1253860515",
+      "path": "parser.py",
+      "blob_sha": "7c9fcc66bcd0677342b66eeba7f490387a8bfbff",
+      "format": "py",
+      "title": "parser.py",
+      "description": "Coordinate parsing and WGS84 normalization functions.",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:51:16.162Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:pipeline.py:57ae4fe4e4594aee0a64f13ef31a41e85db988da",
+      "repository_id": "github:1253860515",
+      "path": "pipeline.py",
+      "blob_sha": "57ae4fe4e4594aee0a64f13ef31a41e85db988da",
+      "format": "py",
+      "title": "pipeline.py",
+      "description": "OCR and EXIF coordinate extraction pipeline.",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:51:16.162Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:exif.py:f8cf3cf8cf66485dea82b494e5ae848c3331dccb",
+      "repository_id": "github:1253860515",
+      "path": "exif.py",
+      "blob_sha": "f8cf3cf8cf66485dea82b494e5ae848c3331dccb",
+      "format": "py",
+      "title": "exif.py",
+      "description": "EXIF metadata extraction and GPS observation normalization.",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:51:16.162Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:ocr.py:28a96487ed9ddca3510f9342c63f0b5eb922ca90",
+      "repository_id": "github:1253860515",
+      "path": "ocr.py",
+      "blob_sha": "28a96487ed9ddca3510f9342c63f0b5eb922ca90",
+      "format": "py",
+      "title": "ocr.py",
+      "description": "OCR preprocessing and word bounding-box extraction.",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:51:16.162Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:ASTA-TP_Formal_Specification_Standard.txt:6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a",
+      "repository_id": "github:1253860515",
+      "path": "ASTA-TP_Formal_Specification_Standard.txt",
+      "blob_sha": "6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a",
+      "format": "txt",
+      "title": "ASTA-TP_Formal_Specification_Standard.txt",
+      "description": "Authentication-state lifecycle and transition specification; conceptual requirements require independent security review.",
+      "review_status": "initial_content_reviewed",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:51:16.162Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:ASTA-TP_Implementation_Guide.txt:5ac428ff1382c498d7e8d7311854b2681b27db92",
+      "repository_id": "github:1253860515",
+      "path": "ASTA-TP_Implementation_Guide.txt",
+      "blob_sha": "5ac428ff1382c498d7e8d7311854b2681b27db92",
+      "format": "txt",
+      "title": "ASTA-TP_Implementation_Guide.txt",
+      "description": "ASTA-TP implementation guide; not yet deeply reviewed.",
+      "review_status": "inventory_only",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:51:16.162Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:Informant_Handler_Game/main.tex:9478072bdc1869bb210ee09db1013b2e6b561983",
+      "repository_id": "github:1253860515",
+      "path": "Informant_Handler_Game/main.tex",
+      "blob_sha": "9478072bdc1869bb210ee09db1013b2e6b561983",
+      "format": "tex",
+      "title": "Informant_Handler_Game/main.tex",
+      "description": "LaTeX project entry point for a staged game-theoretic model.",
+      "review_status": "inventory_only",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:51:16.162Z"
+    },
+    {
+      "artifact_id": "github:1253860515:main:Informant_Handler_Game/tikz_stage_game.tex:fe66fe4542637a41781b516eac8ed2a3aa3775af",
+      "repository_id": "github:1253860515",
+      "path": "Informant_Handler_Game/tikz_stage_game.tex",
+      "blob_sha": "fe66fe4542637a41781b516eac8ed2a3aa3775af",
+      "format": "tex",
+      "title": "Informant_Handler_Game/tikz_stage_game.tex",
+      "description": "TikZ stage-game diagram source.",
+      "review_status": "inventory_only",
+      "inventory_status": "indexed",
+      "source_ref": "main",
+      "observed_at": "2026-12-18T05:51:16.162Z"
+    }
+  ],
+  "contribution_candidates": [
+    {
+      "candidate_id": "CC-RP-MC-001",
+      "source_artifact_id": "github:1253860515:main:README.md:a3a2c535b2ba663284449243fa511acf9a9f10a6",
+      "target_repository_id": "github:1485325778",
+      "status": "candidate",
+      "rationale": "Represent source observations independently and preserve raw OCR/EXIF evidence alongside normalized derived coordinates; do not collapse disagreement into a single asserted fact.",
+      "adaptation_required": "Generalize to typed Observation, ExtractionRun, Derivation, and Reconciliation records. Avoid embedding image/geospatial-specific fields in the core Engram model.",
+      "evidence_status": "source-code-and-README-observed; no independent performance validation",
+      "conflicts": [
+        "Avoid equating OCR confidence with evidence truth or source credibility.",
+        "Do not assume OCR and EXIF are statistically independent in every image pipeline."
+      ],
+      "risks": [
+        "Privacy exposure from image metadata, including location and device identifiers."
+      ],
+      "recommended_next_step": "Compare against Memory City provenance/evidence schemas and draft an adapter proposal; no code changes authorized."
+    },
+    {
+      "candidate_id": "CC-RP-RSE-001",
+      "source_artifact_id": "github:1253860515:main:pipeline.py:57ae4fe4e4594aee0a64f13ef31a41e85db988da",
+      "target_repository_id": "github:1435185920",
+      "status": "candidate",
+      "rationale": "Preserve extraction channel, raw observation, normalized output, and source fields as separate lineage stages; reconcile contradictions explicitly.",
+      "adaptation_required": "Map into immutable source versions and extraction records with deterministic parser versions, input hashes, output hashes, and source-specific confidence semantics.",
+      "evidence_status": "implementation inspected; tests and dependency manifest not yet reviewed",
+      "conflicts": [
+        "Avoid storing derived normalized fields as if they were original source content."
+      ],
+      "risks": [
+        "Potentially sensitive EXIF location/device data; apply minimization and access controls."
+      ],
+      "recommended_next_step": "Inspect Records Search Engine extraction/provenance model and compare field-by-field."
+    },
+    {
+      "candidate_id": "CC-RP-SM-001",
+      "source_artifact_id": "github:1253860515:main:ASTA-TP_Formal_Specification_Standard.txt:6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a",
+      "target_repository_id": "github:1500192889",
+      "status": "candidate",
+      "rationale": "The specification enumerates states, guarded transitions, lifecycle enforcement, audit events, and cross-node trust boundaries.",
+      "adaptation_required": "Extract generic modeling patterns only: explicit state inventory, transition guards, invariants, prohibited transitions, and audit requirements. Rework identity/telepresence-specific semantics against authoritative standards.",
+      "evidence_status": "conceptual specification inspected; no conformance tests or external standards validation yet",
+      "conflicts": [
+        "Do not treat the document's requirements as established security standards.",
+        "State inventory diagram omits SUBSTITUTED and REAUTHENTICATING in some places while transition rules refer to them."
+      ],
+      "risks": [
+        "Unverified security assertions and ambiguous/inconsistent state definitions."
+      ],
+      "recommended_next_step": "Perform full internal consistency review and compare to the current executable state machine contracts."
+    },
+    {
+      "candidate_id": "CC-RP-TL-001",
+      "source_artifact_id": "github:1253860515:main:Informant_Handler_Game/tikz_stage_game.tex:fe66fe4542637a41781b516eac8ed2a3aa3775af",
+      "target_repository_id": "github:1439221593",
+      "status": "candidate",
+      "rationale": "Modular LaTeX and TikZ files can serve as source examples for separating mathematical exposition from reusable diagrams.",
+      "adaptation_required": "Create generalized diagram schemas and build checks rather than copying one-off diagrams.",
+      "evidence_status": "artifact inventoried; content not yet reviewed",
+      "conflicts": [],
+      "risks": [
+        "Template may encode project-specific assumptions and dependencies."
+      ],
+      "recommended_next_step": "Inspect complete TeX project and identify generic diagram primitives."
+    }
+  ],
+  "reviews": [
+    {
+      "review_id": "REV-RESEARCH-PAPERS-2026-12-18-01",
+      "repository_id": "github:1253860515",
+      "reviewed_at": "2026-12-18T05:51:16.162Z",
+      "scope": "Initial repository inventory and first content-review batch: README.md, cli.py, main.py, parser.py, pipeline.py, exif.py, ocr.py, kml.py, w3w.py, ASTA-TP_Formal_Specification_Standard.txt.",
+      "status": "partial_review_in_progress",
+      "commit_sha": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
+      "findings": [
+        "Repository tree contains 293 files: 176 TXT, 86 PDF, 13 TEX, 9 PY, 2 MD, 2 PNG, 1 LATEX, 1 BIB, and 3 files without extensions.",
+        "OCR and EXIF coordinate outputs are represented as separate observations; this is a promising provenance/lineage design pattern.",
+        "README recommends geodesic reconciliation, but the inspected pipeline does not implement the reconciliation stage.",
+        "README command paths do not match the inspected root-level module paths; README refers to app/cli.py and app.main while actual modules are root-level cli.py and main.py.",
+        "The FastAPI handler writes uploaded content to a temporary file and has a finally block that does not remove the temporary image or generated KML; cleanup/streaming should be fixed before production use.",
+        "Coordinate parser returns the first match per parser rather than enumerating all coordinate candidates; this may omit multiple observations in one OCR text.",
+        "ASTA-TP formal specification has state inventory inconsistencies: SUBSTITUTED and REAUTHENTICATING appear in definitions/rules but are not consistently represented in the state diagram; the transition table and prose also need conformance checks."
+      ],
+      "next_actions": [
+        "Review complete dependency/configuration and test status for the OCR/EXIF project.",
+        "Check coordinate parser edge cases, coordinate confidence calibration, datum assumptions, and multi-candidate behavior.",
+        "Review ASTA-TP implementation guide, threat model, and reference code as a separate security-focused batch.",
+        "Review the game-theory TeX/TikZ project and additional cross-cutting papers.",
+        "Compare provenance and state-machine candidate ideas against target repositories before proposing implementation."
+      ]
+    }
+  ],
   "decisions": [],
   "blockers": [
     {
