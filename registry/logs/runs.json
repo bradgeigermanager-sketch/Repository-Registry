@@ -50,10 +50,12 @@
         "Registry CI validation pending"
       ],
       "validation": [
-        "Automation update succeeded; registry CI pending"
+        "Automation update succeeded",
+        "Registry CI run 50237718781 was triggered and was still in progress at last check"
       ],
       "outcome": "partial",
-      "notes": "Initial log framework setup; follow-up CI and schema validation required."
+      "notes": "Initial log framework setup; follow-up CI and schema validation required.",
+      "ci_run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50237718781"
     }
   ]
 }
