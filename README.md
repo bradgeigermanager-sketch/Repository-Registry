@@ -60,3 +60,23 @@ pytest
 ## Review cadence
 
 The coordinated review automation checks the registry, Research-Papers, and related projects every 24 hours. This CI workflow validates repository changes; it does not claim that a complete inventory or full paper review has occurred.
+
+## Create a fresh inventory snapshot
+
+The script follows GitHub pagination links and writes a new timestamped file without overwriting earlier snapshots.
+
+Authenticated owner-only inventory (recommended; token must have repository metadata read access):
+
+```bash
+export GH_TOKEN=...
+python scripts/inventory_github.py --owner bradgeigermanager-sketch
+```
+
+Without a token, the script falls back to public repositories only and warns that the scope may be incomplete. A failed page produces a `partial` snapshot and a non-zero exit status; it never silently reports a partial result as complete.
+
+Validate all snapshots and artifact indexes:
+
+```bash
+python scripts/validate_registry.py
+pytest
+```
