@@ -1,0 +1,27 @@
+{
+  "log_type": "changelog",
+  "schema_version": "1.0.0",
+  "entries": [
+    {
+      "entry_id": "CHG-REG-2026-12-17-001",
+      "occurred_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "logging_framework_added",
+      "status": "committed",
+      "summary": "Introduced persistent changelog, recommendation, scratchpad, and scheduled-run ledgers with schemas and operating documentation.",
+      "paths": [
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json",
+        "schemas/review-logs.schema.json",
+        "docs/REVIEW_LOGGING.md"
+      ],
+      "validation": "Pending CI after commit",
+      "commit_sha": null,
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    }
+  ]
+}
