@@ -3,7 +3,7 @@
   "registry_id": "registry:bradgeigermanager-sketch",
   "owner": "bradgeigermanager-sketch",
   "created_at": "2026-12-18T05:49:59.854Z",
-  "updated_at": "2026-12-18T05:54:46.644Z",
+  "updated_at": "2026-12-18T05:55:01.876Z",
   "repositories": [
     {
       "repository_id": "github:1429103756",
@@ -5099,12 +5099,11 @@
       "path": "Informant_Handler_Game/main.tex",
       "blob_sha": "9478072bdc1869bb210ee09db1013b2e6b561983",
       "format": "tex",
-      "title": "Informant_Handler_Game/main.tex",
-      "description": "LaTeX project entry point for a staged game-theoretic model.",
-      "review_status": "inventory_only",
+      "title": "The Informant–Handler Game",
+      "review_status": "initial_content_reviewed",
       "inventory_status": "indexed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:51:16.162Z"
+      "observed_at": "2026-12-18T05:54:01.238Z"
     },
     {
       "artifact_id": "github:1253860515:main:Informant_Handler_Game/tikz_stage_game.tex:fe66fe4542637a41781b516eac8ed2a3aa3775af",
@@ -5114,7 +5113,7 @@
       "format": "tex",
       "title": "Informant_Handler_Game/tikz_stage_game.tex",
       "description": "TikZ stage-game diagram source.",
-      "review_status": "inventory_only",
+      "review_status": "initial_content_reviewed",
       "inventory_status": "indexed",
       "source_ref": "main",
       "observed_at": "2026-12-18T05:51:16.162Z"
@@ -5139,18 +5138,6 @@
       "format": "txt",
       "title": "ASTA-TP Formal Threat Model Matrix",
       "review_status": "partial_content_reviewed",
-      "inventory_status": "indexed",
-      "source_ref": "main",
-      "observed_at": "2026-12-18T05:54:01.238Z"
-    },
-    {
-      "artifact_id": "github:1253860515:main:Informant_Handler_Game/main.tex:9478072bdc1869bb210ee09db1013b2e6b561983",
-      "repository_id": "github:1253860515",
-      "path": "Informant_Handler_Game/main.tex",
-      "blob_sha": "9478072bdc1869bb210ee09db1013b2e6b561983",
-      "format": "tex",
-      "title": "The Informant–Handler Game",
-      "review_status": "initial_content_reviewed",
       "inventory_status": "indexed",
       "source_ref": "main",
       "observed_at": "2026-12-18T05:54:01.238Z"
