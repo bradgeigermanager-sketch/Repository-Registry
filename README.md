@@ -25,6 +25,7 @@ registry/
     research-papers-index.json
 schemas/
   registry.schema.json
+  review-logs.schema.json
   inventory-snapshot.schema.json
   artifact-index.schema.json
 scripts/
@@ -80,3 +81,7 @@ Validate all snapshots and artifact indexes:
 python scripts/validate_registry.py
 pytest
 ```
+
+## Persistent review logs
+
+Every scheduled cycle records actual changes, actionable recommendations, uncommitted ideas, and a full run/audit record in four append-only ledgers. See [Review Logging](docs/REVIEW_LOGGING.md). The daily automation is instructed to run without a conversational request and to record no-change, blocked, and failed cycles as well as successful ones.
