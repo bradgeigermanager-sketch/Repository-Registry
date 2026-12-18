@@ -1,0 +1,666 @@
+{
+  "schema_version": "1.0.0",
+  "inventory_id": "inventory:bradgeigermanager-sketch:2026-12-18-initial",
+  "observed_at": "2026-12-18T05:49:59.854Z",
+  "owner": "bradgeigermanager-sketch",
+  "source": "GitHub connected-account repository listing filtered to owner",
+  "requested_page_size": 100,
+  "page_offsets_attempted": [
+    0,
+    100
+  ],
+  "returned_count": 100,
+  "second_page_returned_count": 0,
+  "completeness": "partial",
+  "completeness_note": "The connected repository-list action returned 100 owner-filtered repositories at offset 0 and zero at offset 100. Several previously known repositories and the newly created Repository-Registry were absent from that listing but were individually confirmed by live repository API calls. Treat this as a partial inventory, not proof that only 100 repositories exist.",
+  "repositories": [
+    {
+      "repository_id": "github:1247066866",
+      "full_name": "bradgeigermanager-sketch/3-Personality-Archetypes",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1239314898",
+      "full_name": "bradgeigermanager-sketch/AAAI25-S5VH",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1280935385",
+      "full_name": "bradgeigermanager-sketch/Agentic_SIEM",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1232417926",
+      "full_name": "bradgeigermanager-sketch/Agnostic-Agreement-Relationship-Mapper",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1248864418",
+      "full_name": "bradgeigermanager-sketch/Ancestries-Intersection-Detection-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259899152",
+      "full_name": "bradgeigermanager-sketch/ancestry_identification_based_upon_energy_signature_linkages",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1275768894",
+      "full_name": "bradgeigermanager-sketch/Ancestry-Anomaly-Detection-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1271802467",
+      "full_name": "bradgeigermanager-sketch/Anomaly-Operating-System",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1260868301",
+      "full_name": "bradgeigermanager-sketch/artificial-gravity-field-generator",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1272868911",
+      "full_name": "bradgeigermanager-sketch/Asset-Control-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1247111512",
+      "full_name": "bradgeigermanager-sketch/Atomic-Logic-Mapping-Library",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259415077",
+      "full_name": "bradgeigermanager-sketch/Boston_Dynamics_Atlas_Explained",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1268758268",
+      "full_name": "bradgeigermanager-sketch/Calculation-Modules",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1252842854",
+      "full_name": "bradgeigermanager-sketch/Codified-Malicious-External-Group-Metrics-and-Analyses-Playbooks",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1270591777",
+      "full_name": "bradgeigermanager-sketch/Communications-on-Planet-Earth",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1260664659",
+      "full_name": "bradgeigermanager-sketch/Contact-and-Camouflage-Avoiding-revealing-locations-or-specific-details-under-some-circumstances",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1273792297",
+      "full_name": "bradgeigermanager-sketch/Continuous-Quality-Improvement-Knowledge-Portal",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1254780608",
+      "full_name": "bradgeigermanager-sketch/Courtbeat",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1256718812",
+      "full_name": "bradgeigermanager-sketch/Criminal-Behaviors-Criminal-Intent-Scoring-System",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1247230455",
+      "full_name": "bradgeigermanager-sketch/Criminal-Collecting---Collecting-Criminals",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1268913357",
+      "full_name": "bradgeigermanager-sketch/Crisis-Management-Organizational-Framework",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1246167711",
+      "full_name": "bradgeigermanager-sketch/DAMMS---Agents-Specs",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1246368725",
+      "full_name": "bradgeigermanager-sketch/DAMMS-v17",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1262330283",
+      "full_name": "bradgeigermanager-sketch/Data-Libraries-with-Condensed-and-Detailed-Analysis-Artifacts",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1255472350",
+      "full_name": "bradgeigermanager-sketch/Data-Source-Mapping-And-Overlap-Comparison-Suite",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1247941606",
+      "full_name": "bradgeigermanager-sketch/Data-Types-and-Templates-Library",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1260803546",
+      "full_name": "bradgeigermanager-sketch/Device-Safety-and-Security",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1241009456",
+      "full_name": "bradgeigermanager-sketch/Dimensional-Mapping-Coordinate-Tree",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1238332990",
+      "full_name": "bradgeigermanager-sketch/Dimensional-Tracking-Comparison-Engine---10-Dimensional-Coordinate-Transformation-and-Logging",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1247145410",
+      "full_name": "bradgeigermanager-sketch/Document-Law-Policy-Regulation---Versioning-Control-Library",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259415691",
+      "full_name": "bradgeigermanager-sketch/elevation_mapping",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259909501",
+      "full_name": "bradgeigermanager-sketch/energy_signature_linkages_related_to_being_eaten_in_a_cannibal_fashion",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1247943379",
+      "full_name": "bradgeigermanager-sketch/Energy-Signature-Pattern-Library",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1260031345",
+      "full_name": "bradgeigermanager-sketch/Etymology-Charting-Processes",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1268900528",
+      "full_name": "bradgeigermanager-sketch/Evaluation-Engines",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1257703912",
+      "full_name": "bradgeigermanager-sketch/Federated-Research-Hub",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1260869036",
+      "full_name": "bradgeigermanager-sketch/fid-interferometer",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1258958937",
+      "full_name": "bradgeigermanager-sketch/Forms-and-Templates-Library",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1260943917",
+      "full_name": "bradgeigermanager-sketch/Golof---Meet-Ekos-",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1279439027",
+      "full_name": "bradgeigermanager-sketch/Identity-Feature-Selector",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1279795208",
+      "full_name": "bradgeigermanager-sketch/Implant-Detection-Engine---Body-Scan-Interface",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1279502124",
+      "full_name": "bradgeigermanager-sketch/Impractical-In-Practice-Interlocking-Overlapping-Systems-Evaluation-Framework-Engine-IIP-IOSEFE-",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1274892605",
+      "full_name": "bradgeigermanager-sketch/Informant-or-Intelligence-Asset-Information-Actionability-Evaluator",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1258760176",
+      "full_name": "bradgeigermanager-sketch/Information-Interdiction-and-Its-Relationship-To-Legal-Systems-and-Law-Enforcement",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1247125105",
+      "full_name": "bradgeigermanager-sketch/Inmate-Intake-and-Cataloging-Protocol",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1258857150",
+      "full_name": "bradgeigermanager-sketch/Internet-Data-Retrieval-Orchestrator-and-Modular-Site-Components-System",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1253951848",
+      "full_name": "bradgeigermanager-sketch/Interplanetary-Treaty-Verification-Conflict-Analysis-ITVCA-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1258799603",
+      "full_name": "bradgeigermanager-sketch/Language-Mapping-and-Learning-Systems",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1256873847",
+      "full_name": "bradgeigermanager-sketch/Law-Enforcement-Area-Crime-And-Resources-Mapping-And-Deployment-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1251926491",
+      "full_name": "bradgeigermanager-sketch/Life-Support-Networking",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1277457733",
+      "full_name": "bradgeigermanager-sketch/Location-Link-Destination-Identification-System",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1268778874",
+      "full_name": "bradgeigermanager-sketch/Location-Mapping-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259418160",
+      "full_name": "bradgeigermanager-sketch/location-samples",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259418774",
+      "full_name": "bradgeigermanager-sketch/LocationManager",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259419495",
+      "full_name": "bradgeigermanager-sketch/LocationManagerIntuit",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259450318",
+      "full_name": "bradgeigermanager-sketch/Madine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1241156798",
+      "full_name": "bradgeigermanager-sketch/Mapping-Higher-Dimensional-Relationships-Through-Temporal-Evolution",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259416457",
+      "full_name": "bradgeigermanager-sketch/mapping-with-R",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1485325778",
+      "full_name": "bradgeigermanager-sketch/Memory-City",
+      "metadata_source": "github_repository_api",
+      "metadata_completeness": "full_api_metadata"
+    },
+    {
+      "repository_id": "github:1251963555",
+      "full_name": "bradgeigermanager-sketch/Meta-Search-Resolver",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1268008264",
+      "full_name": "bradgeigermanager-sketch/military-technology-network",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1260734109",
+      "full_name": "bradgeigermanager-sketch/Mind-Control-Effects-Used-To-Offset-Intellectual-Disabilities-In-Criminals-And-Their-Descendants",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1256568772",
+      "full_name": "bradgeigermanager-sketch/Mitre-ATTACK-Framework-Applied-To-Criminal-Deception-Criminal-Violence-Personal-Behavior-Paradigms",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1268708643",
+      "full_name": "bradgeigermanager-sketch/Modular-Color-Comparison-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1257958237",
+      "full_name": "bradgeigermanager-sketch/Multi-Area-Military-Management-System",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1263425970",
+      "full_name": "bradgeigermanager-sketch/Multi-Temporal-Lineage-Comparison-And-Originality-Derivation-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1248860598",
+      "full_name": "bradgeigermanager-sketch/Mutual-Connection-Processor",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259990460",
+      "full_name": "bradgeigermanager-sketch/necco",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1279542216",
+      "full_name": "bradgeigermanager-sketch/Negative-Goal-Override-Detection-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1437813835",
+      "full_name": "bradgeigermanager-sketch/Nexus-Contextual-Knowledge-Graph-Engine",
+      "metadata_source": "github_repository_api",
+      "metadata_completeness": "full_api_metadata"
+    },
+    {
+      "repository_id": "github:1256901016",
+      "full_name": "bradgeigermanager-sketch/obs-studio",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259990248",
+      "full_name": "bradgeigermanager-sketch/oop-java-adecco",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259420423",
+      "full_name": "bradgeigermanager-sketch/open-location-code",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1260892621",
+      "full_name": "bradgeigermanager-sketch/Other-Instances-of-This-Planet",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1250020453",
+      "full_name": "bradgeigermanager-sketch/Physics-Intelligence-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1258751192",
+      "full_name": "bradgeigermanager-sketch/Policies-and-Procedures-Library",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1254654353",
+      "full_name": "bradgeigermanager-sketch/Policy-Law-and-Treaty-Governance-Comparison-Library",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1258737008",
+      "full_name": "bradgeigermanager-sketch/Portable-Preferences-Portal",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1260009389",
+      "full_name": "bradgeigermanager-sketch/Probability-in-Mathematics-Sciences",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1247883433",
+      "full_name": "bradgeigermanager-sketch/Procedures-Playbooks-Library",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1255423107",
+      "full_name": "bradgeigermanager-sketch/Provider-Policy-Scheduling-Suite",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1435185920",
+      "full_name": "bradgeigermanager-sketch/records-search-engine",
+      "metadata_source": "github_repository_api",
+      "metadata_completeness": "full_api_metadata"
+    },
+    {
+      "repository_id": "github:1501606606",
+      "full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "metadata_source": "github_repository_api",
+      "metadata_completeness": "full_api_metadata"
+    },
+    {
+      "repository_id": "github:1253860515",
+      "full_name": "bradgeigermanager-sketch/Research-Papers",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1262520631",
+      "full_name": "bradgeigermanager-sketch/Reviewing-Organizations",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1256838878",
+      "full_name": "bradgeigermanager-sketch/Search-String-Toolkit-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1279548665",
+      "full_name": "bradgeigermanager-sketch/Security-Degradation-Detection-And-Evaluation-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1256949561",
+      "full_name": "bradgeigermanager-sketch/Security-Guard-Body-Double-Service-Providers",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1249407208",
+      "full_name": "bradgeigermanager-sketch/Service-Provider-Directory-With-QoS-Indexing",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259899471",
+      "full_name": "bradgeigermanager-sketch/species_identification_based_upon_energy_signature_analysis",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1260638527",
+      "full_name": "bradgeigermanager-sketch/Standard-Parameters-Typical-Preferences-and-Normal-Ranges-for-Technology-Services",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1500192889",
+      "full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "metadata_source": "github_repository_api",
+      "metadata_completeness": "full_api_metadata"
+    },
+    {
+      "repository_id": "github:1488122264",
+      "full_name": "bradgeigermanager-sketch/Statistical-Comparison-Toolkit-",
+      "metadata_source": "github_repository_api",
+      "metadata_completeness": "full_api_metadata"
+    },
+    {
+      "repository_id": "github:1259420050",
+      "full_name": "bradgeigermanager-sketch/SwiftLocation",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1439221593",
+      "full_name": "bradgeigermanager-sketch/Textbook-Library",
+      "metadata_source": "github_repository_api",
+      "metadata_completeness": "full_api_metadata"
+    },
+    {
+      "repository_id": "github:1252030437",
+      "full_name": "bradgeigermanager-sketch/Time-Viewers-DAMMS-Expansion",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1226001627",
+      "full_name": "bradgeigermanager-sketch/Topics-Database",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1271296071",
+      "full_name": "bradgeigermanager-sketch/ucs-core",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1248872349",
+      "full_name": "bradgeigermanager-sketch/Unified-Intersection-Detection-Engine",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1268865748",
+      "full_name": "bradgeigermanager-sketch/Universal-Cataloging-System",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1244220830",
+      "full_name": "bradgeigermanager-sketch/Universal-Coupling-Modular-Data-Routing",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1268026613",
+      "full_name": "bradgeigermanager-sketch/Universal-Handover-Logging-System",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1480034543",
+      "full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+      "metadata_source": "github_repository_api",
+      "metadata_completeness": "full_api_metadata"
+    },
+    {
+      "repository_id": "github:1239370008",
+      "full_name": "bradgeigermanager-sketch/Variable-Paging-Width-Encoding---9-Bit-Tiered-Phonetic-Architecture",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1260868454",
+      "full_name": "bradgeigermanager-sketch/WarpFactory",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1259439744",
+      "full_name": "bradgeigermanager-sketch/watchmen-matryoshka-doll",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1273808898",
+      "full_name": "bradgeigermanager-sketch/who_what_where_when_why_how",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    },
+    {
+      "repository_id": "github:1258725038",
+      "full_name": "bradgeigermanager-sketch/Zero-Trust-Principles-For-Productivity-And-Security",
+      "metadata_source": "github_list_repositories",
+      "metadata_completeness": "partial"
+    }
+  ]
+}
