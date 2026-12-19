@@ -194,6 +194,56 @@
         "ASA statement confirms p-values do not measure probability a hypothesis is true and decisions should not rely solely on thresholds."
       ],
       "supersedes_note": "Additive correction only; original run record remains unchanged."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-002",
+      "record_type": "correction_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:18:00-07:00",
+      "completed_at": "2026-12-18T18:20:00-07:00",
+      "reason": "Verify format counts and stable-ID reconciliation after snapshot creation.",
+      "corrected_inventory": {
+        "research_papers": {
+          "total_files": 293,
+          "counts_by_format": {
+            "txt": 176,
+            "pdf": 86,
+            "no_extension": 3,
+            "png": 2,
+            "latex": 1,
+            "tex": 13,
+            "bib": 1,
+            "md": 2,
+            "py": 9
+          },
+          "reviewed_artifacts": 14,
+          "deep_review_groups": 2
+        },
+        "owner_public_repositories": {
+          "page_1": 100,
+          "page_2": 91,
+          "page_3": 0,
+          "total": 191,
+          "registry_matches": 191,
+          "not_in_registry": 0,
+          "registry_not_in_public_search": 0
+        },
+        "authenticated_scope": {
+          "owner_affiliation_first_page": 100,
+          "owner_affiliation_second_page": 0,
+          "collaborator": 0,
+          "organization_member": 0,
+          "private_scope_confirmed": false
+        }
+      },
+      "corrected_notes": [
+        "Research-Papers index contains 293 file artifacts: TXT 176, PDF 86, no extension 3, PNG 2, LaTeX 1, TEX 13, BIB 1, MD 2, PY 9.",
+        "Live paginated public search returned 191 repositories and stable GitHub IDs reconciled exactly with 191 registry repository records; no public-scope additions/removals were detected in this comparison.",
+        "Private and all-accessible collaborator/organization-member scope remains unverified; 191 is the public owner repository count observed, not a complete authenticated account inventory.",
+        "State-Machine branch head 1052b4c477bc1d0cc5c08701cd61edad9e838591 has two successful CI check runs.",
+        "Repository-Registry workspace head c04a24485a165247a606c772758792a42295798c has two CI check runs queued at final observation."
+      ],
+      "supersedes_note": "Corrects the Research-Papers format-count wording in the original run entry; all other scope and findings remain."
     }
   ]
 }
