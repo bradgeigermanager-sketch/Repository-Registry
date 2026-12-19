@@ -179,6 +179,22 @@
       "validation": "JSON parsed successfully; CI for this latest append is pending.",
       "commit_sha": "964f1acbfe4f35c776baad01422f116181355316",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-009",
+      "occurred_at": "2026-12-18T18:24:00-07:00",
+      "workstream": "E/F",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "derived_registry_summary_refreshed",
+      "status": "committed_not_merged",
+      "summary": "Refreshed the derived Registry summary with final workspace branch/PR head, CI observation, and ledger counts.",
+      "paths": [
+        "registry/registry.json"
+      ],
+      "validation": "Prior head 1008a94630efa195d7ab2e65f511461b275c95b6 passed both CI checks; latest summary commit 3454330540c66d55b31640fd4f0155471904b6e5 awaits CI.",
+      "commit_sha": "3454330540c66d55b31640fd4f0155471904b6e5",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ]
 }
