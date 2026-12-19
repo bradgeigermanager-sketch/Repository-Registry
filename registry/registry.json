@@ -3,7 +3,7 @@
   "registry_id": "registry:bradgeigermanager-sketch",
   "owner": "bradgeigermanager-sketch",
   "created_at": "2026-12-18T05:49:59.854Z",
-  "updated_at": "2026-12-18T18:15:33-07:00",
+  "updated_at": "2026-12-18T18:20:00-07:00",
   "repositories": [
     {
       "repository_id": "github:1429103756",
@@ -2659,13 +2659,41 @@
       "metadata_source": "github_repository_api",
       "observed_at": "2026-12-18T05:53:22.440Z",
       "metadata_completeness": "full_api_metadata",
-      "latest_inspected_commit": null,
+      "latest_inspected_commit": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843",
       "review_status": "not_reviewed",
       "notes": "Live API metadata enrichment.",
       "created_at": "2026-12-06T02:49:05Z",
       "updated_at": "2026-12-06T02:50:46Z",
       "pushed_at": "2026-12-08T07:26:15Z",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "branches_observed": [
+        {
+          "name": "main",
+          "head_sha": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+        },
+        {
+          "name": "memory-city-v3.2-core-interchange",
+          "head_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9"
+        }
+      ],
+      "open_prs_observed": [
+        {
+          "number": 1,
+          "state": "open",
+          "draft": true,
+          "head": "memory-city-v3.2-core-interchange",
+          "head_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+          "url": "https://github.com/bradgeigermanager-sketch/Memory-City/pull/1"
+        }
+      ],
+      "open_issues_observed": [],
+      "repository_state_observed_at": "2026-12-18T18:20:00-07:00",
+      "ci_observation": {
+        "head_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+        "status": "success",
+        "check_count": 2,
+        "observed_at": "2026-12-18T18:20:00-07:00"
+      }
     },
     {
       "repository_id": "github:1251963555",
@@ -3800,10 +3828,38 @@
       "metadata_source": "github_repository_api",
       "observed_at": "2026-12-18T05:53:22.440Z",
       "metadata_completeness": "full_api_metadata",
-      "latest_inspected_commit": null,
+      "latest_inspected_commit": "e2d1fd22583251d8cd2ce5005f56c4c5eee6197f",
       "review_status": "implementation_started",
       "notes": "Newly created repository; initial inventory implementation is being committed.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "branches_observed": [
+        {
+          "name": "main",
+          "head_sha": "e2d1fd22583251d8cd2ce5005f56c4c5eee6197f"
+        },
+        {
+          "name": "workspace/owner-wide-inventory",
+          "head_sha": "6f697e64fdcb41e6766d4247fc2396d198f60bb1"
+        }
+      ],
+      "open_prs_observed": [
+        {
+          "number": 1,
+          "state": "open",
+          "draft": true,
+          "head": "workspace/owner-wide-inventory",
+          "head_sha": "6f697e64fdcb41e6766d4247fc2396d198f60bb1",
+          "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+        }
+      ],
+      "open_issues_observed": [],
+      "repository_state_observed_at": "2026-12-18T18:20:00-07:00",
+      "ci_observation": {
+        "head_sha": "6f697e64fdcb41e6766d4247fc2396d198f60bb1",
+        "status": "success",
+        "check_count": 2,
+        "observed_at": "2026-12-18T18:20:00-07:00"
+      }
     },
     {
       "repository_id": "github:1253860515",
@@ -3826,10 +3882,19 @@
       "metadata_source": "github_list_repositories",
       "observed_at": "2026-12-18T05:53:22.440Z",
       "metadata_completeness": "partial",
-      "latest_inspected_commit": null,
+      "latest_inspected_commit": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "branches_observed": [
+        {
+          "name": "main",
+          "head_sha": "e3d1bb12b8ce073693ce5058d906faffee7ad359"
+        }
+      ],
+      "open_prs_observed": [],
+      "open_issues_observed": [],
+      "repository_state_observed_at": "2026-12-18T18:20:00-07:00"
     },
     {
       "repository_id": "github:1436122342",
@@ -4184,13 +4249,41 @@
       "metadata_source": "github_repository_api",
       "observed_at": "2026-12-18T05:53:22.440Z",
       "metadata_completeness": "full_api_metadata",
-      "latest_inspected_commit": null,
+      "latest_inspected_commit": "32b5b87abf3b5d53dcf4433b6c6b1ed21ab9b37a",
       "review_status": "not_reviewed",
       "notes": "Live API metadata enrichment.",
       "created_at": "2026-12-17T05:20:57Z",
       "updated_at": "2026-12-17T05:21:00Z",
       "pushed_at": "2026-12-18T05:48:09Z",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "branches_observed": [
+        {
+          "name": "main",
+          "head_sha": "32b5b87abf3b5d53dcf4433b6c6b1ed21ab9b37a"
+        },
+        {
+          "name": "feature/executable-state-machine-core",
+          "head_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591"
+        }
+      ],
+      "open_prs_observed": [
+        {
+          "number": 1,
+          "state": "open",
+          "draft": true,
+          "head": "feature/executable-state-machine-core",
+          "head_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+          "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/pull/1"
+        }
+      ],
+      "open_issues_observed": [],
+      "repository_state_observed_at": "2026-12-18T18:20:00-07:00",
+      "ci_observation": {
+        "head_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+        "status": "success",
+        "check_count": 2,
+        "observed_at": "2026-12-18T18:20:00-07:00"
+      }
     },
     {
       "repository_id": "github:1488122264",
@@ -4654,13 +4747,22 @@
       "metadata_source": "github_repository_api",
       "observed_at": "2026-12-18T05:53:22.440Z",
       "metadata_completeness": "full_api_metadata",
-      "latest_inspected_commit": null,
+      "latest_inspected_commit": "154a473f199055ca74e3a4b8d8cc1093f6054919",
       "review_status": "not_reviewed",
       "notes": "Live API metadata enrichment.",
       "created_at": "2026-12-02T00:20:51Z",
       "updated_at": "2026-12-02T00:22:16Z",
       "pushed_at": "2026-12-02T00:22:33Z",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "branches_observed": [
+        {
+          "name": "main",
+          "head_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+        }
+      ],
+      "open_prs_observed": [],
+      "open_issues_observed": [],
+      "repository_state_observed_at": "2026-12-18T18:20:00-07:00"
     },
     {
       "repository_id": "github:1375437716",
@@ -5484,8 +5586,13 @@
       "scope": "Canonical manifest and proposal register inspected; source text unavailable.",
       "status": "partial",
       "commit_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919",
-      "findings": [],
-      "next_actions": []
+      "findings": [
+        "Manifest principles array is empty; canonical source text and exact proposal wording are not present.",
+        "Change register lists 8 additions, 4 merges, and 11 refinements, all pending."
+      ],
+      "next_actions": [
+        "Import exact original principles and proposal text without paraphrase."
+      ]
     },
     {
       "review_id": "REV-MEMORY-CITY-2026-12-18-02",
@@ -5494,8 +5601,16 @@
       "scope": "main and v3.2 draft branch, schemas, models, tests, CI inspected.",
       "status": "partial",
       "commit_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
-      "findings": [],
-      "next_actions": []
+      "findings": [
+        "v3.2 branch and draft PR remain intact; two CI checks pass.",
+        "MemoryEvent context and Engram status are defaults in Python but required in JSON Schema; from_envelope does not validate payload against schema.",
+        "FSRSCard is a minimal scheduler-state snapshot, not a full review-history/scheduler contract.",
+        "Prior Python 3.10 trailing-Z concern was withdrawn because the code normalizes Z to +00:00."
+      ],
+      "next_actions": [
+        "Add schema/model parity and envelope validation tests.",
+        "Specify service-layer referential integrity and FSRS review-history boundary."
+      ]
     },
     {
       "review_id": "REV-STATE-MACHINE-2026-12-18-02",
@@ -5504,8 +5619,16 @@
       "scope": "main and executable-core draft branch inspected; idempotency fix committed; latest CI pending.",
       "status": "partial",
       "commit_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
-      "findings": [],
-      "next_actions": []
+      "findings": [
+        "Idempotency signature was hardened on the existing feature branch; two CI checks pass.",
+        "System specification contains policy precedence/FORBID/emergency contradictions and invalid p-value and uncertainty claims.",
+        "Transition schema includes fields not represented in executable TransitionRule; correction authorization and replay sequence validation remain open."
+      ],
+      "next_actions": [
+        "Resolve policy precedence and immutable prohibition semantics.",
+        "Correct statistical decision rules and define dependence/uncertainty.",
+        "Add correction authorization and replay sequence validation."
+      ]
     },
     {
       "review_id": "REV-RP-2026-12-18-01",
@@ -5514,8 +5637,15 @@
       "scope": "Repository inventory of 293 file artifacts; two grouped artifacts deeply reviewed.",
       "status": "partial",
       "commit_sha": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
-      "findings": [],
-      "next_actions": []
+      "findings": [
+        "293 file artifacts inventoried; 14 artifacts from two grouped works reviewed in depth.",
+        "Informant–Handler Game is conceptual and not fully specified for reproducible Bayesian equilibrium analysis.",
+        "Communication text overstates Shannon theory as proving semantic impossibility; BibTeX has book/article and key/year inconsistencies."
+      ],
+      "next_actions": [
+        "Review next high-value PDF/TeX batch with source/blob metadata.",
+        "Verify all bibliography entries and licensing/provenance."
+      ]
     },
     {
       "review_id": "REV-REG-2026-12-18-02",
@@ -5524,8 +5654,14 @@
       "scope": "Registry main and workspace branch, schemas, scripts, ledgers, inventory and PR inspected.",
       "status": "partial",
       "commit_sha": "f27bdc71fea1d11b86c192213aabc15ea3d2c15d",
-      "findings": [],
-      "next_actions": []
+      "findings": [
+        "Four append-only ledgers and structured review artifacts are present on workspace branch.",
+        "Initial CI failed at registry validator; an immutable corrected snapshot and validator/test updates were added; latest CI now passes."
+      ],
+      "next_actions": [
+        "Review validator changes and merge only after human approval.",
+        "Expand semantic validation for cross-log references and correction chains."
+      ]
     },
     {
       "review_id": "REV-OWNER-2026-12-18-02",
@@ -5534,8 +5670,15 @@
       "scope": "191 public repositories discovered across two search pages; complete authenticated access scope not established.",
       "status": "partial",
       "commit_sha": "833676dcd32e82b2e60fdb32323b9041ccfdd00b",
-      "findings": [],
-      "next_actions": []
+      "findings": [
+        "191 public repositories found through two search pages and reconciled exactly with 191 registry IDs.",
+        "No public-scope additions/removals detected in this comparison; private and complete collaborator/organization-member scope remains unverified.",
+        "Default branches are known for 191; latest commits/branch lists/PRs/CI were inspected only for five priority repositories."
+      ],
+      "next_actions": [
+        "Obtain complete authenticated pagination and private scope.",
+        "Expand branch/latest-commit/PR/issue/CI metadata collection beyond the five priority repositories."
+      ]
     }
   ],
   "decisions": [],
