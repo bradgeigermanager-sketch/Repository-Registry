@@ -168,6 +168,32 @@
       ],
       "outcome": "partial",
       "notes": "All A–F scopes were attempted. No default branch was modified. Existing draft PRs were preserved. Registry persistence updates are being committed on its existing workspace branch."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-001",
+      "record_type": "correction_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:15:33-07:00",
+      "completed_at": "2026-12-18T18:18:00-07:00",
+      "reason": "Additional inspection after the initial run record identified more precise policy/statistics issues and corrected one earlier Memory City compatibility concern.",
+      "additional_findings": [
+        "Memory City serialization explicitly replaces trailing Z with +00:00 before fromisoformat; withdraw the Python 3.10 compatibility concern from REC-MEM-003. Keep schema parity and from_envelope schema-validation gaps.",
+        "State-machine system_specification.md has conflicting precedence statements for authority, specificity, FORBID, and emergency exceptions.",
+        "State-machine system specification incorrectly equates p<0.05 with a real effect; its p-value-based policy-change rule is not a valid general decision criterion.",
+        "The 90% interval is interpreted as a probability statement about outcomes rather than a frequentist confidence interval; the at-least-one formula assumes independence.",
+        "The transition-rule schema contains authority/effective-date/provenance fields absent from the executable TransitionRule model."
+      ],
+      "recommendations_added": [
+        "REC-MEM-004",
+        "REC-SME-005",
+        "REC-SME-006",
+        "REC-SME-007"
+      ],
+      "validation": [
+        "Python 3.10 documentation confirms trailing Z is not natively supported; inspected code normalizes Z to +00:00 before parsing.",
+        "ASA statement confirms p-values do not measure probability a hypothesis is true and decisions should not rely solely on thresholds."
+      ],
+      "supersedes_note": "Additive correction only; original run record remains unchanged."
     }
   ]
 }
