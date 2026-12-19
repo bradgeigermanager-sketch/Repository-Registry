@@ -312,6 +312,32 @@
         "The final Registry log/summary commits in this addendum will trigger a new CI run; the just-verified head 7d4b passed."
       ],
       "supersedes_note": "Final validation and coverage status for this scheduled cycle; earlier addenda remain part of the audit trail."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-005",
+      "record_type": "ledger_count_correction",
+      "correction_of": "RUN-REG-2026-12-18-001-CORR-004",
+      "started_at": "2026-12-18T18:24:00-07:00",
+      "completed_at": "2026-12-18T18:24:00-07:00",
+      "correction_reason": "The previous addendum reported ledger counts before the final changelog entry and before accounting for all run addenda. This record supplies the observed counts and states its own append effect.",
+      "observed_counts_before_this_record": {
+        "changelog": 8,
+        "recommendations": 19,
+        "ideas_scratchpad": 5,
+        "review_runs": 6
+      },
+      "expected_counts_after_this_record": {
+        "changelog": 8,
+        "recommendations": 19,
+        "ideas_scratchpad": 5,
+        "review_runs": 7
+      },
+      "final_ci_at_prior_head": {
+        "commit": "1008a94630efa195d7ab2e65f511461b275c95b6",
+        "status": "success",
+        "check_runs": 2
+      },
+      "supersedes_note": "Corrects only the ledger-count fields in RUN-REG-2026-12-18-001-CORR-004; all other findings remain."
     }
   ]
 }
