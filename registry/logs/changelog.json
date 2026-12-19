@@ -129,6 +129,24 @@
       "validation": "Two Registry CI runs passed at prior head 6f697e64fdcb41e6766d4247fc2396d198f60bb1; validation of this derived-summary commit is pending.",
       "commit_sha": "3dc3c86040ab13ba70d8d72eaae24acbf922ebd3",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-006",
+      "occurred_at": "2026-12-18T18:24:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "final_run_ledger_and_summary_refresh",
+      "status": "committed_not_merged",
+      "summary": "Recorded final CI success and updated the review ledger/index summary for this scheduled cycle; no default branch or PR was merged.",
+      "paths": [
+        "registry/logs/runs.json",
+        "registry/logs/changelog.json",
+        "registry/registry.json"
+      ],
+      "validation": "Registry CI passed at pre-addendum head 7d4b164a1a40d25646bdc0b30188a3d07d52c782; a new run is expected for the final addendum commit.",
+      "commit_sha": "7d4b164a1a40d25646bdc0b30188a3d07d52c782",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ]
 }
