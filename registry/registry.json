@@ -3,7 +3,7 @@
   "registry_id": "registry:bradgeigermanager-sketch",
   "owner": "bradgeigermanager-sketch",
   "created_at": "2026-12-18T05:49:59.854Z",
-  "updated_at": "2026-12-17T23:08:00-07:00",
+  "updated_at": "2026-12-18T18:15:33-07:00",
   "repositories": [
     {
       "repository_id": "github:1429103756",
@@ -5476,6 +5476,66 @@
         "Run an authenticated inventory snapshot with repository metadata read permissions and reconcile stable repository IDs.",
         "Expand semantic registry validation for review/decision/blocker references and inventory deltas."
       ]
+    },
+    {
+      "review_id": "REV-ULOP-2026-12-18-02",
+      "repository_id": "github:1480034543",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "Canonical manifest and proposal register inspected; source text unavailable.",
+      "status": "partial",
+      "commit_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+      "findings": [],
+      "next_actions": []
+    },
+    {
+      "review_id": "REV-MEMORY-CITY-2026-12-18-02",
+      "repository_id": "github:1485325778",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "main and v3.2 draft branch, schemas, models, tests, CI inspected.",
+      "status": "partial",
+      "commit_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "findings": [],
+      "next_actions": []
+    },
+    {
+      "review_id": "REV-STATE-MACHINE-2026-12-18-02",
+      "repository_id": "github:1500192889",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "main and executable-core draft branch inspected; idempotency fix committed; latest CI pending.",
+      "status": "partial",
+      "commit_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+      "findings": [],
+      "next_actions": []
+    },
+    {
+      "review_id": "REV-RP-2026-12-18-01",
+      "repository_id": "github:1253860515",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "Repository inventory of 293 file artifacts; two grouped artifacts deeply reviewed.",
+      "status": "partial",
+      "commit_sha": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
+      "findings": [],
+      "next_actions": []
+    },
+    {
+      "review_id": "REV-REG-2026-12-18-02",
+      "repository_id": "github:1501606606",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "Registry main and workspace branch, schemas, scripts, ledgers, inventory and PR inspected.",
+      "status": "partial",
+      "commit_sha": "f27bdc71fea1d11b86c192213aabc15ea3d2c15d",
+      "findings": [],
+      "next_actions": []
+    },
+    {
+      "review_id": "REV-OWNER-2026-12-18-02",
+      "repository_id": "github:1501606606",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "191 public repositories discovered across two search pages; complete authenticated access scope not established.",
+      "status": "partial",
+      "commit_sha": "833676dcd32e82b2e60fdb32323b9041ccfdd00b",
+      "findings": [],
+      "next_actions": []
     }
   ],
   "decisions": [],
