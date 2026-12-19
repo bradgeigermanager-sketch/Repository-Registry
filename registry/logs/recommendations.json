@@ -132,6 +132,148 @@
       "status": "blocked",
       "disposition_rationale": "Prior connected listing capped at 100 and ignored nonzero offsets; retry with verified pagination and report actual scope.",
       "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-SME-003",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Bind idempotency keys to correction, audit, and trusted review-context fields",
+      "rationale": "The prior command signature omitted correction_of, reason, policy_version, rule_ids, input_version_ids, correlation_id, and trusted review context, allowing a reused key to be treated as an identical command despite changed audit meaning.",
+      "priority": "high",
+      "impact": "Prevents semantically altered correction or approval requests from being silently replayed as the first command.",
+      "effort": "low",
+      "dependencies": [],
+      "risks": [
+        "Callers must retry with the original trusted context for a true idempotent retry."
+      ],
+      "status": "implemented",
+      "disposition_rationale": "Committed additively to feature/executable-state-machine-core; latest CI is queued, so validation remains pending.",
+      "implementation_refs": [
+        "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/commit/a8f8372409bc19cf9ff9f260aaac322db60639cf",
+        "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/commit/1052b4c477bc1d0cc5c08701cd61edad9e838591"
+      ]
+    },
+    {
+      "recommendation_id": "REC-SME-004",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Require explicit correction authority and validate event sequence during replay",
+      "rationale": "CORRECT currently bypasses ordinary transition-role guards; event-store existence checks ensure a target exists but do not define who may correct it or require a substantive reason. Replay applies events in stored order without verifying contiguous sequence_number values.",
+      "priority": "high",
+      "impact": "Strengthens auditability and makes durable replay corruption detectable.",
+      "effort": "medium",
+      "dependencies": [
+        "Policy for correction permissions",
+        "Event persistence contract"
+      ],
+      "risks": [
+        "Overly restrictive correction policy could block legitimate remediation."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-MEM-003",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "B",
+      "source": "REV-MEMORY-CITY-2026-12-18-02",
+      "source_revision": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "target_repository": "bradgeigermanager-sketch/Memory-City",
+      "title": "Close Python/JSON Schema parity and serialization compatibility gaps",
+      "rationale": "The v3.2 branch has inconsistent model/schema requiredness and validation; datetime.fromisoformat with Z replacement may not be portable across the declared Python support floor. Cross-record reference integrity remains a service-layer concern.",
+      "priority": "high",
+      "impact": "Improves cross-language interchange and prevents schema-valid records from failing reconstruction.",
+      "effort": "medium",
+      "dependencies": [
+        "Schema versioning contract"
+      ],
+      "risks": [
+        "Changes may require a documented schema migration."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-RP-001",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "D",
+      "source": "REV-RP-2026-12-18-01",
+      "source_revision": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
+      "target_repository": "bradgeigermanager-sketch/Research-Papers",
+      "title": "Complete formal primitives and equilibrium conditions in Informant–Handler Game",
+      "rationale": "The model names Bayesian beliefs and PBE but does not specify the observation likelihoods, joint prior, complete payoff primitives, or off-path belief conditions needed to derive and reproduce equilibria.",
+      "priority": "high",
+      "impact": "Separates a useful conceptual framework from unsupported formal equilibrium claims.",
+      "effort": "high",
+      "dependencies": [
+        "Full game specification",
+        "Validated numerical solution"
+      ],
+      "risks": [
+        "Parameterization may materially change comparative-statics conclusions."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [
+        "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
+      ]
+    },
+    {
+      "recommendation_id": "REC-RP-002",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "D",
+      "source": "REV-RP-2026-12-18-01",
+      "source_revision": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
+      "target_repository": "bradgeigermanager-sketch/Research-Papers",
+      "title": "Qualify semantic impossibility claims and correct BibTeX metadata",
+      "rationale": "The communication paper uses Shannon's engineering channel model to support a universal claim about semantic intent alignment; that inference is not established by the source. The Informant–Handler BibTeX includes misclassified or inconsistently keyed references.",
+      "priority": "high",
+      "impact": "Improves scientific precision and publication reproducibility.",
+      "effort": "low",
+      "dependencies": [
+        "Author review of intended claim scope"
+      ],
+      "risks": [
+        "Reframing may require revising related cross-paper assertions."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [
+        "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
+      ]
+    },
+    {
+      "recommendation_id": "REC-REG-002",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "F",
+      "source": "RUN-REG-2026-12-18-001",
+      "source_revision": "workspace/owner-wide-inventory",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Retain public-search snapshot while resolving authenticated inventory coverage",
+      "rationale": "Paginated public search returned 191 repositories, but the connected owner-affiliation listing returned 100 at offset 0 and 0 at offset 100; private and complete collaborator/organization-member scope is not established.",
+      "priority": "critical",
+      "impact": "Prevents false claims of complete owner-wide inventory and preserves observed public scope.",
+      "effort": "medium",
+      "dependencies": [
+        "GitHub API pagination support",
+        "Authenticated repository-list access"
+      ],
+      "risks": [
+        "Search endpoint public-only scope can omit private repositories."
+      ],
+      "status": "blocked",
+      "disposition_rationale": "Partial public snapshot persisted; complete authenticated scope remains unverified.",
+      "implementation_refs": [
+        "registry/inventory/snapshots/2026-12-18-public-search-1815.json"
+      ]
     }
   ]
 }
