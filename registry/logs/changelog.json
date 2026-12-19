@@ -56,6 +56,27 @@
       "validation": "JSON serialization completed; repository CI not yet rerun after these additions.",
       "commit_sha": "4337b679c98d2f05e214ea3499cf17e975c90942",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-002",
+      "occurred_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_ledgers_and_derived_index_updated",
+      "status": "committed_not_merged",
+      "summary": "Appended this cycle's run, recommendation, scratchpad, and changelog records; marked 14 Research-Papers index artifacts as reviewed and added six derived review summaries.",
+      "paths": [
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json",
+        "registry/artifacts/research-papers-index.json",
+        "registry/registry.json"
+      ],
+      "validation": "JSON parsing and entry-count verification passed; Registry CI remained queued at latest check.",
+      "commit_sha": "3c87fe89d9de9f773218d1d1e5635319d328b4b9",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ]
 }
