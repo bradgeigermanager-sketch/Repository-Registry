@@ -408,6 +408,29 @@
       "status": "new",
       "disposition_rationale": null,
       "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-REG-003",
+      "created_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "F",
+      "source": "RUN-REG-2026-12-18-001-CORR-002",
+      "source_revision": "inventory:bradgeigermanager-sketch:2026-12-18-public-search-correction-001",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Expand per-repository branch, latest-commit, PR, issue, and CI observations beyond the five priority repositories",
+      "rationale": "The public inventory contains 191 repositories and reconciles with the registry, but latest commit metadata is populated only for five priority repositories and branch/PR/issue/CI observations are not yet complete across the full owner scope.",
+      "priority": "high",
+      "impact": "Makes the owner-wide inventory operationally useful rather than a repository-name catalog.",
+      "effort": "high",
+      "dependencies": [
+        "Reliable paginated repository and branch APIs",
+        "Rate-limit-aware batch processing"
+      ],
+      "risks": [
+        "Large request volume and partial connector coverage."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
     }
   ]
 }
