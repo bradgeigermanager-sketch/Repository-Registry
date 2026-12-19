@@ -364,6 +364,50 @@
       "status": "new",
       "disposition_rationale": null,
       "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-MEM-005",
+      "created_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "B",
+      "source": "REV-MEMORY-CITY-2026-12-18-02",
+      "source_revision": "0eacd423d62f840716bc5b3b0883d789b5cd0285",
+      "target_repository": "bradgeigermanager-sketch/Memory-City",
+      "title": "Define FSRS review-history and scheduler-configuration contract",
+      "rationale": "FSRSCard currently stores scheduler identity/version, difficulty, stability, due time, and last review time, but no review history, rating events, parameter-set identity, or retrievability. This is suitable as a minimal scheduler-state object, not a complete reproducible FSRS integration.",
+      "priority": "medium",
+      "impact": "Makes scheduler outputs reproducible and keeps review history distinct from the Engram's truth/accuracy records.",
+      "effort": "medium",
+      "dependencies": [
+        "Versioned scheduler adapter contract"
+      ],
+      "risks": [
+        "Over-modeling FSRS fields may couple the core to a specific algorithm version."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-SME-008",
+      "created_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Specify bounded retry, timeout, and cycle behavior for repeated block/resume workflows",
+      "rationale": "The lifecycle permits repeated BLOCK/RESUME cycles and has no retry budget, timeout, escalation, or terminal dead-letter policy. Cycles may be legitimate, but nontermination and repeated operational churn need explicit policy.",
+      "priority": "medium",
+      "impact": "Improves predictability and prevents workflows from remaining indefinitely in repeated recovery loops.",
+      "effort": "medium",
+      "dependencies": [
+        "Lifecycle policy and escalation rules"
+      ],
+      "risks": [
+        "A global hard limit could block legitimate long-running workflows; limits should be policy-scoped."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
     }
   ]
 }
