@@ -3839,7 +3839,7 @@
         },
         {
           "name": "workspace/owner-wide-inventory",
-          "head_sha": "7d4b164a1a40d25646bdc0b30188a3d07d52c782"
+          "head_sha": "154011b03cb1f8fed80792318f2d79ccb14dea13"
         }
       ],
       "open_prs_observed": [
@@ -3848,16 +3848,17 @@
           "state": "open",
           "draft": true,
           "head": "workspace/owner-wide-inventory",
-          "head_sha": "7d4b164a1a40d25646bdc0b30188a3d07d52c782",
+          "head_sha": "154011b03cb1f8fed80792318f2d79ccb14dea13",
           "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
         }
       ],
       "open_issues_observed": [],
       "repository_state_observed_at": "2026-12-18T18:24:00-07:00",
       "ci_observation": {
-        "head_sha": "7d4b164a1a40d25646bdc0b30188a3d07d52c782",
-        "status": "success",
-        "check_count": 2,
+        "last_successful_head": "1008a94630efa195d7ab2e65f511461b275c95b6",
+        "last_successful_check_count": 2,
+        "latest_head": "154011b03cb1f8fed80792318f2d79ccb14dea13",
+        "latest_status": "queued",
         "observed_at": "2026-12-18T18:24:00-07:00"
       }
     },
@@ -5657,12 +5658,15 @@
       "findings": [
         "Four append-only ledgers and structured review artifacts are present on workspace branch.",
         "Initial CI failed at registry validator; an immutable corrected snapshot and validator/test updates were added; latest CI now passes.",
-        "Latest Registry workspace head 7d4b164a1a40d25646bdc0b30188a3d07d52c782 passed both CI checks."
+        "Latest Registry workspace head 7d4b164a1a40d25646bdc0b30188a3d07d52c782 passed both CI checks.",
+        "Append-only ledgers now contain 10 changelog entries, 19 recommendations, 7 scratchpad ideas, and 8 run/addendum records.",
+        "Bidirectional idea mining added two scratchpad-only hypotheses: a narrow Memory City evidence-reference adapter and a formal policy-precedence research topic."
       ],
       "next_actions": [
         "Review validator changes and merge only after human approval.",
         "Expand semantic validation for cross-log references and correction chains.",
-        "Await CI for final ledger and summary addendum before human review of draft PR."
+        "Await CI for final ledger and summary addendum before human review of draft PR.",
+        "Observe CI for latest branch head 154011b03cb1f8fed80792318f2d79ccb14dea13 before proposing draft PR review."
       ]
     },
     {
