@@ -244,6 +244,36 @@
         "Repository-Registry workspace head c04a24485a165247a606c772758792a42295798c has two CI check runs queued at final observation."
       ],
       "supersedes_note": "Corrects the Research-Papers format-count wording in the original run entry; all other scope and findings remain."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-003",
+      "record_type": "validation_and_coverage_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:20:00-07:00",
+      "completed_at": "2026-12-18T18:22:00-07:00",
+      "additional_findings": [
+        "Repository-Registry CI initially failed at validate_registry.py after the new snapshot and correction entry were added. The validator step was observed failing; source inspection identified the new snapshot's repository_id field mismatch and a correction-explanation rule that was stricter than the existing recommendation record.",
+        "A corrected immutable snapshot was added with repository_id fields and supersedes_inventory_id. The prior invalid snapshot was retained and the validator was updated to skip superseded snapshots while validating the correction.",
+        "Correction validation now accepts an explicit rationale or disposition_rationale as the explanation for a superseding recommendation.",
+        "Registry CI passed on workspace branch head 6f697e64fdcb41e6766d4247fc2396d198f60bb1. A subsequent derived registry-summary commit 3dc3c86040ab13ba70d8d72eaae24acbf922ebd3 had no check runs at final observation."
+      ],
+      "recommendations_added": [
+        "REC-REG-003",
+        "REC-MEM-005",
+        "REC-SME-008"
+      ],
+      "validation": [
+        "Two Registry CI check runs completed successfully at head 6f697e64fdcb41e6766d4247fc2396d198f60bb1.",
+        "Two State-Machine CI check runs completed successfully at head 1052b4c477bc1d0cc5c08701cd61edad9e838591.",
+        "Two Memory City CI check runs remain successful at v3.2 head ce413f118c9ed6f07cdb44e8c01e9e6c59809be9.",
+        "191 public repository IDs match the 191 registry repository records exactly; no public-scope additions/removals detected."
+      ],
+      "blockers": [
+        "Final Registry derived-summary commit 3dc3c86040ab13ba70d8d72eaae24acbf922ebd3 awaits CI observation.",
+        "Per-repository latest commits, branch inventories, open issues, and CI are incomplete outside five priority repositories.",
+        "Private and complete collaborator/organization-member repository scope remains unverified."
+      ],
+      "supersedes_note": "Additive run correction; original run and earlier addenda remain unchanged."
     }
   ]
 }
