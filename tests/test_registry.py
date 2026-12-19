@@ -73,3 +73,23 @@ def test_registry_points_to_all_review_ledgers():
     assert index["recommendations"] == "registry/logs/recommendations.json"
     assert index["ideas_scratchpad"] == "registry/logs/ideas.json"
     assert index["review_runs"] == "registry/logs/runs.json"
+
+
+
+def test_superseded_inventory_snapshot_is_preserved_and_replaced_by_valid_correction():
+    old_path = "registry/inventory/snapshots/2026-12-18-public-search-1815.json"
+    corrected_path = "registry/inventory/snapshots/2026-12-18-public-search-correction-001.json"
+    old = read(old_path)
+    corrected = read(corrected_path)
+    assert old["inventory_id"] == corrected["supersedes_inventory_id"]
+    assert Path(ROOT / old_path).exists()
+    assert corrected["correction_reason"]
+    assert not list(Draft202012Validator(read("schemas/inventory-snapshot.schema.json")).iter_errors(corrected))
+    assert len(corrected["repositories"]) == corrected["pagination"]["total"]
+
+
+def test_review_corrections_have_explanations():
+    payload = read("registry/logs/recommendations.json")
+    for entry in payload["entries"]:
+        if entry.get("supersedes"):
+            assert entry.get("correction_reason") or entry.get("disposition_rationale") or entry.get("rationale")
