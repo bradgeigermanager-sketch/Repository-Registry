@@ -116,6 +116,54 @@
       ],
       "status": "scratchpad_only",
       "speculative": true
+    },
+    {
+      "idea_id": "IDEA-XPROJ-001",
+      "created_at": "2026-12-18T18:24:00-07:00",
+      "origin": "Cross-project review of Memory City v3.2 and State Machine executable core",
+      "source_refs": [
+        "Memory-City/src/memory_city/core/models.py@58ba7ac848632777c69793c2df8ec807ba152151",
+        "State-Machine-and-Heuristics-Rules-Engine/src/decision_engine/event_store.py@1052b4c477bc1d0cc5c08701cd61edad9e838591"
+      ],
+      "affected_projects": [
+        "Memory-City",
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Explore a narrow evidence-reference adapter: State Machine CaseEvent.input_version_ids could refer to immutable Memory City source/evidence versions through stable identifiers and provenance links, while the two systems retain separate aggregates, schemas, lifecycle rules, and storage.",
+      "confidence": "medium",
+      "maturity": "interface_hypothesis",
+      "validation_needed": [
+        "Define versioned cross-system reference envelope",
+        "Specify missing/stale/deleted-reference behavior",
+        "Test provenance lineage and authorization boundaries",
+        "Confirm that neither system assumes the other's truth or policy semantics"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-PAPER-003",
+      "created_at": "2026-12-18T18:24:00-07:00",
+      "origin": "Project-to-paper idea from State Machine system specification review",
+      "source_refs": [
+        "State-Machine-and-Heuristics-Rules-Engine/system_specification.md@1d7544a0263cd5d69a490d43af71b48365f94bce"
+      ],
+      "affected_projects": [
+        "State-Machine-and-Heuristics-Rules-Engine",
+        "Research-Papers"
+      ],
+      "idea": "Consider a formal methods paper defining policy authority, scope specificity, immutable prohibitions, emergency exceptions, and uncertainty-aware decision rules as separate precedence dimensions. The current specification contains unresolved contradictions, so this is a research question rather than an established model.",
+      "confidence": "low",
+      "maturity": "research_hypothesis",
+      "validation_needed": [
+        "Define a partial order and conflict-resolution semantics",
+        "Construct counterexamples and prove consistency properties",
+        "Separate legal authority from policy scope and heuristic preference",
+        "Use statistically valid uncertainty and dependence models",
+        "Seek domain/legal review before any operational claim"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
     }
   ]
 }
