@@ -274,6 +274,44 @@
         "Private and complete collaborator/organization-member repository scope remains unverified."
       ],
       "supersedes_note": "Additive run correction; original run and earlier addenda remain unchanged."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-004",
+      "record_type": "final_validation_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:24:00-07:00",
+      "completed_at": "2026-12-18T18:24:00-07:00",
+      "final_state": {
+        "registry_workspace_branch": "workspace/owner-wide-inventory",
+        "registry_head_before_this_addendum": "7d4b164a1a40d25646bdc0b30188a3d07d52c782",
+        "registry_ci": "success",
+        "registry_ci_runs": [
+          "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50425074874",
+          "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50425071153"
+        ],
+        "state_machine_branch_head": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+        "state_machine_ci": "success",
+        "memory_city_v32_head": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+        "memory_city_ci": "success",
+        "inventory_public_repositories": 191,
+        "registry_repository_records": 191,
+        "latest_commit_metadata_known": 5,
+        "deep_research_artifact_groups_reviewed": 2,
+        "research_papers_files_reviewed": 14,
+        "research_papers_total_files": 293,
+        "ledgers": {
+          "changelog": 7,
+          "recommendations": 19,
+          "ideas_scratchpad": 5,
+          "review_runs": 5
+        }
+      },
+      "blockers": [
+        "Authenticated private and all collaborator/organization-member repository scope remains unverified.",
+        "Per-repository branch/latest-commit/PR/issue/CI coverage remains partial beyond five priority repositories.",
+        "The final Registry log/summary commits in this addendum will trigger a new CI run; the just-verified head 7d4b passed."
+      ],
+      "supersedes_note": "Final validation and coverage status for this scheduled cycle; earlier addenda remain part of the audit trail."
     }
   ]
 }
