@@ -69,6 +69,53 @@
       ],
       "status": "scratchpad_only",
       "speculative": true
+    },
+    {
+      "idea_id": "IDEA-RP-001",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "origin": "Research-Papers deep review: Informant_Handler_Game",
+      "source_refs": [
+        "REV-RP-2026-12-18-01",
+        "Informant_Handler_Game/main.tex@9478072bdc1869bb210ee09db1013b2e6b561983"
+      ],
+      "affected_projects": [
+        "Research-Papers",
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Explore an optional probabilistic belief-state component for decision workflows, separate from deterministic transition and authorization policy.",
+      "confidence": "low",
+      "maturity": "conceptual_hypothesis",
+      "validation_needed": [
+        "Complete the source Bayesian model",
+        "Define calibrated likelihood and posterior contracts",
+        "Test policy separation and failure behavior",
+        "Demonstrate a use case that cannot be handled by deterministic evidence records"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-RP-002",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "origin": "Research-Papers review: communication_theory_and_the_limits_of_intent_transmission.txt",
+      "source_refs": [
+        "REV-RP-2026-12-18-01",
+        "communication_theory_and_the_limits_of_intent_transmission.txt@66a5b10cf546fad98a1342ae8e4a36b2a080e818"
+      ],
+      "affected_projects": [
+        "Universal-LLM-Operating-Principles-Library",
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Use the intent→expression→interpretation→action chain as a checklist for critical delegated workflows, while avoiding a universal impossibility claim.",
+      "confidence": "medium",
+      "maturity": "design_hypothesis",
+      "validation_needed": [
+        "Compare against canonical principles once imported",
+        "Add domain literature beyond Shannon's engineering model",
+        "Test whether checkpoints reduce observable communication errors"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
     }
   ]
 }
