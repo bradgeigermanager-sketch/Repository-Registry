@@ -1,0 +1,436 @@
+{
+  "log_type": "recommendations",
+  "schema_version": "1.0.0",
+  "entries": [
+    {
+      "recommendation_id": "REC-ULOP-001",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "A",
+      "source": "REV-ULOP-2026-12-18-01",
+      "source_revision": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+      "target_repository": "bradgeigermanager-sketch/universal-llm-operating-principles",
+      "title": "Import exact canonical principles 1–100 and proposal text",
+      "rationale": "The manifest declares an established baseline but the canonical principles array is empty; semantic review is blocked without exact wording.",
+      "priority": "critical",
+      "impact": "Restores the source needed for reliable overlap, contradiction, and coverage analysis.",
+      "effort": "medium",
+      "dependencies": [
+        "Authoritative originating conversation/source text"
+      ],
+      "risks": [
+        "Accidental paraphrase or status promotion"
+      ],
+      "status": "blocked",
+      "disposition_rationale": "Await exact source text; do not reconstruct.",
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-MEM-001",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "B",
+      "source": "REV-MEMORY-CITY-2026-12-18-01",
+      "source_revision": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "target_repository": "bradgeigermanager-sketch/Memory-City",
+      "title": "Align CI Python matrix with declared support range",
+      "rationale": "Project metadata declares Python 3.10+ while current CI coverage observed only Python 3.11.",
+      "priority": "high",
+      "impact": "Detects compatibility regressions across declared interpreter support.",
+      "effort": "low",
+      "dependencies": [],
+      "risks": [
+        "Additional CI runtime"
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-MEM-002",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "B",
+      "source": "REV-MEMORY-CITY-2026-12-18-01",
+      "source_revision": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "target_repository": "bradgeigermanager-sketch/Memory-City",
+      "title": "Add service-layer referential integrity and transaction tests",
+      "rationale": "Cross-record existence, ownership, uniqueness, and transactional invariants cannot be guaranteed by JSON Schema alone.",
+      "priority": "high",
+      "impact": "Strengthens correctness at persistence boundaries.",
+      "effort": "medium",
+      "dependencies": [
+        "Persistence/service contract"
+      ],
+      "risks": [
+        "Premature coupling to a storage implementation"
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-SME-001",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-01",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Define trusted authorization adapter boundary",
+      "rationale": "Caller-supplied role fields are context, not authentication; authorization must be populated by a trusted adapter.",
+      "priority": "critical",
+      "impact": "Prevents trusting unverified caller claims for privileged transitions.",
+      "effort": "medium",
+      "dependencies": [
+        "Authentication integration contract"
+      ],
+      "risks": [
+        "Security claims overstated if adapter absent"
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-SME-002",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-01",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Add durable transactional event persistence and concurrency tests",
+      "rationale": "Current event store is in-memory; durable append, compare-and-swap, persisted replay, and concurrent append guarantees remain incomplete.",
+      "priority": "high",
+      "impact": "Moves event history toward restart-safe, concurrency-safe operation.",
+      "effort": "high",
+      "dependencies": [
+        "Storage adapter contract"
+      ],
+      "risks": [
+        "Storage-specific semantics and migration complexity"
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-REG-001",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "F",
+      "source": "BLK-INV-002",
+      "source_revision": "e2d1fd22583251d8cd2ce5005f56c4c5eee6197f",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Run authenticated paginated inventory across owner, collaborator, and organization-member scopes",
+      "rationale": "Current connector results do not prove complete private/collaborator inventory; the current snapshot remains partial.",
+      "priority": "critical",
+      "impact": "Improves coverage and confidence in owner-wide inventory.",
+      "effort": "medium",
+      "dependencies": [
+        "GitHub metadata read permissions",
+        "Connector pagination support"
+      ],
+      "risks": [
+        "Rate limits and access scope differences"
+      ],
+      "status": "blocked",
+      "disposition_rationale": "Prior connected listing capped at 100 and ignored nonzero offsets; retry with verified pagination and report actual scope.",
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-SME-003",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Bind idempotency keys to correction, audit, and trusted review-context fields",
+      "rationale": "The prior command signature omitted correction_of, reason, policy_version, rule_ids, input_version_ids, correlation_id, and trusted review context, allowing a reused key to be treated as an identical command despite changed audit meaning.",
+      "priority": "high",
+      "impact": "Prevents semantically altered correction or approval requests from being silently replayed as the first command.",
+      "effort": "low",
+      "dependencies": [],
+      "risks": [
+        "Callers must retry with the original trusted context for a true idempotent retry."
+      ],
+      "status": "implemented",
+      "disposition_rationale": "Committed additively to feature/executable-state-machine-core; latest CI is queued, so validation remains pending.",
+      "implementation_refs": [
+        "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/commit/a8f8372409bc19cf9ff9f260aaac322db60639cf",
+        "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/commit/1052b4c477bc1d0cc5c08701cd61edad9e838591"
+      ]
+    },
+    {
+      "recommendation_id": "REC-SME-004",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Require explicit correction authority and validate event sequence during replay",
+      "rationale": "CORRECT currently bypasses ordinary transition-role guards; event-store existence checks ensure a target exists but do not define who may correct it or require a substantive reason. Replay applies events in stored order without verifying contiguous sequence_number values.",
+      "priority": "high",
+      "impact": "Strengthens auditability and makes durable replay corruption detectable.",
+      "effort": "medium",
+      "dependencies": [
+        "Policy for correction permissions",
+        "Event persistence contract"
+      ],
+      "risks": [
+        "Overly restrictive correction policy could block legitimate remediation."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-MEM-003",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "B",
+      "source": "REV-MEMORY-CITY-2026-12-18-02",
+      "source_revision": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "target_repository": "bradgeigermanager-sketch/Memory-City",
+      "title": "Close Python/JSON Schema parity and serialization compatibility gaps",
+      "rationale": "The v3.2 branch has inconsistent model/schema requiredness and validation; datetime.fromisoformat with Z replacement may not be portable across the declared Python support floor. Cross-record reference integrity remains a service-layer concern.",
+      "priority": "high",
+      "impact": "Improves cross-language interchange and prevents schema-valid records from failing reconstruction.",
+      "effort": "medium",
+      "dependencies": [
+        "Schema versioning contract"
+      ],
+      "risks": [
+        "Changes may require a documented schema migration."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-RP-001",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "D",
+      "source": "REV-RP-2026-12-18-01",
+      "source_revision": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
+      "target_repository": "bradgeigermanager-sketch/Research-Papers",
+      "title": "Complete formal primitives and equilibrium conditions in Informant–Handler Game",
+      "rationale": "The model names Bayesian beliefs and PBE but does not specify the observation likelihoods, joint prior, complete payoff primitives, or off-path belief conditions needed to derive and reproduce equilibria.",
+      "priority": "high",
+      "impact": "Separates a useful conceptual framework from unsupported formal equilibrium claims.",
+      "effort": "high",
+      "dependencies": [
+        "Full game specification",
+        "Validated numerical solution"
+      ],
+      "risks": [
+        "Parameterization may materially change comparative-statics conclusions."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [
+        "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
+      ]
+    },
+    {
+      "recommendation_id": "REC-RP-002",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "D",
+      "source": "REV-RP-2026-12-18-01",
+      "source_revision": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
+      "target_repository": "bradgeigermanager-sketch/Research-Papers",
+      "title": "Qualify semantic impossibility claims and correct BibTeX metadata",
+      "rationale": "The communication paper uses Shannon's engineering channel model to support a universal claim about semantic intent alignment; that inference is not established by the source. The Informant–Handler BibTeX includes misclassified or inconsistently keyed references.",
+      "priority": "high",
+      "impact": "Improves scientific precision and publication reproducibility.",
+      "effort": "low",
+      "dependencies": [
+        "Author review of intended claim scope"
+      ],
+      "risks": [
+        "Reframing may require revising related cross-paper assertions."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [
+        "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
+      ]
+    },
+    {
+      "recommendation_id": "REC-REG-002",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "F",
+      "source": "RUN-REG-2026-12-18-001",
+      "source_revision": "workspace/owner-wide-inventory",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Retain public-search snapshot while resolving authenticated inventory coverage",
+      "rationale": "Paginated public search returned 191 repositories, but the connected owner-affiliation listing returned 100 at offset 0 and 0 at offset 100; private and complete collaborator/organization-member scope is not established.",
+      "priority": "critical",
+      "impact": "Prevents false claims of complete owner-wide inventory and preserves observed public scope.",
+      "effort": "medium",
+      "dependencies": [
+        "GitHub API pagination support",
+        "Authenticated repository-list access"
+      ],
+      "risks": [
+        "Search endpoint public-only scope can omit private repositories."
+      ],
+      "status": "blocked",
+      "disposition_rationale": "Partial public snapshot persisted; complete authenticated scope remains unverified.",
+      "implementation_refs": [
+        "registry/inventory/snapshots/2026-12-18-public-search-1815.json"
+      ]
+    },
+    {
+      "recommendation_id": "REC-MEM-004",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "B",
+      "source": "REV-MEMORY-CITY-2026-12-18-02",
+      "source_revision": "d3914319cc74dcace24cb690bf929c4dd6fd6f27",
+      "target_repository": "bradgeigermanager-sketch/Memory-City",
+      "title": "Correction: retain schema parity finding but withdraw timestamp parser portability concern",
+      "rationale": "The previous REC-MEM-003 suggested datetime.fromisoformat(value.replace('Z', '+00:00')) might fail on Python 3.10. Inspection confirms the explicit Z-to-+00:00 replacement handles the documented Python 3.10 limitation; that concern is withdrawn. The schema/model requiredness mismatch and missing schema validation in from_envelope remain.",
+      "priority": "medium",
+      "impact": "Prevents an inaccurate compatibility finding while preserving the genuine contract-validation work.",
+      "effort": "low",
+      "dependencies": [],
+      "risks": [],
+      "status": "new",
+      "disposition_rationale": "Partial correction of REC-MEM-003; timestamp concern withdrawn, schema parity concern retained.",
+      "implementation_refs": [],
+      "supersedes": "REC-MEM-003 (timestamp-parser portion only)"
+    },
+    {
+      "recommendation_id": "REC-SME-005",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "1d7544a0263cd5d69a490d43af71b48365f94bce",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Formalize policy authority, scope specificity, FORBID, and emergency override precedence",
+      "rationale": "The specification combines Law > Contract > Host > Employer > Team > Location > Project with 'most specific stricter wins'; says any FORBID wins but also describes a narrow emergency exception; and separately says human override cannot override L5 FORBID. These rules need a formal partial order and an explicit distinction between immutable prohibitions and legally authorized emergency exceptions.",
+      "priority": "critical",
+      "impact": "Prevents contradictory or cherry-picked policy resolution in safety/privacy-sensitive decisions.",
+      "effort": "high",
+      "dependencies": [
+        "Policy authority model",
+        "Jurisdiction and legal review"
+      ],
+      "risks": [
+        "Overly broad emergency exception could weaken non-overridable safeguards."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-SME-006",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "1d7544a0263cd5d69a490d43af71b48365f94bce",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Correct statistical decision rules and define uncertainty/dependence assumptions",
+      "rationale": "The specification states 'P < 0.05 = Real' and makes policy change depend on a p-value threshold; p-values do not establish that an effect is real or that a hypothesis is true. The 90% interval is described as tail probabilities for outcomes, which is not the usual frequentist confidence-interval interpretation. The at-least-one formula 1−product(1−P_i) assumes independence, but dependence is not specified. The R quantity also needs a precise definition.",
+      "priority": "critical",
+      "impact": "Prevents invalid quantitative evidence from controlling operational policy decisions.",
+      "effort": "high",
+      "dependencies": [
+        "Statistical estimand and sampling design",
+        "Defined loss and uncertainty model"
+      ],
+      "risks": [
+        "Replacing thresholds may require revising examples and acceptance criteria."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [
+        "https://www.amstat.org/asa/files/pdfs/P-ValueStatement.pdf"
+      ]
+    },
+    {
+      "recommendation_id": "REC-SME-007",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Align transition-rule schema with executable registry and keep heuristics advisory",
+      "rationale": "The transition-rule schema includes authority, effective dates, version, and provenance, but the executable TransitionRule model has no corresponding fields or schema loader. The current MVP is a deterministic lifecycle core and does not implement the broader policy/heuristic engine; this boundary should be explicit, with heuristic scores unable to override hard policy or authorization constraints.",
+      "priority": "high",
+      "impact": "Avoids implying that schema-described policy controls are already enforced and preserves deterministic safety boundaries.",
+      "effort": "medium",
+      "dependencies": [
+        "Versioned policy resolution contract",
+        "Rule/heuristic precedence specification"
+      ],
+      "risks": [
+        "Premature integration could couple lifecycle state to domain-specific policy logic."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-MEM-005",
+      "created_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "B",
+      "source": "REV-MEMORY-CITY-2026-12-18-02",
+      "source_revision": "0eacd423d62f840716bc5b3b0883d789b5cd0285",
+      "target_repository": "bradgeigermanager-sketch/Memory-City",
+      "title": "Define FSRS review-history and scheduler-configuration contract",
+      "rationale": "FSRSCard currently stores scheduler identity/version, difficulty, stability, due time, and last review time, but no review history, rating events, parameter-set identity, or retrievability. This is suitable as a minimal scheduler-state object, not a complete reproducible FSRS integration.",
+      "priority": "medium",
+      "impact": "Makes scheduler outputs reproducible and keeps review history distinct from the Engram's truth/accuracy records.",
+      "effort": "medium",
+      "dependencies": [
+        "Versioned scheduler adapter contract"
+      ],
+      "risks": [
+        "Over-modeling FSRS fields may couple the core to a specific algorithm version."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-SME-008",
+      "created_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Specify bounded retry, timeout, and cycle behavior for repeated block/resume workflows",
+      "rationale": "The lifecycle permits repeated BLOCK/RESUME cycles and has no retry budget, timeout, escalation, or terminal dead-letter policy. Cycles may be legitimate, but nontermination and repeated operational churn need explicit policy.",
+      "priority": "medium",
+      "impact": "Improves predictability and prevents workflows from remaining indefinitely in repeated recovery loops.",
+      "effort": "medium",
+      "dependencies": [
+        "Lifecycle policy and escalation rules"
+      ],
+      "risks": [
+        "A global hard limit could block legitimate long-running workflows; limits should be policy-scoped."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-REG-003",
+      "created_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "F",
+      "source": "RUN-REG-2026-12-18-001-CORR-002",
+      "source_revision": "inventory:bradgeigermanager-sketch:2026-12-18-public-search-correction-001",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Expand per-repository branch, latest-commit, PR, issue, and CI observations beyond the five priority repositories",
+      "rationale": "The public inventory contains 191 repositories and reconciles with the registry, but latest commit metadata is populated only for five priority repositories and branch/PR/issue/CI observations are not yet complete across the full owner scope.",
+      "priority": "high",
+      "impact": "Makes the owner-wide inventory operationally useful rather than a repository-name catalog.",
+      "effort": "high",
+      "dependencies": [
+        "Reliable paginated repository and branch APIs",
+        "Rate-limit-aware batch processing"
+      ],
+      "risks": [
+        "Large request volume and partial connector coverage."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    }
+  ]
+}

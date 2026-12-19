@@ -50,3 +50,46 @@ def test_component_ids_are_unique_and_references_resolve():
     for component in components:
         assert set(component["source_artifact_ids"]) <= artifact_ids
         assert set(component["potential_target_repository_ids"]) <= repo_ids
+
+
+def test_review_ledgers_exist_and_have_unique_stable_ids():
+    specs = [
+        ("registry/logs/changelog.json", "changelog", "entry_id"),
+        ("registry/logs/recommendations.json", "recommendations", "recommendation_id"),
+        ("registry/logs/ideas.json", "ideas_scratchpad", "idea_id"),
+        ("registry/logs/runs.json", "review_runs", "run_id"),
+    ]
+    for path, log_type, id_field in specs:
+        payload = read(path)
+        assert payload["log_type"] == log_type
+        ids = [entry[id_field] for entry in payload["entries"]]
+        assert all(ids)
+        assert len(ids) == len(set(ids))
+
+
+def test_registry_points_to_all_review_ledgers():
+    index = read("registry/registry.json")["log_index"]
+    assert index["changelog"] == "registry/logs/changelog.json"
+    assert index["recommendations"] == "registry/logs/recommendations.json"
+    assert index["ideas_scratchpad"] == "registry/logs/ideas.json"
+    assert index["review_runs"] == "registry/logs/runs.json"
+
+
+
+def test_superseded_inventory_snapshot_is_preserved_and_replaced_by_valid_correction():
+    old_path = "registry/inventory/snapshots/2026-12-18-public-search-1815.json"
+    corrected_path = "registry/inventory/snapshots/2026-12-18-public-search-correction-001.json"
+    old = read(old_path)
+    corrected = read(corrected_path)
+    assert old["inventory_id"] == corrected["supersedes_inventory_id"]
+    assert Path(ROOT / old_path).exists()
+    assert corrected["correction_reason"]
+    assert not list(Draft202012Validator(read("schemas/inventory-snapshot.schema.json")).iter_errors(corrected))
+    assert len(corrected["repositories"]) == corrected["pagination"]["total"]
+
+
+def test_review_corrections_have_explanations():
+    payload = read("registry/logs/recommendations.json")
+    for entry in payload["entries"]:
+        if entry.get("supersedes"):
+            assert entry.get("correction_reason") or entry.get("disposition_rationale") or entry.get("rationale")

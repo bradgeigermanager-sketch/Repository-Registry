@@ -1,0 +1,360 @@
+{
+  "log_type": "review_runs",
+  "schema_version": "1.0.0",
+  "entries": [
+    {
+      "run_id": "RUN-REG-2026-12-17-001",
+      "scheduled_at": null,
+      "started_at": "2026-12-17T23:08:00-07:00",
+      "completed_at": null,
+      "trigger": "user_requested_improvement",
+      "scope_attempted": [
+        "Repository-Registry logging framework",
+        "Daily coordinated automation prompt"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "aad6a047d4795f3c8521cdc622d4e7bb6f950b6b"
+        }
+      ],
+      "artifacts_reviewed": [
+        "registry/registry.json",
+        "schemas/registry.schema.json",
+        "README.md"
+      ],
+      "artifacts_inventoried": [],
+      "inventory_coverage": "not_applicable",
+      "findings": [
+        "Daily automation was enabled but did not explicitly require append-only changelog, recommendation, scratchpad, and per-run records.",
+        "Registry had review records but no dedicated four-ledger structure."
+      ],
+      "recommendations_created": [
+        "REC-ULOP-001",
+        "REC-MEM-001",
+        "REC-MEM-002",
+        "REC-SME-001",
+        "REC-SME-002",
+        "REC-REG-001"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-17-001"
+      ],
+      "idea_entries": [
+        "IDEA-REG-001",
+        "IDEA-REG-002",
+        "IDEA-REG-003"
+      ],
+      "blockers": [
+        "Registry CI validation pending"
+      ],
+      "validation": [
+        "Automation update succeeded",
+        "Registry CI run 50237718781 was triggered and was still in progress at last check"
+      ],
+      "outcome": "partial",
+      "notes": "Initial log framework setup; follow-up CI and schema validation required.",
+      "ci_run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50237718781"
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001",
+      "scheduled_at": "2026-12-18T17:17:00-07:00",
+      "started_at": "2026-12-18T18:15:33-07:00",
+      "completed_at": "2026-12-18T18:17:00-07:00",
+      "trigger": "scheduled_automation",
+      "scope_attempted": [
+        "A Universal LLM Operating Principles Library",
+        "B Memory City",
+        "C State Machine and Heuristics Rules Engine",
+        "D Research-Papers",
+        "E Repository Registry",
+        "F owner-wide inventory"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/universal-llm-operating-principles",
+          "branch": "main",
+          "commit": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "branch": "main",
+          "commit": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "branch": "memory-city-v3.2-core-interchange",
+          "commit": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "branch": "main",
+          "commit": "32b5b87abf3b5d53dcf4433b6c6b1ed21ab9b37a"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "branch": "feature/executable-state-machine-core",
+          "commit": "1052b4c477bc1d0cc5c08701cd61edad9e838591"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Research-Papers",
+          "branch": "main",
+          "commit": "e3d1bb12b8ce073693ce5058d906faffee7ad359"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "main",
+          "commit": "e2d1fd22583251d8cd2ce5005f56c4c5eee6197f"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "4337b679c98d2f05e214ea3499cf17e975c90942"
+        }
+      ],
+      "artifacts_reviewed": [
+        "universal-llm-operating-principles/data/principles.json",
+        "universal-llm-operating-principles/data/change-register.json",
+        "universal-llm-operating-principles/README.md",
+        "Memory-City v3.2: schemas/*.json; src/memory_city/core/models.py; serialization.py; validation.py; scheduling/fsrs_card.py; traces/models.py; adapters/models.py; tests/*.py; .github/workflows/ci.yml",
+        "State-Machine-and-Heuristics-Rules-Engine: src/decision_engine/engine.py; event_store.py; transitions.py; models.py; schemas/case-event.schema.json; schemas/transition-rule.schema.json; tests/test_state_machine.py",
+        "Research-Papers/Informant_Handler_Game/main.tex and supporting sections 01–08, macros.tex, Makefile, references.bib",
+        "Research-Papers/LaTeX_and_Numerical_Examples_Informant_-_Handler_Modeling_Game.txt",
+        "Research-Papers/communication_theory_and_the_limits_of_intent_transmission.txt",
+        "Repository-Registry schemas/registry.schema.json; schemas/review-logs.schema.json; scripts/inventory_github.py; registry/logs/*.json; registry/artifacts/research-papers-index.json"
+      ],
+      "artifacts_inventoried": [
+        "Research-Papers tree at e3d1bb12b8ce073693ce5058d906faffee7ad359: 296 tree entries, 293 file artifacts; 176 TXT, 86 PDF, 13 TEX, 9 PY, 2 PNG, 2 MD, 1 BIB, plus 2 extensionless? (format counts from tree include directories separately; artifact index lists 293 files)",
+        "Owner public repository search: page 1=100, page 2=91, page 3=0; total 191 public repositories",
+        "Connected owner-affiliation listing: 100 at offset 0, 0 at offset 100; collaborator=0; organization_member=0"
+      ],
+      "inventory_coverage": "partial",
+      "findings": [
+        "A: canonical manifest has empty principles array and source_text_status awaiting_exact_source_import; change register contains 8 proposed additions, 4 proposed merges, and 11 proposed refinements, all without exact proposal text.",
+        "B: v3.2 branch unchanged since 2026-12-08; PR #1 remains draft with two successful historical CI checks; cross-record referential integrity and schema/model parity remain unproven.",
+        "C: executable-core PR #1 remains draft; 17 tests were claimed in PR description and existing checks passed for earlier head; idempotency signature omitted materially relevant event and trusted context fields. Additive fix and three regression tests committed to existing branch; latest CI queued.",
+        "D: 293 artifacts indexed; two grouped paper artifacts deeply reviewed. Bayesian game lacks likelihood/complete equilibrium primitives; communication paper overstates what Shannon theory establishes; BibTeX metadata has inconsistencies.",
+        "E: Registry main contains initial inventory and catalog; workspace branch contains four append-only logs, schemas, and a draft PR. This run added a public-search snapshot and paper review record; ledgers are being updated for this run.",
+        "F: 191 public repositories found with paginated search; private and all collaborator/organization-member scopes not established. Search is not a complete authenticated owner-wide inventory."
+      ],
+      "recommendations_created": [
+        "REC-SME-003",
+        "REC-SME-004",
+        "REC-MEM-003",
+        "REC-RP-001",
+        "REC-RP-002",
+        "REC-REG-002"
+      ],
+      "changelog_entries": [
+        "CHG-SME-2026-12-18-001",
+        "CHG-REG-2026-12-18-001"
+      ],
+      "idea_entries": [
+        "IDEA-RP-001",
+        "IDEA-RP-002"
+      ],
+      "blockers": [
+        "Canonical principles 1–100 and exact proposal wording unavailable in accessible source context.",
+        "Authenticated owner/private and collaborator/organization-member inventory completeness not established.",
+        "Research-Papers content review is partial: 2 of 293 indexed artifacts reviewed in depth.",
+        "Latest CI for State-Machine branch head is queued; Registry workspace CI after latest additions has not been observed."
+      ],
+      "validation": [
+        "Repository tree and branch/PR metadata fetched for all five named repositories.",
+        "Research-Papers index confirms 293 file artifacts; recursive tree reports 296 entries including directories.",
+        "State-Machine branch updated with idempotency signature and regression tests; final CI queued.",
+        "Registry snapshot and paper review JSON committed to workspace branch; registry log schema is generic envelope with semantic validation documented."
+      ],
+      "outcome": "partial",
+      "notes": "All A–F scopes were attempted. No default branch was modified. Existing draft PRs were preserved. Registry persistence updates are being committed on its existing workspace branch."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-001",
+      "record_type": "correction_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:15:33-07:00",
+      "completed_at": "2026-12-18T18:18:00-07:00",
+      "reason": "Additional inspection after the initial run record identified more precise policy/statistics issues and corrected one earlier Memory City compatibility concern.",
+      "additional_findings": [
+        "Memory City serialization explicitly replaces trailing Z with +00:00 before fromisoformat; withdraw the Python 3.10 compatibility concern from REC-MEM-003. Keep schema parity and from_envelope schema-validation gaps.",
+        "State-machine system_specification.md has conflicting precedence statements for authority, specificity, FORBID, and emergency exceptions.",
+        "State-machine system specification incorrectly equates p<0.05 with a real effect; its p-value-based policy-change rule is not a valid general decision criterion.",
+        "The 90% interval is interpreted as a probability statement about outcomes rather than a frequentist confidence interval; the at-least-one formula assumes independence.",
+        "The transition-rule schema contains authority/effective-date/provenance fields absent from the executable TransitionRule model."
+      ],
+      "recommendations_added": [
+        "REC-MEM-004",
+        "REC-SME-005",
+        "REC-SME-006",
+        "REC-SME-007"
+      ],
+      "validation": [
+        "Python 3.10 documentation confirms trailing Z is not natively supported; inspected code normalizes Z to +00:00 before parsing.",
+        "ASA statement confirms p-values do not measure probability a hypothesis is true and decisions should not rely solely on thresholds."
+      ],
+      "supersedes_note": "Additive correction only; original run record remains unchanged."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-002",
+      "record_type": "correction_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:18:00-07:00",
+      "completed_at": "2026-12-18T18:20:00-07:00",
+      "reason": "Verify format counts and stable-ID reconciliation after snapshot creation.",
+      "corrected_inventory": {
+        "research_papers": {
+          "total_files": 293,
+          "counts_by_format": {
+            "txt": 176,
+            "pdf": 86,
+            "no_extension": 3,
+            "png": 2,
+            "latex": 1,
+            "tex": 13,
+            "bib": 1,
+            "md": 2,
+            "py": 9
+          },
+          "reviewed_artifacts": 14,
+          "deep_review_groups": 2
+        },
+        "owner_public_repositories": {
+          "page_1": 100,
+          "page_2": 91,
+          "page_3": 0,
+          "total": 191,
+          "registry_matches": 191,
+          "not_in_registry": 0,
+          "registry_not_in_public_search": 0
+        },
+        "authenticated_scope": {
+          "owner_affiliation_first_page": 100,
+          "owner_affiliation_second_page": 0,
+          "collaborator": 0,
+          "organization_member": 0,
+          "private_scope_confirmed": false
+        }
+      },
+      "corrected_notes": [
+        "Research-Papers index contains 293 file artifacts: TXT 176, PDF 86, no extension 3, PNG 2, LaTeX 1, TEX 13, BIB 1, MD 2, PY 9.",
+        "Live paginated public search returned 191 repositories and stable GitHub IDs reconciled exactly with 191 registry repository records; no public-scope additions/removals were detected in this comparison.",
+        "Private and all-accessible collaborator/organization-member scope remains unverified; 191 is the public owner repository count observed, not a complete authenticated account inventory.",
+        "State-Machine branch head 1052b4c477bc1d0cc5c08701cd61edad9e838591 has two successful CI check runs.",
+        "Repository-Registry workspace head c04a24485a165247a606c772758792a42295798c has two CI check runs queued at final observation."
+      ],
+      "supersedes_note": "Corrects the Research-Papers format-count wording in the original run entry; all other scope and findings remain."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-003",
+      "record_type": "validation_and_coverage_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:20:00-07:00",
+      "completed_at": "2026-12-18T18:22:00-07:00",
+      "additional_findings": [
+        "Repository-Registry CI initially failed at validate_registry.py after the new snapshot and correction entry were added. The validator step was observed failing; source inspection identified the new snapshot's repository_id field mismatch and a correction-explanation rule that was stricter than the existing recommendation record.",
+        "A corrected immutable snapshot was added with repository_id fields and supersedes_inventory_id. The prior invalid snapshot was retained and the validator was updated to skip superseded snapshots while validating the correction.",
+        "Correction validation now accepts an explicit rationale or disposition_rationale as the explanation for a superseding recommendation.",
+        "Registry CI passed on workspace branch head 6f697e64fdcb41e6766d4247fc2396d198f60bb1. A subsequent derived registry-summary commit 3dc3c86040ab13ba70d8d72eaae24acbf922ebd3 had no check runs at final observation."
+      ],
+      "recommendations_added": [
+        "REC-REG-003",
+        "REC-MEM-005",
+        "REC-SME-008"
+      ],
+      "validation": [
+        "Two Registry CI check runs completed successfully at head 6f697e64fdcb41e6766d4247fc2396d198f60bb1.",
+        "Two State-Machine CI check runs completed successfully at head 1052b4c477bc1d0cc5c08701cd61edad9e838591.",
+        "Two Memory City CI check runs remain successful at v3.2 head ce413f118c9ed6f07cdb44e8c01e9e6c59809be9.",
+        "191 public repository IDs match the 191 registry repository records exactly; no public-scope additions/removals detected."
+      ],
+      "blockers": [
+        "Final Registry derived-summary commit 3dc3c86040ab13ba70d8d72eaae24acbf922ebd3 awaits CI observation.",
+        "Per-repository latest commits, branch inventories, open issues, and CI are incomplete outside five priority repositories.",
+        "Private and complete collaborator/organization-member repository scope remains unverified."
+      ],
+      "supersedes_note": "Additive run correction; original run and earlier addenda remain unchanged."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-004",
+      "record_type": "final_validation_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:24:00-07:00",
+      "completed_at": "2026-12-18T18:24:00-07:00",
+      "final_state": {
+        "registry_workspace_branch": "workspace/owner-wide-inventory",
+        "registry_head_before_this_addendum": "7d4b164a1a40d25646bdc0b30188a3d07d52c782",
+        "registry_ci": "success",
+        "registry_ci_runs": [
+          "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50425074874",
+          "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50425071153"
+        ],
+        "state_machine_branch_head": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+        "state_machine_ci": "success",
+        "memory_city_v32_head": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+        "memory_city_ci": "success",
+        "inventory_public_repositories": 191,
+        "registry_repository_records": 191,
+        "latest_commit_metadata_known": 5,
+        "deep_research_artifact_groups_reviewed": 2,
+        "research_papers_files_reviewed": 14,
+        "research_papers_total_files": 293,
+        "ledgers": {
+          "changelog": 7,
+          "recommendations": 19,
+          "ideas_scratchpad": 5,
+          "review_runs": 5
+        }
+      },
+      "blockers": [
+        "Authenticated private and all collaborator/organization-member repository scope remains unverified.",
+        "Per-repository branch/latest-commit/PR/issue/CI coverage remains partial beyond five priority repositories.",
+        "The final Registry log/summary commits in this addendum will trigger a new CI run; the just-verified head 7d4b passed."
+      ],
+      "supersedes_note": "Final validation and coverage status for this scheduled cycle; earlier addenda remain part of the audit trail."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-005",
+      "record_type": "ledger_count_correction",
+      "correction_of": "RUN-REG-2026-12-18-001-CORR-004",
+      "started_at": "2026-12-18T18:24:00-07:00",
+      "completed_at": "2026-12-18T18:24:00-07:00",
+      "correction_reason": "The previous addendum reported ledger counts before the final changelog entry and before accounting for all run addenda. This record supplies the observed counts and states its own append effect.",
+      "observed_counts_before_this_record": {
+        "changelog": 8,
+        "recommendations": 19,
+        "ideas_scratchpad": 5,
+        "review_runs": 6
+      },
+      "expected_counts_after_this_record": {
+        "changelog": 8,
+        "recommendations": 19,
+        "ideas_scratchpad": 5,
+        "review_runs": 7
+      },
+      "final_ci_at_prior_head": {
+        "commit": "1008a94630efa195d7ab2e65f511461b275c95b6",
+        "status": "success",
+        "check_runs": 2
+      },
+      "supersedes_note": "Corrects only the ledger-count fields in RUN-REG-2026-12-18-001-CORR-004; all other findings remain."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-006",
+      "record_type": "idea_mining_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:24:00-07:00",
+      "completed_at": "2026-12-18T18:24:00-07:00",
+      "ideas_added": [
+        "IDEA-XPROJ-001",
+        "IDEA-PAPER-003"
+      ],
+      "details": [
+        "Memory City provenance/evidence identifiers and State Machine event input-version references may support a narrow adapter, while preserving separate domain aggregates and authority.",
+        "State Machine policy precedence conflicts may become a formal methods research question, but the current model is unresolved and speculative."
+      ],
+      "status": "scratchpad_only",
+      "supersedes_note": "Adds bidirectional project-to-project and project-to-paper hypotheses without promoting them to recommendations or accepted designs."
+    }
+  ]
+}

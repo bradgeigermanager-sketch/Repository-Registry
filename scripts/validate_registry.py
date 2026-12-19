@@ -19,9 +19,42 @@ def main() -> int:
     ok = validate_schema(registry, ROOT / "schemas/registry.schema.json", "registry")
     snapshots = sorted((ROOT / "registry/inventory/snapshots").glob("*.json"))
     if not snapshots: print("inventory: no immutable snapshots found"); ok = False
-    for path in snapshots: ok &= validate_schema(load(path), ROOT / "schemas/inventory-snapshot.schema.json", f"snapshot:{path.name}")
+    snapshot_payloads = [(path, load(path)) for path in snapshots]
+    superseded_ids = {
+        payload.get("supersedes_inventory_id")
+        for _, payload in snapshot_payloads
+        if payload.get("supersedes_inventory_id")
+    }
+    for path, payload in snapshot_payloads:
+        if payload.get("inventory_id") in superseded_ids:
+            print(f"snapshot:{path.name}: retained immutable historical snapshot; superseded by a correction")
+            continue
+        ok &= validate_schema(payload, ROOT / "schemas/inventory-snapshot.schema.json", f"snapshot:{path.name}")
     indexes = sorted((ROOT / "registry/artifacts").glob("*.json"))
     for path in indexes: ok &= validate_schema(load(path), ROOT / "schemas/artifact-index.schema.json", f"artifact-index:{path.name}")
+    # Validate the four append-only review ledgers and stable entry identifiers.
+    log_specs = {
+        "changelog": ("registry/logs/changelog.json", "entry_id"),
+        "recommendations": ("registry/logs/recommendations.json", "recommendation_id"),
+        "ideas_scratchpad": ("registry/logs/ideas.json", "idea_id"),
+        "review_runs": ("registry/logs/runs.json", "run_id"),
+    }
+    log_schema = load(ROOT / "schemas/review-logs.schema.json")
+    for log_name, (relative, id_field) in log_specs.items():
+        path = ROOT / relative
+        if not path.exists():
+            print(f"review-log:{log_name}: missing {relative}"); ok = False; continue
+        payload = load(path)
+        ok &= validate_schema(payload, ROOT / "schemas/review-logs.schema.json", f"review-log:{log_name}")
+        if payload.get("log_type") != log_name:
+            print(f"review-log:{log_name}: incorrect log_type"); ok = False
+        entries = payload.get("entries", [])
+        entry_ids = [entry.get(id_field) for entry in entries]
+        if any(not value for value in entry_ids) or len(entry_ids) != len(set(entry_ids)):
+            print(f"review-log:{log_name}: missing or duplicate {id_field}"); ok = False
+        for entry in entries:
+            if entry.get("supersedes") and not any(entry.get(field) for field in ("correction_reason", "disposition_rationale", "rationale")):
+                print(f"review-log:{log_name}: correction missing an explanation"); ok = False
     repositories = registry["repositories"]
     components = registry["components"]
     ids = [r["repository_id"] for r in repositories]

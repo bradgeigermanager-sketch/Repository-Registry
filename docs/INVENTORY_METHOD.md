@@ -2,26 +2,51 @@
 
 ## Required procedure
 
-1. Query the connected GitHub account's repository listing filtered to the owner.
-2. Page through all available results. Record page size, offsets/cursors, counts, timestamps, and errors.
-3. Individually confirm important known repositories absent from the listing.
-4. Reconcile stable GitHub repository IDs before matching by name or URL.
-5. Fetch repository metadata, default branch, latest commit, languages, topics, license, archived/disabled status, branches, open PRs/issues, and CI status where permissions allow.
-6. Preserve each inventory snapshot and calculate deltas against prior snapshots.
-7. Report inaccessible or unenumerated scope; never label a partial listing complete.
+1. Query the connected GitHub account's repository listing across the relevant affiliations: `owner`, `collaborator`, and `organization_member`.
+2. Use authenticated `/user/repos?visibility=all&affiliation=owner,collaborator,organization_member` when a token with repository metadata read access is available.
+3. Follow every GitHub `Link` header until no `next` link remains. Record page size, pages attempted/retrieved, counts, timestamps, scope, and errors.
+4. If authenticated access is unavailable, use the public-owner endpoint only as a discovery fallback and mark the result `partial`, even if all public pages were retrieved.
+5. Individually confirm important known repositories absent from the listing, but do not treat those confirmations as proof that the broader inventory is complete.
+6. Reconcile stable GitHub repository IDs before matching by name or URL.
+7. Fetch repository metadata, default branch, latest commit, languages, topics, license, archived/disabled status, branches, open PRs/issues, and CI status where permissions allow.
+8. Preserve each inventory snapshot and calculate deltas against prior snapshots.
+9. Report inaccessible or unenumerated scope; never label a partial listing complete.
 
 ## Completeness vocabulary
 
-- `complete`: all pages for the defined account/owner scope were retrieved and pagination termination verified.
-- `partial`: one or more pages, repositories, metadata fields, or endpoint families could not be retrieved or reconciled.
+- `complete`: all pages for the defined authenticated account-affiliation scope were retrieved and pagination termination verified, with no detected duplicate records or page errors. This is still bounded by the token's actual permissions and the selected affiliations.
+- `partial`: one or more pages, repositories, metadata fields, or endpoint families could not be retrieved or reconciled; or only public-owner fallback was available.
 - `unknown`: scope or pagination cannot be established.
 
 Completeness is scoped to the connected account and permissions, not to all GitHub repositories that may exist.
 
-## Initial snapshot
+## Authenticated affiliation scope
 
-The initial connected listing returned 100 owner-filtered records at offset 0 and zero at offset 100. However, several known repositories and Repository-Registry itself were individually confirmed through the repository API but absent from the list result. This discrepancy is recorded as a blocker. The initial snapshot is partial and must not be treated as the owner's complete inventory.
+The inventory script defaults to `owner,collaborator,organization_member`. GitHub's authenticated `/user/repos` endpoint accepts a comma-separated affiliation filter. The script records the requested affiliations and scope in every snapshot. Operators may narrow this with `--affiliations`, but must not describe a narrower result as all accessible repositories.
 
-## Public search cross-check (2026-12-18)
+The authenticated token must have permission to read repository metadata for every intended repository. A successful paginated response cannot prove access to repositories excluded by token permissions.
 
-Owner-scoped GitHub repository search returned 100 results on page 1, 91 on page 2, and zero on page 3: 191 public repository records. This improves discovery coverage over the connected list action's 100-record cap. It does not establish private-repository coverage, and search indexing may not be exhaustive. The current registry therefore retains `partial` completeness. The next authenticated inventory run should use `/user/repos?visibility=all&affiliation=owner` with a token authorized to read repository metadata, follow every `Link` header, and record any permission or rate-limit errors.
+## Anonymous fallback
+
+Without `GH_TOKEN` or `GITHUB_TOKEN`, the script can list only public repositories owned by the named user. This is always marked `partial`; successful public pagination does not establish coverage of private repositories, collaborator access, or organization-member access.
+
+## Historical observations
+
+The 2026-12-18 connected-list attempt returned 100 owner-filtered records at offset 0 and zero at offset 100. Owner-scoped GitHub search returned 100 results on page 1, 91 on page 2, and zero on page 3: 191 public repository records. These observations are retained as partial historical baselines, not treated as proof of a complete current inventory.
+
+## Create a fresh snapshot
+
+Authenticated owner and collaborator inventory (token must have repository metadata read access):
+
+```bash
+export GH_TOKEN=...
+python scripts/inventory_github.py --owner bradgeigermanager-sketch
+```
+
+Choose a narrower scope only when intended:
+
+```bash
+python scripts/inventory_github.py --owner bradgeigermanager-sketch --affiliations owner
+```
+
+A failed page produces a `partial` snapshot and a non-zero exit status. Anonymous fallback also exits non-zero because its scope is necessarily partial. Each run writes a new timestamped snapshot and refuses to overwrite an existing one.
