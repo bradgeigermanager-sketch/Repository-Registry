@@ -163,6 +163,22 @@
       "validation": "Prior Registry head 1008a94630efa195d7ab2e65f511461b275c95b6 passed both CI checks; CI for the new correction commit is pending.",
       "commit_sha": "744b9a2383afa3d6ae2e7b475866a3f4df984e55",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-008",
+      "occurred_at": "2026-12-18T18:24:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scratchpad_ideas_added",
+      "status": "committed_not_merged",
+      "summary": "Added two low-confidence cross-project/project-to-paper hypotheses to the scratchpad only; no integration was implemented.",
+      "paths": [
+        "registry/logs/ideas.json"
+      ],
+      "validation": "JSON parsed successfully; CI for this latest append is pending.",
+      "commit_sha": "964f1acbfe4f35c776baad01422f116181355316",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ]
 }
