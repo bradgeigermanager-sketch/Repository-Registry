@@ -724,7 +724,11 @@
       "format": "no_extension",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_with_reproducibility_issues",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/macros.tex",
@@ -736,7 +740,11 @@
       "format": "tex",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "supporting_component_reviewed",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/main.tex",
@@ -748,7 +756,11 @@
       "format": "tex",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_with_major_qualifications",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/references.bib",
@@ -760,7 +772,11 @@
       "format": "bib",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_with_bibliographic_issues",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/sections/01_introduction.tex",
@@ -772,7 +788,11 @@
       "format": "tex",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "supported_as_conceptual_scope_only",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/sections/02_model_definition.tex",
@@ -784,7 +804,11 @@
       "format": "tex",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_with_major_qualifications",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/sections/03_stage_game.tex",
@@ -796,7 +820,11 @@
       "format": "tex",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_with_major_qualifications",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/sections/04_payoffs.tex",
@@ -808,7 +836,11 @@
       "format": "tex",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_with_major_qualifications",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/sections/05_equilibrium.tex",
@@ -820,7 +852,11 @@
       "format": "tex",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_with_major_qualifications",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/sections/06_comparative_statics.tex",
@@ -832,7 +868,11 @@
       "format": "tex",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_with_major_qualifications",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/sections/07_numerical_examples.tex",
@@ -844,7 +884,11 @@
       "format": "tex",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_as_illustrative_only",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/sections/08_conclusion.tex",
@@ -856,7 +900,11 @@
       "format": "tex",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_with_major_qualifications",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Informant_Handler_Game/tikz_equilibrium_map.tex",
@@ -988,7 +1036,11 @@
       "format": "txt",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_with_major_qualifications",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:Labelled Comprehension V Recognition Logical Descriptions.pdf",
@@ -2176,7 +2228,11 @@
       "format": "txt",
       "inventory_status": "indexed_not_content_reviewed",
       "source_ref": "main",
-      "observed_at": "2026-12-18T05:49:59.854Z"
+      "observed_at": "2026-12-18T05:49:59.854Z",
+      "review_status": "reviewed_with_major_qualifications",
+      "review_id": "REV-RP-2026-12-18-01",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "review_ref": "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
     },
     {
       "artifact_id": "github:bradgeigermanager-sketch/Research-Papers@main:community_safety_notice.png",
