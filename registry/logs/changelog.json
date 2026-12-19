@@ -77,6 +77,24 @@
       "validation": "JSON parsing and entry-count verification passed; Registry CI remained queued at latest check.",
       "commit_sha": "3c87fe89d9de9f773218d1d1e5635319d328b4b9",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-003",
+      "occurred_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_correction_addenda_appended",
+      "status": "committed_not_merged",
+      "summary": "Appended correction records for a withdrawn Memory City timestamp concern and corrected Research-Papers format counts, public inventory reconciliation, and CI state.",
+      "paths": [
+        "registry/logs/recommendations.json",
+        "registry/logs/runs.json",
+        "registry/logs/changelog.json"
+      ],
+      "validation": "Log JSON parsed successfully; Registry CI still queued at observation.",
+      "commit_sha": "c04a24485a165247a606c772758792a42295798c",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ]
 }
