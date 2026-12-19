@@ -338,6 +338,23 @@
         "check_runs": 2
       },
       "supersedes_note": "Corrects only the ledger-count fields in RUN-REG-2026-12-18-001-CORR-004; all other findings remain."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-006",
+      "record_type": "idea_mining_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:24:00-07:00",
+      "completed_at": "2026-12-18T18:24:00-07:00",
+      "ideas_added": [
+        "IDEA-XPROJ-001",
+        "IDEA-PAPER-003"
+      ],
+      "details": [
+        "Memory City provenance/evidence identifiers and State Machine event input-version references may support a narrow adapter, while preserving separate domain aggregates and authority.",
+        "State Machine policy precedence conflicts may become a formal methods research question, but the current model is unresolved and speculative."
+      ],
+      "status": "scratchpad_only",
+      "supersedes_note": "Adds bidirectional project-to-project and project-to-paper hypotheses without promoting them to recommendations or accepted designs."
     }
   ]
 }
