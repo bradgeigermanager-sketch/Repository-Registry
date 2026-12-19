@@ -147,6 +147,22 @@
       "validation": "Registry CI passed at pre-addendum head 7d4b164a1a40d25646bdc0b30188a3d07d52c782; a new run is expected for the final addendum commit.",
       "commit_sha": "7d4b164a1a40d25646bdc0b30188a3d07d52c782",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-007",
+      "occurred_at": "2026-12-18T18:24:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "run_ledger_count_correction",
+      "status": "committed_not_merged",
+      "summary": "Appended a correction record to the run ledger to accurately state final append-only ledger counts.",
+      "paths": [
+        "registry/logs/runs.json"
+      ],
+      "validation": "Prior Registry head 1008a94630efa195d7ab2e65f511461b275c95b6 passed both CI checks; CI for the new correction commit is pending.",
+      "commit_sha": "744b9a2383afa3d6ae2e7b475866a3f4df984e55",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ]
 }
