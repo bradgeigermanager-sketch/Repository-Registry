@@ -22,6 +22,40 @@
       "validation": "Pending CI after commit",
       "commit_sha": "a2a72738d27573cc1a95e08d24552f4779121f3e",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-SME-2026-12-18-001",
+      "occurred_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "repository_id": "github:1500192889",
+      "branch": "feature/executable-state-machine-core",
+      "change_type": "idempotency_signature_hardened",
+      "status": "committed_not_merged",
+      "summary": "Expanded event idempotency signature to include correction target, reason, policy/rule/input/correlation metadata, and trusted transition context; added regression tests for altered correction targets, reasons, and reviewer context.",
+      "paths": [
+        "src/decision_engine/event_store.py",
+        "tests/test_state_machine.py"
+      ],
+      "validation": "Latest GitHub Actions checks for final branch head were queued at observation time; validation pending.",
+      "commit_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-001",
+      "occurred_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "D/F",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "inventory_snapshot_and_paper_review_record_added",
+      "status": "committed_not_merged",
+      "summary": "Added a partial 191-public-repository paginated inventory snapshot and a structured first deep-review record for two Research-Papers artifacts.",
+      "paths": [
+        "registry/inventory/snapshots/2026-12-18-public-search-1815.json",
+        "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
+      ],
+      "validation": "JSON serialization completed; repository CI not yet rerun after these additions.",
+      "commit_sha": "4337b679c98d2f05e214ea3499cf17e975c90942",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ]
 }
