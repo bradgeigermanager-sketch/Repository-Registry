@@ -95,6 +95,40 @@
       "validation": "Log JSON parsed successfully; Registry CI still queued at observation.",
       "commit_sha": "c04a24485a165247a606c772758792a42295798c",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-004",
+      "occurred_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "snapshot_correction_validator_and_test_added",
+      "status": "committed_not_merged",
+      "summary": "Added a schema-valid replacement inventory snapshot, preserved the prior invalid snapshot as superseded, and updated validator/tests to recognize immutable corrections.",
+      "paths": [
+        "registry/inventory/snapshots/2026-12-18-public-search-correction-001.json",
+        "scripts/validate_registry.py",
+        "tests/test_registry.py"
+      ],
+      "validation": "Registry CI passed at later branch head 6f697e64fdcb41e6766d4247fc2396d198f60bb1.",
+      "commit_sha": "4c22501d477401d6cde3e8b893ee389e5b6009df",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-005",
+      "occurred_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "E/F",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "repository_summary_observations_updated",
+      "status": "committed_not_merged",
+      "summary": "Updated derived registry records with latest inspected commits, observed branches, open draft PRs, CI status, and review summaries for five priority repositories.",
+      "paths": [
+        "registry/registry.json"
+      ],
+      "validation": "Two Registry CI runs passed at prior head 6f697e64fdcb41e6766d4247fc2396d198f60bb1; validation of this derived-summary commit is pending.",
+      "commit_sha": "3dc3c86040ab13ba70d8d72eaae24acbf922ebd3",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ]
 }
