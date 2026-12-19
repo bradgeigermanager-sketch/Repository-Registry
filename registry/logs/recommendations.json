@@ -274,6 +274,96 @@
       "implementation_refs": [
         "registry/inventory/snapshots/2026-12-18-public-search-1815.json"
       ]
+    },
+    {
+      "recommendation_id": "REC-MEM-004",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "B",
+      "source": "REV-MEMORY-CITY-2026-12-18-02",
+      "source_revision": "d3914319cc74dcace24cb690bf929c4dd6fd6f27",
+      "target_repository": "bradgeigermanager-sketch/Memory-City",
+      "title": "Correction: retain schema parity finding but withdraw timestamp parser portability concern",
+      "rationale": "The previous REC-MEM-003 suggested datetime.fromisoformat(value.replace('Z', '+00:00')) might fail on Python 3.10. Inspection confirms the explicit Z-to-+00:00 replacement handles the documented Python 3.10 limitation; that concern is withdrawn. The schema/model requiredness mismatch and missing schema validation in from_envelope remain.",
+      "priority": "medium",
+      "impact": "Prevents an inaccurate compatibility finding while preserving the genuine contract-validation work.",
+      "effort": "low",
+      "dependencies": [],
+      "risks": [],
+      "status": "new",
+      "disposition_rationale": "Partial correction of REC-MEM-003; timestamp concern withdrawn, schema parity concern retained.",
+      "implementation_refs": [],
+      "supersedes": "REC-MEM-003 (timestamp-parser portion only)"
+    },
+    {
+      "recommendation_id": "REC-SME-005",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "1d7544a0263cd5d69a490d43af71b48365f94bce",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Formalize policy authority, scope specificity, FORBID, and emergency override precedence",
+      "rationale": "The specification combines Law > Contract > Host > Employer > Team > Location > Project with 'most specific stricter wins'; says any FORBID wins but also describes a narrow emergency exception; and separately says human override cannot override L5 FORBID. These rules need a formal partial order and an explicit distinction between immutable prohibitions and legally authorized emergency exceptions.",
+      "priority": "critical",
+      "impact": "Prevents contradictory or cherry-picked policy resolution in safety/privacy-sensitive decisions.",
+      "effort": "high",
+      "dependencies": [
+        "Policy authority model",
+        "Jurisdiction and legal review"
+      ],
+      "risks": [
+        "Overly broad emergency exception could weaken non-overridable safeguards."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-SME-006",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "1d7544a0263cd5d69a490d43af71b48365f94bce",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Correct statistical decision rules and define uncertainty/dependence assumptions",
+      "rationale": "The specification states 'P < 0.05 = Real' and makes policy change depend on a p-value threshold; p-values do not establish that an effect is real or that a hypothesis is true. The 90% interval is described as tail probabilities for outcomes, which is not the usual frequentist confidence-interval interpretation. The at-least-one formula 1−product(1−P_i) assumes independence, but dependence is not specified. The R quantity also needs a precise definition.",
+      "priority": "critical",
+      "impact": "Prevents invalid quantitative evidence from controlling operational policy decisions.",
+      "effort": "high",
+      "dependencies": [
+        "Statistical estimand and sampling design",
+        "Defined loss and uncertainty model"
+      ],
+      "risks": [
+        "Replacing thresholds may require revising examples and acceptance criteria."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [
+        "https://www.amstat.org/asa/files/pdfs/P-ValueStatement.pdf"
+      ]
+    },
+    {
+      "recommendation_id": "REC-SME-007",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "source": "REV-STATE-MACHINE-2026-12-18-02",
+      "source_revision": "e87dd8844f2f1635b6aa229791e198b5dd17519",
+      "target_repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "title": "Align transition-rule schema with executable registry and keep heuristics advisory",
+      "rationale": "The transition-rule schema includes authority, effective dates, version, and provenance, but the executable TransitionRule model has no corresponding fields or schema loader. The current MVP is a deterministic lifecycle core and does not implement the broader policy/heuristic engine; this boundary should be explicit, with heuristic scores unable to override hard policy or authorization constraints.",
+      "priority": "high",
+      "impact": "Avoids implying that schema-described policy controls are already enforced and preserves deterministic safety boundaries.",
+      "effort": "medium",
+      "dependencies": [
+        "Versioned policy resolution contract",
+        "Rule/heuristic precedence specification"
+      ],
+      "risks": [
+        "Premature integration could couple lifecycle state to domain-specific policy logic."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
     }
   ]
 }
