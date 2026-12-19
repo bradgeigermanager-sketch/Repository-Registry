@@ -1,0 +1,188 @@
+{
+  "review_id": "REV-RP-2026-12-18-01",
+  "reviewed_at": "2026-12-18T18:15:33-07:00",
+  "repository": "bradgeigermanager-sketch/Research-Papers",
+  "source_ref": "main",
+  "source_commit": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
+  "scope": "Deep review of one user-authored LaTeX model and one conceptual communication-theory text; broader repository inventoried only.",
+  "artifacts": [
+    {
+      "artifact_id": "RP-INFO-HANDLER-GAME",
+      "path": "Informant_Handler_Game/main.tex",
+      "blob_sha": "9478072bdc1869bb210ee09db1013b2e6b561983",
+      "supporting_paths": [
+        {
+          "path": "Informant_Handler_Game/macros.tex",
+          "blob_sha": "0efb9734a7cf94fb5f4f37ba0e580a295812dc50"
+        },
+        {
+          "path": "Informant_Handler_Game/Makefile",
+          "blob_sha": "1c1d739db7cca9cd176590be33dee83050b448e2"
+        },
+        {
+          "path": "Informant_Handler_Game/references.bib",
+          "blob_sha": "589192cdf30a253f672c891eec17b8bae69f312a"
+        },
+        {
+          "path": "Informant_Handler_Game/sections/01_introduction.tex",
+          "blob_sha": "9eb306256e07c64892ecb0c4d90fbfa12523261d"
+        },
+        {
+          "path": "Informant_Handler_Game/sections/02_model_definition.tex",
+          "blob_sha": "556d2f14779186e11ca178658417541bb5d1b112"
+        },
+        {
+          "path": "Informant_Handler_Game/sections/03_stage_game.tex",
+          "blob_sha": "dcdb0b9ffd3f649914b3810128c640b93dbe0ec5"
+        },
+        {
+          "path": "Informant_Handler_Game/sections/04_payoffs.tex",
+          "blob_sha": "2c39a688aff4b770ad1b4d66e181cd5508a7aeb1"
+        },
+        {
+          "path": "Informant_Handler_Game/sections/05_equilibrium.tex",
+          "blob_sha": "79d0127bb48b7ba3832264bdd7001aaab366654c"
+        },
+        {
+          "path": "Informant_Handler_Game/sections/06_comparative_statics.tex",
+          "blob_sha": "3254d2fbdcfc25cd1d725b25348347e99016ca7a"
+        },
+        {
+          "path": "Informant_Handler_Game/sections/07_numerical_examples.tex",
+          "blob_sha": "c74f75d434e63421834e220387cebd648aac8e1f"
+        },
+        {
+          "path": "Informant_Handler_Game/sections/08_conclusion.tex",
+          "blob_sha": "a73f680c44a1d3893ff524483eb13b849878b534"
+        },
+        {
+          "path": "LaTeX_and_Numerical_Examples_Informant_-_Handler_Modeling_Game.txt",
+          "blob_sha": "985ecbeef577d6ae5389f3f3aea8484b4ed69759"
+        }
+      ],
+      "title": "The Informant–Handler Game: A Bayesian Model of Intelligence Fabrication",
+      "format": "LaTeX source with separate section files, Makefile, BibTeX, plus a plain-text model/numerical-example companion.",
+      "topic": "Repeated Bayesian game with incomplete information; strategic reporting, verification, institutional pressure, and source incentives.",
+      "provenance": "User-authored repository material; bibliography includes externally published sources and one user working paper. Repository has no declared license.",
+      "review_status": "reviewed_with_major_qualifications",
+      "abstract_and_claims": "Proposes that source desperation and handler institutional pressure can alter incentives for truthful reporting, strategic distortion, or fabrication, while verification capacity and credible sanctions may support higher-truth equilibria.",
+      "methods_models_algorithms": "Repeated incomplete-information game; private types; source report actions; handler response actions; discounted utilities; Perfect Bayesian Equilibrium terminology; illustrative one-period expected-utility calculations.",
+      "assumptions": [
+        "Private types are fixed and known only to the respective player",
+        "Players maintain priors about the other player's type",
+        "Public histories drive belief updates",
+        "Utility components and parameter functions are assumed rather than estimated",
+        "A discount factor in (0,1) is assumed for each player"
+      ],
+      "evidence_quality": "Conceptual/theoretical model, not empirically validated. The numerical examples are illustrative parameter choices, not estimates from observed data.",
+      "limitations": [
+        "Likelihood and observation models for messages and outcomes are not specified, so Bayesian updates cannot be computed reproducibly",
+        "The joint prior over types and any independence assumptions are not stated",
+        "The PBE definition omits explicit information-set sequential-rationality and off-path belief consistency detail",
+        "Comparative-statics statements are asserted but not derived from fully specified best-response conditions",
+        "Payoff functions are schematic; action/type-dependent rewards, costs, and outcome probabilities are not fully parameterized",
+        "One-period numerical examples do not solve the repeated infinite-horizon game",
+        "Makefile suppresses BibTeX failure with `|| true`; no build CI was observed"
+      ],
+      "reproducibility": "Low to moderate for the arithmetic examples; low for equilibrium claims because model primitives and belief transitions are underspecified.",
+      "dependencies": [
+        "LaTeX",
+        "pdflatex",
+        "BibTeX",
+        "amsmath",
+        "amssymb",
+        "amsthm",
+        "booktabs",
+        "algorithm",
+        "algorithmic",
+        "geometry",
+        "setspace"
+      ],
+      "reusable_artifacts": [
+        "Type/action/outcome vocabulary as a candidate modeling template",
+        "Separation of source and handler private types",
+        "A structured payoff decomposition, after full parameterization"
+      ],
+      "contribution_candidates": [
+        {
+          "target": "State-Machine-and-Heuristics-Rules-Engine",
+          "candidate": "Use explicit Bayesian belief state and uncertainty as an optional decision-context extension, not as a core lifecycle transition rule",
+          "adaptation": "First specify likelihoods, priors, observation model, posterior updates, and validation; keep probabilistic inference separate from deterministic policy enforcement",
+          "conflicts": "Do not let inferred beliefs override authorization or hard policy constraints",
+          "evidence_validation": "No empirical validation in source; require synthetic simulation and calibration studies",
+          "risk": "Premature adoption could turn illustrative assumptions into unearned operational confidence",
+          "status": "scratchpad_only"
+        }
+      ]
+    },
+    {
+      "artifact_id": "RP-COMMUNICATION-INTENT",
+      "path": "communication_theory_and_the_limits_of_intent_transmission.txt",
+      "blob_sha": "66a5b10cf546fad98a1342ae8e4a36b2a080e818",
+      "title": "Communication Theory and the Limits of Intent Transmission",
+      "format": "Markdown-like plain text",
+      "topic": "Delegated communication, encoding/decoding, semantic interpretation, organizational incentives, and channel noise.",
+      "provenance": "User-authored repository text; no explicit bibliography in the reviewed artifact.",
+      "review_status": "reviewed_with_major_qualifications",
+      "abstract_and_claims": "Argues that intent can diverge from expression, intermediary interpretation, channel transmission, receiver interpretation, and resulting action; concludes perfect alignment is impossible.",
+      "methods_models_algorithms": "Conceptual multi-stage communication pipeline and analogy to Shannon's sender/channel/receiver/noise model.",
+      "assumptions": [
+        "Each stage can introduce distortion",
+        "Delegation adds additional interpretation and encoding stages",
+        "Semantic intent is treated as richer than a finite message"
+      ],
+      "evidence_quality": "Conceptual synthesis; no empirical study or formal semantic impossibility proof supplied.",
+      "limitations": [
+        "Shannon's engineering theory does not by itself prove semantic or pragmatic misalignment is inevitable",
+        "Shannon explicitly distinguishes engineering transmission from semantic meaning; the paper should not use the channel model as a proof about intent fidelity",
+        "Absolute 'impossible' wording should be qualified as practical limitations under specified human/organizational conditions, not a theorem for all communication systems"
+      ],
+      "reproducibility": "Not applicable as an empirical experiment; conceptual claims require precise definitions and supporting literature.",
+      "dependencies": [
+        "Shannon 1948 communication theory",
+        "Pragmatics and organizational communication literature (not cited in the reviewed text)"
+      ],
+      "reusable_artifacts": [
+        "Multi-stage intent-to-action decomposition as a risk-analysis checklist",
+        "Potential communication verification checkpoints"
+      ],
+      "contribution_candidates": [
+        {
+          "target": "Universal LLM Operating Principles Library",
+          "candidate": "Possible instruction on verifying critical delegated outputs against source intent and constraints",
+          "adaptation": "Compare against exact canonical principles before proposing; keep as a candidate, not a new principle",
+          "conflicts": "Likely overlaps existing planning, communication, and validation principles; canonical text unavailable",
+          "evidence_validation": "Needs literature support and exact-principle overlap review",
+          "risk": "Duplicate principle or overgeneralization from a conceptual model",
+          "status": "scratchpad_only"
+        }
+      ]
+    }
+  ],
+  "externally_verified_bibliography": [
+    {
+      "claim": "Gambetta's Codes of the Underworld is a 2009 Princeton University Press book, not a journal article",
+      "source": "https://press.princeton.edu/books/paperback/9780691152479/codes-of-the-underworld"
+    },
+    {
+      "claim": "Levitt and Venkatesh article is Quarterly Journal of Economics 115(3), 2000, pp. 755–789",
+      "source": "https://academic.oup.com/qje/article-abstract/115/3/755/1828153"
+    },
+    {
+      "claim": "Gill, Horgan, and Deckert article is Journal of Forensic Sciences 59(2), 2014, pp. 425–435, DOI 10.1111/1556-4029.12312",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24313297/"
+    },
+    {
+      "claim": "Shannon's 1948 theory treats communication as reproducing messages and explicitly distinguishes semantic meaning from engineering transmission",
+      "source": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf"
+    }
+  ],
+  "bibliographic_findings": [
+    "BibTeX entry gambetta2009codes is typed as @article although the source is a book",
+    "BibTeX key levitt2004measuring conflicts with publication year 2000",
+    "BibTeX key gill2012sources conflicts with publication year 2014",
+    "BibTeX `journal` field for Gambetta contains publisher text rather than a book publisher field",
+    "Treverton entry and all citations should be verified against primary records before publication"
+  ],
+  "review_notes": "This review covers one grouped LaTeX model and one conceptual text, not all 293 indexed files. No claims are promoted to externally established facts beyond the cited bibliographic checks."
+}
