@@ -56,3 +56,28 @@ python scripts/inventory_github.py --owner bradgeigermanager-sketch --affiliatio
 ```
 
 A failed page produces a `partial` snapshot and a non-zero exit status. Anonymous fallback also exits non-zero because its scope is necessarily partial. Each run writes a new timestamped snapshot and refuses to overwrite an existing one.
+
+
+## Repository enrichment engine
+
+The separate enrichment pass reads the canonical registry but does not rewrite it. It collects independently timestamped observations for each repository:
+
+- repository metadata and lifecycle fields;
+- branch names (first page, with truncation explicitly marked);
+- latest commit identity and summary;
+- open pull requests;
+- open issues (pull requests excluded from the issue count);
+- recent GitHub Actions runs, including status, conclusion, and head SHA.
+
+Run it with a token that has read access to the intended repositories:
+
+```bash
+export GH_TOKEN=...
+python scripts/enrich_registry.py --registry registry/registry.json
+```
+
+The default batch size is 10 repositories. Use `--limit 20` for a bounded trial, `--batch-size 5` for smaller batches, or `--pause 0.5` to reduce request rate. Each batch is written to a new file under `registry/enrichment/batches/`; existing observation files are never overwritten. A checkpoint tracks repository IDs whose entire endpoint set succeeded. Repositories with any endpoint error remain eligible for retry on the next invocation. The checkpoint is operational resume state and may be updated; it is not the evidence record.
+
+Each endpoint has its own success/error result. A 403 or 429 is recorded as an endpoint failure, not as an empty result. A 100-item branch/PR/issue page or 10-item workflow page is marked as potentially truncated; these first-pass counts must not be represented as complete totals. The engine currently captures recent workflow runs, not every historical run, and the branch list is capped at one page. Extend pagination before treating these collections as exhaustive.
+
+The enrichment process deliberately does not infer that inaccessible repositories are absent, does not change the canonical registry's repository records, and does not claim full owner-wide coverage. Reconcile successful observations into the registry only in a later, separately reviewed additive step. Never commit a token, checkpoint secret, or credential to the repository.
