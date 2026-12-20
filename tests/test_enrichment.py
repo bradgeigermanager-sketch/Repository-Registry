@@ -1,13 +1,15 @@
+import io
 import json
-from scripts.enrich_registry import endpoint_urls, summarize
+from urllib.parse import parse_qs, urlsplit
+from scripts.enrich_registry import endpoint_urls, request_collection, summarize
 
 
 def test_enrichment_endpoints_are_independent_and_scoped():
     urls = endpoint_urls("sample-owner/sample-repo")
     assert set(urls) == {"metadata", "branches", "latest_commit", "open_pulls", "open_issues", "ci_runs"}
-    assert urls["branches"].endswith("/branches?per_page=100")
+    assert urls["branches"].endswith("/branches")
     assert "state=open" in urls["open_issues"]
-    assert urls["ci_runs"].endswith("/actions/runs?per_page=10")
+    assert urls["ci_runs"].endswith("/actions/runs")
 
 
 def test_issue_enrichment_excludes_pull_requests():
@@ -34,3 +36,35 @@ def test_ci_summary_preserves_run_state_and_commit_identity():
     run = result["data"]["runs"][0]
     assert run["head_sha"] == "abc123"
     assert run["conclusion"] == "success"
+
+
+
+def test_collection_fetch_follows_pages_until_short_page():
+    calls = []
+
+    def opener(request, timeout=30):
+        page = int(parse_qs(urlsplit(request.full_url).query)["page"][0])
+        calls.append(page)
+        rows = [{"name": f"branch-{i}"} for i in range(100 if page == 1 else 3)]
+        return io.BytesIO(json.dumps(rows).encode("utf-8"))
+
+    items, pages, complete = request_collection(
+        "https://api.github.com/repos/o/r/branches", "token", opener
+    )
+    assert len(items) == 103
+    assert pages == 2
+    assert complete is True
+    assert calls == [1, 2]
+
+
+def test_collection_fetch_marks_safety_cap_truncation():
+    def opener(request, timeout=30):
+        return io.BytesIO(json.dumps([{"name": "branch"}] * 100).encode("utf-8"))
+
+    items, pages, complete = request_collection(
+        "https://api.github.com/repos/o/r/branches", "token", opener,
+        page_size=100, max_pages=2
+    )
+    assert len(items) == 200
+    assert pages == 2
+    assert complete is False
