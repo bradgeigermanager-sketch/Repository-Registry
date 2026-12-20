@@ -140,7 +140,7 @@ def run(registry_path: Path, output_dir: Path, checkpoint_path: Path, token: str
     pending = [r for r in repositories if r.get("repository_id") not in completed]
     if limit is not None:
         pending = pending[:limit]
-    run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     batches_written = 0
     for offset in range(0, len(pending), batch_size):
         batch = pending[offset:offset + batch_size]
