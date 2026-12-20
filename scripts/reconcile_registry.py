@@ -14,6 +14,11 @@ FIELD_MAP = {
     "visibility": "visibility",
     "archived": "archived",
     "disabled": "disabled",
+    "description": "description",
+    "topics": "topics",
+    "created_at": "created_at",
+    "updated_at": "updated_at",
+    "pushed_at": "pushed_at",
     "language": "primary_language",
 }
 
