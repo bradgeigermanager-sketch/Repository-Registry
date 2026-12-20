@@ -1,5 +1,6 @@
 import io
 import json
+import pytest
 from urllib.parse import parse_qs, urlsplit
 from scripts.enrich_registry import (endpoint_urls, observation_is_complete,
                                      request_collection, summarize)
@@ -113,3 +114,12 @@ def test_fully_successful_untruncated_observation_can_advance_checkpoint():
         }
     }
     assert observation_is_complete(observation) is True
+
+
+
+def test_workflow_collection_rejects_malformed_object_response():
+    def opener(request, timeout=30):
+        return io.BytesIO(json.dumps({"total_count": 0}).encode("utf-8"))
+
+    with pytest.raises(ValueError, match="missing workflow_runs"):
+        request_collection("https://api.github.com/repos/o/r/actions/runs", "token", opener)
