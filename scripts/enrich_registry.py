@@ -136,6 +136,7 @@ def run(registry_path: Path, output_dir: Path, checkpoint_path: Path, token: str
     registry = json.loads(registry_path.read_text(encoding="utf-8"))
     repositories = sorted(registry["repositories"], key=lambda x: x["full_name"].casefold())
     completed = load_checkpoint(checkpoint_path)
+    initial_completed_count = len(completed)
     pending = [r for r in repositories if r.get("repository_id") not in completed]
     if limit is not None:
         pending = pending[:limit]
@@ -152,7 +153,12 @@ def run(registry_path: Path, output_dir: Path, checkpoint_path: Path, token: str
         if out.exists():
             raise FileExistsError(f"Refusing to overwrite observation batch: {out}")
         atomic_json(out, payload)
-        completed.update(x["repository_id"] for x in observations)
+        # Only fully successful repository observations advance the checkpoint.
+        # Partial failures remain eligible for retry on a later invocation.
+        completed.update(
+            x["repository_id"] for x in observations
+            if all(v.get("status") == "success" for v in x["endpoints"].values())
+        )
         atomic_json(checkpoint_path, {"schema_version": "1.0.0", "run_id": run_id,
                     "updated_at": now(), "completed_repository_ids": sorted(completed),
                     "source_registry": str(registry_path),
@@ -162,7 +168,7 @@ def run(registry_path: Path, output_dir: Path, checkpoint_path: Path, token: str
             "already_completed": len(completed) - sum(
                 len(json.loads(p.read_text(encoding="utf-8")).get("observations", []))
                 for p in output_dir.glob(f"enrichment-{run_id}-batch-*.json")),
-            "newly_processed": min(len(pending), batches_written * batch_size),
+            "newly_processed": len(completed) - initial_completed_count,
             "batches_written": batches_written, "checkpoint_count": len(completed)}
 
 
