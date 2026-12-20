@@ -92,3 +92,15 @@ def test_old_observations_are_marked_stale():
     report = reconcile(base_registry(), [observation], ["batch-1"],
                        stale_after_days=30, generated_at="2026-12-19T13:00:00+00:00")
     assert len(report["stale"]) == 6
+
+
+def test_authoritative_empty_topics_can_be_proposed_as_a_real_change():
+    registry = base_registry()
+    registry["repositories"][0]["topics"] = ["legacy-topic"]
+    observation = complete_observation()
+    observation["endpoints"]["metadata"]["data"]["topics"] = []
+    report = reconcile(registry, [observation], ["batch-1"],
+                       generated_at="2026-12-19T13:00:00+00:00")
+    proposal = next(item for item in report["proposals"] if item["field"] == "topics")
+    assert proposal["current_value"] == ["legacy-topic"]
+    assert proposal["observed_value"] == []
