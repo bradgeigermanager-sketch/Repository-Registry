@@ -40,6 +40,8 @@ def review_report(report: dict[str, Any], registry: dict[str, Any],
             raise ValueError("report contains missing or duplicate proposal IDs")
         by_id[proposal_id] = proposal
 
+    stale_keys = {(item.get("repository_id"), item.get("endpoint"))
+                  for item in report.get("stale", []) if isinstance(item, dict)}
     repo_by_id = {r.get("repository_id"): r for r in registry.get("repositories", [])
                   if r.get("repository_id")}
     if len(repo_by_id) != len(registry.get("repositories", [])):
@@ -69,6 +71,9 @@ def review_report(report: dict[str, Any], registry: dict[str, Any],
         repository = repo_by_id.get(proposal.get("repository_id"))
         if repository is None:
             status = "blocked_repository_missing"
+            blocked += 1
+        elif decision == "accept" and (proposal.get("repository_id"), proposal.get("evidence_endpoint")) in stale_keys:
+            status = "blocked_stale_evidence"
             blocked += 1
         elif decision == "accept" and repository.get(proposal.get("field")) != proposal.get("current_value"):
             status = "blocked_precondition_changed"
