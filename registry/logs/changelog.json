@@ -215,6 +215,28 @@
       "validation": "CI validation requested after final append; public-search identity reconciliation passed locally in the orchestration step (191 unique IDs, 191 Registry matches, zero additions/removals/renames/default-branch/archive deltas).",
       "commit_sha": "c032cbaab46f06dbe2413a4badcc24b7f2d50d67",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-20-001",
+      "occurred_at": "2026-12-19T19:45:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "reconciliation_review_workflow_and_enrichment_safeguards",
+      "status": "committed_not_merged",
+      "summary": "Added a human review decision workflow that records accepted/rejected proposals and emits a provenance-linked change set without mutating canonical Registry records; blocks stale evidence and changed preconditions; tightened enrichment checkpoint completeness and malformed workflow-run response handling; added schemas, tests, and documentation.",
+      "paths": [
+        "scripts/review_reconciliation.py",
+        "tests/test_review_reconciliation.py",
+        "schemas/reconciliation-review.schema.json",
+        "scripts/enrich_registry.py",
+        "tests/test_enrichment.py",
+        "docs/INVENTORY_METHOD.md",
+        "schemas/reconciliation-report.schema.json",
+        "registry/logs/changelog.json"
+      ],
+      "validation": "GitHub Actions identified a reconciliation-report schema mismatch for synthetic observations without source-batch metadata; the report schema was corrected to permit an explicitly unknown source_batch. Latest workflow checks for subsequent changes are pending.",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ]
 }
