@@ -1,3 +1,7 @@
+import json
+from pathlib import Path
+from jsonschema import Draft202012Validator
+
 from scripts.reconcile_registry import reconcile
 
 
@@ -104,3 +108,12 @@ def test_authoritative_empty_topics_can_be_proposed_as_a_real_change():
     proposal = next(item for item in report["proposals"] if item["field"] == "topics")
     assert proposal["current_value"] == ["legacy-topic"]
     assert proposal["observed_value"] == []
+
+
+def test_reconciliation_report_matches_schema():
+    root = Path(__file__).resolve().parents[1]
+    registry = base_registry()
+    report = reconcile(registry, [complete_observation()], ["batch-1"],
+                       generated_at="2026-12-19T13:00:00+00:00")
+    schema = json.loads((root / "schemas/reconciliation-report.schema.json").read_text(encoding="utf-8"))
+    assert not list(Draft202012Validator(schema).iter_errors(report))
