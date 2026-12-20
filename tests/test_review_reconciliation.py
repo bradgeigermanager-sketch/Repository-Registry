@@ -107,3 +107,22 @@ def test_review_record_matches_schema():
     root = Path(__file__).resolve().parents[1]
     schema = json.loads((root / "schemas/reconciliation-review.schema.json").read_text(encoding="utf-8"))
     assert not list(Draft202012Validator(schema).iter_errors(result))
+
+
+
+def test_acceptance_is_blocked_when_proposal_evidence_is_stale():
+    registry = sample_registry()
+    report = sample_report(registry)
+    proposal = next(p for p in report["proposals"] if p["field"] == "default_branch")
+    report["stale"] = [{
+        "repository_id": "github:1", "endpoint": "metadata",
+        "observed_at": "2026-10-01T12:00:00+00:00",
+        "reason": "older_than_threshold"
+    }]
+    result = review_report(report, registry, {"decisions": [{
+        "proposal_id": proposal["proposal_id"], "decision": "accept",
+        "rationale": "Reviewed proposal."
+    }]}, reviewer="reviewer-1")
+    assert result["summary"]["blocked"] == 1
+    assert result["decisions"][0]["status"] == "blocked_stale_evidence"
+    assert result["accepted_change_set"] == []
