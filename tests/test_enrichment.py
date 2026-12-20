@@ -68,3 +68,12 @@ def test_collection_fetch_marks_safety_cap_truncation():
     assert len(items) == 200
     assert pages == 2
     assert complete is False
+
+
+def test_ci_summary_uses_collection_page_size():
+    result = summarize("ci_runs", {"total_count": 100, "workflow_runs": [
+        {"id": i, "name": "CI", "status": "completed", "conclusion": "success"}
+        for i in range(100)
+    ]})
+    assert result["data"]["page_size"] == 100
+    assert result["data"]["pagination_complete"] is False
