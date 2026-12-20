@@ -70,7 +70,12 @@ def request_collection(url: str, token: str, opener=urllib.request.urlopen,
              urllib.parse.urlencode(query, doseq=True), parsed.fragment)
         )
         payload = request_json(page_url, token, opener)
-        rows = payload.get("workflow_runs", []) if isinstance(payload, dict) else payload
+        if isinstance(payload, dict):
+            if "workflow_runs" not in payload:
+                raise ValueError("Workflow-run response is missing workflow_runs.")
+            rows = payload["workflow_runs"]
+        else:
+            rows = payload
         if not isinstance(rows, list):
             raise ValueError("Expected a list response from collection endpoint.")
         items.extend(rows)
