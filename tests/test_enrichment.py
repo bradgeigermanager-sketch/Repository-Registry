@@ -1,7 +1,8 @@
 import io
 import json
 from urllib.parse import parse_qs, urlsplit
-from scripts.enrich_registry import endpoint_urls, request_collection, summarize
+from scripts.enrich_registry import (endpoint_urls, observation_is_complete,
+                                     request_collection, summarize)
 
 
 def test_enrichment_endpoints_are_independent_and_scoped():
@@ -77,3 +78,38 @@ def test_ci_summary_uses_collection_page_size():
     ]})
     assert result["data"]["page_size"] == 100
     assert result["data"]["pagination_complete"] is False
+
+
+
+def test_truncated_endpoint_keeps_repository_out_of_checkpoint():
+    observation = {
+        "repository_id": "github:1",
+        "endpoints": {
+            name: {"status": "success", "data": {"pagination_complete": True}}
+            for name in ("metadata", "branches", "latest_commit", "open_pulls", "open_issues", "ci_runs")
+        }
+    }
+    observation["endpoints"]["branches"]["data"]["pagination_complete"] = False
+    assert observation_is_complete(observation) is False
+
+
+def test_missing_endpoint_keeps_repository_out_of_checkpoint():
+    observation = {
+        "repository_id": "github:1",
+        "endpoints": {
+            name: {"status": "success"}
+            for name in ("metadata", "branches", "latest_commit", "open_pulls", "open_issues")
+        }
+    }
+    assert observation_is_complete(observation) is False
+
+
+def test_fully_successful_untruncated_observation_can_advance_checkpoint():
+    observation = {
+        "repository_id": "github:1",
+        "endpoints": {
+            name: {"status": "success", "data": {"pagination_complete": True}}
+            for name in ("metadata", "branches", "latest_commit", "open_pulls", "open_issues", "ci_runs")
+        }
+    }
+    assert observation_is_complete(observation) is True
