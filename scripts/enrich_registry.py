@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import random
 import time
 import urllib.error
 import urllib.parse
@@ -26,15 +27,56 @@ def now() -> str:
     return datetime.now(timezone.utc).isoformat()
 
 
-def request_json(url: str, token: str, opener=urllib.request.urlopen) -> Any:
-    req = urllib.request.Request(url, headers={
+def request_json(url: str, token: str, opener=urllib.request.urlopen,
+                 retries: int = 3) -> Any:
+    """GET JSON with bounded retries for transient failures."""
+    headers = {
         "Accept": "application/vnd.github+json",
         "Authorization": f"Bearer {token}",
         "X-GitHub-Api-Version": "2022-11-28",
-        "User-Agent": "repository-registry-enrichment/1.0",
-    })
-    with opener(req, timeout=30) as response:
-        return json.loads(response.read().decode("utf-8"))
+        "User-Agent": "repository-registry-enrichment/1.1",
+    }
+    for attempt in range(retries + 1):
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with opener(req, timeout=30) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            retryable = exc.code in (500, 502, 503, 504, 429)
+            if exc.code == 403 and exc.headers.get("X-RateLimit-Remaining") == "0":
+                retryable = True
+            if not retryable or attempt >= retries:
+                raise
+            retry_after = exc.headers.get("Retry-After")
+            delay = min(float(retry_after), 60.0) if retry_after else min(2 ** attempt, 20)
+        except (urllib.error.URLError, TimeoutError):
+            if attempt >= retries:
+                raise
+            delay = min(2 ** attempt, 20)
+        time.sleep(delay + random.uniform(0, 0.25))
+
+
+def request_collection(url: str, token: str, opener=urllib.request.urlopen,
+                       page_size: int = 100, max_pages: int = 20) -> tuple[list[Any], int, bool]:
+    """Fetch numbered pages until a short page; flag safety-cap truncation."""
+    parsed = urllib.parse.urlsplit(url)
+    query = urllib.parse.parse_qs(parsed.query)
+    query["per_page"] = [str(page_size)]
+    items: list[Any] = []
+    for page in range(1, max_pages + 1):
+        query["page"] = [str(page)]
+        page_url = urllib.parse.urlunsplit(
+            (parsed.scheme, parsed.netloc, parsed.path,
+             urllib.parse.urlencode(query, doseq=True), parsed.fragment)
+        )
+        payload = request_json(page_url, token, opener)
+        rows = payload.get("workflow_runs", []) if isinstance(payload, dict) else payload
+        if not isinstance(rows, list):
+            raise ValueError("Expected a list response from collection endpoint.")
+        items.extend(rows)
+        if len(rows) < page_size:
+            return items, page, True
+    return items, max_pages, False
 
 
 def endpoint_urls(full_name: str) -> dict[str, str]:
@@ -42,11 +84,11 @@ def endpoint_urls(full_name: str) -> dict[str, str]:
     base = f"{API}/repos/{quoted}"
     return {
         "metadata": base,
-        "branches": base + "/branches?per_page=100",
+        "branches": base + "/branches",
         "latest_commit": base + "/commits?per_page=1",
-        "open_pulls": base + "/pulls?state=open&per_page=100",
-        "open_issues": base + "/issues?state=open&per_page=100",
-        "ci_runs": base + "/actions/runs?per_page=10",
+        "open_pulls": base + "/pulls?state=open",
+        "open_issues": base + "/issues?state=open",
+        "ci_runs": base + "/actions/runs",
     }
 
 
@@ -98,10 +140,21 @@ def observe_repository(repo: dict[str, Any], token: str, opener=urllib.request.u
     if not full_name:
         raise ValueError("Registry repository record is missing full_name.")
     results: dict[str, Any] = {}
+    if not repo.get("repository_id"):
+        raise ValueError(f"Repository {full_name} is missing a stable repository_id.")
     for endpoint, url in endpoint_urls(full_name).items():
         try:
-            payload = request_json(url, token, opener)
-            results[endpoint] = summarize(endpoint, payload)
+            if endpoint in ("branches", "open_pulls", "open_issues", "ci_runs"):
+                payload, pages, complete = request_collection(url, token, opener)
+                normalized = ({"workflow_runs": payload, "total_count": len(payload)}
+                              if endpoint == "ci_runs" else payload)
+                summary = summarize(endpoint, normalized)
+                summary["data"]["pages_fetched"] = pages
+                summary["data"]["pagination_complete"] = complete
+                results[endpoint] = summary
+            else:
+                payload = request_json(url, token, opener)
+                results[endpoint] = summarize(endpoint, payload)
         except urllib.error.HTTPError as exc:
             results[endpoint] = {"observed_at": now(), "status": "error",
                                  "http_status": exc.code, "error": str(exc)}
@@ -157,7 +210,8 @@ def run(registry_path: Path, output_dir: Path, checkpoint_path: Path, token: str
         # Partial failures remain eligible for retry on a later invocation.
         completed.update(
             x["repository_id"] for x in observations
-            if all(v.get("status") == "success" for v in x["endpoints"].values())
+            if (x.get("repository_id") is not None
+                and all(v.get("status") == "success" for v in x["endpoints"].values()))
         )
         atomic_json(checkpoint_path, {"schema_version": "1.0.0", "run_id": run_id,
                     "updated_at": now(), "completed_repository_ids": sorted(completed),
