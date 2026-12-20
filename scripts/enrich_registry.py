@@ -168,6 +168,19 @@ def observe_repository(repo: dict[str, Any], token: str, opener=urllib.request.u
             "observed_at": now(), "endpoints": results}
 
 
+def observation_is_complete(observation: dict[str, Any]) -> bool:
+    endpoints = observation.get("endpoints")
+    if not isinstance(endpoints, dict) or set(endpoints) != set(ENDPOINTS):
+        return False
+    for result in endpoints.values():
+        if not isinstance(result, dict) or result.get("status") != "success":
+            return False
+        data = result.get("data")
+        if isinstance(data, dict) and data.get("pagination_complete") is False:
+            return False
+    return True
+
+
 def load_checkpoint(path: Path) -> set[str]:
     if not path.exists():
         return set()
@@ -209,11 +222,7 @@ def run(registry_path: Path, output_dir: Path, checkpoint_path: Path, token: str
         # Partial failures remain eligible for retry on a later invocation.
         completed.update(
             x["repository_id"] for x in observations
-            if (x.get("repository_id") is not None
-                and all(v.get("status") == "success"
-                        and not (isinstance(v.get("data"), dict)
-                                 and v["data"].get("pagination_complete") is False)
-                        for v in x["endpoints"].values()))
+            if x.get("repository_id") is not None and observation_is_complete(x)
         )
         atomic_json(checkpoint_path, {"schema_version": "1.0.0", "run_id": run_id,
                     "updated_at": now(), "completed_repository_ids": sorted(completed),
