@@ -109,3 +109,15 @@ def test_latest_public_search_snapshot_reconciles_stable_repository_ids():
     assert snapshot["reconciliation"]["search_ids_missing_from_registry"] == []
     assert snapshot["reconciliation"]["registry_ids_missing_from_search"] == []
     assert registry["inventory_observations"][-1]["inventory_id"] == snapshot["inventory_id"]
+
+
+def test_inventory_observation_reports_enrichment_coverage_gaps():
+    registry = read("registry/registry.json")
+    metrics = registry["inventory_observations"][-1]["coverage_metrics"]
+    assert metrics["repositories"] == 191
+    assert metrics["latest_commit_observations"] == 5
+    assert metrics["branch_observations"] == 5
+    assert metrics["open_pr_observations"] == 5
+    assert metrics["open_issue_observations"] == 5
+    assert metrics["ci_observations"] == 3
+    assert metrics["full_api_metadata"] == 8
