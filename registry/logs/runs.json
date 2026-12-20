@@ -355,6 +355,87 @@
       ],
       "status": "scratchpad_only",
       "supersedes_note": "Adds bidirectional project-to-project and project-to-paper hypotheses without promoting them to recommendations or accepted designs."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-19-INVENTORY-ENH-001",
+      "record_type": "targeted_inventory_coverage_enhancement",
+      "started_at": "2026-12-19T19:16:00-07:00",
+      "completed_at": "2026-12-19T19:16:00-07:00",
+      "status": "partial",
+      "scope_attempted": [
+        "Public repository search pagination",
+        "Registry stable-ID reconciliation",
+        "Repository metadata coverage audit",
+        "Inventory schema/docs/tests"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "base_commit": "4d26895825b1e88239e4b87d3c3a1bf0dab15fdb",
+          "implementation_head": "c032cbaab46f06dbe2413a4badcc24b7f2d50d67"
+        }
+      ],
+      "inventory": {
+        "public_search_pages": [
+          {
+            "page": 1,
+            "returned": 100
+          },
+          {
+            "page": 2,
+            "returned": 91
+          },
+          {
+            "page": 3,
+            "returned": 0
+          }
+        ],
+        "public_repositories": 191,
+        "unique_ids": 191,
+        "registry_records": 191,
+        "matched_ids": 191,
+        "search_only": 0,
+        "registry_only": 0,
+        "public": 191,
+        "private": 0,
+        "archived": 0,
+        "rename_or_default_branch_or_archive_deltas": 0,
+        "owner_affiliation_connector_page0": 100,
+        "owner_affiliation_connector_page100": 0,
+        "collaborator": 0,
+        "organization_member": 0,
+        "private_scope": "unverified"
+      },
+      "enrichment_coverage": {
+        "repositories": 191,
+        "latest_commit_observations": 5,
+        "branch_observations": 5,
+        "open_pr_observations": 5,
+        "open_issue_observations": 5,
+        "ci_observations": 3,
+        "full_api_metadata": 8,
+        "partial_metadata": 183
+      },
+      "changes": [
+        "Added immutable public-search reconciliation snapshot",
+        "Added inventory_observations to registry schema and derived index",
+        "Clarified connector pagination and public-search scope",
+        "Added regression tests for stable-ID reconciliation and enrichment coverage"
+      ],
+      "recommendations_created": [],
+      "recommendations_still_open": [
+        "REC-REG-003"
+      ],
+      "blockers": [
+        "Private repository and collaborator/organization-member coverage remains unverified because authenticated /user/repos enumeration was not exposed by the connected listing operation.",
+        "Latest commits, branches, PRs, issues, and CI observations remain populated for only a small subset of 191 repositories."
+      ],
+      "validation": {
+        "identity_reconciliation": "passed",
+        "github_actions": "pending_at_record_creation"
+      },
+      "outcome": "partial"
     }
   ]
 }
