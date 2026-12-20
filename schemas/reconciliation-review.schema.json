@@ -110,7 +110,8 @@
               "accepted_for_change_set",
               "rejected",
               "blocked_repository_missing",
-              "blocked_precondition_changed"
+              "blocked_precondition_changed",
+              "blocked_stale_evidence"
             ]
           },
           "rationale": {
@@ -161,7 +162,10 @@
             "type": "string"
           },
           "source_batch": {
-            "type": "string"
+            "type": [
+              "string",
+              "null"
+            ]
           },
           "rationale": {
             "type": "string"
