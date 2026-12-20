@@ -105,6 +105,7 @@ def reconcile(registry: dict[str, Any], observations: list[dict[str, Any]],
     stale: list[dict[str, Any]] = []
     endpoint_success: dict[str, int] = {name: 0 for name in ENDPOINTS}
     endpoint_errors: dict[str, int] = {name: 0 for name in ENDPOINTS}
+    endpoint_incomplete: dict[str, int] = {name: 0 for name in ENDPOINTS}
     complete_repositories = 0
     observed_repositories = set(grouped)
 
@@ -114,16 +115,26 @@ def reconcile(registry: dict[str, Any], observations: list[dict[str, Any]],
         for endpoint in ENDPOINTS:
             records = endpoint_records.get(endpoint, [])
             latest, tied_conflicts = endpoint_latest(records)
+            failed_records = [r for r in records if r.get("status") != "success"]
+            if failed_records:
+                all_success = False
+                endpoint_errors[endpoint] += 1
+                unavailable.append({"repository_id": rid, "full_name": repo["full_name"],
+                                    "endpoint": endpoint, "status": "partial_failure" if latest else "error",
+                                    "observations": [{"observed_at": r.get("observed_at"), "error": r.get("error"),
+                                                      "http_status": r.get("http_status"),
+                                                      "source_batch": r.get("_source_batch")} for r in failed_records]})
             if latest is None:
                 all_success = False
-                if records:
-                    endpoint_errors[endpoint] += 1
-                    unavailable.append({"repository_id": rid, "full_name": repo["full_name"],
-                                        "endpoint": endpoint, "status": "error",
-                                        "observations": [{"observed_at": r.get("observed_at"),
-                                                          "error": r.get("error"),
-                                                          "http_status": r.get("http_status"),
-                                                          "source_batch": r.get("_source_batch")} for r in records]})
+                continue
+            data = latest.get("data")
+            if isinstance(data, dict) and data.get("pagination_complete") is False:
+                all_success = False
+                endpoint_incomplete[endpoint] += 1
+                unavailable.append({"repository_id": rid, "full_name": repo["full_name"],
+                                    "endpoint": endpoint, "status": "truncated_collection",
+                                    "observed_at": latest.get("observed_at"),
+                                    "source_batch": latest.get("_source_batch")})
                 continue
             endpoint_success[endpoint] += 1
             if tied_conflicts:
@@ -139,7 +150,6 @@ def reconcile(registry: dict[str, Any], observations: list[dict[str, Any]],
                               "endpoint": endpoint, "observed_at": latest.get("observed_at"),
                               "reason": "missing_or_older_than_threshold"})
 
-            data = latest.get("data")
             if endpoint == "metadata" and isinstance(data, dict):
                 for source_field, target_field in FIELD_MAP.items():
                     value = data.get(source_field)
@@ -197,6 +207,7 @@ def reconcile(registry: dict[str, Any], observations: list[dict[str, Any]],
             "repositories_without_observations": len(repositories) - len(observed_repositories),
             "endpoint_success_counts": endpoint_success,
             "endpoint_error_counts": endpoint_errors,
+            "endpoint_incomplete_counts": endpoint_incomplete,
             "source_batch_count": len(source_batches)
         },
         "summary": {
