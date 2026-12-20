@@ -81,3 +81,32 @@ The default batch size is 10 repositories. Use `--limit 20` for a bounded trial,
 Each endpoint has its own success/error result. Transient network failures, HTTP 429, and GitHub 5xx responses receive bounded exponential-backoff retries; exhausted failures remain endpoint errors, not empty results. Branches, PRs, issues, and workflow runs are fetched in 100-item pages (up to 20 pages by default). A collection that reaches the page safety cap is marked incomplete and does not advance that repository's completion checkpoint. The engine captures recent workflow runs, not every historical run. A successful endpoint observation is still a time-bounded snapshot, not a claim that the underlying repository cannot change immediately afterward.
 
 The enrichment process deliberately does not infer that inaccessible repositories are absent, does not change the canonical registry's repository records, and does not claim full owner-wide coverage. Reconcile successful observations into the registry only in a later, separately reviewed additive step. Never commit a token, checkpoint secret, or credential to the repository.
+
+
+## Registry reconciliation and coverage reports
+
+The reconciliation pass is deliberately separate from collection. It reads the canonical registry and every immutable enrichment batch, matches records only by stable `repository_id`, and writes a timestamped report under `registry/reconciliation/reports/`. It never updates `registry/registry.json`.
+
+Run it after enrichment:
+
+```bash
+python scripts/reconcile_registry.py \
+  --registry registry/registry.json \
+  --batch-dir registry/enrichment/batches \
+  --output-dir registry/reconciliation/reports
+```
+
+The report separates:
+
+- **Proposals:** observed metadata or latest-commit values that differ from the current canonical value. These are review candidates, not accepted changes.
+- **Conflicts:** two successful observations for the same endpoint and observation timestamp disagree. The affected endpoint is withheld from proposal generation until reviewed.
+- **Unavailable:** failed endpoints, partial failures, and truncated collections. Missing or inaccessible data is never interpreted as deletion, zero, or an empty collection.
+- **Stale:** successful observations older than the configurable `--stale-after-days` threshold (default 30 days).
+- **Unmatched identities:** observations whose stable repository ID is not in the canonical registry. These are quarantined for identity review; names and URLs are not used to auto-attach them.
+- **Invalid observations:** malformed records and unknown endpoint names.
+
+Coverage is reported against the full canonical repository set, including repositories with no observations. Endpoint success, error, and incomplete counts are separate. A repository is counted as fully enriched only when all six endpoint families have successful, non-truncated evidence and no failed attempt in the loaded observations.
+
+Reports include their source batch paths, observation timestamps, and proposal-level provenance. Reports are immutable: the command refuses to overwrite an existing output file. The reconciliation stage does not accept or apply proposals. Human review and a separately recorded additive Registry change are required for canonical updates.
+
+A report describes only the batch files present in the selected input directory. It does not imply that the enrichment sweep has run, that all repositories were queried, or that the account-wide inventory is complete.
