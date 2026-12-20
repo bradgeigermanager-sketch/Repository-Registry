@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bradgeigermanager-sketch.github.io/Repository-Registry/schemas/reconciliation-review.schema.json",
+  "title": "Reconciliation Review Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_type",
+    "decision_at",
+    "reviewer",
+    "source_report_sha256",
+    "source_registry_id",
+    "source_batch_files",
+    "canonical_registry_mutated",
+    "summary",
+    "decisions",
+    "accepted_change_set"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "record_type": {
+      "const": "reconciliation_review"
+    },
+    "decision_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_report_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "source_registry_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_batch_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "canonical_registry_mutated": {
+      "const": false
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "decisions_recorded",
+        "accepted_for_change_set",
+        "rejected",
+        "blocked",
+        "undecided_proposals"
+      ],
+      "properties": {
+        "decisions_recorded": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "accepted_for_change_set": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rejected": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "blocked": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "undecided_proposals": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "proposal_id",
+          "decision",
+          "status",
+          "rationale",
+          "reviewer"
+        ],
+        "properties": {
+          "proposal_id": {
+            "type": "string"
+          },
+          "decision": {
+            "enum": [
+              "accept",
+              "reject"
+            ]
+          },
+          "status": {
+            "enum": [
+              "accepted_for_change_set",
+              "rejected",
+              "blocked_repository_missing",
+              "blocked_precondition_changed"
+            ]
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewer": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "accepted_change_set": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "proposal_id",
+          "repository_id",
+          "full_name",
+          "field",
+          "expected_current_value",
+          "new_value",
+          "evidence_endpoint",
+          "observed_at",
+          "source_batch",
+          "rationale"
+        ],
+        "properties": {
+          "proposal_id": {
+            "type": "string"
+          },
+          "repository_id": {
+            "type": "string"
+          },
+          "full_name": {
+            "type": "string"
+          },
+          "field": {
+            "type": "string"
+          },
+          "evidence_endpoint": {
+            "type": "string"
+          },
+          "observed_at": {
+            "type": "string"
+          },
+          "source_batch": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  }
+}
