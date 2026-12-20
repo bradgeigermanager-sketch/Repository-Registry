@@ -110,3 +110,5 @@ Coverage is reported against the full canonical repository set, including reposi
 Reports include their source batch paths, observation timestamps, and proposal-level provenance. Reports are immutable: the command refuses to overwrite an existing output file. The reconciliation stage does not accept or apply proposals. Human review and a separately recorded additive Registry change are required for canonical updates.
 
 A report describes only the batch files present in the selected input directory. It does not imply that the enrichment sweep has run, that all repositories were queried, or that the account-wide inventory is complete.
+
+Reconciliation report structure is defined in `schemas/reconciliation-report.schema.json` and covered by automated schema-validation tests.
