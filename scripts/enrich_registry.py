@@ -111,7 +111,7 @@ def summarize(endpoint: str, payload: Any) -> dict[str, Any]:
         return {"observed_at": observed, "status": "success",
                 "data": None if item is None else {
                     "sha": item.get("sha"), "url": item.get("html_url"),
-                    "message": (commit.get("message") or "").splitlines()[0],
+                    "message": ((commit.get("message") or "").splitlines() or [""])[0],
                     "date": ((commit.get("committer") or {}).get("date"))}}
     if endpoint in ("open_pulls", "open_issues"):
         rows = [x for x in payload if endpoint != "open_issues" or "pull_request" not in x]
