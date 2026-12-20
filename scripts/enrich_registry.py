@@ -129,7 +129,6 @@ def summarize(endpoint: str, payload: Any) -> dict[str, Any]:
                                    "status": x.get("status"), "conclusion": x.get("conclusion"),
                                    "head_sha": x.get("head_sha"), "updated_at": x.get("updated_at"),
                                    "url": x.get("html_url")} for x in runs],
-                         "total_count": payload.get("total_count"),
                          "page_size": 100, "pagination_complete": len(runs) < 100}}
     raise ValueError(f"Unknown endpoint: {endpoint}")
 
@@ -146,7 +145,7 @@ def observe_repository(repo: dict[str, Any], token: str, opener=urllib.request.u
         try:
             if endpoint in ("branches", "open_pulls", "open_issues", "ci_runs"):
                 payload, pages, complete = request_collection(url, token, opener)
-                normalized = ({"workflow_runs": payload, "total_count": len(payload)}
+                normalized = ({"workflow_runs": payload}
                               if endpoint == "ci_runs" else payload)
                 summary = summarize(endpoint, normalized)
                 summary["data"]["pages_fetched"] = pages
@@ -211,7 +210,10 @@ def run(registry_path: Path, output_dir: Path, checkpoint_path: Path, token: str
         completed.update(
             x["repository_id"] for x in observations
             if (x.get("repository_id") is not None
-                and all(v.get("status") == "success" for v in x["endpoints"].values()))
+                and all(v.get("status") == "success"
+                        and not (isinstance(v.get("data"), dict)
+                                 and v["data"].get("pagination_complete") is False)
+                        for v in x["endpoints"].values()))
         )
         atomic_json(checkpoint_path, {"schema_version": "1.0.0", "run_id": run_id,
                     "updated_at": now(), "completed_repository_ids": sorted(completed),
