@@ -63,7 +63,7 @@ A failed page produces a `partial` snapshot and a non-zero exit status. Anonymou
 The separate enrichment pass reads the canonical registry but does not rewrite it. It collects independently timestamped observations for each repository:
 
 - repository metadata and lifecycle fields;
-- branch names (first page, with truncation explicitly marked);
+- paginated branch names (up to 20 pages of 100, with safety-cap truncation explicitly marked);
 - latest commit identity and summary;
 - open pull requests;
 - open issues (pull requests excluded from the issue count);
@@ -78,7 +78,7 @@ python scripts/enrich_registry.py --registry registry/registry.json
 
 The default batch size is 10 repositories. Use `--limit 20` for a bounded trial, `--batch-size 5` for smaller batches, or `--pause 0.5` to reduce request rate. Each batch is written to a new file under `registry/enrichment/batches/`; existing observation files are never overwritten. A checkpoint tracks repository IDs whose entire endpoint set succeeded. Repositories with any endpoint error or truncated collection remain eligible for retry on the next invocation. The checkpoint is operational resume state and may be updated; it is not the evidence record.
 
-Each endpoint has its own success/error result. Transient network failures, HTTP 429, and GitHub 5xx responses receive bounded exponential-backoff retries; exhausted failures remain endpoint errors, not empty results. Branches, PRs, issues, and workflow runs are fetched in 100-item pages (up to 20 pages by default). A collection that reaches the page safety cap is marked incomplete and does not advance that repository's completion checkpoint. The engine captures recent workflow runs, not every historical run. A successful endpoint observation is still a time-bounded snapshot, not a claim that the underlying repository cannot change immediately afterward.
+Each endpoint has its own success/error result. Transient network failures, HTTP 429, and GitHub 5xx responses receive bounded exponential-backoff retries; exhausted failures remain endpoint errors, not empty results. Branches, PRs, issues, and workflow runs are fetched in 100-item pages (up to 20 pages by default). The workflow-run completeness marker uses the same 100-item page size as the collection request. A collection that reaches the page safety cap is marked incomplete and does not advance that repository's completion checkpoint. The engine captures recent workflow runs, not every historical run. A successful endpoint observation is still a time-bounded snapshot, not a claim that the underlying repository cannot change immediately afterward.
 
 The enrichment process deliberately does not infer that inaccessible repositories are absent, does not change the canonical registry's repository records, and does not claim full owner-wide coverage. Reconcile successful observations into the registry only in a later, separately reviewed additive step. Never commit a token, checkpoint secret, or credential to the repository.
 
