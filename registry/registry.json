@@ -6632,7 +6632,17 @@
         "Collaborator and organization-member access not established",
         "Repository branch/commit/PR/issue/CI coverage remains incomplete",
         "GitHub search result ceiling is 1,000"
-      ]
+      ],
+      "coverage_metrics": {
+        "repositories": 191,
+        "latest_commit_observations": 5,
+        "branch_observations": 5,
+        "open_pr_observations": 5,
+        "open_issue_observations": 5,
+        "ci_observations": 3,
+        "full_api_metadata": 8,
+        "partial_metadata": 183
+      }
     }
   ]
 }
