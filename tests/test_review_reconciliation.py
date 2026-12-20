@@ -1,3 +1,6 @@
+import json
+from pathlib import Path
+from jsonschema import Draft202012Validator
 import pytest
 
 from scripts.review_reconciliation import review_report
@@ -90,3 +93,17 @@ def test_unknown_or_duplicate_proposal_decisions_are_rejected():
             {"proposal_id": proposal["proposal_id"], "decision": "reject", "rationale": "one"},
             {"proposal_id": proposal["proposal_id"], "decision": "reject", "rationale": "two"}
         ]}, reviewer="reviewer-1")
+
+
+
+def test_review_record_matches_schema():
+    registry = sample_registry()
+    report = sample_report(registry)
+    proposal = report["proposals"][0]
+    result = review_report(report, registry, {"decisions": [{
+        "proposal_id": proposal["proposal_id"], "decision": "reject",
+        "rationale": "Not accepted in this review."
+    }]}, reviewer="reviewer-1", decision_at="2026-12-19T14:00:00+00:00")
+    root = Path(__file__).resolve().parents[1]
+    schema = json.loads((root / "schemas/reconciliation-review.schema.json").read_text(encoding="utf-8"))
+    assert not list(Draft202012Validator(schema).iter_errors(result))
