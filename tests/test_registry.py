@@ -93,3 +93,19 @@ def test_review_corrections_have_explanations():
     for entry in payload["entries"]:
         if entry.get("supersedes"):
             assert entry.get("correction_reason") or entry.get("disposition_rationale") or entry.get("rationale")
+
+
+def test_latest_public_search_snapshot_reconciles_stable_repository_ids():
+    snapshot = read("registry/inventory/snapshots/2026-12-19-public-search-reconciliation-001.json")
+    registry = read("registry/registry.json")
+    assert snapshot["completeness"] == "partial"
+    assert snapshot["pagination"]["pagination_exhausted"] is True
+    assert [page["returned"] for page in snapshot["pagination"]["pages"]] == [100, 91, 0]
+    snapshot_ids = {item["repository_id"] for item in snapshot["repositories"]}
+    registry_ids = {item["repository_id"] for item in registry["repositories"]}
+    assert len(snapshot_ids) == 191
+    assert snapshot_ids == registry_ids
+    assert snapshot["reconciliation"]["matched_registry_ids"] == 191
+    assert snapshot["reconciliation"]["search_ids_missing_from_registry"] == []
+    assert snapshot["reconciliation"]["registry_ids_missing_from_search"] == []
+    assert registry["inventory_observations"][-1]["inventory_id"] == snapshot["inventory_id"]
