@@ -165,9 +165,7 @@ def run(registry_path: Path, output_dir: Path, checkpoint_path: Path, token: str
                     "note": "Checkpoint is resumable operational state; batch observations are immutable."})
         batches_written += 1
     return {"run_id": run_id, "registry_count": len(repositories),
-            "already_completed": len(completed) - sum(
-                len(json.loads(p.read_text(encoding="utf-8")).get("observations", []))
-                for p in output_dir.glob(f"enrichment-{run_id}-batch-*.json")),
+            "already_completed": initial_completed_count,
             "newly_processed": len(completed) - initial_completed_count,
             "batches_written": batches_written, "checkpoint_count": len(completed)}
 
