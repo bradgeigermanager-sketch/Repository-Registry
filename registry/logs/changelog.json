@@ -218,7 +218,7 @@
     },
     {
       "entry_id": "CHG-REG-2026-12-20-001",
-      "occurred_at": "2026-12-19T19:45:00-07:00",
+      "occurred_at": "2026-12-19T19:36:00-07:00",
       "workstream": "E",
       "repository_id": "github:1501606606",
       "branch": "workspace/owner-wide-inventory",
