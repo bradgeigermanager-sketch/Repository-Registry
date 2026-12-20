@@ -113,6 +113,57 @@
           "type": "string"
         }
       }
+    },
+    "inventory_observations": {
+      "type": "array",
+      "description": "Append-only summaries referencing immutable inventory snapshots; public-only observations must remain explicitly partial.",
+      "items": {
+        "type": "object",
+        "required": [
+          "inventory_id",
+          "observed_at",
+          "scope",
+          "completeness",
+          "repository_count",
+          "snapshot_path"
+        ],
+        "properties": {
+          "inventory_id": {
+            "type": "string"
+          },
+          "observed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "completeness": {
+            "enum": [
+              "complete",
+              "partial",
+              "unknown"
+            ]
+          },
+          "repository_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "snapshot_path": {
+            "type": "string"
+          },
+          "reconciliation": {
+            "type": "object"
+          },
+          "coverage_limits": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
     }
   },
   "$defs": {
