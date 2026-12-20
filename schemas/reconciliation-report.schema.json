@@ -177,7 +177,10 @@
             "type": "string"
           },
           "source_batch": {
-            "type": "string"
+            "type": [
+              "string",
+              "null"
+            ]
           },
           "status": {
             "const": "proposed_change_requires_review"
