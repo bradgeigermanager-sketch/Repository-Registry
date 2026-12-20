@@ -112,3 +112,42 @@ Reports include their source batch paths, observation timestamps, and proposal-l
 A report describes only the batch files present in the selected input directory. It does not imply that the enrichment sweep has run, that all repositories were queried, or that the account-wide inventory is complete.
 
 Reconciliation report structure is defined in `schemas/reconciliation-report.schema.json` and covered by automated schema-validation tests.
+
+
+## Human review of reconciliation proposals
+
+Review decisions are recorded separately from reconciliation reports and canonical Registry data. Prepare a decision file containing only proposals that have actually been reviewed:
+
+```json
+{
+  "decisions": [
+    {
+      "proposal_id": "reconcile:...",
+      "decision": "accept",
+      "rationale": "Verified against the repository's current metadata."
+    },
+    {
+      "proposal_id": "reconcile:...",
+      "decision": "reject",
+      "rationale": "The observation is not sufficiently authoritative."
+    }
+  ]
+}
+```
+
+Create an immutable review record:
+
+```bash
+python scripts/review_reconciliation.py \
+  --report registry/reconciliation/reports/REPORT.json \
+  --registry registry/registry.json \
+  --decisions review-decisions.json \
+  --reviewer "reviewer-identifier" \
+  --output-dir registry/reconciliation/reviews
+```
+
+The reviewer identifier is an audit label supplied by the operator; it is not an authentication claim. Every decision requires a rationale. Unknown and duplicate proposal IDs are rejected. Undecided proposals remain undecided and are not treated as rejected.
+
+An accepted proposal enters the accepted_change_set only if its expected current value still matches the canonical Registry value at review time. If the canonical value has changed since the report was generated, the proposal is blocked as blocked_precondition_changed and must be reconciled again. A missing repository is similarly blocked. The review record includes a SHA-256 digest of the exact reconciliation report, source batch references, and per-decision provenance.
+
+**Acceptance is not application.** The review command writes an append-only decision artifact and proposed change set; it does not update registry/registry.json, merge a pull request, or write to another repository. Applying accepted changes remains a separate controlled operation with its own validation, changelog entry, and approval boundary. The review record schema is schemas/reconciliation-review.schema.json.
