@@ -30,9 +30,15 @@ The authenticated token must have permission to read repository metadata for eve
 
 Without `GH_TOKEN` or `GITHUB_TOKEN`, the script can list only public repositories owned by the named user. This is always marked `partial`; successful public pagination does not establish coverage of private repositories, collaborator access, or organization-member access.
 
-## Historical observations
+## Connector pagination and public-search cross-check
 
-The 2026-12-18 connected-list attempt returned 100 owner-filtered records at offset 0 and zero at offset 100. Owner-scoped GitHub search returned 100 results on page 1, 91 on page 2, and zero on page 3: 191 public repository records. These observations are retained as partial historical baselines, not treated as proof of a complete current inventory.
+The connected `list_repositories` and `list_repositories_by_affiliation` wrappers returned 100 items at offset 0 and zero at offset 100 in the December 19, 2026 observation. That behavior is a connector-pagination limitation or an endpoint-specific result boundary; an empty second response is **not** proof that the account has no additional repositories.
+
+A separate paginated repository-search operation using `user:bradgeigermanager-sketch` returned 100 results on page 1, 91 on page 2, and zero on page 3. All 191 unique GitHub repository IDs matched the Registry's 191 existing stable IDs, with no name, default-branch, or archived-state differences. The results were all public and none were archived.
+
+This establishes a reconciled **public-search inventory of 191 repositories**, not complete account access. It does not establish private repository, collaborator-only, or organization-member coverage. The search endpoint also has a 1,000-result ceiling; if the result set approaches that ceiling, split the query into disjoint, validated partitions or use authenticated `/user/repos` pagination. The direct inventory script uses `/user/repos` and follows `Link` headers when a suitable read token is available.
+
+The exact observations and repository IDs are retained in `registry/inventory/snapshots/2026-12-19-public-search-reconciliation-001.json`.
 
 ## Create a fresh snapshot
 
