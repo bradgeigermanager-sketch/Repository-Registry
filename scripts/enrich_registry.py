@@ -130,7 +130,7 @@ def summarize(endpoint: str, payload: Any) -> dict[str, Any]:
                                    "head_sha": x.get("head_sha"), "updated_at": x.get("updated_at"),
                                    "url": x.get("html_url")} for x in runs],
                          "total_count": payload.get("total_count"),
-                         "page_size": 10, "pagination_complete": len(runs) < 10}}
+                         "page_size": 100, "pagination_complete": len(runs) < 100}}
     raise ValueError(f"Unknown endpoint: {endpoint}")
 
 
