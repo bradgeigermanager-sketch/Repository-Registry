@@ -164,6 +164,34 @@
       ],
       "status": "scratchpad_only",
       "speculative": true
+    },
+    {
+      "idea_id": "IDEA-RP-2026-12-20-002",
+      "created_at": "2026-12-20T18:13:10-07:00",
+      "origin": "Research-Papers targeted review at e3d1bb12b8ce073693ce5058d906faffee7ad359",
+      "source_refs": [
+        "ASTA-TP_Formal_Specification_Standard.txt@6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a",
+        "Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System@817837630e501a2a666719fce70c3b5df2c52316",
+        "Research_Paper_-_Architectural_Paradigms_for_LLM_Long-Term_Memory_and_Operational_Automation_Using_GitHub_APIs.txt@9f00a637420abba61eb0c0f280dd277e1775b452"
+      ],
+      "affected_projects": [
+        "Repository-Registry",
+        "Memory-City",
+        "State-Machine-and-Heuristics-Rules-Engine",
+        "Records-Search-Engine"
+      ],
+      "idea": "Explore a shared claim/evidence/provenance/actionability vocabulary that separates source reliability, source integrity, claim accuracy, corroboration dependency, uncertainty, and decision consequence; retain domain-specific scoring and schemas.",
+      "confidence": "medium",
+      "maturity": "design_hypothesis",
+      "validation_needed": [
+        "Compare existing Memory City provenance/evidence models and Registry artifact/review schemas",
+        "Define dependency-aware corroboration without double-counting copied evidence",
+        "Specify calibration and evaluation datasets before any scoring",
+        "Map event lineage and versioning to state-machine journals",
+        "Review licensing and source provenance"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
     }
   ]
 }
