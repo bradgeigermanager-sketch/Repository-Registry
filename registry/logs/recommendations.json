@@ -431,6 +431,37 @@
       "status": "new",
       "disposition_rationale": null,
       "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-RP-2026-12-20-001",
+      "created_at": "2026-12-20T18:13:10-07:00",
+      "workstream": "D",
+      "source": "Research-Papers tree and targeted review",
+      "source_revision": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
+      "target_repository": "bradgeigermanager-sketch/Research-Papers",
+      "title": "Continue systematic artifact-level review with binary-capable PDF extraction and claim provenance",
+      "rationale": "The 293-file inventory is broad but only selected text artifacts were inspected. ASTA formal spec contains a state-set/diagram mismatch; source/claim evaluation and GitHub memory architecture documents contain reusable concepts whose scoring and concurrency claims need validation.",
+      "priority": "high",
+      "impact": "Creates defensible, source-revision-linked coverage and prevents conceptual claims from being promoted as verified facts.",
+      "effort": "high",
+      "dependencies": [
+        "PDF extraction path",
+        "artifact review schema and stable IDs",
+        "external source verification where factual claims are made"
+      ],
+      "risks": [
+        "False confidence from titles or self-authored claims",
+        "Licensing/provenance ambiguity",
+        "Potentially unsafe overgeneralization from security threat narratives"
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [],
+      "source_paths": [
+        "ASTA-TP_Formal_Specification_Standard.txt",
+        "Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System",
+        "Research_Paper_-_Architectural_Paradigms_for_LLM_Long-Term_Memory_and_Operational_Automation_Using_GitHub_APIs.txt"
+      ]
     }
   ]
 }
