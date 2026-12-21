@@ -237,6 +237,26 @@
       ],
       "validation": "GitHub Actions identified a reconciliation-report schema mismatch for synthetic observations without source-batch metadata; the report schema was corrected to permit an explicitly unknown source_batch. Latest workflow checks for subsequent changes are pending.",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-20-001",
+      "occurred_at": "2026-12-20T18:13:10-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scheduled_review_ledger_append",
+      "status": "committed_pending_ci",
+      "summary": "Persisted this cycle's run, recommendation, and scratchpad records on the Registry workspace branch. No A-D implementation changes were made; this changelog entry records the Registry audit-ledger mutation only.",
+      "paths": [
+        "registry/logs/runs.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/changelog.json",
+        "registry/logs/runs/RUN-REG-2026-12-20-001.json"
+      ],
+      "validation": "JSON serialization and duplicate run-ID check performed in the automation process; repository CI result not confirmed.",
+      "commit_sha": null,
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ]
 }
