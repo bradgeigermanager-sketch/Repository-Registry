@@ -392,6 +392,27 @@
         "312112a41829267fc494b86a82637fd2555f1e3e"
       ],
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-INDEX-001",
+      "occurred_at": "2026-12-21T21:25:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "derived_review_index_and_report_generator_added",
+      "status": "committed_not_merged",
+      "summary": "Added a schema-validated deterministic review index builder and Markdown report generator, accompanying tests and documentation, and README usage instructions. Added a partial run bundle recording exact source revisions and pending CI state.",
+      "paths": [
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json",
+        "tests/test_review_reporting.py",
+        "docs/REVIEW_INDEX_AND_REPORTING.md",
+        "README.md",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/"
+      ],
+      "validation": "GitHub Actions Registry validation run 50977161374 was observed in progress; no passing result or executed pytest result claimed.",
+      "commit_sha": "31b09506590c487eedc84979210aa2005dea7319",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
