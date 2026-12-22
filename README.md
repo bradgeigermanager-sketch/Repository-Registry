@@ -125,3 +125,8 @@ python -m http.server 8000
 ```
 
 Open `http://localhost:8000/dashboard/`. The dashboard is read-only; source run bundles, the Registry catalog, and append-only ledgers remain authoritative. It also displays existing cross-project relationship candidates and reusable component records without promoting them to validated integrations. See `docs/REVIEW_INDEX_AND_REPORTING.md` for its filters, links, and integrity rules.
+
+
+## Repository relationship integrity
+
+Cross-project repository edges use the contract in [schemas/repository-relationship.schema.json](schemas/repository-relationship.schema.json). Run `python scripts/validate_relationships.py` to check directed edge uniqueness, repository endpoints, source/target artifact ownership, evidence references, and the rule that a `validated` edge must have a passed validation record. The seven current Research Papers relationships remain candidates; the validator does not promote them. See [the relationship contract](docs/REPOSITORY_RELATIONSHIP_CONTRACT.md).
