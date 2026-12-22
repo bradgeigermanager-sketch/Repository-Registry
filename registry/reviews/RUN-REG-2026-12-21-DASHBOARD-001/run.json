@@ -83,10 +83,12 @@
     "EV-REG-DASH-TEST-001",
     "EV-REG-DASH-DOCS-001",
     "EV-REG-DASH-CI-PASS-001",
-    "EV-REG-DASH-CI-PENDING-001"
+    "EV-REG-DASH-CI-PENDING-001",
+    "EV-REG-DASH-CI-FAIL-001"
   ],
   "finding_refs": [
-    "FIND-REG-DASH-001"
+    "FIND-REG-DASH-001",
+    "FIND-REG-DASH-VALIDATION-001"
   ],
   "recommendation_refs": [
     "REC-REG-006"
@@ -96,7 +98,9 @@
   ],
   "validation_refs": [
     "VAL-REG-DASH-CI-001",
-    "VAL-REG-DASH-CI-002"
+    "VAL-REG-DASH-CI-002",
+    "VAL-REG-DASH-CI-FAIL-001",
+    "VAL-REG-DASH-CI-003"
   ],
   "ledger_persistence": {
     "changelog": "persisted_verified",
@@ -108,7 +112,7 @@
     "limitations": []
   },
   "blockers": [
-    "CI for the latest README/docs revision was in progress; latest generated-index commit has not yet been validated by CI."
+    "Follow-up CI run 50980559913 is queued after correcting the schema-invalid ledger persistence values; its terminal result remains unverified."
   ],
   "notes": "Focused Registry dashboard implementation only; not a full scheduled A-G review."
 }
