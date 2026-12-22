@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "projection_type": "derived_knowledge_graph",
-  "generated_at": "2026-12-22T00:00:00Z",
+  "generated_at": "2026-12-22T05:41:30.906Z",
   "source_registry": {
     "registry_id": "registry:bradgeigermanager-sketch",
     "schema_version": "1.0.0",
