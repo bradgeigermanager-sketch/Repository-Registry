@@ -69,5 +69,53 @@
     "limitations": [
       "Later append-only audit-record commits were not part of this tested revision."
     ]
+  },
+  {
+    "validation_id": "VAL-REG-INDEX-CI-003",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation PR workflow run 50977579734",
+      "revision": "88272a8f0504b6aaeebb3b47cfee3ba8ff318761"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation including review validators and pytest",
+      "command": null
+    },
+    "status": "passed",
+    "observed_at": "2026-12-21T21:36:00-07:00",
+    "finished_at": "2026-12-21T21:36:00-07:00",
+    "result_summary": "Passed: legacy Registry validator, review evidence validator, and pytest all succeeded.",
+    "evidence_refs": [
+      "EV-REG-INDEX-CI-PASS-002"
+    ],
+    "limitations": [
+      "Explicit index-generation and sample-report CI steps were added after this run."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-INDEX-CI-004",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation push workflow run 50977636325",
+      "revision": "391c4410c3f3578fd14f8c9057d0c3dcf026a4b9"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation plus index build and sample report rendering",
+      "command": null
+    },
+    "status": "pending",
+    "observed_at": "2026-12-21T21:36:00-07:00",
+    "finished_at": null,
+    "result_summary": "Workflow run is in progress after adding explicit index generation and sample report rendering to CI.",
+    "evidence_refs": [
+      "EV-REG-INDEX-CI-PENDING-002"
+    ],
+    "limitations": [
+      "No final result observed."
+    ]
   }
 ]
