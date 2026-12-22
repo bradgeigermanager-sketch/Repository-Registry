@@ -34,3 +34,16 @@ The graph is read-only and generated. Changes must be made to source records or 
 ## Interactive explorer
 
 The static explorer at dashboard/graph.html loads registry/graph/graph.json. It supports node-type filtering, text search, a selected-node neighborhood view, and inspection of node attributes and edge provenance. It is read-only. Run the builder before opening it, then serve the repository root over HTTP (for example, python -m http.server 8000).
+
+
+## Explorer navigation controls
+
+The read-only explorer supports:
+
+- Search across node IDs, labels, node types, and recorded attributes; filter the node index by node type.
+- Filter the focused neighborhood by relationship predicate and epistemic status (`observed`, `source_claim`, `hypothesis`, and any future values present in the data).
+- Explore one-hop or two-hop neighborhoods, with incoming-only, outgoing-only, or bidirectional traversal.
+- Inspect each visible relationship's direction, source record, source path, optional source revision, and epistemic status.
+- Share a focused view using a URL query string (`?node=<URL-encoded-node-id>&depth=1|2`) and export the currently focused subgraph as JSON.
+
+The view is deliberately bounded to avoid overwhelming the browser on dense neighborhoods. It is a navigation aid, not an analytical assertion: direction and filters change which recorded edges are shown, not the underlying Registry records. The explorer does not write back to the graph or Registry.
