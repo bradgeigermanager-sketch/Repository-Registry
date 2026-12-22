@@ -770,6 +770,56 @@
       ],
       "outcome": "partial",
       "supersedes_note": "Additive coverage correction; original run and earlier addenda remain unchanged."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-INDEX-001",
+      "record_type": "user_requested_registry_improvement",
+      "scheduled_at": null,
+      "started_at": "2026-12-21T21:25:00-07:00",
+      "completed_at": null,
+      "trigger": "user_requested",
+      "scope_attempted": [
+        "Repository-Registry review index and reporting layer"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "31b09506590c487eedc84979210aa2005dea7319"
+        }
+      ],
+      "artifacts_reviewed": [
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json",
+        "tests/test_review_reporting.py",
+        "docs/REVIEW_INDEX_AND_REPORTING.md",
+        "README.md"
+      ],
+      "artifacts_inventoried": [],
+      "inventory_coverage": "not_applicable",
+      "findings": [
+        "Added deterministic index/report projection with explicit source-of-truth boundaries.",
+        "GitHub Actions run 50977161374 was in progress; no final CI or pytest result observed."
+      ],
+      "recommendations_created": [
+        "REC-REG-005"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-21-INDEX-001"
+      ],
+      "idea_entries": [
+        "IDEA-REG-2026-12-21-INDEX-001"
+      ],
+      "blockers": [
+        "CI result pending at last observation; tests not independently executed."
+      ],
+      "validation": [
+        "Six-file run bundle created.",
+        "A-G coverage recorded; only E inspected.",
+        "CI run 50977161374 in progress at observation."
+      ],
+      "outcome": "partial",
+      "notes": "Registry reporting-layer implementation only; not a full scheduled A-G review. Ledger readback to be verified."
     }
   ]
 }
