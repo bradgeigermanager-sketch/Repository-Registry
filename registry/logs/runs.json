@@ -726,6 +726,33 @@
       ],
       "outcome": "partial",
       "notes": "Implementation is on the existing workspace branch only. No default-branch changes, merges, releases, deployments, destructive actions, or historical ledger rewrites."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001-CORR-001",
+      "record_type": "correction_addendum",
+      "correction_of": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "started_at": "2026-12-21T21:05:00-07:00",
+      "completed_at": null,
+      "reason": "The initial implementation run record was updated after remote read-back verification and after additional coverage cross-reference validation was added.",
+      "additional_changes": [
+        "Created the six-file run bundle under registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/",
+        "Added semantic checks for exact A-G lane cardinality and coverage-reference resolution.",
+        "Added regression tests for missing and duplicate coverage references."
+      ],
+      "ledger_readback": {
+        "changelog": "verified",
+        "recommendations": "verified",
+        "ideas_scratchpad": "verified",
+        "review_runs": "verified",
+        "commit_before_bundle_update": "dfb65e4c46d7e6e2acad32da290b2bbf54510703"
+      },
+      "validation": [
+        "All four ledger files fetched from workspace branch and parsed; target IDs confirmed present.",
+        "All six structured run-bundle files fetched and parsed.",
+        "GitHub Actions run lookup returned no workflow runs for the implementation head; CI and pytest results remain unverified."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive correction; original implementation run record remains unchanged."
     }
   ]
 }
