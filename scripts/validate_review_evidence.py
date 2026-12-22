@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Validate structured review evidence artifacts and cross-record references."""
+from __future__ import annotations
+import json
+import sys
+from pathlib import Path
+from jsonschema import Draft202012Validator
+
+ROOT = Path(__file__).resolve().parents[1]
+SCHEMA_DIR = ROOT / "schemas"
+REVIEW_DIR = ROOT / "registry" / "reviews"
+
+SCHEMAS = {
+    "run": "review-run.schema.json",
+    "evidence": "review-evidence.schema.json",
+    "finding": "review-finding.schema.json",
+    "coverage": "review-coverage.schema.json",
+    "validation": "review-validation.schema.json",
+    "recommendation": "recommendation-evidence.schema.json",
+}
+
+def load(path: Path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def validate(data, schema_path: Path, label: str) -> list[str]:
+    schema = load(schema_path)
+    errors = sorted(Draft202012Validator(schema).iter_errors(data),
+                    key=lambda e: (list(map(str, e.path)), e.message))
+    return [f"{label}: {'/'.join(map(str, e.path))}: {e.message}" for e in errors]
+
+def validate_bundle(bundle: dict, label: str = "bundle") -> list[str]:
+    errors: list[str] = []
+    for key, schema_name in SCHEMAS.items():
+        if key not in bundle:
+            continue
+        value = bundle[key]
+        values = value if isinstance(value, list) else [value]
+        for index, item in enumerate(values):
+            errors.extend(validate(item, SCHEMA_DIR / schema_name, f"{label}.{key}[{index}]"))
+    evidence = bundle.get("evidence", [])
+    findings = bundle.get("findings", [])
+    validations = bundle.get("validations", [])
+    recommendations = bundle.get("recommendations", [])
+    evidence_ids = {x.get("evidence_id") for x in evidence}
+    finding_ids = {x.get("finding_id") for x in findings}
+    validation_ids = {x.get("validation_id") for x in validations}
+    recommendation_ids = {x.get("recommendation_id") for x in recommendations}
+    for finding in findings:
+        for ref in finding.get("evidence_refs", []):
+            if ref not in evidence_ids:
+                errors.append(f"{label}: finding {finding.get('finding_id')} references missing evidence {ref}")
+    for validation in validations:
+        for ref in validation.get("evidence_refs", []):
+            if ref not in evidence_ids:
+                errors.append(f"{label}: validation {validation.get('validation_id')} references missing evidence {ref}")
+    run = bundle.get("run")
+    if run:
+        for field, known in (("evidence_refs", evidence_ids), ("finding_refs", finding_ids),
+                             ("validation_refs", validation_ids), ("recommendation_refs", recommendation_ids)):
+            for ref in run.get(field, []):
+                if ref not in known:
+                    errors.append(f"{label}: run references missing {field} item {ref}")
+        lanes = {item.get("workstream") for item in run.get("lane_coverage", [])}
+        missing = set("ABCDEFG") - lanes
+        if missing:
+            errors.append(f"{label}: run missing workstream coverage {sorted(missing)}")
+        if run.get("overall_outcome") == "complete":
+            if run.get("inventory_coverage", {}).get("completeness") != "complete":
+                errors.append(f"{label}: complete run has incomplete inventory coverage")
+            persistence = run.get("ledger_persistence", {})
+            expected = ("changelog", "recommendations", "ideas_scratchpad", "review_runs")
+            if not persistence.get("readback_verified") or any(persistence.get(k) != "persisted_verified" for k in expected):
+                errors.append(f"{label}: complete run lacks verified persistence of all four ledgers")
+            if any(item.get("coverage_state") in ("blocked", "inaccessible", "not_attempted", "partially_inspected", "inventory_only")
+                   for item in run.get("lane_coverage", [])):
+                errors.append(f"{label}: complete run contains incomplete lane coverage")
+    return errors
+
+def main() -> int:
+    if not REVIEW_DIR.exists():
+        print("review-evidence: no registry/reviews directory")
+        return 0
+    errors: list[str] = []
+    for run_dir in sorted(p for p in REVIEW_DIR.iterdir() if p.is_dir()):
+        bundle = {}
+        for key, filename in (("run", "run.json"), ("evidence", "evidence.json"),
+                              ("findings", "findings.json"), ("coverage", "coverage.json"),
+                              ("validations", "validations.json"), ("recommendations", "recommendations.json")):
+            path = run_dir / filename
+            if path.exists():
+                bundle[key] = load(path)
+        errors.extend(validate_bundle(bundle, run_dir.name))
+    for error in errors:
+        print(error)
+    print(f"review_bundles={len(list(p for p in REVIEW_DIR.iterdir() if p.is_dir()))}")
+    print("review_evidence_validation=PASS" if not errors else "review_evidence_validation=FAIL")
+    return 0 if not errors else 1
+
+if __name__ == "__main__":
+    sys.exit(main())
