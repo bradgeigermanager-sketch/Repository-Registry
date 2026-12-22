@@ -413,6 +413,26 @@
       "validation": "GitHub Actions Registry validation run 50977161374 was observed in progress; no passing result or executed pytest result claimed.",
       "commit_sha": "31b09506590c487eedc84979210aa2005dea7319",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-INDEX-CORR-001",
+      "occurred_at": "2026-12-21T21:28:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "finding_schema_required_field_corrected",
+      "status": "committed_not_merged",
+      "summary": "CI exposed a mismatch in the finding schema: it required status while defining disposition as the actual field. Corrected the required-field declaration and added failure evidence, a finding, and validation history to the reporting implementation run bundle.",
+      "paths": [
+        "schemas/review-finding.schema.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/findings.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/run.json"
+      ],
+      "validation": "First CI run 50977161374 failed before pytest; corrected schema committed at 51050741c8719471566c8748441821ca2dc0a485; PR CI run 50977336197 was in progress at last observation.",
+      "commit_sha": "51050741c8719471566c8748441821ca2dc0a485",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
