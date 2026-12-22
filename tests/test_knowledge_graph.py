@@ -24,3 +24,17 @@ def test_validator_rejects_non_evidence_evidence_reference():
     graph=build(); broken=copy.deepcopy(graph); non_evidence=next(n["node_id"] for n in broken["nodes"] if n["node_type"]=="repository")
     broken["edges"][0]["evidence_node_ids"]=[non_evidence]
     assert any("not an evidence node" in e for e in validate_graph(broken))
+
+
+def test_recommendation_implementation_and_run_ledger_edges_are_projected():
+    graph=build()
+    edge_types={edge["edge_type"] for edge in graph["edges"]}
+    assert "recommendation_implemented_by_change" in edge_types
+    assert "run_created_recommendation" in edge_types
+
+
+def test_validator_rejects_inaccurate_summary_counts():
+    graph=build()
+    broken=copy.deepcopy(graph)
+    broken["summary"]["nodes_repository"] += 1
+    assert any("summary counts do not match" in error for error in validate_graph(broken))
