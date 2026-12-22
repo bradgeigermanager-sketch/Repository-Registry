@@ -101,3 +101,15 @@ pytest
 ```
 
 The CI workflow runs both the legacy Registry validator and the review-evidence validator. A complete run requires all seven workstreams, verified-complete inventory pagination, terminal validations, and read-back verification of all four ledgers.
+
+
+## Review index and generated reports
+
+Rebuild the derived review index and render a run report:
+
+```bash
+python scripts/review_reporting.py index
+python scripts/review_reporting.py report RUN-EXAMPLE-001
+```
+
+The index under `registry/indexes/` is a rebuildable projection; per-run evidence bundles and append-only ledgers remain authoritative. See [Review Index and Reporting](docs/REVIEW_INDEX_AND_REPORTING.md).
