@@ -421,10 +421,10 @@
         "snapshot_ref": null
       },
       "record_counts": {
-        "evidence": 9,
+        "evidence": 10,
         "findings": 2,
         "coverage": 7,
-        "validations": 5,
+        "validations": 6,
         "recommendations": 1
       },
       "finding_summaries": [
@@ -479,10 +479,15 @@
           "validation_id": "VAL-REG-DASH-CI-004",
           "status": "passed",
           "result_summary": "All steps passed, including legacy validator, structured review evidence validator, pytest, derived index generation, and sample report rendering. Corrected run bundle ledger states and failure history passed validation."
+        },
+        {
+          "validation_id": "VAL-REG-DASH-CI-005",
+          "status": "passed",
+          "result_summary": "All validation steps passed on the revision containing the corrected run bundle and verified ledger readback."
         }
       ],
       "blockers": [
-        "The derived index was refreshed from remote run-bundle readback after the passing CI revision; the refreshed index and subsequent append-only records await a final workflow result."
+        "The refreshed three-run dashboard index was committed after the latest passing CI revision; its CI run remains pending."
       ],
       "ledger_persistence": {
         "changelog": "persisted_verified",
@@ -490,7 +495,7 @@
         "ideas_scratchpad": "persisted_verified",
         "review_runs": "persisted_verified",
         "readback_verified": true,
-        "commit_sha": "48d540f14b47c6d79023ee1122fd57321149577f",
+        "commit_sha": "d76aea517126326571e933418d00c47bc9820231",
         "limitations": []
       },
       "refs": {
@@ -503,7 +508,8 @@
           "EV-REG-DASH-CI-PENDING-001",
           "EV-REG-DASH-CI-FAIL-001",
           "EV-REG-DASH-CI-PASS-002",
-          "EV-REG-DASH-CI-PASS-003"
+          "EV-REG-DASH-CI-PASS-003",
+          "EV-REG-DASH-CI-PASS-004"
         ],
         "findings": [
           "FIND-REG-DASH-001",
@@ -517,7 +523,8 @@
           "VAL-REG-DASH-CI-002",
           "VAL-REG-DASH-CI-FAIL-001",
           "VAL-REG-DASH-CI-003",
-          "VAL-REG-DASH-CI-004"
+          "VAL-REG-DASH-CI-004",
+          "VAL-REG-DASH-CI-005"
         ],
         "changes": [
           "CHG-REG-2026-12-21-DASH-001"
