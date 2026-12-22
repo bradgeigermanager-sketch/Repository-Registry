@@ -166,5 +166,29 @@
     "limitations": [
       "Documentation/README-only commits after this revision remained in progress at last observation."
     ]
+  },
+  {
+    "validation_id": "VAL-REG-DASH-CI-007",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation push run 50981257264",
+      "revision": "8f5321114d3ef7979e9feac73a7c3830bd7c5395"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validators, pytest, index generation and report rendering",
+      "command": null
+    },
+    "status": "pending",
+    "observed_at": "2026-12-21T22:35:00-07:00",
+    "finished_at": null,
+    "result_summary": "CI for the latest derived index refresh was in progress; no terminal conclusion observed.",
+    "evidence_refs": [
+      "EV-REG-DASH-CI-PENDING-003"
+    ],
+    "limitations": [
+      "Pending is not a pass."
+    ]
   }
 ]
