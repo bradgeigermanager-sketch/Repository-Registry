@@ -38,3 +38,13 @@ def test_validator_rejects_inaccurate_summary_counts():
     broken=copy.deepcopy(graph)
     broken["summary"]["nodes_repository"] += 1
     assert any("summary counts do not match" in error for error in validate_graph(broken))
+
+
+def test_graph_explorer_exposes_provenance_aware_navigation_controls():
+    page=(ROOT/"dashboard/graph.html").read_text(encoding="utf-8")
+    for control in ("id=\"edgeType\"","id=\"epistemic\"","id=\"depth\"","id=\"direction\"","id=\"share\"","id=\"export\""):
+        assert control in page
+    assert "source_record_id" in page
+    assert "source_path" in page
+    assert "navigator.clipboard.writeText" in page
+    assert "registry-focused-subgraph.json" in page
