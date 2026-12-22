@@ -130,5 +130,37 @@
       "pagination_complete": null,
       "tool_operation": "fetch_commit_workflow_runs"
     }
+  },
+  {
+    "evidence_id": "EV-REG-INDEX-CI-FAIL-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions run 50977161374 job 157376278447",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50977161374",
+      "revision": "31b09506590c487eedc84979210aa2005dea7319",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:28:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "The CI job failed in validate_review_evidence.py because the finding schema required a status field while the records and schema properties used disposition; pytest was skipped.",
+    "limitations": [
+      "Failure was in the review evidence validator before pytest ran."
+    ],
+    "retrieval": {
+      "method": "GitHub Actions job log retrieval",
+      "http_status": null,
+      "pagination_complete": null,
+      "tool_operation": "fetch_workflow_job_logs"
+    }
   }
 ]
