@@ -11,6 +11,8 @@ import json
 from pathlib import Path
 from typing import Any
 
+from jsonschema import Draft202012Validator
+
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW_DIR = ROOT / "registry" / "reviews"
 INDEX_PATH = ROOT / "registry" / "indexes" / "review-index.json"
@@ -164,6 +166,13 @@ def main() -> int:
 
     if args.command == "index":
         result = build_index()
+        schema = read_json(INDEX_SCHEMA, {})
+        errors = sorted(Draft202012Validator(schema).iter_errors(result), key=lambda e: (list(map(str, e.path)), e.message))
+        if errors:
+            for error in errors:
+                location = '/'.join(map(str, error.path))
+                print('index schema: ' + location + ': ' + error.message, file=__import__('sys').stderr)
+            return 1
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"indexed_runs={result['run_count']}")
