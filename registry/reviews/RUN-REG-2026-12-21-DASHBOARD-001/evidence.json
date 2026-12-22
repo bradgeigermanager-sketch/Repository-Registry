@@ -228,5 +228,31 @@
     "limitations": [
       "Later success-result addenda and the refreshed final index are not included in this exact tested revision."
     ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-CI-PASS-004",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions PR run 50980752715",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50980752715",
+      "revision": "8120d7de363c6fa50fb228c2b902dde465bc9a36",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:20:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "CI passed all validators, pytest, derived index generation, and sample report rendering on the revision containing the corrected dashboard run bundle and final four-ledger readback verification.",
+    "limitations": [
+      "The subsequently refreshed three-run index commit was not included in this exact tested revision."
+    ]
   }
 ]
