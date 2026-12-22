@@ -58,3 +58,12 @@ The explorer's workstream selector is a navigation projection over existing `att
 - Keeps the normal relationship and epistemic filters available for focused inspection.
 
 The workstream view does not infer membership from repository names, topics, or similarity. Missing workstream tags and missing graph edges remain missing; they are not silently filled. Shared URLs preserve the workstream and focused node. Reset returns to the full graph.
+
+
+## Cross-project relationship explorer
+
+The explorer includes a relationship catalog sourced from explicit Registry `relationships` records. Each entry displays its directed source and target repositories, predicate, current lifecycle status, rationale, evidence references, optional confidence, and reuse constraints. The list can be searched and filtered by status and relationship type; selecting an entry also focuses its relationship node in the graph.
+
+The builder preserves optional relationship metadata when present, including `evidence_refs`, artifact references, confidence, constraints, revisions, validation details, timestamps, and append-only `status_history`. The explorer renders lifecycle events only when they are present in the source record. If no history is recorded, it says so rather than inventing a timeline. The same rule applies to workstream scope: it is called cross-workstream only when both endpoint workstream labels are explicitly recorded on the relationship; otherwise the scope is marked unrecorded.
+
+Candidate, accepted, validated, rejected, and superseded remain distinct states. Candidate means a proposed relationship, not an implementation dependency or compatibility claim. Accepted records a planning/design decision only. Validated requires the documented validation record and passed evidence described in the relationship contract. The interface is read-only and never changes relationship status.
