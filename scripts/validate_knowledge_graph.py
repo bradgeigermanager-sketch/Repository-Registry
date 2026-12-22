@@ -26,6 +26,15 @@ def validate_graph(graph,schema=None):
         for ref in e.get("evidence_node_ids",[]):
             if ref not in known: errors.append(f"{eid}: unresolved evidence node {ref}")
             elif node_map[ref].get("node_type")!="evidence": errors.append(f"{eid}: evidence reference is not an evidence node: {ref}")
+    actual_summary={}
+    for node in nodes:
+        key="nodes_"+node.get("node_type","unknown")
+        actual_summary[key]=actual_summary.get(key,0)+1
+    for edge in edges:
+        key="edges_"+edge.get("edge_type","unknown")
+        actual_summary[key]=actual_summary.get(key,0)+1
+    if graph.get("summary") != actual_summary:
+        errors.append("summary counts do not match graph nodes and edges")
     return errors
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument("--graph",type=Path,default=DEFAULT); args=parser.parse_args()
