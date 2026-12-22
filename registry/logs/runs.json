@@ -1011,6 +1011,29 @@
       ],
       "outcome": "partial",
       "supersedes_note": "Additive validation success; prior failed CI attempts remain preserved."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001-CORR-004",
+      "record_type": "dashboard_relationship_browser_addendum",
+      "correction_of": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "started_at": "2026-12-21T22:30:00-07:00",
+      "completed_at": null,
+      "reason": "Expanded the dashboard to display the Registry's existing cross-project relationship and component catalog.",
+      "additional_changes": [
+        "Added a read-only relationship browser for source/target repository IDs, relationship types/statuses, rationales, and evidence references.",
+        "Added reusable component cards with maturity, validation caveats, potential targets, source artifact IDs, and reuse constraints.",
+        "Added contract tests and updated dashboard documentation."
+      ],
+      "validation": [
+        "GitHub Actions run 50981066713 passed legacy Registry validation, evidence validation, pytest, index generation, and sample report rendering.",
+        "Relationship records remain candidates unless their own catalog status is changed through evidence-backed review; dashboard display does not validate them."
+      ],
+      "tested_revision": "0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4",
+      "limitations": [
+        "Later documentation-only commits remained under CI at the time of this addendum."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive dashboard capability record; source relationship catalog remains authoritative."
     }
   ]
 }
