@@ -32,7 +32,10 @@ def test_relationship_evidence_must_resolve_to_source_artifact():
 
 def test_relationship_evidence_must_belong_to_source_repository():
     data = registry()
-    target_artifact = next(item for item in data["artifacts"] if item["repository_id"] == data["relationships"][0]["to_repository_id"])
+    target_artifact = dict(data["artifacts"][0])
+    target_artifact["artifact_id"] = "synthetic-target-artifact"
+    target_artifact["repository_id"] = data["relationships"][0]["to_repository_id"]
+    data["artifacts"].append(target_artifact)
     data["relationships"][0]["evidence_refs"] = [target_artifact["artifact_id"]]
     assert any("not owned by the source repository" in error for error in validate_relationships(data))
 
