@@ -43,3 +43,12 @@ The current seven catalog relationships remain `candidate`. This first contract 
 ## Extension guidance
 
 Future relationship types should be added as explicit predicates with clear direction and semantics. For component-to-repository and artifact-to-finding links, use stable entity IDs and the relevant source revision. Keep repository edges separate from component and artifact relations rather than overloading a single graph edge. Add richer typed nodes/edges only when their schemas and referential checks are defined.
+
+
+## Explorer and lifecycle history
+
+The knowledge-graph builder projects relationship evidence references, source/target artifact references, confidence, reuse constraints, revisions, validation metadata, timestamps, and status history when those optional fields exist in the source record. The graph explorer is a read-only view of this information.
+
+When changing lifecycle status, append a new `status_history` event with a unique `event_id`, the new status, timestamp, reason, and supporting evidence references where available. Do not backfill an event unless the historical decision and date are documented. A current status without recorded history remains a current-state fact only; the explorer must not manufacture a timeline.
+
+Workstream labels on relationship endpoints are optional. Do not derive them from repository names, topics, or graph proximity. If either endpoint workstream is absent, the relationship's workstream scope is unrecorded. A relationship is explicitly cross-workstream only when both endpoint workstreams are present and differ.
