@@ -84,7 +84,9 @@
     "EV-REG-INDEX-DOCS-001",
     "EV-REG-INDEX-CI-001",
     "EV-REG-INDEX-CI-FAIL-001",
-    "EV-REG-INDEX-CI-PASS-001"
+    "EV-REG-INDEX-CI-PASS-001",
+    "EV-REG-INDEX-CI-PASS-002",
+    "EV-REG-INDEX-CI-PENDING-002"
   ],
   "finding_refs": [
     "FIND-REG-INDEX-001",
@@ -99,7 +101,9 @@
   "validation_refs": [
     "VAL-REG-INDEX-CI-001",
     "VAL-REG-INDEX-TEST-001",
-    "VAL-REG-INDEX-CI-002"
+    "VAL-REG-INDEX-CI-002",
+    "VAL-REG-INDEX-CI-003",
+    "VAL-REG-INDEX-CI-004"
   ],
   "ledger_persistence": {
     "changelog": "persisted_verified",
@@ -110,6 +114,8 @@
     "commit_sha": "cf19a86f69e57e06ee4f55be1c4e2ca9de5f9c8a",
     "limitations": []
   },
-  "blockers": [],
-  "notes": "Registry reporting-layer implementation only; not a full scheduled A-G review. First CI attempt exposed and documented a pre-existing finding-schema mismatch; corrected schema and follow-up CI passed, including pytest. Later audit-ledger commits were not part of the tested PR head."
+  "blockers": [
+    "Final CI for the new index-build and report-render workflow steps is still pending."
+  ],
+  "notes": "Registry reporting-layer implementation only; not a full scheduled A-G review. First CI attempt exposed and documented a pre-existing finding-schema mismatch; corrected schema and follow-up CI passed, including pytest. Later audit-ledger commits were not part of the tested PR head. The reporting-layer validators and pytest passed on revision 88272a8f0504b6aaeebb3b47cfee3ba8ff318761. CI was then extended to execute index generation and sample report rendering; workflow run 50977636325 was in progress at last observation."
 }
