@@ -82,10 +82,12 @@
     "EV-REG-INDEX-SCHEMA-001",
     "EV-REG-INDEX-TESTS-001",
     "EV-REG-INDEX-DOCS-001",
-    "EV-REG-INDEX-CI-001"
+    "EV-REG-INDEX-CI-001",
+    "EV-REG-INDEX-CI-FAIL-001"
   ],
   "finding_refs": [
-    "FIND-REG-INDEX-001"
+    "FIND-REG-INDEX-001",
+    "FIND-REG-INDEX-CI-SCHEMA-001"
   ],
   "recommendation_refs": [
     "REC-REG-005"
@@ -95,7 +97,8 @@
   ],
   "validation_refs": [
     "VAL-REG-INDEX-CI-001",
-    "VAL-REG-INDEX-TEST-001"
+    "VAL-REG-INDEX-TEST-001",
+    "VAL-REG-INDEX-CI-002"
   ],
   "ledger_persistence": {
     "changelog": "persisted_verified",
@@ -107,7 +110,7 @@
     "limitations": []
   },
   "blockers": [
-    "GitHub Actions validation run 50977161374 was observed in progress at last check; final result and executable pytest result remain unverified."
+    "The first CI run failed on a finding-schema required-field mismatch; the schema was corrected and a new PR validation run is in progress. Final CI and pytest results remain unverified."
   ],
   "notes": "Registry-only reporting-layer implementation. This is not a full scheduled A-G review."
 }
