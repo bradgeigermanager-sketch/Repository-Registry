@@ -83,7 +83,8 @@
     "EV-REG-INDEX-TESTS-001",
     "EV-REG-INDEX-DOCS-001",
     "EV-REG-INDEX-CI-001",
-    "EV-REG-INDEX-CI-FAIL-001"
+    "EV-REG-INDEX-CI-FAIL-001",
+    "EV-REG-INDEX-CI-PASS-001"
   ],
   "finding_refs": [
     "FIND-REG-INDEX-001",
@@ -109,8 +110,6 @@
     "commit_sha": "e936aea71bc9ccff6ea49fd5378b5a8977994398",
     "limitations": []
   },
-  "blockers": [
-    "The first CI run failed on a finding-schema required-field mismatch; the schema was corrected and a new PR validation run is in progress. Final CI and pytest results remain unverified."
-  ],
-  "notes": "Registry-only reporting-layer implementation. This is not a full scheduled A-G review."
+  "blockers": [],
+  "notes": "Registry reporting-layer implementation only; not a full scheduled A-G review. First CI attempt exposed and documented a pre-existing finding-schema mismatch; corrected schema and follow-up CI passed, including pytest. Later audit-ledger commits were not part of the tested PR head."
 }
