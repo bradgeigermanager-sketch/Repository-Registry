@@ -58,3 +58,27 @@ def test_graph_explorer_supports_workstream_centered_navigation():
     assert "within two recorded relationship steps" in page
     assert 'searchParams.set("workstream",activeWorkstream)' in page
     assert 'params.get("workstream")' in page
+
+
+def test_relationship_projection_preserves_evidence_and_lifecycle_metadata():
+    registry=json.loads((ROOT/"registry/registry.json").read_text(encoding="utf-8"))
+    relationship=registry["relationships"][0]
+    relationship["confidence"]=0.72
+    relationship["reuse_constraints"]=["Validate parser behavior before reuse."]
+    relationship["status_history"]=[{"event_id":"evt-1","status":"candidate","changed_at":"2026-12-20T00:00:00Z","reason":"Initial evidence-linked proposal.","evidence_refs":relationship["evidence_refs"]}]
+    graph=build_graph(registry,generated_at="2026-12-22T00:00:00Z")
+    node=next(n for n in graph["nodes"] if n["node_id"]=="relationship:"+relationship["relationship_id"])
+    assert node["attributes"]["evidence_refs"]==relationship["evidence_refs"]
+    assert node["attributes"]["confidence"]==0.72
+    assert node["attributes"]["reuse_constraints"]==["Validate parser behavior before reuse."]
+    assert node["attributes"]["status_history"][0]["event_id"]=="evt-1"
+
+
+def test_graph_explorer_exposes_relationship_catalog_and_lifecycle():
+    page=(ROOT/"dashboard/graph.html").read_text(encoding="utf-8")
+    for marker in ('id="relationshipSearch"','id="relationshipStatus"','id="relationshipType"','id="relationshipList"','id="relationshipHistory"'):
+        assert marker in page
+    assert "Workstream scope not recorded" in page
+    assert "No status history is recorded" in page
+    assert "evidence_refs" in page
+    assert "Candidate links are proposals" in page
