@@ -86,7 +86,8 @@
     "EV-REG-DASH-CI-PENDING-001",
     "EV-REG-DASH-CI-FAIL-001",
     "EV-REG-DASH-CI-PASS-002",
-    "EV-REG-DASH-CI-PASS-003"
+    "EV-REG-DASH-CI-PASS-003",
+    "EV-REG-DASH-CI-PASS-004"
   ],
   "finding_refs": [
     "FIND-REG-DASH-001",
@@ -103,7 +104,8 @@
     "VAL-REG-DASH-CI-002",
     "VAL-REG-DASH-CI-FAIL-001",
     "VAL-REG-DASH-CI-003",
-    "VAL-REG-DASH-CI-004"
+    "VAL-REG-DASH-CI-004",
+    "VAL-REG-DASH-CI-005"
   ],
   "ledger_persistence": {
     "changelog": "persisted_verified",
@@ -115,7 +117,7 @@
     "limitations": []
   },
   "blockers": [
-    "The derived index was refreshed from remote run-bundle readback after the passing CI revision; the refreshed index and subsequent append-only records await a final workflow result."
+    "The refreshed three-run dashboard index was committed after the latest passing CI revision; its CI run remains pending."
   ],
   "notes": "Focused Registry dashboard implementation only; not a full scheduled A-G review."
 }
