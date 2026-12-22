@@ -85,3 +85,19 @@ pytest
 ## Persistent review logs
 
 Every scheduled cycle records actual changes, actionable recommendations, uncommitted ideas, and a full run/audit record in four append-only ledgers. See [Review Logging](docs/REVIEW_LOGGING.md). The daily automation is instructed to run without a conversational request and to record no-change, blocked, and failed cycles as well as successful ones.
+
+
+## Structured review evidence system
+
+The Registry now defines versioned evidence, finding, coverage, validation, recommendation, and coordinated-run records. The machine-readable daily workflow is in `workflows/daily-review.workflow.json`; the data contract and epistemic/coverage rules are documented in `docs/REVIEW_EVIDENCE_SYSTEM.md`.
+
+New run artifacts belong under `registry/reviews/<run_id>/` and are linked from the run record. The four append-only ledgers remain authoritative for changelog, recommendations, scratchpad ideas, and review runs.
+
+Validate the new evidence bundles locally:
+
+```bash
+python scripts/validate_review_evidence.py
+pytest
+```
+
+The CI workflow runs both the legacy Registry validator and the review-evidence validator. A complete run requires all seven workstreams, verified-complete inventory pagination, terminal validations, and read-back verification of all four ledgers.
