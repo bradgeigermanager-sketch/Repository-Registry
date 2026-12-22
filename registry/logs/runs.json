@@ -841,6 +841,31 @@
       ],
       "outcome": "partial",
       "supersedes_note": "Additive correction; failure remains in validation history and is not erased by the schema correction."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-INDEX-001-CORR-002",
+      "record_type": "successful_validation_addendum",
+      "correction_of": "RUN-REG-2026-12-21-INDEX-001",
+      "started_at": "2026-12-21T21:32:00-07:00",
+      "completed_at": null,
+      "reason": "A follow-up PR workflow completed successfully after the finding schema contract was corrected.",
+      "additional_changes": [
+        "Added evidence record EV-REG-INDEX-CI-PASS-001.",
+        "Changed VAL-REG-INDEX-CI-002 from pending to passed and linked the workflow evidence.",
+        "Preserved the first failed CI attempt and its cause in the validation history."
+      ],
+      "validation": [
+        "GitHub Actions run 50977371256 concluded success.",
+        "Legacy Registry validator passed.",
+        "Review evidence validator passed.",
+        "pytest passed."
+      ],
+      "tested_revision": "51050741c8719471566c8748441821ca2dc0a485",
+      "limitations": [
+        "Later append-only run and ledger commits were not part of the exact tested revision."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive successful-validation addendum; prior failed attempt remains in history."
     }
   ]
 }
