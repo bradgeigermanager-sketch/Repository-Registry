@@ -536,6 +536,24 @@
       "validation": "GitHub Actions run 50980559913 concluded success on tested revision edf4a26cfb5d9d4935fa2c9c983617e4820aa7da. Later appended correction records are not covered by that exact test.",
       "commit_sha": "5528efb9547d9411513dbb221034e12dac7c9bb8",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-DASH-CI-002",
+      "occurred_at": "2026-12-21T22:20:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "dashboard_ci_validation_passed",
+      "status": "committed_not_merged",
+      "summary": "A second post-correction CI run passed the legacy Registry validator, structured evidence validator, pytest, index generation, and report rendering on revision 8120d7de363c6fa50fb228c2b902dde465bc9a36. The generated index refresh containing all three current run bundles was committed afterward and is awaiting its own CI result.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/run.json"
+      ],
+      "validation": "GitHub Actions run 50980752715 concluded success on 8120d7de363c6fa50fb228c2b902dde465bc9a36.",
+      "commit_sha": "1cd7ddce23964ee06a102da8c12cc80a3f149eb7",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
