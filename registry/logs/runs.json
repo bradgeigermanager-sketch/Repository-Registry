@@ -959,6 +959,32 @@
       ],
       "outcome": "partial",
       "supersedes_note": "Additive correction; failed CI attempts remain part of validation history."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001-CORR-002",
+      "record_type": "successful_validation_addendum",
+      "correction_of": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "started_at": "2026-12-21T22:13:00-07:00",
+      "completed_at": null,
+      "reason": "Follow-up CI completed successfully after the schema-invalid ledger persistence values were corrected.",
+      "additional_changes": [
+        "Added evidence EV-REG-DASH-CI-PASS-002.",
+        "Changed VAL-REG-DASH-CI-003 from pending to passed and linked the successful workflow run."
+      ],
+      "validation": [
+        "GitHub Actions run 50980559913 concluded success.",
+        "Legacy Registry validator passed.",
+        "Structured review evidence validator passed.",
+        "pytest passed.",
+        "Derived review index generation passed.",
+        "Sample report rendering passed."
+      ],
+      "tested_revision": "edf4a26cfb5d9d4935fa2c9c983617e4820aa7da",
+      "limitations": [
+        "Subsequent correction records and the manually generated index commit are not included in this exact tested revision."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive success record; prior failed CI attempts remain preserved."
     }
   ]
 }
