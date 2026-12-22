@@ -97,19 +97,16 @@
     "VAL-REG-FIXTURE-001"
   ],
   "ledger_persistence": {
-    "changelog": "persisted_unverified",
-    "recommendations": "persisted_unverified",
-    "ideas_scratchpad": "persisted_unverified",
-    "review_runs": "persisted_unverified",
-    "readback_verified": false,
+    "changelog": "persisted_verified",
+    "recommendations": "persisted_verified",
+    "ideas_scratchpad": "persisted_verified",
+    "review_runs": "persisted_verified",
+    "readback_verified": true,
     "commit_sha": "dfb65e4c46d7e6e2acad32da290b2bbf54510703",
-    "limitations": [
-      "Ledger updates returned commit SHAs but a final read-back verification of all four ledgers has not yet been completed."
-    ]
+    "limitations": []
   },
   "blockers": [
-    "CI result and executable tests are not yet confirmed.",
-    "Final four-ledger read-back verification is pending."
+    "GitHub Actions workflow run and executable test results have not yet been observed."
   ],
   "notes": "User-requested Registry engineering task, not a full scheduled A-G review."
 }
