@@ -48,3 +48,13 @@ def test_graph_explorer_exposes_provenance_aware_navigation_controls():
     assert "source_path" in page
     assert "navigator.clipboard.writeText" in page
     assert "registry-focused-subgraph.json" in page
+
+
+def test_graph_explorer_supports_workstream_centered_navigation():
+    page=(ROOT/"dashboard/graph.html").read_text(encoding="utf-8")
+    assert 'id="workstream"' in page
+    assert 'id="workstreamSummary"' in page
+    assert 'n.attributes.workstream===ws' in page
+    assert "within two recorded relationship steps" in page
+    assert 'searchParams.set("workstream",activeWorkstream)' in page
+    assert 'params.get("workstream")' in page
