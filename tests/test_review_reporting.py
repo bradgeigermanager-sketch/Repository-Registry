@@ -77,3 +77,8 @@ def test_dashboard_exposes_read_only_filters_and_record_links():
     assert 'id="coverage"' in source
     assert "run.json" in source and "findings.json" in source and "validations.json" in source
     assert "source-of-truth rule" in source.lower()
+    assert 'const REGISTRY_URL="../registry/registry.json"' in source
+    assert 'id="relationshipSearch"' in source
+    assert 'id="relationshipStatus"' in source
+    assert "potential target" in source.lower()
+    assert "reuse constraints" in source.lower()
