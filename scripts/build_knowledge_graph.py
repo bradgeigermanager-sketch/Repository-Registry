@@ -129,6 +129,25 @@ def build_graph(registry,review_dir=None,logs_dir=None,generated_at=None,source_
                 for item in rec.get("repositories_inspected",[]):
                     match=next((rid for rid,r in repo_lookup.items() if r.get("full_name")==item.get("repository")),None)
                     if match: add_edge(key,"run_inspected_repository",repo_nodes[match],raw,str(p),epistemic="observed",revision=item.get("commit"))
+    # Resolve implementation and run-ledger references after all node families exist.
+    for node in list(nodes.values()):
+        raw_id = node["node_id"].split(":", 1)[1]
+        source_path = node.get("source_refs", ["derived"])[0]
+        if node["node_type"] == "recommendation":
+            for change_id in node.get("attributes", {}).get("implementation_refs", []):
+                add_edge(node["node_id"], "recommendation_implemented_by_change",
+                         nid("change", change_id), raw_id, source_path, epistemic="observed")
+        if node["node_type"] == "review_run":
+            attrs = node.get("attributes", {})
+            for recommendation_id in attrs.get("recommendations_created", []):
+                add_edge(node["node_id"], "run_created_recommendation",
+                         nid("recommendation", recommendation_id), raw_id, source_path, epistemic="observed")
+            for change_id in attrs.get("changelog_entries", []):
+                add_edge(node["node_id"], "run_recorded_change",
+                         nid("change", change_id), raw_id, source_path, epistemic="observed")
+            for idea_id in attrs.get("idea_entries", []):
+                add_edge(node["node_id"], "run_recorded_idea",
+                         nid("idea", idea_id), raw_id, source_path, epistemic="observed")
     node_list=sorted(nodes.values(),key=lambda n:(n["node_type"],n["node_id"]))
     edge_list=sorted(edges.values(),key=lambda e:e["edge_id"])
     summary={}
