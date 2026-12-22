@@ -12,12 +12,13 @@
       "name": "Registry validation",
       "command": null
     },
-    "status": "pending",
+    "status": "failed",
     "observed_at": "2026-12-21T21:25:00-07:00",
-    "finished_at": null,
-    "result_summary": "GitHub Actions run is in progress; no conclusion observed.",
+    "finished_at": "2026-12-21T21:28:00-07:00",
+    "result_summary": "Failed: review-evidence validator rejected two existing finding records because the schema required status instead of disposition; pytest was skipped.",
     "evidence_refs": [
-      "EV-REG-INDEX-CI-001"
+      "EV-REG-INDEX-CI-001",
+      "EV-REG-INDEX-CI-FAIL-001"
     ],
     "limitations": [
       "Pending is not a pass."
@@ -43,6 +44,28 @@
     "evidence_refs": [],
     "limitations": [
       "Test execution must be confirmed by CI or a separate local run."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-INDEX-CI-002",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation PR workflow run 50977336197",
+      "revision": "51050741c8719471566c8748441821ca2dc0a485"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation after finding-schema correction",
+      "command": null
+    },
+    "status": "pending",
+    "observed_at": "2026-12-21T21:28:00-07:00",
+    "finished_at": null,
+    "result_summary": "New PR validation run is in progress after the finding schema was corrected.",
+    "evidence_refs": [],
+    "limitations": [
+      "No final conclusion observed yet."
     ]
   }
 ]
