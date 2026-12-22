@@ -60,3 +60,10 @@ python -m http.server 8000
 Then open `http://localhost:8000/dashboard/`. The dashboard expects the generated index at `registry/indexes/review-index.json`. If it is absent or cannot be loaded, the page displays an explicit error instead of fabricating an empty dashboard.
 
 The dashboard is a development artifact on the workspace branch. It is not a public deployment; enabling or publishing GitHub Pages is a separate decision.
+
+
+## Cross-project relationship browser
+
+The dashboard also reads `registry/registry.json` as a separate catalog source and displays the currently recorded repository relationships and reusable components. Relationship entries show source and target repositories, relationship type, status, rationale, evidence-reference count, and expandable evidence identifiers. Component entries show maturity, review status, validation caveats, candidate target repositories, source artifact identifiers, and reuse constraints.
+
+The current catalog contains seven candidate relationships and six component records. These are catalog entries, not independent validation that the proposed transfer is correct or that a target implementation exists. The dashboard preserves each recorded status and the component-specific reuse/validation caveats. The relationship browser is read-only and does not create, accept, or validate edges.
