@@ -87,7 +87,10 @@
     "EV-REG-DASH-CI-FAIL-001",
     "EV-REG-DASH-CI-PASS-002",
     "EV-REG-DASH-CI-PASS-003",
-    "EV-REG-DASH-CI-PASS-004"
+    "EV-REG-DASH-CI-PASS-004",
+    "EV-REG-DASH-REL-001",
+    "EV-REG-DASH-REL-CATALOG-001",
+    "EV-REG-DASH-CI-PASS-005"
   ],
   "finding_refs": [
     "FIND-REG-DASH-001",
@@ -105,7 +108,8 @@
     "VAL-REG-DASH-CI-FAIL-001",
     "VAL-REG-DASH-CI-003",
     "VAL-REG-DASH-CI-004",
-    "VAL-REG-DASH-CI-005"
+    "VAL-REG-DASH-CI-005",
+    "VAL-REG-DASH-CI-006"
   ],
   "ledger_persistence": {
     "changelog": "persisted_verified",
@@ -117,7 +121,7 @@
     "limitations": []
   },
   "blockers": [
-    "The refreshed three-run dashboard index was committed after the latest passing CI revision; its CI run remains pending."
+    "The latest README/documentation commits are still undergoing CI; the dashboard relationship browser and tests passed on revision 0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4."
   ],
   "notes": "Focused Registry dashboard implementation only; not a full scheduled A-G review."
 }
