@@ -82,3 +82,13 @@ def test_graph_explorer_exposes_relationship_catalog_and_lifecycle():
     assert "No status history is recorded" in page
     assert "evidence_refs" in page
     assert "Candidate links are proposals" in page
+
+
+def test_graph_explorer_exposes_component_reuse_and_overlap_views():
+    page=(ROOT/"dashboard/graph.html").read_text(encoding="utf-8")
+    assert 'id="componentStats"' in page
+    assert 'id="componentList"' in page
+    assert 'id="componentOverlap"' in page
+    assert 'id="componentDetail"' in page
+    assert "candidate_target_repository" in page
+    assert "not proof of duplicated functionality" in page
