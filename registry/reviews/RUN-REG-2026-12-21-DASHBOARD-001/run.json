@@ -84,7 +84,8 @@
     "EV-REG-DASH-DOCS-001",
     "EV-REG-DASH-CI-PASS-001",
     "EV-REG-DASH-CI-PENDING-001",
-    "EV-REG-DASH-CI-FAIL-001"
+    "EV-REG-DASH-CI-FAIL-001",
+    "EV-REG-DASH-CI-PASS-002"
   ],
   "finding_refs": [
     "FIND-REG-DASH-001",
@@ -112,7 +113,7 @@
     "limitations": []
   },
   "blockers": [
-    "Follow-up CI run 50980559913 is queued after correcting the schema-invalid ledger persistence values; its terminal result remains unverified."
+    "Later append-only validation-correction records and generated-index commit require CI validation on the latest branch revision."
   ],
   "notes": "Focused Registry dashboard implementation only; not a full scheduled A-G review."
 }
