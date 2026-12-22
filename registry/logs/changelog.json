@@ -279,6 +279,24 @@
       "supersedes": "CHG-REG-2026-12-20-001",
       "supersedes_occurrence": 2,
       "correction_reason": "The duplicate identifier was discovered during the 2026-12-21 scheduled audit. No historical log entry was overwritten or deleted."
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-002",
+      "occurred_at": "2026-12-21T17:35:04-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scheduled_review_ledger_append",
+      "status": "committed_not_merged",
+      "summary": "Persisted the 2026-12-21 scheduled run record and detailed run artifact; retained existing recommendations and scratchpad unchanged because no new distinct actionable recommendation or speculative idea was added.",
+      "paths": [
+        "registry/logs/runs.json",
+        "registry/logs/runs/RUN-REG-2026-12-21-001.json",
+        "registry/logs/changelog.json"
+      ],
+      "validation": "JSON serialization and duplicate run-ID check performed before commit; Registry CI pending.",
+      "commit_sha": "60aba78f9b41af5b9b156ec8f3ef1e1bf06244f8",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
