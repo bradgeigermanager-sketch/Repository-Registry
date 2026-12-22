@@ -1,0 +1,34 @@
+[
+  {
+    "recommendation_id": "REC-REG-005",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "workstream": "E",
+    "title": "Use the derived review index and report generator as the standard navigation/reporting layer",
+    "rationale": "The per-run bundles and four append-only ledgers remain authoritative but are cumbersome to navigate manually. A deterministic index and report projection improve review continuity while preserving evidence, coverage, and validation statuses.",
+    "evidence_refs": [
+      "EV-REG-INDEX-SCRIPT-001",
+      "EV-REG-INDEX-SCHEMA-001",
+      "EV-REG-INDEX-TESTS-001"
+    ],
+    "target_repository_ids": [
+      "github:1501606606"
+    ],
+    "priority": "P1",
+    "impact": "Faster cross-run navigation and consistent reporting without duplicating source records.",
+    "effort": "S",
+    "dependencies": [
+      "CI validation of the new reporting tests",
+      "Run bundle validator remains authoritative"
+    ],
+    "risks": [
+      "Stale generated index if not rebuilt after source changes",
+      "Projection may omit incomplete bundles unless validator catches them"
+    ],
+    "status": "accepted",
+    "disposition_rationale": "Implemented on existing workspace branch; keep draft pending CI and review.",
+    "implementation_refs": [
+      "CHG-REG-2026-12-21-INDEX-001"
+    ],
+    "created_at": "2026-12-21T21:25:00-07:00"
+  }
+]
