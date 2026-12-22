@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bradgeigermanager-sketch.github.io/Repository-Registry/schemas/review-validation.schema.json",
+  "title": "Review Validation Result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "validation_id",
+    "run_id",
+    "target",
+    "method",
+    "status",
+    "observed_at"
+  ],
+  "properties": {
+    "validation_id": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "identifier"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "repository",
+            "commit",
+            "file",
+            "schema",
+            "ledger",
+            "workflow",
+            "pull_request",
+            "inventory_snapshot"
+          ]
+        },
+        "identifier": {
+          "type": "string"
+        },
+        "revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "method": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "name"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "test",
+            "schema",
+            "lint",
+            "build",
+            "security_scan",
+            "link_check",
+            "manual_review",
+            "api_check",
+            "ci_workflow"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "command": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "passed",
+        "failed",
+        "pending",
+        "skipped",
+        "unavailable",
+        "not_applicable"
+      ]
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "finished_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "result_summary": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
