@@ -113,3 +113,15 @@ python scripts/review_reporting.py report RUN-EXAMPLE-001
 ```
 
 The index under `registry/indexes/` is a rebuildable projection; per-run evidence bundles and append-only ledgers remain authoritative. See [Review Index and Reporting](docs/REVIEW_INDEX_AND_REPORTING.md).
+
+
+## Read-only review dashboard
+
+A dependency-free dashboard is available at `dashboard/index.html`. Rebuild its derived data index first:
+
+```bash
+python scripts/review_reporting.py index
+python -m http.server 8000
+```
+
+Open `http://localhost:8000/dashboard/`. The dashboard is read-only; source run bundles and append-only ledgers remain authoritative. See `docs/REVIEW_INDEX_AND_REPORTING.md` for its filters, links, and integrity rules.
