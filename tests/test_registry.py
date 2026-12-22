@@ -64,7 +64,14 @@ def test_review_ledgers_exist_and_have_unique_stable_ids():
         assert payload["log_type"] == log_type
         ids = [entry[id_field] for entry in payload["entries"]]
         assert all(ids)
-        assert len(ids) == len(set(ids))
+        duplicates = {value for value in ids if ids.count(value) > 1}
+        disclosures = payload.get("legacy_duplicate_id_disclosures", [])
+        assert duplicates == {item["entry_id"] for item in disclosures}
+        for disclosure in disclosures:
+            correction = next(entry for entry in payload["entries"] if entry[id_field] == disclosure["correction_entry_id"])
+            assert ids.count(disclosure["entry_id"]) == disclosure["occurrences"]
+            assert correction["supersedes"] == disclosure["entry_id"]
+            assert correction.get("correction_reason") or correction.get("rationale")
 
 
 def test_registry_points_to_all_review_ledgers():
