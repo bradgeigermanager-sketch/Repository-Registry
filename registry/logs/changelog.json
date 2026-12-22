@@ -573,6 +573,30 @@
       "validation": "GitHub Actions run 50981066713 passed all validators, pytest, index generation, and report rendering on revision 0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4.",
       "commit_sha": "866b696bd39b2b5907a66287e6f4a40c217e11a1",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-GRAPH-001",
+      "occurred_at": "2026-12-22T05:42:31.364Z",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "typed_knowledge_graph_and_explorer_added",
+      "status": "committed_not_merged",
+      "summary": "Added a versioned knowledge-graph schema, deterministic graph builder, graph referential-integrity validator, tests, CI generation and validation, committed graph snapshot, read-only graph explorer, and documentation. Graph snapshot contains 375 nodes and 339 directed edges.",
+      "paths": [
+        "schemas/knowledge-graph.schema.json",
+        "scripts/build_knowledge_graph.py",
+        "scripts/validate_knowledge_graph.py",
+        "tests/test_knowledge_graph.py",
+        "registry/graph/graph.json",
+        "dashboard/graph.html",
+        ".github/workflows/ci.yml",
+        "README.md",
+        "docs/KNOWLEDGE_GRAPH.md"
+      ],
+      "validation": "PR CI run 50983255680 passed all steps on the recorded head; push CI run 50983248318 was pending at observation.",
+      "commit_sha": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
