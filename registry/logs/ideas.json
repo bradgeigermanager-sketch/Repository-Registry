@@ -261,6 +261,29 @@
       ],
       "status": "recorded_scope_boundary",
       "speculative": false
+    },
+    {
+      "idea_id": "IDEA-REG-2026-12-22-GRAPH-001",
+      "created_at": "2026-12-22T05:42:31.364Z",
+      "origin": "Registry knowledge graph implementation RUN-REG-2026-12-22-GRAPH-001",
+      "source_refs": [
+        "schemas/knowledge-graph.schema.json",
+        "scripts/build_knowledge_graph.py",
+        "registry/graph/graph.json"
+      ],
+      "affected_projects": [
+        "Repository-Registry"
+      ],
+      "idea": "Extend the typed graph with explicit contribution-candidate, decision-disposition, and migration/supersession lineage nodes only after stable source schemas and validation rules exist; preserve candidate versus accepted versus implemented distinctions.",
+      "confidence": "medium",
+      "maturity": "design_proposal",
+      "validation_needed": [
+        "Inspect contribution-candidate and decision record shapes",
+        "Define lifecycle edge semantics and status transition invariants",
+        "Add referential-integrity and provenance tests before projecting new edge families"
+      ],
+      "status": "scratchpad_only",
+      "speculative": false
     }
   ]
 }
