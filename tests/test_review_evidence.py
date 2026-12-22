@@ -38,3 +38,21 @@ def test_complete_run_cannot_claim_partial_inventory_or_unverified_ledgers():
     bundle["run"]["overall_outcome"] = "complete"
     bundle["run"]["inventory_coverage"]["completeness"] = "partial"
     assert any("incomplete inventory" in error for error in validate_bundle(bundle))
+
+def test_missing_coverage_reference_is_rejected():
+    bundle = {key: read(filename) for key, filename in [
+        ("run", "run.json"), ("evidence", "evidence.json"), ("findings", "findings.json"),
+        ("coverage", "coverage.json"), ("validations", "validations.json"),
+        ("recommendations", "recommendations.json")
+    ]}
+    bundle["run"]["lane_coverage"][4]["coverage_refs"] = ["COV-DOES-NOT-EXIST"]
+    assert any("missing coverage" in error for error in validate_bundle(bundle))
+
+def test_duplicate_workstream_coverage_is_rejected():
+    bundle = {key: read(filename) for key, filename in [
+        ("run", "run.json"), ("evidence", "evidence.json"), ("findings", "findings.json"),
+        ("coverage", "coverage.json"), ("validations", "validations.json"),
+        ("recommendations", "recommendations.json")
+    ]}
+    bundle["run"]["lane_coverage"][6]["workstream"] = "F"
+    assert any("exactly one coverage declaration" in error for error in validate_bundle(bundle))
