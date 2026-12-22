@@ -1,0 +1,39 @@
+[
+  {
+    "finding_id": "FIND-REG-EVIDENCE-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "gap",
+    "statement": "The prior Registry used a generic review-log envelope and broad registry review objects; it did not provide normalized standalone contracts for evidence, findings, coverage, validation results, and coordinated run gates.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-SCHEMA-BASE-001"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "Daily review claims could not be systematically cross-checked against immutable source revisions, review depth, or validation targets.",
+    "scope_limitations": [],
+    "disposition": "resolved"
+  },
+  {
+    "finding_id": "FIND-REG-CI-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "coverage",
+    "statement": "The new CI step is committed, but the available commit workflow-run lookup returned no runs for the latest implementation commit; validation must remain unverified until an actual workflow result is observed.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-SCHEMA-NEW-001",
+      "EV-REG-CI-OBS-001"
+    ],
+    "severity": "medium",
+    "confidence": 1,
+    "impact": "The implementation must not be treated as validated solely because the workflow file was edited.",
+    "scope_limitations": [
+      "Workflow run retrieval returned no records."
+    ],
+    "disposition": "open"
+  }
+]
