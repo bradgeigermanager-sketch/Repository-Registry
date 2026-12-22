@@ -985,6 +985,32 @@
       ],
       "outcome": "partial",
       "supersedes_note": "Additive success record; prior failed CI attempts remain preserved."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001-CORR-003",
+      "record_type": "successful_validation_addendum",
+      "correction_of": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "started_at": "2026-12-21T22:20:00-07:00",
+      "completed_at": null,
+      "reason": "A second workflow run passed after the run bundle and ledger readback correction.",
+      "additional_changes": [
+        "Added evidence EV-REG-DASH-CI-PASS-004.",
+        "Added passed validation VAL-REG-DASH-CI-005."
+      ],
+      "validation": [
+        "GitHub Actions run 50980752715 concluded success.",
+        "Legacy Registry validator passed.",
+        "Structured review evidence validator passed.",
+        "pytest passed.",
+        "Derived index generation passed.",
+        "Sample report rendering passed."
+      ],
+      "tested_revision": "8120d7de363c6fa50fb228c2b902dde465bc9a36",
+      "limitations": [
+        "The refreshed three-run index commit was not included in this exact tested revision."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive validation success; prior failed CI attempts remain preserved."
     }
   ]
 }
