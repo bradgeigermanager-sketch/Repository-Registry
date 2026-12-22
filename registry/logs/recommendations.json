@@ -545,6 +545,33 @@
         "CHG-REG-2026-12-21-DASH-001",
         "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
       ]
+    },
+    {
+      "recommendation_id": "REC-REG-007",
+      "created_at": "2026-12-22T05:42:31.364Z",
+      "workstream": "E",
+      "source": "RUN-REG-2026-12-22-GRAPH-001",
+      "source_revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Keep the knowledge graph generated, provenance-linked, validated, and read-only while expanding typed outcome traceability",
+      "rationale": "The first graph version provides namespaced nodes and directed edges with source-record provenance. Subsequent work should add more explicit lifecycle and decision mappings only where source records support them.",
+      "priority": "high",
+      "impact": "Improves auditability and cross-project discovery without conflating candidate relationships with verified compatibility.",
+      "effort": "medium",
+      "dependencies": [
+        "Continue recording implementation references in recommendation and changelog ledgers",
+        "Keep graph schema and semantic validator synchronized with new node/edge families"
+      ],
+      "risks": [
+        "Stale generated snapshots",
+        "Over-inference from incomplete source records",
+        "Graph complexity outgrowing the current neighborhood explorer"
+      ],
+      "status": "accepted",
+      "disposition_rationale": "User authorized proceeding with graph development; initial implementation committed to the existing workspace branch. Draft PR remains unmerged.",
+      "implementation_refs": [
+        "CHG-REG-2026-12-22-GRAPH-001"
+      ]
     }
   ]
 }
