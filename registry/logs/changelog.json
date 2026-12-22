@@ -369,6 +369,29 @@
       "validation": "All referenced blob SHAs were returned by branch-specific file fetches; workflow CI remains unverified.",
       "commit_sha": "da1f725681c32fc6a42a35a4f4d2362f240bef0f",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-004",
+      "occurred_at": "2026-12-21T21:15:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_bundle_integrity_checks_hardened",
+      "status": "committed_not_merged",
+      "summary": "Extended semantic validation to reject duplicate record IDs, mismatched run IDs across bundle records, and recommendations with unresolved evidence references; added regression coverage and pinned the run bundle's verified four-ledger persistence commit.",
+      "paths": [
+        "scripts/validate_review_evidence.py",
+        "tests/test_review_evidence.py",
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/run.json"
+      ],
+      "validation": "Code and tests committed; GitHub Actions result remains unobserved.",
+      "commit_sha": "312112a41829267fc494b86a82637fd2555f1e3e",
+      "commit_shas": [
+        "61cdc6225d5dfcf70afaafa959a20aea23ca7105",
+        "b8e2d9416c66f980eab14e032700c07ce78a7005",
+        "312112a41829267fc494b86a82637fd2555f1e3e"
+      ],
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
