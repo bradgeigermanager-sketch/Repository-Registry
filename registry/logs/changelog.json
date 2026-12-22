@@ -257,6 +257,36 @@
       "validation": "JSON serialization and duplicate run-ID check performed in the automation process; repository CI result not confirmed.",
       "commit_sha": null,
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-001",
+      "occurred_at": "2026-12-21T17:35:04-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "append_only_ledger_identity_correction",
+      "status": "committed_not_merged",
+      "summary": "Added an explicit, append-only disclosure and correction reference for the duplicate CHG-REG-2026-12-20-001 identifier; preserved both historical entries and updated validation to require a documented correction.",
+      "paths": [
+        "registry/logs/changelog.json",
+        "schemas/review-logs.schema.json",
+        "scripts/validate_registry.py",
+        "tests/test_registry.py"
+      ],
+      "validation": "Regression tests and Registry CI pending for this workspace commit.",
+      "commit_sha": null,
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1",
+      "supersedes": "CHG-REG-2026-12-20-001",
+      "supersedes_occurrence": 2,
+      "correction_reason": "The duplicate identifier was discovered during the 2026-12-21 scheduled audit. No historical log entry was overwritten or deleted."
+    }
+  ],
+  "legacy_duplicate_id_disclosures": [
+    {
+      "entry_id": "CHG-REG-2026-12-20-001",
+      "occurrences": 2,
+      "correction_entry_id": "CHG-REG-2026-12-21-001",
+      "reason": "Two prior append operations reused the same stable ID. Historical entries are preserved; this correction uniquely identifies the second occurrence without rewriting either record."
     }
   ]
 }
