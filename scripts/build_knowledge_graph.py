@@ -59,7 +59,7 @@ def build_graph(registry,review_dir=None,logs_dir=None,generated_at=None,source_
         add_edge(repo_nodes.get(a.get("repository_id")),"owns_artifact",artifact_nodes[raw],raw,"registry/registry.json#/artifacts",revision=a.get("blob_sha"))
     for r in registry.get("relationships",[]):
         raw=r["relationship_id"]; key=add_node("relationship",raw,raw,
-          {k:r.get(k) for k in ("relationship_type","from_repository_id","to_repository_id","rationale","confidence","reuse_constraints","source_revision","target_revision")},
+          {k:r.get(k) for k in ("relationship_type","from_repository_id","to_repository_id","rationale","confidence","reuse_constraints","source_revision","target_revision","evidence_refs","source_artifact_ids","target_artifact_ids","created_at","updated_at","validation","status_history","supersedes_relationship_id","duplicate_of_relationship_id","source_workstream","target_workstream") if k in r},
           r.get("status"),["registry/registry.json#/relationships"])
         add_edge(key,"relationship_source_repository",repo_nodes.get(r.get("from_repository_id")),raw,"registry/registry.json#/relationships",status=r.get("status"),epistemic="source_claim")
         add_edge(key,"relationship_target_repository",repo_nodes.get(r.get("to_repository_id")),raw,"registry/registry.json#/relationships",status=r.get("status"),epistemic="source_claim")
