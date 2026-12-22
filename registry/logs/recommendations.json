@@ -518,6 +518,33 @@
         "CHG-REG-2026-12-21-INDEX-001",
         "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
       ]
+    },
+    {
+      "recommendation_id": "REC-REG-006",
+      "created_at": "2026-12-21T22:05:00-07:00",
+      "workstream": "E",
+      "source": "User-approved continuation to develop Registry review dashboard",
+      "source_revision": "workspace/owner-wide-inventory@294783f8e920dc6795d88fbc1d08481e82c00d11",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Use the read-only dashboard as the default navigation layer for coordinated review records",
+      "rationale": "The derived index now provides summaries and links while preserving run bundles and append-only ledgers as the only authoritative records.",
+      "priority": "high",
+      "impact": "Faster review navigation and clearer visibility of coverage, blockers, findings, recommendations, and validation states.",
+      "effort": "small",
+      "dependencies": [
+        "Rebuild scripts/review_reporting.py index after source changes",
+        "Verify index freshness and CI"
+      ],
+      "risks": [
+        "Stale index could show outdated run information",
+        "Unpublished static dashboard requires local serving or a separate Pages decision"
+      ],
+      "status": "accepted",
+      "disposition_rationale": "Implemented on existing workspace branch; keep draft pending final CI/readback.",
+      "implementation_refs": [
+        "CHG-REG-2026-12-21-DASH-001",
+        "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+      ]
     }
   ]
 }
