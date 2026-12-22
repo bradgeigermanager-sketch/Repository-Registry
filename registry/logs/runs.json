@@ -866,6 +866,27 @@
       ],
       "outcome": "partial",
       "supersedes_note": "Additive successful-validation addendum; prior failed attempt remains in history."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-INDEX-001-CORR-003",
+      "record_type": "workflow_integration_addendum",
+      "correction_of": "RUN-REG-2026-12-21-INDEX-001",
+      "started_at": "2026-12-21T21:36:00-07:00",
+      "completed_at": null,
+      "reason": "The derived index and report generator are now invoked explicitly by CI and integrated into the daily procedure and automation prompt.",
+      "additional_changes": [
+        "Added CI steps to build the index into the runner temporary directory and render a sample Markdown report.",
+        "Updated workflows/daily-review.workflow.json to rebuild the index only after verified ledger persistence and render the current run report.",
+        "Updated the active daily automation prompt with source-of-truth, generation, reconciliation, and failure-recording instructions.",
+        "Recorded CI run 50977579734 as passed for validators and pytest, and CI run 50977636325 as pending for the new generation steps."
+      ],
+      "validation": [
+        "Daily automation update succeeded; existing schedule and enabled state preserved.",
+        "CI run 50977579734: legacy validator, review evidence validator, and pytest passed.",
+        "CI run 50977636325: pending at last observation."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive workflow integration record; latest generation-step CI result remains pending."
     }
   ]
 }
