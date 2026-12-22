@@ -1,0 +1,50 @@
+[
+  {
+    "validation_id": "VAL-REG-DASH-CI-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation workflow run 50980334132",
+      "revision": "89af960258f96e8f789e7686712254677a74d121"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation, index generation, sample report rendering, pytest",
+      "command": null
+    },
+    "status": "passed",
+    "observed_at": "2026-12-21T22:05:00-07:00",
+    "finished_at": "2026-12-21T22:05:00-07:00",
+    "result_summary": "All steps passed, including legacy validator, evidence validator, pytest, derived index generation, and sample report rendering.",
+    "evidence_refs": [
+      "EV-REG-DASH-CI-PASS-001"
+    ],
+    "limitations": [
+      "Passed revision predates docs/README and current generated index commit."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-DASH-CI-002",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation workflow run 50980351169",
+      "revision": "8854a2a3b2472efe1040a516d422fa94e32cf3d5"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation after dashboard docs",
+      "command": null
+    },
+    "status": "pending",
+    "observed_at": "2026-12-21T22:05:00-07:00",
+    "finished_at": null,
+    "result_summary": "Workflow was in progress; no terminal result observed.",
+    "evidence_refs": [
+      "EV-REG-DASH-CI-PENDING-001"
+    ],
+    "limitations": [
+      "Pending is not a pass; this revision also precedes the manually generated index file."
+    ]
+  }
+]
