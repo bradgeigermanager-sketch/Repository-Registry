@@ -47,6 +47,15 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem}
 <div class="stat"><strong id="pendingValidations">—</strong><span>Pending validations</span></div>
 </section>
 <section class="panel">
+<div class="results-head"><div><h2>Cross-project relationships</h2><p>Evidence-linked relationship candidates from the Registry catalog. Candidate status is not proof of successful reuse or compatibility.</p></div><span id="relationshipCount" class="meta">Loading catalog…</span></div>
+<div class="filters">
+<input id="relationshipSearch" type="search" placeholder="Search repositories, relationship IDs, rationale…" aria-label="Search cross-project relationships">
+<select id="relationshipStatus" aria-label="Filter relationship status"><option value="">All relationship statuses</option><option>candidate</option><option>accepted</option><option>validated</option><option>rejected</option></select>
+</div>
+<div id="relationships" class="run-list"><div class="empty">Loading relationship catalog…</div></div>
+<details><summary>Reusable component catalog</summary><div id="components" class="run-list"><p>No component data loaded.</p></div></details>
+</section>
+<section class="panel">
 <h2>Filter review runs</h2>
 <div class="filters">
 <input id="search" type="search" placeholder="Search run IDs, findings, blockers, recommendations…" aria-label="Search review runs">
@@ -63,6 +72,7 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem}
 (function(){
 "use strict";
 const INDEX_URL="../registry/indexes/review-index.json";
+const REGISTRY_URL="../registry/registry.json";
 let allRuns=[];
 const $=id=>document.getElementById(id);
 const esc=value=>String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
@@ -74,6 +84,30 @@ function links(run){
  return '<nav class="links" aria-label="Run records">'+
  '<a href="'+p+'run.json">Run record</a><a href="'+p+'coverage.json">Coverage</a><a href="'+p+'findings.json">Findings</a>'+
  '<a href="'+p+'recommendations.json">Recommendations</a><a href="'+p+'validations.json">Validations</a><a href="'+p+'evidence.json">Evidence</a></nav>';
+}
+function safeRepoLink(repoId, repoMap){
+ const repo=repoMap.get(repoId);
+ if(!repo)return esc(repoId||"unknown repository");
+ const url=String(repo.canonical_url||"");
+ const name=esc(repo.full_name||repoId);
+ return url.startsWith("https://github.com/")?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+name+'</a>':name;
+}
+function renderRelationships(registry){
+ const repos=new Map(arr(registry.repositories).map(r=>[r.repository_id,r]));
+ const rels=arr(registry.relationships);
+ const comps=arr(registry.components);
+ const search=()=>{
+  const q=$("relationshipSearch").value.trim().toLowerCase();
+  const status=$("relationshipStatus").value;
+  const filtered=rels.filter(r=>(!status||r.status===status)&&(!q||[r.relationship_id,r.relationship_type,r.status,r.rationale,r.from_repository_id,r.to_repository_id].join(" ").toLowerCase().includes(q)));
+  $("relationshipCount").textContent=filtered.length+" of "+rels.length+" relationships · "+comps.length+" components";
+  $("relationships").innerHTML=filtered.length?filtered.map(r=>'<article class="run"><div class="run-head"><div><h3>'+esc(r.relationship_id)+'</h3><div class="meta">'+esc(r.relationship_type)+'</div></div><span class="pill '+statusClass(r.status)+'">'+esc(r.status||"unclassified")+'</span></div><p><strong>Source:</strong> '+safeRepoLink(r.from_repository_id,repos)+'</p><p><strong>Potential target:</strong> '+safeRepoLink(r.to_repository_id,repos)+'</p><p>'+esc(r.rationale||"No rationale recorded.")+'</p><div class="meta">Evidence references: '+arr(r.evidence_refs).length+'</div><details><summary>Evidence references</summary><ul class="compact">'+arr(r.evidence_refs).map(x=>'<li><code>'+esc(x)+'</code></li>').join("")+'</ul></details></article>').join(""):'<div class="empty">No relationship records match these filters.</div>';
+ };
+ $("relationshipSearch").addEventListener("input",search);
+ $("relationshipStatus").addEventListener("change",search);
+ const componentHtml=comps.map(x=>'<article class="run"><h3>'+esc(x.component_id)+' — '+esc(x.name)+'</h3><div class="meta">'+esc(x.component_type)+' · maturity: '+esc(x.maturity)+' · review: '+esc(x.review_status)+'</div><p>'+esc(x.summary||"")+'</p><p><strong>Validation status:</strong> '+esc(x.validation_status||"not recorded")+'</p><p><strong>Potential targets:</strong> '+arr(x.potential_target_repository_ids).map(id=>safeRepoLink(id,repos)).join(" · ")+'</p><details><summary>Source artifacts and reuse constraints</summary><p><strong>Source artifact IDs</strong></p><ul class="compact">'+arr(x.source_artifact_ids).map(id=>'<li><code>'+esc(id)+'</code></li>').join("")+'</ul><p><strong>Constraints</strong></p><ul class="compact">'+arr(x.reuse_constraints).map(item=>'<li>'+esc(item)+'</li>').join("")+'</ul></details></article>').join("");
+ $("components").innerHTML=componentHtml||'<p>No component records are present.</p>';
+ search();
 }
 function searchable(run){
  return [run.run_id,run.overall_outcome,...arr(run.blockers),...arr(run.lane_coverage).map(x=>[x.workstream,x.coverage_state,x.summary].join(" ")),
@@ -110,6 +144,15 @@ async function init(){
  const index=await response.json();
  if(index.projection_type!=="derived_review_index"||!Array.isArray(index.runs))throw new Error("The index format is not recognized.");
  allRuns=index.runs.slice().sort((a,b)=>String(b.started_at||"").localeCompare(String(a.started_at||"")));
+ try{
+  const catalogResponse=await fetch(REGISTRY_URL,{cache:"no-store"});
+  if(!catalogResponse.ok)throw new Error("Registry catalog request returned HTTP "+catalogResponse.status);
+  renderRelationships(await catalogResponse.json());
+ }catch(catalogError){
+  $("relationshipCount").textContent="Catalog unavailable";
+  $("relationships").innerHTML='<div class="empty">'+esc(catalogError.message)+'</div>';
+  $("components").innerHTML='<p>Component catalog unavailable.</p>';
+ }
  $("totalRuns").textContent=allRuns.length;
  $("completeRuns").textContent=allRuns.filter(x=>x.overall_outcome==="complete").length;
  $("openFindings").textContent=allRuns.reduce((n,r)=>n+arr(r.finding_summaries).filter(x=>!["resolved","accepted","closed"].includes(String(x.disposition).toLowerCase())).length,0);
