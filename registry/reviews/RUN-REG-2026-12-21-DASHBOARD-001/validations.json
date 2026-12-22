@@ -46,5 +46,51 @@
     "limitations": [
       "Pending is not a pass; this revision also precedes the manually generated index file."
     ]
+  },
+  {
+    "validation_id": "VAL-REG-DASH-CI-FAIL-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation workflow run 50980491788",
+      "revision": "7b37ec5f3c7e4bb3e53b236a5033e21e872c0f90"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation",
+      "command": null
+    },
+    "status": "failed",
+    "observed_at": "2026-12-21T22:10:00-07:00",
+    "finished_at": "2026-12-21T22:10:00-07:00",
+    "result_summary": "Failed in validate_review_evidence.py because four ledger persistence fields had unsupported value pending; pytest and index/report steps were skipped.",
+    "evidence_refs": [
+      "EV-REG-DASH-CI-FAIL-001"
+    ],
+    "limitations": [
+      "A correction was committed; follow-up CI is required."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-DASH-CI-003",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation workflow run 50980559913",
+      "revision": "edf4a26cfb5d9d4935fa2c9c983617e4820aa7da"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation after ledger-state correction",
+      "command": null
+    },
+    "status": "pending",
+    "observed_at": "2026-12-21T22:10:00-07:00",
+    "finished_at": null,
+    "result_summary": "Follow-up workflow was queued after changing the four ledger persistence fields to schema-allowed persisted_verified values with readback evidence.",
+    "evidence_refs": [],
+    "limitations": [
+      "No terminal result observed."
+    ]
   }
 ]
