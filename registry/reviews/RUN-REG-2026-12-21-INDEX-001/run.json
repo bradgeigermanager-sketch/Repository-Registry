@@ -98,18 +98,16 @@
     "VAL-REG-INDEX-TEST-001"
   ],
   "ledger_persistence": {
-    "changelog": "persisted_unverified",
-    "recommendations": "persisted_unverified",
-    "ideas_scratchpad": "persisted_unverified",
-    "review_runs": "persisted_unverified",
-    "readback_verified": false,
-    "commit_sha": null,
-    "limitations": [
-      "Final ledger readback pending."
-    ]
+    "changelog": "persisted_verified",
+    "recommendations": "persisted_verified",
+    "ideas_scratchpad": "persisted_verified",
+    "review_runs": "persisted_verified",
+    "readback_verified": true,
+    "commit_sha": "740325984a3791c2b38ef3af9a40500c271fd988",
+    "limitations": []
   },
   "blockers": [
-    "GitHub Actions validation is in progress; final CI result and executable pytest result have not been observed."
+    "GitHub Actions validation run 50977161374 was observed in progress at last check; final result and executable pytest result remain unverified."
   ],
   "notes": "Registry-only reporting-layer implementation. This is not a full scheduled A-G review."
 }
