@@ -65,3 +65,15 @@ def test_index_output_matches_schema():
         "runs": []
     }
     assert list(Draft202012Validator(schema).iter_errors(sample)) == []
+
+
+def test_dashboard_exposes_read_only_filters_and_record_links():
+    dashboard = Path(__file__).resolve().parents[1] / "dashboard" / "index.html"
+    source = dashboard.read_text(encoding="utf-8")
+    assert 'const INDEX_URL="../registry/indexes/review-index.json"' in source
+    assert 'id="search"' in source
+    assert 'id="outcome"' in source
+    assert 'id="workstream"' in source
+    assert 'id="coverage"' in source
+    assert "run.json" in source and "findings.json" in source and "validations.json" in source
+    assert "source-of-truth rule" in source.lower()
