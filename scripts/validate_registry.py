@@ -50,8 +50,20 @@ def main() -> int:
             print(f"review-log:{log_name}: incorrect log_type"); ok = False
         entries = payload.get("entries", [])
         entry_ids = [entry.get(id_field) for entry in entries]
-        if any(not value for value in entry_ids) or len(entry_ids) != len(set(entry_ids)):
-            print(f"review-log:{log_name}: missing or duplicate {id_field}"); ok = False
+        if any(not value for value in entry_ids):
+            print(f"review-log:{log_name}: missing {id_field}"); ok = False
+        duplicate_ids = {value for value in entry_ids if entry_ids.count(value) > 1}
+        disclosures = payload.get("legacy_duplicate_id_disclosures", [])
+        disclosed_ids = {item.get("entry_id") for item in disclosures}
+        if duplicate_ids != disclosed_ids:
+            print(f"review-log:{log_name}: duplicate IDs lack exact legacy disclosure"); ok = False
+        for disclosure in disclosures:
+            correction = next((item for item in entries if item.get(id_field) == disclosure.get("correction_entry_id")), None)
+            if (entry_ids.count(disclosure.get("entry_id")) != disclosure.get("occurrences")
+                    or correction is None
+                    or correction.get("supersedes") != disclosure.get("entry_id")
+                    or not (correction.get("correction_reason") or correction.get("rationale"))):
+                print(f"review-log:{log_name}: invalid legacy duplicate correction disclosure"); ok = False
         for entry in entries:
             if entry.get("supersedes") and not any(entry.get(field) for field in ("correction_reason", "disposition_rationale", "rationale")):
                 print(f"review-log:{log_name}: correction missing an explanation"); ok = False
