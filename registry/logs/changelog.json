@@ -499,6 +499,25 @@
       "validation": "CI run 50980334132 passed on revision 89af960258f96e8f789e7686712254677a74d121 including pytest, index generation and sample report rendering. CI run 50980351169 was in progress at last observation for revision 8854a2a3b2472efe1040a516d422fa94e32cf3d5; the initial index and dashboard docs were added after the passing revision.",
       "commit_sha": "294783f8e920dc6795d88fbc1d08481e82c00d11",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-DASH-CORR-001",
+      "occurred_at": "2026-12-21T22:10:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "dashboard_run_bundle_ledger_status_corrected",
+      "status": "committed_not_merged",
+      "summary": "CI exposed unsupported pending values in the new run bundle's ledger_persistence object. Corrected them to persisted_verified after remote readback, and appended failure evidence, a resolved finding, and follow-up validation records. Earlier failed CI attempts remain documented.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/run.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/findings.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/validations.json"
+      ],
+      "validation": "Workflow run 50980491788 failed before pytest due unsupported pending values; follow-up run 50980559913 was queued after correction.",
+      "commit_sha": "01887c7ebf610cc73158572c43b73a93224c08d5",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
