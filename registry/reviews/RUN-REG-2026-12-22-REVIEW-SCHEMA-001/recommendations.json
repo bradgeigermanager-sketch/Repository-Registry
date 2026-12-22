@@ -1,0 +1,32 @@
+[
+  {
+    "recommendation_id": "REC-REG-004",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "workstream": "E",
+    "title": "Adopt machine-checkable evidence-linked review records and workflow gates",
+    "rationale": "Provide auditable links from findings to immutable evidence and validation, and gate complete run claims on actual coverage and four-ledger read-back.",
+    "evidence_refs": [
+      "EV-REG-SCHEMA-BASE-001",
+      "EV-REG-SCHEMA-NEW-001"
+    ],
+    "target_repository_ids": [
+      "github:1501606606"
+    ],
+    "priority": "P1",
+    "impact": "Higher auditability and truthful review status.",
+    "effort": "M",
+    "dependencies": [
+      "CI verification",
+      "Daily automation integration"
+    ],
+    "risks": [
+      "Legacy evidence gaps cannot be reconstructed without source records."
+    ],
+    "status": "accepted",
+    "disposition_rationale": "Implementation on the existing workspace branch; retain as draft pending CI.",
+    "implementation_refs": [
+      "CHG-REG-2026-12-22-001"
+    ],
+    "created_at": "2026-12-21T21:00:00-07:00"
+  }
+]
