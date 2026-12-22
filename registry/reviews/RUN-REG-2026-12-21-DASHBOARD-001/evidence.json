@@ -176,5 +176,31 @@
     "limitations": [
       "The run bundle was corrected to persisted_verified after successful remote readback; subsequent CI must confirm the correction."
     ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-CI-PASS-002",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions run 50980559913",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50980559913",
+      "revision": "edf4a26cfb5d9d4935fa2c9c983617e4820aa7da",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:13:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Follow-up CI passed the legacy Registry validator, review evidence validator, pytest, derived index generation, and sample report rendering after the ledger_persistence values were corrected to schema-allowed persisted_verified.",
+    "limitations": [
+      "This tested revision predates the subsequent appended CI-failure correction evidence and run-ledger addenda."
+    ]
   }
 ]
