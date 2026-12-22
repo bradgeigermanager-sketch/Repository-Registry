@@ -22,8 +22,16 @@ def build_graph(registry,review_dir=None,logs_dir=None,generated_at=None,source_
     def add_node(kind,raw_id,label,attributes=None,status=None,source_refs=None):
         if raw_id is None: return None
         key=nid(kind,str(raw_id))
-        nodes.setdefault(key,{"node_id":key,"node_type":kind,"label":str(label or raw_id),
-          "status":status,"attributes":attributes or {},"source_refs":sorted(set(x for x in (source_refs or []) if x))})
+        if key not in nodes:
+            nodes[key]={"node_id":key,"node_type":kind,"label":str(label or raw_id),
+              "status":status,"attributes":attributes or {},"source_refs":sorted(set(x for x in (source_refs or []) if x))}
+        else:
+            existing=nodes[key]
+            existing["source_refs"]=sorted(set(existing["source_refs"]) | set(x for x in (source_refs or []) if x))
+            if existing.get("status") is None and status is not None: existing["status"]=status
+            for name,value in (attributes or {}).items():
+                if name not in existing["attributes"] or existing["attributes"][name] is None:
+                    existing["attributes"][name]=value
         return key
     def add_edge(source,relation,target,record_id,path,evidence=(),status=None,epistemic="observed",revision=None):
         if not source or not target or source not in nodes or target not in nodes: return
@@ -103,7 +111,7 @@ def build_graph(registry,review_dir=None,logs_dir=None,generated_at=None,source_
             raw=rec.get(id_field)
             if not raw: continue
             key=add_node(kind,raw,rec.get("title") or rec.get("summary") or rec.get("idea") or raw,rec,rec.get("status") or rec.get("outcome"),[str(p)])
-            if kind=="change" and rec.get("repository_id"): add_edge(key,"change_in_repository",repo_nodes.get(rec["repository_id"]),raw,str(p))
+            if kind=="change" and rec.get("repository_id"): add_edge(key,"change_in_repository",repo_nodes.get(rec["repository_id"]),raw,str(p.relative_to(ROOT)))
             if kind=="recommendation":
                 for rid in rec.get("target_repository_ids",[]): add_edge(key,"recommendation_targets_repository",repo_nodes.get(rid),raw,str(p))
                 target_name=rec.get("target_repository")
