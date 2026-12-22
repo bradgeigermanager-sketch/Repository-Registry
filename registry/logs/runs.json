@@ -1053,6 +1053,58 @@
       ],
       "outcome": "partial",
       "supersedes_note": "Additive pending-state record; no earlier successful or failed validation is overwritten."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+      "scheduled_at": null,
+      "started_at": "2026-12-22T05:42:31.364Z",
+      "completed_at": "2026-12-22T05:42:31.364Z",
+      "trigger": "user_requested",
+      "scope_attempted": [
+        "Repository-Registry typed knowledge graph and explorer"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7"
+        }
+      ],
+      "artifacts_reviewed": [
+        "schemas/knowledge-graph.schema.json",
+        "scripts/build_knowledge_graph.py",
+        "scripts/validate_knowledge_graph.py",
+        "tests/test_knowledge_graph.py",
+        "registry/graph/graph.json",
+        "dashboard/graph.html",
+        ".github/workflows/ci.yml",
+        "docs/KNOWLEDGE_GRAPH.md"
+      ],
+      "artifacts_inventoried": [],
+      "inventory_coverage": "not_applicable",
+      "findings": [
+        "The Registry now has a typed, provenance-linked graph projection and read-only explorer connecting repository inventory, artifacts, components, relationship candidates, review runs, evidence, findings, recommendations, validations, changes, ideas, and coverage records."
+      ],
+      "recommendations_created": [
+        "REC-REG-007"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-22-GRAPH-001"
+      ],
+      "idea_entries": [
+        "IDEA-REG-2026-12-22-GRAPH-001"
+      ],
+      "blockers": [
+        "Workstream A–D, F, and G were not attempted; this is not a complete coordinated review.",
+        "Owner-wide inventory was not refreshed.",
+        "Latest push CI run was pending at observation."
+      ],
+      "validation": [
+        "PR workflow run 50983255680 passed on 2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+        "Push workflow run 50983248318 remained in progress at observation."
+      ],
+      "outcome": "partial",
+      "notes": "Focused Registry engineering task; not a full A–G coordinated review."
     }
   ]
 }
