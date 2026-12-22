@@ -45,6 +45,8 @@ def validate_bundle(bundle: dict, label: str = "bundle") -> list[str]:
     finding_ids = {x.get("finding_id") for x in findings}
     validation_ids = {x.get("validation_id") for x in validations}
     recommendation_ids = {x.get("recommendation_id") for x in recommendations}
+    coverage_records = bundle.get("coverage", [])
+    coverage_ids = {x.get("coverage_id") for x in coverage_records}
     for finding in findings:
         for ref in finding.get("evidence_refs", []):
             if ref not in evidence_ids:
@@ -60,10 +62,17 @@ def validate_bundle(bundle: dict, label: str = "bundle") -> list[str]:
             for ref in run.get(field, []):
                 if ref not in known:
                     errors.append(f"{label}: run references missing {field} item {ref}")
-        lanes = {item.get("workstream") for item in run.get("lane_coverage", [])}
+        lane_items = run.get("lane_coverage", [])
+        lanes = {item.get("workstream") for item in lane_items}
         missing = set("ABCDEFG") - lanes
         if missing:
             errors.append(f"{label}: run missing workstream coverage {sorted(missing)}")
+        if len(lane_items) != 7 or len(lanes) != 7:
+            errors.append(f"{label}: run must contain exactly one coverage declaration for each A-G workstream")
+        for lane in lane_items:
+            for ref in lane.get("coverage_refs", []):
+                if ref not in coverage_ids:
+                    errors.append(f"{label}: lane {lane.get('workstream')} references missing coverage {ref}")
         if run.get("overall_outcome") == "complete":
             if run.get("inventory_coverage", {}).get("completeness") != "complete":
                 errors.append(f"{label}: complete run has incomplete inventory coverage")
