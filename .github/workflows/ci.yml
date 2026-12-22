@@ -23,3 +23,7 @@ jobs:
       - run: python scripts/validate_registry.py
       - run: python scripts/validate_review_evidence.py
       - run: pytest
+      - name: Build derived review index
+        run: python scripts/review_reporting.py index --output "$RUNNER_TEMP/review-index.json"
+      - name: Render sample review report
+        run: python scripts/review_reporting.py report RUN-REG-2026-12-21-INDEX-001 --output "$RUNNER_TEMP/review-report.md"
