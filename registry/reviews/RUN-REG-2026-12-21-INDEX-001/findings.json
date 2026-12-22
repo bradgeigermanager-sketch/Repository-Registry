@@ -20,5 +20,24 @@
       "Code and tests were inspected but not yet executed in an observed test result."
     ],
     "disposition": "open"
+  },
+  {
+    "finding_id": "FIND-REG-INDEX-CI-SCHEMA-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "defect",
+    "statement": "The first CI attempt exposed an existing finding-schema contract defect: status was listed as required although disposition was the defined property and was already present in persisted finding records. The schema was corrected to require disposition.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-INDEX-CI-FAIL-001"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "The evidence validator failed before pytest; correcting the schema is necessary for the new reporting tests and evidence validator to run.",
+    "scope_limitations": [
+      "The failure occurred in the pre-existing schema and was not caused by the report renderer itself."
+    ],
+    "disposition": "resolved"
   }
 ]
