@@ -47,3 +47,14 @@ The read-only explorer supports:
 - Share a focused view using a URL query string (`?node=<URL-encoded-node-id>&depth=1|2`) and export the currently focused subgraph as JSON.
 
 The view is deliberately bounded to avoid overwhelming the browser on dense neighborhoods. It is a navigation aid, not an analytical assertion: direction and filters change which recorded edges are shown, not the underlying Registry records. The explorer does not write back to the graph or Registry.
+
+## Workstream-centered exploration
+
+The explorer's workstream selector is a navigation projection over existing `attributes.workstream` tags. Selecting a workstream:
+
+- Starts with nodes explicitly tagged to that workstream.
+- Expands the visible set by up to two undirected steps across recorded graph edges, allowing tagged coverage, findings, recommendations, changes, and review records to lead to related repositories, components, evidence, and artifacts where those edges exist.
+- Shows a per-workstream summary of directly tagged records and the node-type composition of the connected view.
+- Keeps the normal relationship and epistemic filters available for focused inspection.
+
+The workstream view does not infer membership from repository names, topics, or similarity. Missing workstream tags and missing graph edges remain missing; they are not silently filled. Shared URLs preserve the workstream and focused node. Reset returns to the full graph.
