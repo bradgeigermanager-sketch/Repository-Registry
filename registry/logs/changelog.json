@@ -554,6 +554,25 @@
       "validation": "GitHub Actions run 50980752715 concluded success on 8120d7de363c6fa50fb228c2b902dde465bc9a36.",
       "commit_sha": "1cd7ddce23964ee06a102da8c12cc80a3f149eb7",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-DASH-REL-001",
+      "occurred_at": "2026-12-21T22:30:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "cross_project_relationship_browser_added",
+      "status": "committed_not_merged",
+      "summary": "Extended the read-only dashboard to load registry/registry.json and display evidence-linked candidate relationships and reusable component records, including source/target repositories, type, status, rationale, evidence identifiers, maturity, validation caveats, and reuse constraints. Added dashboard contract tests and documentation.",
+      "paths": [
+        "dashboard/index.html",
+        "tests/test_review_reporting.py",
+        "docs/REVIEW_INDEX_AND_REPORTING.md",
+        "README.md"
+      ],
+      "validation": "GitHub Actions run 50981066713 passed all validators, pytest, index generation, and report rendering on revision 0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4.",
+      "commit_sha": "866b696bd39b2b5907a66287e6f4a40c217e11a1",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
