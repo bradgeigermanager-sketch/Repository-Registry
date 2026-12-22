@@ -11,12 +11,12 @@ SCHEMA_DIR = ROOT / "schemas"
 REVIEW_DIR = ROOT / "registry" / "reviews"
 
 SCHEMAS = {
-    "run": "review-run.schema.json",
-    "evidence": "review-evidence.schema.json",
-    "finding": "review-finding.schema.json",
-    "coverage": "review-coverage.schema.json",
-    "validation": "review-validation.schema.json",
-    "recommendation": "recommendation-evidence.schema.json",
+    "run": ("run", "review-run.schema.json"),
+    "evidence": ("evidence", "review-evidence.schema.json"),
+    "findings": ("finding", "review-finding.schema.json"),
+    "coverage": ("coverage", "review-coverage.schema.json"),
+    "validations": ("validation", "review-validation.schema.json"),
+    "recommendations": ("recommendation", "recommendation-evidence.schema.json"),
 }
 
 def load(path: Path):
@@ -30,13 +30,13 @@ def validate(data, schema_path: Path, label: str) -> list[str]:
 
 def validate_bundle(bundle: dict, label: str = "bundle") -> list[str]:
     errors: list[str] = []
-    for key, schema_name in SCHEMAS.items():
-        if key not in bundle:
+    for bundle_key, (record_label, schema_name) in SCHEMAS.items():
+        if bundle_key not in bundle:
             continue
-        value = bundle[key]
+        value = bundle[bundle_key]
         values = value if isinstance(value, list) else [value]
         for index, item in enumerate(values):
-            errors.extend(validate(item, SCHEMA_DIR / schema_name, f"{label}.{key}[{index}]"))
+            errors.extend(validate(item, SCHEMA_DIR / schema_name, f"{label}.{record_label}[{index}]"))
     evidence = bundle.get("evidence", [])
     findings = bundle.get("findings", [])
     validations = bundle.get("validations", [])
