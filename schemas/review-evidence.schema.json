@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bradgeigermanager-sketch.github.io/Repository-Registry/schemas/review-evidence.schema.json",
+  "title": "Review Evidence Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "evidence_id",
+    "run_id",
+    "evidence_type",
+    "source",
+    "observed_at",
+    "epistemic_status",
+    "content_identity"
+  ],
+  "properties": {
+    "evidence_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_type": {
+      "enum": [
+        "repository_metadata",
+        "file_content",
+        "commit",
+        "pull_request",
+        "issue",
+        "workflow_run",
+        "test_output",
+        "schema_validation",
+        "inventory_page",
+        "external_source",
+        "user_provided",
+        "connector_observation"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_type",
+        "locator"
+      ],
+      "properties": {
+        "source_type": {
+          "enum": [
+            "github_file",
+            "github_commit",
+            "github_pull_request",
+            "github_issue",
+            "github_workflow",
+            "github_api",
+            "external_url",
+            "user_input",
+            "tool_result"
+          ]
+        },
+        "repository_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "repository_full_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "blob_sha": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "line_start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "line_end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      }
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "epistemic_status": {
+      "enum": [
+        "observed",
+        "externally_verified",
+        "source_claim",
+        "inference",
+        "hypothesis",
+        "user_assertion"
+      ]
+    },
+    "content_identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "identity_status"
+      ],
+      "properties": {
+        "identity_status": {
+          "enum": [
+            "immutable_revision",
+            "content_hash",
+            "mutable_live_observation",
+            "user_supplied_unversioned",
+            "unknown"
+          ]
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-fA-F0-9]{64}$"
+        },
+        "etag": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "content_hash_algorithm": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "excerpt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 1200
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "retrieval": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "http_status": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "pagination_complete": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "tool_operation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}
