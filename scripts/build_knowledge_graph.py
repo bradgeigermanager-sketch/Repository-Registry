@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a traceable, derived knowledge graph from Registry source records."""
 from __future__ import annotations
-import argparse, hashlib, json
+import argparse, json
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -13,8 +13,12 @@ LOGS=ROOT/"registry"/"logs"
 def load(path): return json.loads(path.read_text(encoding="utf-8"))
 def nid(kind,raw): return f"{kind}:{raw}"
 def edge_id(source,relation,target,record):
-    raw="|".join((source,relation,target,record))
-    return "edge:"+hashlib.sha256(raw.encode()).hexdigest()[:24]
+    raw="|".join((source,relation,target,record)).encode("utf-8")
+    value=14695981039346656037
+    for byte in raw:
+        value ^= byte
+        value = (value * 1099511628211) & ((1 << 64) - 1)
+    return f"edge:{value:016x}"
 
 def build_graph(registry,review_dir=None,logs_dir=None,generated_at=None,source_revision=None):
     review_dir=Path(review_dir or REVIEWS); logs_dir=Path(logs_dir or LOGS)
