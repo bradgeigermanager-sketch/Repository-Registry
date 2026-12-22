@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a traceable, derived knowledge graph from Registry source records."""
 from __future__ import annotations
-import argparse, json
+import argparse, json, os
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -156,7 +156,7 @@ def build_graph(registry,review_dir=None,logs_dir=None,generated_at=None,source_
     return {"schema_version":"1.0.0","projection_type":"derived_knowledge_graph","generated_at":generated_at or datetime.now(timezone.utc).isoformat(),"source_registry":{"registry_id":registry.get("registry_id","unknown"),"schema_version":registry.get("schema_version","unknown"),"source_revision":source_revision},"nodes":node_list,"edges":edge_list,"summary":summary}
 
 def main():
-    parser=argparse.ArgumentParser(); parser.add_argument("--output",type=Path,default=ROOT/"registry/graph/graph.json"); parser.add_argument("--source-revision",default=None); args=parser.parse_args()
+    parser=argparse.ArgumentParser(); parser.add_argument("--output",type=Path,default=ROOT/"registry/graph/graph.json"); parser.add_argument("--source-revision",default=os.environ.get("GITHUB_SHA")); args=parser.parse_args()
     graph=build_graph(load(REGISTRY),source_revision=args.source_revision)
     args.output.parent.mkdir(parents=True,exist_ok=True); args.output.write_text(json.dumps(graph,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     print(f"nodes={len(graph['nodes'])} edges={len(graph['edges'])} output={args.output}")
