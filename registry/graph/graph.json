@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
   "projection_type": "derived_knowledge_graph",
-  "generated_at": "2026-12-22T05:41:30.906Z",
+  "generated_at": "2026-12-22T05:43:53.706Z",
   "source_registry": {
     "registry_id": "registry:bradgeigermanager-sketch",
     "schema_version": "1.0.0",
-    "source_revision": "01d2236c231a28cf1d1b48ac0a1d351b96bf0353"
+    "source_revision": "852689a7e0a1489d66158a4e42bc30a03dcf885a"
   },
   "nodes": [
     {
@@ -1136,6 +1136,39 @@
       ]
     },
     {
+      "node_id": "change:CHG-REG-2026-12-22-GRAPH-001",
+      "node_type": "change",
+      "label": "Added a versioned knowledge-graph schema, deterministic graph builder, graph referential-integrity validator, tests, CI generation and validation, committed graph snapshot, read-only graph explorer, and documentation. Graph snapshot contains 375 nodes and 339 directed edges.",
+      "status": "committed_not_merged",
+      "attributes": {
+        "entry_id": "CHG-REG-2026-12-22-GRAPH-001",
+        "occurred_at": "2026-12-22T05:42:31.364Z",
+        "workstream": "E",
+        "repository_id": "github:1501606606",
+        "branch": "workspace/owner-wide-inventory",
+        "change_type": "typed_knowledge_graph_and_explorer_added",
+        "status": "committed_not_merged",
+        "summary": "Added a versioned knowledge-graph schema, deterministic graph builder, graph referential-integrity validator, tests, CI generation and validation, committed graph snapshot, read-only graph explorer, and documentation. Graph snapshot contains 375 nodes and 339 directed edges.",
+        "paths": [
+          "schemas/knowledge-graph.schema.json",
+          "scripts/build_knowledge_graph.py",
+          "scripts/validate_knowledge_graph.py",
+          "tests/test_knowledge_graph.py",
+          "registry/graph/graph.json",
+          "dashboard/graph.html",
+          ".github/workflows/ci.yml",
+          "README.md",
+          "docs/KNOWLEDGE_GRAPH.md"
+        ],
+        "validation": "PR CI run 50983255680 passed all steps on the recorded head; push CI run 50983248318 was pending at observation.",
+        "commit_sha": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+        "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+      },
+      "source_refs": [
+        "registry/logs/changelog.json"
+      ]
+    },
+    {
       "node_id": "change:CHG-SME-2026-12-18-001",
       "node_type": "change",
       "label": "Expanded event idempotency signature to include correction target, reason, policy/rule/input/correlation metadata, and trusted transition context; added regression tests for altered correction targets, reasons, and reviewer context.",
@@ -1343,6 +1376,115 @@
       },
       "source_refs": [
         "registry/registry.json#/components"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-2026-12-22-GRAPH-001-E",
+      "node_type": "coverage",
+      "label": "COV-REG-2026-12-22-GRAPH-001-E",
+      "status": "partially_inspected",
+      "attributes": {
+        "coverage_id": "COV-REG-2026-12-22-GRAPH-001-E",
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "workstream": "E",
+        "repository_id": "github:1501606606",
+        "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+        "coverage_state": "partially_inspected",
+        "review_depth": "technical_validation",
+        "observed_at": "2026-12-22T05:42:31.364Z",
+        "inspected_revisions": [
+          {
+            "ref": "workspace/owner-wide-inventory",
+            "commit_sha": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+            "role": "workspace implementation and CI head"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "schemas/knowledge-graph.schema.json",
+            "blob_sha": null,
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused on graph implementation; not a full repository audit."
+            ]
+          },
+          {
+            "path": "scripts/build_knowledge_graph.py",
+            "blob_sha": null,
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused on graph implementation; not a full repository audit."
+            ]
+          },
+          {
+            "path": "scripts/validate_knowledge_graph.py",
+            "blob_sha": null,
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused on graph implementation; not a full repository audit."
+            ]
+          },
+          {
+            "path": "tests/test_knowledge_graph.py",
+            "blob_sha": null,
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused on graph implementation; not a full repository audit."
+            ]
+          },
+          {
+            "path": "registry/graph/graph.json",
+            "blob_sha": null,
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused on graph implementation; not a full repository audit."
+            ]
+          },
+          {
+            "path": "dashboard/graph.html",
+            "blob_sha": null,
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused on graph implementation; not a full repository audit."
+            ]
+          },
+          {
+            "path": ".github/workflows/ci.yml",
+            "blob_sha": null,
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused on graph implementation; not a full repository audit."
+            ]
+          },
+          {
+            "path": "docs/KNOWLEDGE_GRAPH.md",
+            "blob_sha": null,
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused on graph implementation; not a full repository audit."
+            ]
+          }
+        ],
+        "excluded_scope": [
+          "Full A–G coordinated review",
+          "Owner-wide inventory refresh",
+          "Deep review of all existing Registry subsystems"
+        ],
+        "blockers": [
+          "Latest push CI run 50983248318 was still in progress at observation."
+        ],
+        "next_action": "Verify terminal push CI and continue typed graph expansion with explicit provenance and integrity tests."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/coverage.json"
       ]
     },
     {
@@ -2620,6 +2762,196 @@
       ]
     },
     {
+      "node_id": "evidence:EV-REG-GRAPH-BUILDER-001",
+      "node_type": "evidence",
+      "label": "scripts/build_knowledge_graph.py",
+      "status": "observed",
+      "attributes": {
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "evidence_type": "file_content",
+        "source": {
+          "source_type": "github_file",
+          "repository_id": "github:1501606606",
+          "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+          "path": "scripts/build_knowledge_graph.py",
+          "locator": "workspace/owner-wide-inventory@2937fbd1f57c2bc3011e2223cd72f9199ae575c7:scripts/build_knowledge_graph.py",
+          "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/scripts/build_knowledge_graph.py",
+          "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+          "blob_sha": null,
+          "line_start": null,
+          "line_end": null
+        },
+        "epistemic_status": "observed",
+        "content_identity": {
+          "identity_status": "immutable_revision"
+        },
+        "excerpt": "Builds a derived graph from repository catalog, artifacts, relationships, components, review bundles, and four append-only ledgers; links recommendations to implementation changes and runs to created records.",
+        "limitations": []
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json"
+      ]
+    },
+    {
+      "node_id": "evidence:EV-REG-GRAPH-CI-PASS-001",
+      "node_type": "evidence",
+      "label": "EV-REG-GRAPH-CI-PASS-001",
+      "status": "observed",
+      "attributes": {
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "evidence_type": "workflow_run",
+        "source": {
+          "source_type": "github_workflow",
+          "repository_id": "github:1501606606",
+          "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+          "path": null,
+          "locator": "GitHub Actions workflow run 50983255680",
+          "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50983255680",
+          "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+          "blob_sha": null,
+          "line_start": null,
+          "line_end": null
+        },
+        "epistemic_status": "observed",
+        "content_identity": {
+          "identity_status": "immutable_revision"
+        },
+        "excerpt": "Pull-request CI passed on commit 2937fbd1f57c2bc3011e2223cd72f9199ae575c7; Registry, relationship, generated graph, committed graph snapshot, review evidence, pytest, index generation, and report rendering all succeeded.",
+        "limitations": [
+          "PR workflow pass is verified; the matching push workflow may still be running."
+        ]
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json"
+      ]
+    },
+    {
+      "node_id": "evidence:EV-REG-GRAPH-CI-PUSH-PENDING-001",
+      "node_type": "evidence",
+      "label": "EV-REG-GRAPH-CI-PUSH-PENDING-001",
+      "status": "observed",
+      "attributes": {
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "evidence_type": "workflow_run",
+        "source": {
+          "source_type": "github_workflow",
+          "repository_id": "github:1501606606",
+          "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+          "path": null,
+          "locator": "GitHub Actions workflow run 50983248318",
+          "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50983248318",
+          "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+          "blob_sha": null,
+          "line_start": null,
+          "line_end": null
+        },
+        "epistemic_status": "observed",
+        "content_identity": {
+          "identity_status": "immutable_revision"
+        },
+        "excerpt": "Push CI for the same head commit was still in progress at observation; not represented as passed.",
+        "limitations": [
+          "PR workflow pass is verified; the matching push workflow may still be running."
+        ]
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json"
+      ]
+    },
+    {
+      "node_id": "evidence:EV-REG-GRAPH-EXPLORER-001",
+      "node_type": "evidence",
+      "label": "dashboard/graph.html",
+      "status": "observed",
+      "attributes": {
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "evidence_type": "file_content",
+        "source": {
+          "source_type": "github_file",
+          "repository_id": "github:1501606606",
+          "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+          "path": "dashboard/graph.html",
+          "locator": "workspace/owner-wide-inventory@2937fbd1f57c2bc3011e2223cd72f9199ae575c7:dashboard/graph.html",
+          "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/dashboard/graph.html",
+          "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+          "blob_sha": null,
+          "line_start": null,
+          "line_end": null
+        },
+        "epistemic_status": "observed",
+        "content_identity": {
+          "identity_status": "immutable_revision"
+        },
+        "excerpt": "Read-only graph explorer with node search/type filtering, direct-neighborhood visualization, node attributes, and edge provenance.",
+        "limitations": []
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json"
+      ]
+    },
+    {
+      "node_id": "evidence:EV-REG-GRAPH-SCHEMA-001",
+      "node_type": "evidence",
+      "label": "schemas/knowledge-graph.schema.json",
+      "status": "observed",
+      "attributes": {
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "evidence_type": "file_content",
+        "source": {
+          "source_type": "github_file",
+          "repository_id": "github:1501606606",
+          "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+          "path": "schemas/knowledge-graph.schema.json",
+          "locator": "workspace/owner-wide-inventory@2937fbd1f57c2bc3011e2223cd72f9199ae575c7:schemas/knowledge-graph.schema.json",
+          "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/schemas/knowledge-graph.schema.json",
+          "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+          "blob_sha": null,
+          "line_start": null,
+          "line_end": null
+        },
+        "epistemic_status": "observed",
+        "content_identity": {
+          "identity_status": "immutable_revision"
+        },
+        "excerpt": "Versioned graph envelope, typed node and edge contracts, namespaced identities, and provenance fields.",
+        "limitations": []
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json"
+      ]
+    },
+    {
+      "node_id": "evidence:EV-REG-GRAPH-SNAPSHOT-001",
+      "node_type": "evidence",
+      "label": "registry/graph/graph.json",
+      "status": "observed",
+      "attributes": {
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "evidence_type": "file_content",
+        "source": {
+          "source_type": "github_file",
+          "repository_id": "github:1501606606",
+          "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+          "path": "registry/graph/graph.json",
+          "locator": "workspace/owner-wide-inventory@2937fbd1f57c2bc3011e2223cd72f9199ae575c7:registry/graph/graph.json",
+          "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/registry/graph/graph.json",
+          "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+          "blob_sha": null,
+          "line_start": null,
+          "line_end": null
+        },
+        "epistemic_status": "observed",
+        "content_identity": {
+          "identity_status": "immutable_revision"
+        },
+        "excerpt": "Committed derived snapshot: 375 nodes and 339 edges; includes 191 repositories, 17 artifacts, 6 components, 7 candidate relationships, review/evidence/finding/recommendation/validation/change/idea/coverage nodes.",
+        "limitations": []
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json"
+      ]
+    },
+    {
       "node_id": "evidence:EV-REG-INDEX-CI-001",
       "node_type": "evidence",
       "label": "EV-REG-INDEX-CI-001",
@@ -3080,6 +3412,33 @@
       ]
     },
     {
+      "node_id": "finding:FIND-REG-GRAPH-001",
+      "node_type": "finding",
+      "label": "The Registry now has a typed, provenance-linked graph projection and read-only explorer connecting repository inventory, artifacts, components, relationship candidates, review runs, evidence, findings, recommendations, validations, changes, ideas, and coverage records.",
+      "status": "open",
+      "attributes": {
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "workstream": "E",
+        "repository_id": "github:1501606606",
+        "category": "strength",
+        "statement": "The Registry now has a typed, provenance-linked graph projection and read-only explorer connecting repository inventory, artifacts, components, relationship candidates, review runs, evidence, findings, recommendations, validations, changes, ideas, and coverage records.",
+        "epistemic_status": "observed",
+        "severity": "medium",
+        "confidence": 1,
+        "impact": "Provides traceable navigation from source artifacts and review evidence through recommendations and implementation records while retaining the Registry's source-of-truth boundaries.",
+        "scope_limitations": [
+          "The graph is a derived snapshot, not an independently authoritative database.",
+          "Only existing explicit references produce edges; missing relationships are not inferred.",
+          "The current work was scoped to Registry engineering, not a full A–G review.",
+          "The push-triggered CI run for the latest head was still running."
+        ],
+        "disposition": "open"
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/findings.json"
+      ]
+    },
+    {
       "node_id": "finding:FIND-REG-INDEX-001",
       "node_type": "finding",
       "label": "The Registry now has a deterministic derived index and Markdown report generator with a separate schema and tests; source run bundles and append-only ledgers remain designated as authoritative.",
@@ -3346,6 +3705,38 @@
         ],
         "status": "scratchpad_only",
         "speculative": true
+      },
+      "source_refs": [
+        "registry/logs/ideas.json"
+      ]
+    },
+    {
+      "node_id": "idea:IDEA-REG-2026-12-22-GRAPH-001",
+      "node_type": "idea",
+      "label": "Extend the typed graph with explicit contribution-candidate, decision-disposition, and migration/supersession lineage nodes only after stable source schemas and validation rules exist; preserve candidate versus accepted versus implemented distinctions.",
+      "status": "scratchpad_only",
+      "attributes": {
+        "idea_id": "IDEA-REG-2026-12-22-GRAPH-001",
+        "created_at": "2026-12-22T05:42:31.364Z",
+        "origin": "Registry knowledge graph implementation RUN-REG-2026-12-22-GRAPH-001",
+        "source_refs": [
+          "schemas/knowledge-graph.schema.json",
+          "scripts/build_knowledge_graph.py",
+          "registry/graph/graph.json"
+        ],
+        "affected_projects": [
+          "Repository-Registry"
+        ],
+        "idea": "Extend the typed graph with explicit contribution-candidate, decision-disposition, and migration/supersession lineage nodes only after stable source schemas and validation rules exist; preserve candidate versus accepted versus implemented distinctions.",
+        "confidence": "medium",
+        "maturity": "design_proposal",
+        "validation_needed": [
+          "Inspect contribution-candidate and decision record shapes",
+          "Define lifecycle edge semantics and status transition invariants",
+          "Add referential-integrity and provenance tests before projecting new edge families"
+        ],
+        "status": "scratchpad_only",
+        "speculative": false
       },
       "source_refs": [
         "registry/logs/ideas.json"
@@ -3851,6 +4242,47 @@
       "source_refs": [
         "registry/logs/recommendations.json",
         "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/recommendations.json"
+      ]
+    },
+    {
+      "node_id": "recommendation:REC-REG-007",
+      "node_type": "recommendation",
+      "label": "Keep the knowledge graph generated, provenance-linked, validated, and read-only while expanding typed outcome traceability",
+      "status": "accepted",
+      "attributes": {
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "workstream": "E",
+        "title": "Keep the knowledge graph generated, provenance-linked, validated, and read-only while expanding typed outcome traceability",
+        "rationale": "The first graph version provides namespaced nodes and directed edges with source-record provenance. Subsequent work should add more explicit lifecycle and decision mappings only where source records support them.",
+        "target_repository_ids": [
+          "github:1501606606"
+        ],
+        "priority": "P1",
+        "impact": "Improves auditability and cross-project discovery without conflating candidate relationships with verified compatibility.",
+        "effort": "M",
+        "dependencies": [
+          "Continue recording implementation references in recommendation and changelog ledgers",
+          "Keep graph schema and semantic validator synchronized with new node/edge families"
+        ],
+        "risks": [
+          "Stale generated snapshots",
+          "Over-inference from incomplete source records",
+          "Graph complexity outgrowing the current neighborhood explorer"
+        ],
+        "status": "accepted",
+        "disposition_rationale": "User authorized proceeding with graph development; initial implementation committed to the existing workspace branch. Draft PR remains unmerged.",
+        "implementation_refs": [
+          "CHG-REG-2026-12-22-GRAPH-001"
+        ],
+        "recommendation_id": "REC-REG-007",
+        "created_at": "2026-12-22T05:42:31.364Z",
+        "source": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+        "target_repository": "bradgeigermanager-sketch/Repository-Registry"
+      },
+      "source_refs": [
+        "registry/logs/recommendations.json",
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/recommendations.json"
       ]
     },
     {
@@ -10232,6 +10664,78 @@
       ]
     },
     {
+      "node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "node_type": "review_run",
+      "label": "RUN-REG-2026-12-22-GRAPH-001",
+      "status": "partial",
+      "attributes": {
+        "overall_outcome": "partial",
+        "started_at": "2026-12-22T05:42:31.364Z",
+        "completed_at": "2026-12-22T05:43:09.846Z",
+        "trigger": "user_requested",
+        "blockers": [
+          "Workstream A–D, F, and G were not attempted; this is not a complete coordinated review.",
+          "Owner-wide inventory was not refreshed.",
+          "Latest push CI run was pending at observation."
+        ],
+        "inventory_coverage": {
+          "scope": "Not performed; this was a focused Registry graph engineering task.",
+          "completeness": "unknown",
+          "pages_attempted": 0,
+          "pagination_exhausted": false,
+          "repository_count": 0,
+          "limitations": [
+            "No owner-wide inventory was attempted in this task."
+          ]
+        },
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "scheduled_at": null,
+        "scope_attempted": [
+          "Repository-Registry typed knowledge graph and explorer"
+        ],
+        "repositories_inspected": [
+          {
+            "repository": "bradgeigermanager-sketch/Repository-Registry",
+            "branch": "workspace/owner-wide-inventory",
+            "commit": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7"
+          }
+        ],
+        "artifacts_reviewed": [
+          "schemas/knowledge-graph.schema.json",
+          "scripts/build_knowledge_graph.py",
+          "scripts/validate_knowledge_graph.py",
+          "tests/test_knowledge_graph.py",
+          "registry/graph/graph.json",
+          "dashboard/graph.html",
+          ".github/workflows/ci.yml",
+          "docs/KNOWLEDGE_GRAPH.md"
+        ],
+        "artifacts_inventoried": [],
+        "findings": [
+          "The Registry now has a typed, provenance-linked graph projection and read-only explorer connecting repository inventory, artifacts, components, relationship candidates, review runs, evidence, findings, recommendations, validations, changes, ideas, and coverage records."
+        ],
+        "recommendations_created": [
+          "REC-REG-007"
+        ],
+        "changelog_entries": [
+          "CHG-REG-2026-12-22-GRAPH-001"
+        ],
+        "idea_entries": [
+          "IDEA-REG-2026-12-22-GRAPH-001"
+        ],
+        "validation": [
+          "PR workflow run 50983255680 passed on 2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+          "Push workflow run 50983248318 remained in progress at observation."
+        ],
+        "outcome": "partial",
+        "notes": "Focused Registry engineering task; not a full A–G coordinated review."
+      },
+      "source_refs": [
+        "registry/logs/runs.json",
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/run.json"
+      ]
+    },
+    {
       "node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
       "node_type": "review_run",
       "label": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
@@ -10591,6 +11095,62 @@
       },
       "source_refs": [
         "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/validations.json"
+      ]
+    },
+    {
+      "node_id": "validation:VAL-REG-GRAPH-CI-PR-001",
+      "node_type": "validation",
+      "label": "VAL-REG-GRAPH-CI-PR-001",
+      "status": "passed",
+      "attributes": {
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "target": {
+          "kind": "workflow",
+          "identifier": "GitHub Actions PR run 50983255680",
+          "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7"
+        },
+        "method": {
+          "kind": "ci_workflow",
+          "name": "Registry validation workflow including graph build, graph snapshot validation, evidence validation, pytest, index and report rendering",
+          "command": null
+        },
+        "status": "passed",
+        "observed_at": "2026-12-22T05:42:31.364Z",
+        "finished_at": "2026-12-22T05:42:31.364Z",
+        "result_summary": "Pull-request workflow completed successfully; all validation and test steps passed.",
+        "limitations": []
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/validations.json"
+      ]
+    },
+    {
+      "node_id": "validation:VAL-REG-GRAPH-CI-PUSH-001",
+      "node_type": "validation",
+      "label": "VAL-REG-GRAPH-CI-PUSH-001",
+      "status": "pending",
+      "attributes": {
+        "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "target": {
+          "kind": "workflow",
+          "identifier": "GitHub Actions push run 50983248318",
+          "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7"
+        },
+        "method": {
+          "kind": "ci_workflow",
+          "name": "Registry validation workflow",
+          "command": null
+        },
+        "status": "pending",
+        "observed_at": "2026-12-22T05:42:31.364Z",
+        "finished_at": null,
+        "result_summary": "Push-triggered workflow was in progress at the last status check.",
+        "limitations": [
+          "Do not treat as passed until terminal success is observed."
+        ]
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/validations.json"
       ]
     },
     {
@@ -11371,6 +11931,20 @@
       }
     },
     {
+      "edge_id": "edge:2302ffc8c6118cbe",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-CI-PUSH-PENDING-001",
+      "edge_type": "collected_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:2366003ec2e66a00",
       "source_node_id": "relationship:REL-RP-SM-001",
       "target_node_id": "repository:github:1500192889",
@@ -11455,6 +12029,20 @@
       }
     },
     {
+      "edge_id": "edge:2744ec30da87a449",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-SNAPSHOT-001",
+      "edge_type": "collected_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:27aa0428c5784df3",
       "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
       "target_node_id": "change:CHG-REG-2026-12-22-001",
@@ -11521,6 +12109,20 @@
         "source_record_id": "EV-REG-CI-OBS-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/evidence.json",
         "source_revision": "d5bcbad769f415623a841b495fe59bec9a2c652e",
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:29a9d1c6db62f99d",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "validation:VAL-REG-GRAPH-CI-PUSH-001",
+      "edge_type": "has_validation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/validations.json",
+        "source_revision": null,
         "epistemic_status": "observed"
       }
     },
@@ -11763,6 +12365,20 @@
       }
     },
     {
+      "edge_id": "edge:3449e5ea0502c01e",
+      "source_node_id": "recommendation:REC-REG-007",
+      "target_node_id": "evidence:EV-REG-GRAPH-SCHEMA-001",
+      "edge_type": "supported_by_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "REC-REG-007",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/recommendations.json",
+        "source_revision": null,
+        "epistemic_status": "source_claim"
+      }
+    },
+    {
       "edge_id": "edge:3652817853282967",
       "source_node_id": "review_run:RUN-REG-2026-12-21-001",
       "target_node_id": "repository:github:1501606606",
@@ -11828,6 +12444,20 @@
       "provenance": {
         "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:3a036ae41b95aaa1",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "recommendation:REC-REG-007",
+      "edge_type": "produced_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/recommendations.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -12010,6 +12640,20 @@
       "provenance": {
         "source_record_id": "VAL-REG-INDEX-CI-003",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/validations.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:495d4281bf25946b",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "validation:VAL-REG-GRAPH-CI-PR-001",
+      "edge_type": "has_validation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/validations.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -12222,6 +12866,20 @@
         "source_path": "registry/logs/recommendations.json",
         "source_revision": null,
         "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:57f050f92b8b96ec",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "change:CHG-REG-2026-12-22-GRAPH-001",
+      "edge_type": "run_recorded_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -12477,6 +13135,20 @@
       }
     },
     {
+      "edge_id": "edge:690de67cc7ce61d6",
+      "source_node_id": "finding:FIND-REG-GRAPH-001",
+      "target_node_id": "repository:github:1501606606",
+      "edge_type": "finding_about_repository",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "FIND-REG-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/findings.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:69f63cdd240e9c0d",
       "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
       "target_node_id": "repository:github:1501606606",
@@ -12515,6 +13187,20 @@
         "source_record_id": "RUN-REG-2026-12-18-001",
         "source_path": "registry/logs/runs.json",
         "source_revision": "32b5b87abf3b5d53dcf4433b6c6b1ed21ab9b37a",
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:6c640f5ec0eb1eb6",
+      "source_node_id": "evidence:EV-REG-GRAPH-BUILDER-001",
+      "target_node_id": "repository:github:1501606606",
+      "edge_type": "evidence_about_repository",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "EV-REG-GRAPH-BUILDER-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
         "epistemic_status": "observed"
       }
     },
@@ -12659,6 +13345,20 @@
       }
     },
     {
+      "edge_id": "edge:763b7d621f1600c4",
+      "source_node_id": "finding:FIND-REG-GRAPH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-SCHEMA-001",
+      "edge_type": "supported_by_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "FIND-REG-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/findings.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:76474f286e05bde1",
       "source_node_id": "review_run:RUN-REG-2026-12-17-001",
       "target_node_id": "recommendation:REC-MEM-002",
@@ -12684,6 +13384,20 @@
         "source_path": "registry/registry.json#/components",
         "source_revision": null,
         "epistemic_status": "hypothesis"
+      }
+    },
+    {
+      "edge_id": "edge:770054d3a54b8d58",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-SCHEMA-001",
+      "edge_type": "collected_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -12869,6 +13583,20 @@
       }
     },
     {
+      "edge_id": "edge:7f05a043722a4702",
+      "source_node_id": "evidence:EV-REG-GRAPH-SNAPSHOT-001",
+      "target_node_id": "repository:github:1501606606",
+      "edge_type": "evidence_about_repository",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "EV-REG-GRAPH-SNAPSHOT-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:7f4ab3b051ab91bb",
       "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
       "target_node_id": "evidence:EV-REG-INDEX-CI-PASS-001",
@@ -12878,6 +13606,20 @@
       "provenance": {
         "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:7f5ba74f4f383400",
+      "source_node_id": "finding:FIND-REG-GRAPH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-EXPLORER-001",
+      "edge_type": "supported_by_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "FIND-REG-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/findings.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -13009,6 +13751,20 @@
       }
     },
     {
+      "edge_id": "edge:8466f59181e2ff3d",
+      "source_node_id": "finding:FIND-REG-GRAPH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-SNAPSHOT-001",
+      "edge_type": "supported_by_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "FIND-REG-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/findings.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:85030648b0642b27",
       "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
       "target_node_id": "evidence:EV-REG-DASH-CI-PASS-005",
@@ -13033,6 +13789,20 @@
         "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/findings.json",
         "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:859b893d08569d9c",
+      "source_node_id": "evidence:EV-REG-GRAPH-SCHEMA-001",
+      "target_node_id": "repository:github:1501606606",
+      "edge_type": "evidence_about_repository",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "EV-REG-GRAPH-SCHEMA-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
         "epistemic_status": "observed"
       }
     },
@@ -13163,6 +13933,20 @@
       }
     },
     {
+      "edge_id": "edge:8c96bd63fcf605f8",
+      "source_node_id": "validation:VAL-REG-GRAPH-CI-PUSH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-CI-PUSH-PENDING-001",
+      "edge_type": "supported_by_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "VAL-REG-GRAPH-CI-PUSH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/validations.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:8d6b12630f4b809a",
       "source_node_id": "relationship:REL-RP-NX-001",
       "target_node_id": "repository:github:1437813835",
@@ -13174,6 +13958,20 @@
         "source_path": "registry/registry.json#/relationships",
         "source_revision": null,
         "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:8e807de6d6306d0c",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-EXPLORER-001",
+      "edge_type": "collected_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -13270,6 +14068,20 @@
       "provenance": {
         "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:92c1e1bfb21b8733",
+      "source_node_id": "validation:VAL-REG-GRAPH-CI-PR-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-CI-PASS-001",
+      "edge_type": "supported_by_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "VAL-REG-GRAPH-CI-PR-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/validations.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -13625,6 +14437,20 @@
       }
     },
     {
+      "edge_id": "edge:a083e616e7cc40f1",
+      "source_node_id": "recommendation:REC-REG-007",
+      "target_node_id": "evidence:EV-REG-GRAPH-SNAPSHOT-001",
+      "edge_type": "supported_by_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "REC-REG-007",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/recommendations.json",
+        "source_revision": null,
+        "epistemic_status": "source_claim"
+      }
+    },
+    {
       "edge_id": "edge:a18814637123c3d7",
       "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
       "target_node_id": "coverage:COV-REG-INDEX-B-001",
@@ -13635,6 +14461,20 @@
         "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json",
         "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:a1cf623cb8c78ce8",
+      "source_node_id": "evidence:EV-REG-GRAPH-EXPLORER-001",
+      "target_node_id": "repository:github:1501606606",
+      "edge_type": "evidence_about_repository",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "EV-REG-GRAPH-EXPLORER-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
         "epistemic_status": "observed"
       }
     },
@@ -13737,6 +14577,20 @@
       }
     },
     {
+      "edge_id": "edge:a5ffa39c0f4158fe",
+      "source_node_id": "recommendation:REC-REG-007",
+      "target_node_id": "evidence:EV-REG-GRAPH-EXPLORER-001",
+      "edge_type": "supported_by_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "REC-REG-007",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/recommendations.json",
+        "source_revision": null,
+        "epistemic_status": "source_claim"
+      }
+    },
+    {
       "edge_id": "edge:a6a95cffd7587f7d",
       "source_node_id": "idea:IDEA-REG-2026-12-21-INDEX-001",
       "target_node_id": "repository:github:1501606606",
@@ -13789,6 +14643,20 @@
         "source_record_id": "github:1253860515:main:exif.py:f8cf3cf8cf66485dea82b494e5ae848c3331dccb",
         "source_path": "registry/registry.json#/artifacts",
         "source_revision": "f8cf3cf8cf66485dea82b494e5ae848c3331dccb",
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:aa24fcf49e050de4",
+      "source_node_id": "change:CHG-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "repository:github:1501606606",
+      "edge_type": "change_in_repository",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "CHG-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/logs/changelog.json",
+        "source_revision": null,
         "epistemic_status": "observed"
       }
     },
@@ -13975,6 +14843,20 @@
       }
     },
     {
+      "edge_id": "edge:b122730891c0fc8a",
+      "source_node_id": "evidence:EV-REG-GRAPH-CI-PUSH-PENDING-001",
+      "target_node_id": "repository:github:1501606606",
+      "edge_type": "evidence_about_repository",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "EV-REG-GRAPH-CI-PUSH-PENDING-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:b1c3699b66f20ab9",
       "source_node_id": "review_run:RUN-REG-2026-12-17-001",
       "target_node_id": "change:CHG-REG-2026-12-17-001",
@@ -14087,6 +14969,20 @@
       }
     },
     {
+      "edge_id": "edge:b6e40436c79c0161",
+      "source_node_id": "recommendation:REC-REG-007",
+      "target_node_id": "change:CHG-REG-2026-12-22-GRAPH-001",
+      "edge_type": "recommendation_implemented_by_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "REC-REG-007",
+        "source_path": "registry/logs/recommendations.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:b73f37574d449352",
       "source_node_id": "finding:FIND-REG-INDEX-001",
       "target_node_id": "evidence:EV-REG-INDEX-TESTS-001",
@@ -14138,6 +15034,20 @@
       "provenance": {
         "source_record_id": "CHG-REG-2026-12-21-DASH-001",
         "source_path": "registry/logs/changelog.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:bab5d100412db067",
+      "source_node_id": "finding:FIND-REG-GRAPH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-CI-PASS-001",
+      "edge_type": "supported_by_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "FIND-REG-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/findings.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -14549,6 +15459,34 @@
       }
     },
     {
+      "edge_id": "edge:cde1c2a70ee0e03f",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "idea:IDEA-REG-2026-12-22-GRAPH-001",
+      "edge_type": "run_recorded_idea",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:ceea2f66125b68d7",
+      "source_node_id": "recommendation:REC-REG-007",
+      "target_node_id": "repository:github:1501606606",
+      "edge_type": "recommendation_targets_repository",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "REC-REG-007",
+        "source_path": "registry/logs/recommendations.json",
+        "source_revision": null,
+        "epistemic_status": "source_claim"
+      }
+    },
+    {
       "edge_id": "edge:cf08c7f190df55d5",
       "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
       "target_node_id": "change:CHG-REG-2026-12-21-INDEX-001",
@@ -14647,6 +15585,20 @@
       }
     },
     {
+      "edge_id": "edge:d25af3d2689f9f73",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "recommendation:REC-REG-007",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:d278b4da29f69cb0",
       "source_node_id": "review_run:RUN-REG-2026-12-21-001",
       "target_node_id": "repository:github:1485325778",
@@ -14699,6 +15651,20 @@
         "source_record_id": "EV-REG-DASH-CI-PASS-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/evidence.json",
         "source_revision": "89af960258f96e8f789e7686712254677a74d121",
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:d5b69e7518b88afc",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-BUILDER-001",
+      "edge_type": "collected_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": null,
         "epistemic_status": "observed"
       }
     },
@@ -15179,6 +16145,20 @@
       }
     },
     {
+      "edge_id": "edge:e4081d57f00cb866",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "coverage:COV-REG-2026-12-22-GRAPH-001-E",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:e57070b853c2aed9",
       "source_node_id": "idea:IDEA-REG-2026-12-22-001",
       "target_node_id": "repository:github:1500192889",
@@ -15221,6 +16201,34 @@
       }
     },
     {
+      "edge_id": "edge:e6d823da1d7234c6",
+      "source_node_id": "recommendation:REC-REG-007",
+      "target_node_id": "evidence:EV-REG-GRAPH-BUILDER-001",
+      "edge_type": "supported_by_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "REC-REG-007",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/recommendations.json",
+        "source_revision": null,
+        "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:e6fe149b42e4e732",
+      "source_node_id": "evidence:EV-REG-GRAPH-CI-PASS-001",
+      "target_node_id": "repository:github:1501606606",
+      "edge_type": "evidence_about_repository",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "EV-REG-GRAPH-CI-PASS-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:e85516ca3b93f164",
       "source_node_id": "recommendation:REC-REG-005",
       "target_node_id": "change:CHG-REG-2026-12-21-INDEX-001",
@@ -15260,6 +16268,20 @@
         "source_path": "registry/logs/recommendations.json",
         "source_revision": null,
         "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:eb05b38de4a4dec8",
+      "source_node_id": "finding:FIND-REG-GRAPH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-BUILDER-001",
+      "edge_type": "supported_by_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "FIND-REG-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/findings.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -15342,6 +16364,20 @@
       "provenance": {
         "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:f388bcdea6b727e7",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "finding:FIND-REG-GRAPH-001",
+      "edge_type": "produced_finding",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/findings.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -15431,6 +16467,20 @@
       }
     },
     {
+      "edge_id": "edge:f92b46580fcd575b",
+      "source_node_id": "idea:IDEA-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "repository:github:1501606606",
+      "edge_type": "idea_affects_repository",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "IDEA-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/logs/ideas.json",
+        "source_revision": null,
+        "epistemic_status": "hypothesis"
+      }
+    },
+    {
       "edge_id": "edge:facc4c93c66e94f5",
       "source_node_id": "recommendation:REC-REG-006",
       "target_node_id": "repository:github:1501606606",
@@ -15442,6 +16492,20 @@
         "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/recommendations.json",
         "source_revision": null,
         "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:fefcbfc4ed25c69b",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-GRAPH-001",
+      "target_node_id": "evidence:EV-REG-GRAPH-CI-PASS-001",
+      "edge_type": "collected_evidence",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-GRAPH-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-GRAPH-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -15489,38 +16553,38 @@
   ],
   "summary": {
     "nodes_artifact": 17,
-    "nodes_change": 28,
+    "nodes_change": 29,
     "nodes_component": 6,
-    "nodes_coverage": 21,
-    "nodes_evidence": 26,
-    "nodes_finding": 6,
-    "nodes_idea": 11,
-    "nodes_recommendation": 23,
+    "nodes_coverage": 22,
+    "nodes_evidence": 32,
+    "nodes_finding": 7,
+    "nodes_idea": 12,
+    "nodes_recommendation": 24,
     "nodes_relationship": 7,
     "nodes_repository": 191,
-    "nodes_review_run": 24,
-    "nodes_validation": 15,
-    "edges_has_coverage_record": 21,
-    "edges_has_validation": 15,
-    "edges_change_in_repository": 28,
-    "edges_evidence_about_repository": 26,
-    "edges_collected_evidence": 26,
+    "nodes_review_run": 25,
+    "nodes_validation": 17,
+    "edges_has_coverage_record": 22,
+    "edges_has_validation": 17,
+    "edges_change_in_repository": 29,
+    "edges_evidence_about_repository": 32,
+    "edges_collected_evidence": 32,
     "edges_relationship_source_repository": 7,
     "edges_supported_by_artifact": 11,
-    "edges_finding_about_repository": 6,
-    "edges_supported_by_evidence": 35,
+    "edges_finding_about_repository": 7,
+    "edges_supported_by_evidence": 46,
     "edges_run_inspected_repository": 20,
-    "edges_idea_affects_repository": 20,
-    "edges_recommendation_implemented_by_change": 3,
+    "edges_idea_affects_repository": 21,
+    "edges_recommendation_implemented_by_change": 4,
     "edges_derived_from_artifact": 17,
     "edges_owns_artifact": 17,
-    "edges_run_recorded_change": 8,
+    "edges_run_recorded_change": 9,
     "edges_relationship_target_repository": 7,
-    "edges_run_created_recommendation": 16,
-    "edges_run_recorded_idea": 9,
+    "edges_run_created_recommendation": 17,
+    "edges_run_recorded_idea": 10,
+    "edges_produced_recommendation": 4,
     "edges_candidate_target_repository": 15,
-    "edges_produced_finding": 6,
-    "edges_recommendation_targets_repository": 23,
-    "edges_produced_recommendation": 3
+    "edges_produced_finding": 7,
+    "edges_recommendation_targets_repository": 24
   }
 }
