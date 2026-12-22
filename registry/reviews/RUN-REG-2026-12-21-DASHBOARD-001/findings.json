@@ -20,5 +20,24 @@
       "Latest index generation and current documentation commits await CI validation."
     ],
     "disposition": "open"
+  },
+  {
+    "finding_id": "FIND-REG-DASH-VALIDATION-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "defect",
+    "statement": "The initial dashboard run bundle used pending for ledger persistence, but the schema's allowed states require not_attempted or persisted_unverified until readback, followed by persisted_verified. The bundle was corrected after all four ledgers were remotely read back.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-DASH-CI-FAIL-001"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "The evidence validator failed before pytest and index/report checks; schema-compliant ledger states are required for every run bundle.",
+    "scope_limitations": [
+      "The defect was in the new run record status value, not in the dashboard UI."
+    ],
+    "disposition": "resolved"
   }
 ]
