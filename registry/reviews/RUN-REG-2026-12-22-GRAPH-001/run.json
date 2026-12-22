@@ -4,7 +4,7 @@
   "trigger": "user_requested",
   "scheduled_at": null,
   "started_at": "2026-12-22T05:42:31.364Z",
-  "completed_at": "2026-12-22T05:42:31.364Z",
+  "completed_at": "2026-12-22T05:43:09.846Z",
   "timezone": "America/Denver",
   "overall_outcome": "partial",
   "lane_coverage": [
@@ -85,14 +85,14 @@
     "VAL-REG-GRAPH-CI-PUSH-001"
   ],
   "ledger_persistence": {
-    "changelog": "not_attempted",
-    "recommendations": "not_attempted",
-    "ideas_scratchpad": "not_attempted",
-    "review_runs": "not_attempted",
-    "readback_verified": false,
-    "commit_sha": null,
+    "changelog": "persisted_verified",
+    "recommendations": "persisted_verified",
+    "ideas_scratchpad": "persisted_verified",
+    "review_runs": "persisted_verified",
+    "readback_verified": true,
+    "commit_sha": "9ec405d9ed37a95a1bf466b4502f4156cfafde36",
     "limitations": [
-      "Ledger append and remote readback are the next persistence step."
+      "Latest Registry push CI for the ledger commits is still running; persistence readback is independently verified."
     ]
   },
   "blockers": [
