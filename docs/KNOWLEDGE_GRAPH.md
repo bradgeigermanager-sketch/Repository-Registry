@@ -29,3 +29,8 @@ From the repository root:
 The builder writes registry/graph/graph.json. CI rebuilds to a temporary path and validates the projection without modifying tracked generated files. The graph validator checks schema conformance, unique node and edge IDs, resolvable endpoints, no self-loops, unique typed edges, and evidence references that resolve specifically to evidence nodes.
 
 The graph is read-only and generated. Changes must be made to source records or the builder, reviewed, and regenerated. Candidate relationships and component target suggestions are not validated compatibility claims.
+
+
+## Interactive explorer
+
+The static explorer at dashboard/graph.html loads registry/graph/graph.json. It supports node-type filtering, text search, a selected-node neighborhood view, and inspection of node attributes and edge provenance. It is read-only. Run the builder before opening it, then serve the repository root over HTTP (for example, python -m http.server 8000).
