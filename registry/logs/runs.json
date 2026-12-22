@@ -939,6 +939,26 @@
       ],
       "outcome": "partial",
       "notes": "Focused Registry dashboard implementation only; not a full scheduled A-G review."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001-CORR-001",
+      "record_type": "validation_correction_addendum",
+      "correction_of": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "started_at": "2026-12-21T22:10:00-07:00",
+      "completed_at": null,
+      "reason": "CI rejected the new run bundle because its ledger_persistence statuses used unsupported value pending.",
+      "additional_changes": [
+        "Corrected ledger_persistence to persisted_verified after remote readback of all four ledgers.",
+        "Added evidence EV-REG-DASH-CI-FAIL-001 and finding FIND-REG-DASH-VALIDATION-001.",
+        "Recorded failed validation VAL-REG-DASH-CI-FAIL-001 and queued retry VAL-REG-DASH-CI-003."
+      ],
+      "validation": [
+        "CI run 50980491788 failed in review evidence validator before pytest.",
+        "The four ledgers were remotely read back and their new records confirmed present.",
+        "Follow-up CI run 50980559913 was queued; no result claimed."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive correction; failed CI attempts remain part of validation history."
     }
   ]
 }
