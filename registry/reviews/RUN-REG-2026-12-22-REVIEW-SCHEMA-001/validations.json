@@ -1,0 +1,50 @@
+[
+  {
+    "validation_id": "VAL-REG-CI-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation CI",
+      "revision": "d5bcbad769f415623a841b495fe59bec9a2c652e"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation",
+      "command": null
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "finished_at": null,
+    "result_summary": "No workflow run record was returned by the available commit-scoped lookup; no pass is claimed.",
+    "evidence_refs": [
+      "EV-REG-CI-OBS-001"
+    ],
+    "limitations": [
+      "A workflow run may require a later query or a different listing route."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-FIXTURE-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "target": {
+      "kind": "schema",
+      "identifier": "fixtures/review-system/*.json",
+      "revision": "d5bcbad769f415623a841b495fe59bec9a2c652e"
+    },
+    "method": {
+      "kind": "manual_review",
+      "name": "Fixture and schema contract inspection",
+      "command": null
+    },
+    "status": "pending",
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "finished_at": null,
+    "result_summary": "Fixtures were authored and schema mappings corrected in code, but no local or CI execution result has yet been observed.",
+    "evidence_refs": [
+      "EV-REG-SCHEMA-NEW-001"
+    ],
+    "limitations": [
+      "Pending executable test run."
+    ]
+  }
+]
