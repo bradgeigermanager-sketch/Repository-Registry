@@ -462,6 +462,35 @@
         "Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System",
         "Research_Paper_-_Architectural_Paradigms_for_LLM_Long-Term_Memory_and_Operational_Automation_Using_GitHub_APIs.txt"
       ]
+    },
+    {
+      "recommendation_id": "REC-REG-004",
+      "created_at": "2026-12-21T21:00:00-07:00",
+      "workstream": "E",
+      "source": "User-approved Registry evidence-system proposal",
+      "source_revision": "workspace/owner-wide-inventory@c63b25fbd6738824888572cebd89fc6fffd7721b",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Adopt machine-checkable evidence-linked review records and workflow gates",
+      "rationale": "The existing Registry had generic run and review records but lacked a normalized contract linking findings to immutable evidence, review depth, validation targets, and verified ledger persistence. This system provides those contracts and semantic cross-reference checks.",
+      "priority": "high",
+      "impact": "Improves auditability, reproducibility, coverage truthfulness, and machine validation of daily review outcomes.",
+      "effort": "medium",
+      "dependencies": [
+        "Review evidence schemas",
+        "Semantic validator",
+        "CI integration",
+        "Daily automation adoption"
+      ],
+      "risks": [
+        "Legacy records cannot be retroactively assigned evidence that was never captured.",
+        "Schema strictness must evolve through explicit versioning rather than silent incompatible changes."
+      ],
+      "status": "accepted",
+      "disposition_rationale": "Implementation initiated on the existing Registry workspace branch; retain as draft until CI and PR review are complete.",
+      "implementation_refs": [
+        "CHG-REG-2026-12-22-001",
+        "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+      ]
     }
   ]
 }
