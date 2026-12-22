@@ -820,6 +820,27 @@
       ],
       "outcome": "partial",
       "notes": "Registry reporting-layer implementation only; not a full scheduled A-G review. Ledger readback to be verified."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-INDEX-001-CORR-001",
+      "record_type": "validation_correction_addendum",
+      "correction_of": "RUN-REG-2026-12-21-INDEX-001",
+      "started_at": "2026-12-21T21:28:00-07:00",
+      "completed_at": null,
+      "reason": "CI identified a mismatch between the required field and defined field in the review finding schema.",
+      "additional_changes": [
+        "Changed review-finding.schema.json required field from status to disposition.",
+        "Recorded failed CI run 50977161374 and its job log as evidence.",
+        "Added a follow-up PR validation run 50977336197 with pending status."
+      ],
+      "validation": [
+        "Legacy Registry validator passed in failed CI run 50977161374.",
+        "Review evidence validator failed because two existing finding records did not have the incorrectly required status field.",
+        "pytest was skipped after the validator failure.",
+        "New PR CI run 50977336197 was in progress at last observation."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive correction; failure remains in validation history and is not erased by the schema correction."
     }
   ]
 }
