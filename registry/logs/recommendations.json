@@ -491,6 +491,33 @@
         "CHG-REG-2026-12-22-001",
         "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
       ]
+    },
+    {
+      "recommendation_id": "REC-REG-005",
+      "created_at": "2026-12-21T21:25:00-07:00",
+      "workstream": "E",
+      "source": "User-approved Registry reporting-layer continuation",
+      "source_revision": "workspace/owner-wide-inventory@31b09506590c487eedc84979210aa2005dea7319",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Use a deterministic derived review index and report generator for daily review navigation",
+      "rationale": "The evidence bundles and append-only ledgers are authoritative but cumbersome to navigate. A rebuildable index and Markdown renderer provide consistent cross-run navigation without duplicating source records or upgrading partial evidence.",
+      "priority": "high",
+      "impact": "Improves daily review continuity, auditability, and reporting consistency.",
+      "effort": "small",
+      "dependencies": [
+        "CI validation of new reporting tests",
+        "Structured review bundle validator"
+      ],
+      "risks": [
+        "Derived index can become stale if not rebuilt",
+        "Incomplete run bundles must remain visible to validation tooling"
+      ],
+      "status": "accepted",
+      "disposition_rationale": "Implemented on the existing workspace branch; remain draft pending CI and review.",
+      "implementation_refs": [
+        "CHG-REG-2026-12-21-INDEX-001",
+        "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+      ]
     }
   ]
 }
