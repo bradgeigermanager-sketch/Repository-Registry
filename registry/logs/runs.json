@@ -1034,6 +1034,25 @@
       ],
       "outcome": "partial",
       "supersedes_note": "Additive dashboard capability record; source relationship catalog remains authoritative."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001-CORR-005",
+      "record_type": "latest_index_validation_pending_addendum",
+      "correction_of": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "started_at": "2026-12-21T22:35:00-07:00",
+      "completed_at": null,
+      "reason": "The refreshed three-run review index was committed and triggered a new CI run.",
+      "additional_changes": [
+        "Added evidence EV-REG-DASH-CI-PENDING-003.",
+        "Added validation VAL-REG-DASH-CI-007 with pending status.",
+        "Updated the run blocker to identify the exact latest index commit's CI run."
+      ],
+      "validation": [
+        "Push workflow run 50981257264 was in progress at observation on revision 8f5321114d3ef7979e9feac73a7c3830bd7c5395.",
+        "Prior CI passed for dashboard relationship code and tests on earlier revisions; no pass is inferred for this latest index refresh."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive pending-state record; no earlier successful or failed validation is overwritten."
     }
   ]
 }
