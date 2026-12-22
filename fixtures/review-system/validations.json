@@ -1,0 +1,24 @@
+[
+  {
+    "validation_id": "VAL-EXAMPLE-001",
+    "run_id": "RUN-EXAMPLE-001",
+    "target": {
+      "kind": "schema",
+      "identifier": "review-evidence.schema.json",
+      "revision": "1.0.0"
+    },
+    "method": {
+      "kind": "schema",
+      "name": "JSON Schema Draft 2020-12",
+      "command": null
+    },
+    "status": "passed",
+    "observed_at": "2026-12-21T17:00:00-07:00",
+    "finished_at": "2026-12-21T17:00:01-07:00",
+    "result_summary": "Example fixture schema validation.",
+    "evidence_refs": [
+      "EV-EXAMPLE-001"
+    ],
+    "limitations": []
+  }
+]
