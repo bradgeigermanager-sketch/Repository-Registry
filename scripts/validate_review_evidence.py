@@ -47,6 +47,22 @@ def validate_bundle(bundle: dict, label: str = "bundle") -> list[str]:
     recommendation_ids = {x.get("recommendation_id") for x in recommendations}
     coverage_records = bundle.get("coverage", [])
     coverage_ids = {x.get("coverage_id") for x in coverage_records}
+    run = bundle.get("run")
+    record_groups = [
+        ("evidence", evidence, "evidence_id"),
+        ("findings", findings, "finding_id"),
+        ("coverage", coverage_records, "coverage_id"),
+        ("validations", validations, "validation_id"),
+        ("recommendations", recommendations, "recommendation_id"),
+    ]
+    for group_name, records, id_field in record_groups:
+        identifiers = [item.get(id_field) for item in records]
+        if len(identifiers) != len(set(identifiers)):
+            errors.append(f"{label}: duplicate {group_name} identifiers")
+        if run:
+            for item in records:
+                if item.get("run_id") != run.get("run_id"):
+                    errors.append(f"{label}: {group_name} record {item.get(id_field)} has mismatched run_id")
     for finding in findings:
         for ref in finding.get("evidence_refs", []):
             if ref not in evidence_ids:
@@ -55,7 +71,10 @@ def validate_bundle(bundle: dict, label: str = "bundle") -> list[str]:
         for ref in validation.get("evidence_refs", []):
             if ref not in evidence_ids:
                 errors.append(f"{label}: validation {validation.get('validation_id')} references missing evidence {ref}")
-    run = bundle.get("run")
+    for recommendation in recommendations:
+        for ref in recommendation.get("evidence_refs", []):
+            if ref not in evidence_ids:
+                errors.append(f"{label}: recommendation {recommendation.get('recommendation_id')} references missing evidence {ref}")
     if run:
         for field, known in (("evidence_refs", evidence_ids), ("finding_refs", finding_ids),
                              ("validation_refs", validation_ids), ("recommendation_refs", recommendation_ids)):
