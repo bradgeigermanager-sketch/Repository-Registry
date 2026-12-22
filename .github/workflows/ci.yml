@@ -23,7 +23,7 @@ jobs:
       - run: python scripts/validate_registry.py
       - run: python scripts/validate_relationships.py
       - name: Build derived knowledge graph
-        run: python scripts/build_knowledge_graph.py --output "$RUNNER_TEMP/knowledge-graph.json"
+        run: python scripts/build_knowledge_graph.py --output "$RUNNER_TEMP/knowledge-graph.json" --source-revision "$GITHUB_SHA"
       - name: Validate derived knowledge graph
         run: python scripts/validate_knowledge_graph.py --graph "$RUNNER_TEMP/knowledge-graph.json"
       - name: Validate committed knowledge graph snapshot
