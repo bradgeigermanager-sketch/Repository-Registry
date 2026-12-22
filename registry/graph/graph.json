@@ -9735,6 +9735,14 @@
           "REC-SME-001",
           "REC-SME-002",
           "REC-REG-001"
+        ],
+        "changelog_entries": [
+          "CHG-REG-2026-12-17-001"
+        ],
+        "idea_entries": [
+          "IDEA-REG-001",
+          "IDEA-REG-002",
+          "IDEA-REG-003"
         ]
       },
       "source_refs": [
@@ -9780,6 +9788,14 @@
           "REC-RP-001",
           "REC-RP-002",
           "REC-REG-002"
+        ],
+        "changelog_entries": [
+          "CHG-SME-2026-12-18-001",
+          "CHG-REG-2026-12-18-001"
+        ],
+        "idea_entries": [
+          "IDEA-RP-001",
+          "IDEA-RP-002"
         ]
       },
       "source_refs": [
@@ -9793,7 +9809,10 @@
       "status": null,
       "attributes": {
         "started_at": "2026-12-18T18:15:33-07:00",
-        "completed_at": "2026-12-18T18:18:00-07:00"
+        "completed_at": "2026-12-18T18:18:00-07:00",
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -9806,7 +9825,10 @@
       "status": null,
       "attributes": {
         "started_at": "2026-12-18T18:18:00-07:00",
-        "completed_at": "2026-12-18T18:20:00-07:00"
+        "completed_at": "2026-12-18T18:20:00-07:00",
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -9824,7 +9846,10 @@
           "Final Registry derived-summary commit 3dc3c86040ab13ba70d8d72eaae24acbf922ebd3 awaits CI observation.",
           "Per-repository latest commits, branch inventories, open issues, and CI are incomplete outside five priority repositories.",
           "Private and complete collaborator/organization-member repository scope remains unverified."
-        ]
+        ],
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -9842,7 +9867,10 @@
           "Authenticated private and all collaborator/organization-member repository scope remains unverified.",
           "Per-repository branch/latest-commit/PR/issue/CI coverage remains partial beyond five priority repositories.",
           "The final Registry log/summary commits in this addendum will trigger a new CI run; the just-verified head 7d4b passed."
-        ]
+        ],
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -9855,7 +9883,10 @@
       "status": null,
       "attributes": {
         "started_at": "2026-12-18T18:24:00-07:00",
-        "completed_at": "2026-12-18T18:24:00-07:00"
+        "completed_at": "2026-12-18T18:24:00-07:00",
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -9868,7 +9899,10 @@
       "status": null,
       "attributes": {
         "started_at": "2026-12-18T18:24:00-07:00",
-        "completed_at": "2026-12-18T18:24:00-07:00"
+        "completed_at": "2026-12-18T18:24:00-07:00",
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -9893,7 +9927,9 @@
           "Private repository and collaborator/organization-member coverage remains unverified because authenticated /user/repos enumeration was not exposed by the connected listing operation.",
           "Latest commits, branches, PRs, issues, and CI observations remain populated for only a small subset of 191 repositories."
         ],
-        "recommendations_created": []
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -9935,6 +9971,12 @@
         ],
         "recommendations_created": [
           "REC-RP-2026-12-20-001"
+        ],
+        "changelog_entries": [
+          "CHG-REG-2026-12-20-001"
+        ],
+        "idea_entries": [
+          "IDEA-RP-2026-12-20-002"
         ]
       },
       "source_refs": [
@@ -9974,7 +10016,11 @@
           "E: Registry CI fails at validate_registry.py on head 86b9fee. Diagnosis: changelog has duplicate stable entry ID CHG-REG-2026-12-20-001 (two occurrences); other three ledgers have unique IDs. A non-destructive correction has been committed to the workspace branch: explicit disclosure and correction record plus schema/validator/test updates.",
           "F: connected API could not enumerate /users/.../repos or /search/repositories endpoints; list API previously returned 100 then 0. The historical 191-public-search snapshot is the best existing reference but no current full pagination was established."
         ],
-        "recommendations_created": []
+        "recommendations_created": [],
+        "changelog_entries": [
+          "CHG-REG-2026-12-21-001"
+        ],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -10003,6 +10049,12 @@
         ],
         "recommendations_created": [
           "REC-REG-006"
+        ],
+        "changelog_entries": [
+          "CHG-REG-2026-12-21-DASH-001"
+        ],
+        "idea_entries": [
+          "IDEA-REG-2026-12-21-DASH-001"
         ]
       },
       "source_refs": [
@@ -10017,7 +10069,10 @@
       "attributes": {
         "outcome": "partial",
         "started_at": "2026-12-21T22:10:00-07:00",
-        "completed_at": null
+        "completed_at": null,
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -10031,7 +10086,10 @@
       "attributes": {
         "outcome": "partial",
         "started_at": "2026-12-21T22:13:00-07:00",
-        "completed_at": null
+        "completed_at": null,
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -10045,7 +10103,10 @@
       "attributes": {
         "outcome": "partial",
         "started_at": "2026-12-21T22:20:00-07:00",
-        "completed_at": null
+        "completed_at": null,
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -10059,7 +10120,10 @@
       "attributes": {
         "outcome": "partial",
         "started_at": "2026-12-21T22:30:00-07:00",
-        "completed_at": null
+        "completed_at": null,
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -10073,7 +10137,10 @@
       "attributes": {
         "outcome": "partial",
         "started_at": "2026-12-21T22:35:00-07:00",
-        "completed_at": null
+        "completed_at": null,
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -10101,6 +10168,12 @@
         ],
         "recommendations_created": [
           "REC-REG-005"
+        ],
+        "changelog_entries": [
+          "CHG-REG-2026-12-21-INDEX-001"
+        ],
+        "idea_entries": [
+          "IDEA-REG-2026-12-21-INDEX-001"
         ]
       },
       "source_refs": [
@@ -10115,7 +10188,10 @@
       "attributes": {
         "outcome": "partial",
         "started_at": "2026-12-21T21:28:00-07:00",
-        "completed_at": null
+        "completed_at": null,
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -10129,7 +10205,10 @@
       "attributes": {
         "outcome": "partial",
         "started_at": "2026-12-21T21:32:00-07:00",
-        "completed_at": null
+        "completed_at": null,
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -10143,7 +10222,10 @@
       "attributes": {
         "outcome": "partial",
         "started_at": "2026-12-21T21:36:00-07:00",
-        "completed_at": null
+        "completed_at": null,
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -10175,6 +10257,12 @@
         ],
         "recommendations_created": [
           "REC-REG-004"
+        ],
+        "changelog_entries": [
+          "CHG-REG-2026-12-22-001"
+        ],
+        "idea_entries": [
+          "IDEA-REG-2026-12-22-001"
         ]
       },
       "source_refs": [
@@ -10189,7 +10277,10 @@
       "attributes": {
         "outcome": "partial",
         "started_at": "2026-12-21T21:05:00-07:00",
-        "completed_at": null
+        "completed_at": null,
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -10203,7 +10294,10 @@
       "attributes": {
         "outcome": "partial",
         "started_at": "2026-12-21T21:10:00-07:00",
-        "completed_at": null
+        "completed_at": null,
+        "recommendations_created": [],
+        "changelog_entries": [],
+        "idea_entries": []
       },
       "source_refs": [
         "registry/logs/runs.json"
@@ -10969,6 +11063,20 @@
       }
     },
     {
+      "edge_id": "edge:138a98565661610e",
+      "source_node_id": "recommendation:REC-REG-006",
+      "target_node_id": "change:CHG-REG-2026-12-21-DASH-001",
+      "edge_type": "recommendation_implemented_by_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "REC-REG-006",
+        "source_path": "registry/logs/recommendations.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:156c9722af2ff7e1",
       "source_node_id": "component:CMP-RP-GAME-001",
       "target_node_id": "artifact:github:1253860515:main:Informant_Handler_Game/sections/06_comparative_statics.tex:3254d2fbdcfc25cd1d725b25348347e99016ca7a",
@@ -11193,6 +11301,20 @@
       }
     },
     {
+      "edge_id": "edge:214dfcc1cb285bdb",
+      "source_node_id": "review_run:RUN-REG-2026-12-20-001",
+      "target_node_id": "change:CHG-REG-2026-12-20-001",
+      "edge_type": "run_recorded_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-20-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:22577b061ee08d89",
       "source_node_id": "relationship:REL-RP-MC-002",
       "target_node_id": "repository:github:1253860515",
@@ -11235,6 +11357,20 @@
       }
     },
     {
+      "edge_id": "edge:2301ba87c69a3664",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-001",
+      "target_node_id": "change:CHG-REG-2026-12-21-001",
+      "edge_type": "run_recorded_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:2366003ec2e66a00",
       "source_node_id": "relationship:REL-RP-SM-001",
       "target_node_id": "repository:github:1500192889",
@@ -11259,6 +11395,20 @@
         "source_record_id": "EV-REG-INDEX-CI-PASS-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
         "source_revision": "51050741c8719471566c8748441821ca2dc0a485",
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:25db5818cb29c9db",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
+      "target_node_id": "recommendation:REC-REG-005",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
         "epistemic_status": "observed"
       }
     },
@@ -11300,6 +11450,34 @@
       "provenance": {
         "source_record_id": "CHG-REG-2026-12-18-003",
         "source_path": "registry/logs/changelog.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:27aa0428c5784df3",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "target_node_id": "change:CHG-REG-2026-12-22-001",
+      "edge_type": "run_recorded_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:27d445de282cc631",
+      "source_node_id": "review_run:RUN-REG-2026-12-18-001",
+      "target_node_id": "recommendation:REC-RP-001",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-18-001",
+        "source_path": "registry/logs/runs.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -11375,6 +11553,20 @@
       }
     },
     {
+      "edge_id": "edge:2b4c0b0f181cc802",
+      "source_node_id": "review_run:RUN-REG-2026-12-17-001",
+      "target_node_id": "recommendation:REC-MEM-001",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-17-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:2b7ed83c639649de",
       "source_node_id": "relationship:REL-RP-TL-001",
       "target_node_id": "repository:github:1439221593",
@@ -11413,6 +11605,20 @@
         "source_record_id": "EV-REG-DASH-CI-PASS-002",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/evidence.json",
         "source_revision": "edf4a26cfb5d9d4935fa2c9c983617e4820aa7da",
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:2c320e02ef49b386",
+      "source_node_id": "review_run:RUN-REG-2026-12-18-001",
+      "target_node_id": "idea:IDEA-RP-001",
+      "edge_type": "run_recorded_idea",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-18-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
         "epistemic_status": "observed"
       }
     },
@@ -11655,6 +11861,20 @@
       }
     },
     {
+      "edge_id": "edge:3f804a16d71e12b6",
+      "source_node_id": "review_run:RUN-REG-2026-12-18-001",
+      "target_node_id": "recommendation:REC-REG-002",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-18-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:4012afabb7535f0c",
       "source_node_id": "repository:github:1253860515",
       "target_node_id": "artifact:github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316",
@@ -11795,6 +12015,20 @@
       }
     },
     {
+      "edge_id": "edge:49e9e3736783d89c",
+      "source_node_id": "review_run:RUN-REG-2026-12-18-001",
+      "target_node_id": "change:CHG-REG-2026-12-18-001",
+      "edge_type": "run_recorded_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-18-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:4b9c186f31b26f8a",
       "source_node_id": "component:CMP-RP-ASTA-001",
       "target_node_id": "repository:github:1260803546",
@@ -11848,6 +12082,20 @@
         "source_path": "registry/registry.json#/components",
         "source_revision": null,
         "epistemic_status": "hypothesis"
+      }
+    },
+    {
+      "edge_id": "edge:4f4065534050b9c8",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
+      "target_node_id": "idea:IDEA-REG-2026-12-21-INDEX-001",
+      "edge_type": "run_recorded_idea",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -12299,6 +12547,20 @@
       }
     },
     {
+      "edge_id": "edge:6e42dd1c2f2fa4d4",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "target_node_id": "idea:IDEA-REG-2026-12-22-001",
+      "edge_type": "run_recorded_idea",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:6f03d87f90ced9af",
       "source_node_id": "review_run:RUN-REG-2026-12-18-001",
       "target_node_id": "repository:github:1501606606",
@@ -12397,6 +12659,20 @@
       }
     },
     {
+      "edge_id": "edge:76474f286e05bde1",
+      "source_node_id": "review_run:RUN-REG-2026-12-17-001",
+      "target_node_id": "recommendation:REC-MEM-002",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-17-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:76b9963b7e3e9d00",
       "source_node_id": "component:CMP-RP-EPI-001",
       "target_node_id": "repository:github:1437813835",
@@ -12408,6 +12684,20 @@
         "source_path": "registry/registry.json#/components",
         "source_revision": null,
         "epistemic_status": "hypothesis"
+      }
+    },
+    {
+      "edge_id": "edge:770c25207c0ee340",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
+      "target_node_id": "recommendation:REC-REG-006",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -12448,6 +12738,20 @@
       "provenance": {
         "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:7a6caba40f9a8b87",
+      "source_node_id": "review_run:RUN-REG-2026-12-17-001",
+      "target_node_id": "recommendation:REC-SME-002",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-17-001",
+        "source_path": "registry/logs/runs.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -12504,6 +12808,20 @@
       "provenance": {
         "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:7cdd6aa116c40f6f",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
+      "target_node_id": "change:CHG-REG-2026-12-21-DASH-001",
+      "edge_type": "run_recorded_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "source_path": "registry/logs/runs.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -12789,6 +13107,20 @@
       }
     },
     {
+      "edge_id": "edge:89815bcb218a5321",
+      "source_node_id": "review_run:RUN-REG-2026-12-18-001",
+      "target_node_id": "change:CHG-SME-2026-12-18-001",
+      "edge_type": "run_recorded_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-18-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:899d127c85c4637d",
       "source_node_id": "recommendation:REC-REG-006",
       "target_node_id": "evidence:EV-REG-DASH-INDEX-001",
@@ -13027,6 +13359,20 @@
       }
     },
     {
+      "edge_id": "edge:991a3228e6031ec6",
+      "source_node_id": "review_run:RUN-REG-2026-12-18-001",
+      "target_node_id": "recommendation:REC-RP-002",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-18-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:998cb95e4e5f644b",
       "source_node_id": "validation:VAL-REG-DASH-CI-007",
       "target_node_id": "evidence:EV-REG-DASH-CI-PENDING-003",
@@ -13237,6 +13583,34 @@
       }
     },
     {
+      "edge_id": "edge:9fd7a57c6bf9bb9c",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
+      "target_node_id": "idea:IDEA-REG-2026-12-21-DASH-001",
+      "edge_type": "run_recorded_idea",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:9fda132460248607",
+      "source_node_id": "review_run:RUN-REG-2026-12-18-001",
+      "target_node_id": "recommendation:REC-SME-004",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-18-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:9fdfec6fb42dbb0c",
       "source_node_id": "repository:github:1253860515",
       "target_node_id": "artifact:github:1253860515:main:Informant_Handler_Game/sections/06_comparative_statics.tex:3254d2fbdcfc25cd1d725b25348347e99016ca7a",
@@ -13274,6 +13648,20 @@
       "provenance": {
         "source_record_id": "FIND-REG-INDEX-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/findings.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:a46b27e4a637c7c2",
+      "source_node_id": "review_run:RUN-REG-2026-12-17-001",
+      "target_node_id": "idea:IDEA-REG-001",
+      "edge_type": "run_recorded_idea",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-17-001",
+        "source_path": "registry/logs/runs.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -13363,6 +13751,20 @@
       }
     },
     {
+      "edge_id": "edge:a6ffea85b8254fa1",
+      "source_node_id": "review_run:RUN-REG-2026-12-17-001",
+      "target_node_id": "idea:IDEA-REG-002",
+      "edge_type": "run_recorded_idea",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-17-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:a8066cf9f14efaf3",
       "source_node_id": "idea:IDEA-PAPER-003",
       "target_node_id": "repository:github:1500192889",
@@ -13400,6 +13802,20 @@
       "provenance": {
         "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:ab7354674834ae98",
+      "source_node_id": "review_run:RUN-REG-2026-12-17-001",
+      "target_node_id": "idea:IDEA-REG-003",
+      "edge_type": "run_recorded_idea",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-17-001",
+        "source_path": "registry/logs/runs.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -13559,6 +13975,20 @@
       }
     },
     {
+      "edge_id": "edge:b1c3699b66f20ab9",
+      "source_node_id": "review_run:RUN-REG-2026-12-17-001",
+      "target_node_id": "change:CHG-REG-2026-12-17-001",
+      "edge_type": "run_recorded_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-17-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:b1dd6fbdb23b5ca5",
       "source_node_id": "relationship:REL-RP-MC-001",
       "target_node_id": "artifact:github:1253860515:main:README.md:a3a2c535b2ba663284449243fa511acf9a9f10a6",
@@ -13570,6 +14000,20 @@
         "source_path": "registry/registry.json#/relationships",
         "source_revision": null,
         "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:b20c35e9cd337569",
+      "source_node_id": "review_run:RUN-REG-2026-12-20-001",
+      "target_node_id": "idea:IDEA-RP-2026-12-20-002",
+      "edge_type": "run_recorded_idea",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-20-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -13825,6 +14269,20 @@
       }
     },
     {
+      "edge_id": "edge:c023e41987d82da4",
+      "source_node_id": "review_run:RUN-REG-2026-12-17-001",
+      "target_node_id": "recommendation:REC-SME-001",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-17-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:c0af3fb620c25a1e",
       "source_node_id": "recommendation:REC-REG-006",
       "target_node_id": "evidence:EV-REG-DASH-HTML-001",
@@ -13895,6 +14353,20 @@
       }
     },
     {
+      "edge_id": "edge:c428d9ae04fadc8b",
+      "source_node_id": "review_run:RUN-REG-2026-12-17-001",
+      "target_node_id": "recommendation:REC-REG-001",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-17-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:c652ffc3ff2fd1a9",
       "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
       "target_node_id": "coverage:COV-REG-C-001",
@@ -13962,6 +14434,20 @@
         "source_path": "registry/logs/recommendations.json",
         "source_revision": null,
         "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:c8a9b6188bf8fe7f",
+      "source_node_id": "review_run:RUN-REG-2026-12-20-001",
+      "target_node_id": "recommendation:REC-RP-2026-12-20-001",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-20-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -14063,6 +14549,20 @@
       }
     },
     {
+      "edge_id": "edge:cf08c7f190df55d5",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
+      "target_node_id": "change:CHG-REG-2026-12-21-INDEX-001",
+      "edge_type": "run_recorded_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:cf7de2fd111b3c29",
       "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
       "target_node_id": "validation:VAL-REG-DASH-CI-004",
@@ -14114,6 +14614,20 @@
       "provenance": {
         "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/evidence.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:d16f008a664ab841",
+      "source_node_id": "review_run:RUN-REG-2026-12-17-001",
+      "target_node_id": "recommendation:REC-ULOP-001",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-17-001",
+        "source_path": "registry/logs/runs.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -14357,6 +14871,34 @@
       }
     },
     {
+      "edge_id": "edge:db3914f2fbe758f1",
+      "source_node_id": "review_run:RUN-REG-2026-12-18-001",
+      "target_node_id": "idea:IDEA-RP-002",
+      "edge_type": "run_recorded_idea",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-18-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:db851684051e5a7e",
+      "source_node_id": "review_run:RUN-REG-2026-12-18-001",
+      "target_node_id": "recommendation:REC-MEM-003",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-18-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:db88b147993e79dc",
       "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
       "target_node_id": "finding:FIND-REG-EVIDENCE-001",
@@ -14410,6 +14952,20 @@
         "source_path": "registry/registry.json#/relationships",
         "source_revision": null,
         "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:deb4c68ec5636abc",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "target_node_id": "recommendation:REC-REG-004",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -14595,6 +15151,20 @@
       }
     },
     {
+      "edge_id": "edge:e3d182c0981ff362",
+      "source_node_id": "recommendation:REC-REG-004",
+      "target_node_id": "change:CHG-REG-2026-12-22-001",
+      "edge_type": "recommendation_implemented_by_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "REC-REG-004",
+        "source_path": "registry/logs/recommendations.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:e3fc59be32578d3e",
       "source_node_id": "review_run:RUN-REG-2026-12-20-001",
       "target_node_id": "repository:github:1485325778",
@@ -14648,6 +15218,20 @@
         "source_path": "registry/registry.json#/components",
         "source_revision": null,
         "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:e85516ca3b93f164",
+      "source_node_id": "recommendation:REC-REG-005",
+      "target_node_id": "change:CHG-REG-2026-12-21-INDEX-001",
+      "edge_type": "recommendation_implemented_by_change",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "REC-REG-005",
+        "source_path": "registry/logs/recommendations.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -14875,6 +15459,20 @@
       }
     },
     {
+      "edge_id": "edge:ff3b8b64b8d33bcc",
+      "source_node_id": "review_run:RUN-REG-2026-12-18-001",
+      "target_node_id": "recommendation:REC-SME-003",
+      "edge_type": "run_created_recommendation",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-18-001",
+        "source_path": "registry/logs/runs.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:ffbe39e4087d3773",
       "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
       "target_node_id": "evidence:EV-REG-SCHEMA-BASE-001",
@@ -14913,9 +15511,13 @@
     "edges_supported_by_evidence": 35,
     "edges_run_inspected_repository": 20,
     "edges_idea_affects_repository": 20,
+    "edges_recommendation_implemented_by_change": 3,
     "edges_derived_from_artifact": 17,
     "edges_owns_artifact": 17,
+    "edges_run_recorded_change": 8,
     "edges_relationship_target_repository": 7,
+    "edges_run_created_recommendation": 16,
+    "edges_run_recorded_idea": 9,
     "edges_candidate_target_repository": 15,
     "edges_produced_finding": 6,
     "edges_recommendation_targets_repository": 23,
