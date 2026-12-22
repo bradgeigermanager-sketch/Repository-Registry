@@ -37,3 +37,26 @@ The index command writes a derived artifact. Rebuild it after source run bundles
 ## Future extensions
 
 A later version may add repository and artifact relationship projections, but those must retain exact source repository IDs, paths, blob SHAs, and source-run references. Cross-project edges should carry evidence and confidence rather than being inferred solely from shared keywords.
+
+
+## Read-only dashboard
+
+`dashboard/index.html` provides a dependency-free, read-only browser view over the generated index. It includes:
+- Run search across IDs, findings, recommendations, and blockers.
+- Outcome, workstream, and coverage-state filters.
+- Aggregate counts for complete runs, open findings, open recommendations, and pending/unavailable/skipped validations.
+- Per-run links to the authoritative run, coverage, evidence, finding, recommendation, and validation JSON records.
+- Explicit display of blockers, inventory completeness, and ledger readback state.
+
+The dashboard does not edit Registry data and does not infer that a run is complete from its presence in the index. It escapes data before rendering and uses static HTML/JavaScript without third-party libraries.
+
+To view it locally, rebuild the index and serve the repository root over HTTP (rather than opening the HTML file directly):
+
+```bash
+python scripts/review_reporting.py index
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000/dashboard/`. The dashboard expects the generated index at `registry/indexes/review-index.json`. If it is absent or cannot be loaded, the page displays an explicit error instead of fabricating an empty dashboard.
+
+The dashboard is a development artifact on the workspace branch. It is not a public deployment; enabling or publishing GitHub Pages is a separate decision.
