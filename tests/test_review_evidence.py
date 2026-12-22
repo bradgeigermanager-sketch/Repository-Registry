@@ -14,11 +14,10 @@ def test_fixture_records_match_their_schemas():
         ("coverage", "coverage.json"), ("validations", "validations.json"),
         ("recommendations", "recommendations.json")
     ]}
-    for key, schema_name in SCHEMAS.items():
-        if key in bundle:
-            values = bundle[key] if isinstance(bundle[key], list) else [bundle[key]]
-            for item in values:
-                assert not list(Draft202012Validator(json.loads((SCHEMA_DIR / schema_name).read_text())).iter_errors(item))
+    for bundle_key, (record_label, schema_name) in SCHEMAS.items():
+        values = bundle[bundle_key] if isinstance(bundle[bundle_key], list) else [bundle[bundle_key]]
+        for item in values:
+            assert not list(Draft202012Validator(json.loads((SCHEMA_DIR / schema_name).read_text())).iter_errors(item))
     assert validate_bundle(bundle) == []
 
 def test_missing_evidence_reference_is_rejected():
