@@ -325,6 +325,34 @@
       "validation": "Schema fixtures and semantic checks added; GitHub Actions result pending verification at record creation.",
       "commit_sha": "a004729fe46ff4e7922fedddddcd40a1eff772bf",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-002",
+      "occurred_at": "2026-12-21T21:05:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_bundle_and_semantic_cross_reference_validation_added",
+      "status": "committed_not_merged",
+      "summary": "Added an immutable implementation-run bundle with evidence, findings, seven lane coverage declarations, validations and recommendations; strengthened the validator to require exactly one A-G declaration and resolve coverage references; added regression tests.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/",
+        "scripts/validate_review_evidence.py",
+        "tests/test_review_evidence.py"
+      ],
+      "validation": "All four legacy ledgers and six run-bundle JSON files were remotely read back and parsed. GitHub Actions/test execution remains unverified.",
+      "commit_sha": "1ebe554d1e7f00726adbad5d513304f9d8f798b6",
+      "commit_shas": [
+        "07844a2c66276658c8a7d47053fae87331ff9000",
+        "15bc9b3a8732da9cd42817e5c6f2e8bd8caecf33",
+        "7333315dcd10576754b9b533d97addd925050a28",
+        "41d6bedd9a6c57d81971071b021dd8eecf7e7e12",
+        "0c18e5307238fdc6ae1191d3fa21fbc5282e8772",
+        "a635795dec7a8bd76bb94c508a3f0a79708db6ac",
+        "a49d2edab48bc58f9a63c51a53ecb873d40ee52a",
+        "1ebe554d1e7f00726adbad5d513304f9d8f798b6"
+      ],
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
