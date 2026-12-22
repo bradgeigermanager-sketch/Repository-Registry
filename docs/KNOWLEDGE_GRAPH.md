@@ -67,3 +67,10 @@ The explorer includes a relationship catalog sourced from explicit Registry `rel
 The builder preserves optional relationship metadata when present, including `evidence_refs`, artifact references, confidence, constraints, revisions, validation details, timestamps, and append-only `status_history`. The explorer renders lifecycle events only when they are present in the source record. If no history is recorded, it says so rather than inventing a timeline. The same rule applies to workstream scope: it is called cross-workstream only when both endpoint workstream labels are explicitly recorded on the relationship; otherwise the scope is marked unrecorded.
 
 Candidate, accepted, validated, rejected, and superseded remain distinct states. Candidate means a proposed relationship, not an implementation dependency or compatibility claim. Accepted records a planning/design decision only. Validated requires the documented validation record and passed evidence described in the relationship contract. The interface is read-only and never changes relationship status.
+
+
+## Component reuse and overlap view
+
+A second explorer panel lists component nodes and their explicit `candidate_target_repository` edges. It displays the component's summary, type, maturity, review state, validation notes, source artifact references, reuse constraints, and candidate target repositories. A target-overlap summary groups repositories that have multiple component candidates pointing to them.
+
+This overlap is a prioritization signal for comparative review only. It does not establish that components are duplicates, equivalent, compatible, or safe to merge. A follow-up review should compare source artifacts and implementation details, identify differences in scope and contracts, check licensing/security constraints, and run validation before changing any candidate relationship status.
