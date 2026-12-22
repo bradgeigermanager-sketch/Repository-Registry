@@ -217,6 +217,28 @@
       ],
       "status": "scratchpad_only",
       "speculative": true
+    },
+    {
+      "idea_id": "IDEA-REG-2026-12-21-INDEX-001",
+      "created_at": "2026-12-21T21:25:00-07:00",
+      "origin": "Registry reporting-layer implementation run RUN-REG-2026-12-21-INDEX-001",
+      "source_refs": [
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json",
+        "docs/REVIEW_INDEX_AND_REPORTING.md"
+      ],
+      "affected_projects": [
+        "Repository-Registry"
+      ],
+      "idea": "No new speculative cross-project design idea was promoted during this implementation run; retain future repository/artifact relationship projections as a separately validated follow-on rather than folding them into the initial run index.",
+      "confidence": "high",
+      "maturity": "scope_boundary",
+      "validation_needed": [
+        "Validate index and report behavior in CI",
+        "Observe real multi-run navigation needs before extending the projection"
+      ],
+      "status": "recorded_scope_boundary",
+      "speculative": false
     }
   ]
 }
