@@ -1,0 +1,102 @@
+[
+  {
+    "coverage_id": "COV-REG-2026-12-22-GRAPH-001-E",
+    "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "partially_inspected",
+    "review_depth": "technical_validation",
+    "observed_at": "2026-12-22T05:42:31.364Z",
+    "inspected_revisions": [
+      {
+        "ref": "workspace/owner-wide-inventory",
+        "commit_sha": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+        "role": "workspace implementation and CI head"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "schemas/knowledge-graph.schema.json",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused on graph implementation; not a full repository audit."
+        ]
+      },
+      {
+        "path": "scripts/build_knowledge_graph.py",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused on graph implementation; not a full repository audit."
+        ]
+      },
+      {
+        "path": "scripts/validate_knowledge_graph.py",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused on graph implementation; not a full repository audit."
+        ]
+      },
+      {
+        "path": "tests/test_knowledge_graph.py",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused on graph implementation; not a full repository audit."
+        ]
+      },
+      {
+        "path": "registry/graph/graph.json",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused on graph implementation; not a full repository audit."
+        ]
+      },
+      {
+        "path": "dashboard/graph.html",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused on graph implementation; not a full repository audit."
+        ]
+      },
+      {
+        "path": ".github/workflows/ci.yml",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused on graph implementation; not a full repository audit."
+        ]
+      },
+      {
+        "path": "docs/KNOWLEDGE_GRAPH.md",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused on graph implementation; not a full repository audit."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "Full A–G coordinated review",
+      "Owner-wide inventory refresh",
+      "Deep review of all existing Registry subsystems"
+    ],
+    "blockers": [
+      "Latest push CI run 50983248318 was still in progress at observation."
+    ],
+    "next_action": "Verify terminal push CI and continue typed graph expansion with explicit provenance and integrity tests."
+  }
+]
