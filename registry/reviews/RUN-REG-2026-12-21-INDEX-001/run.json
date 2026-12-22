@@ -107,7 +107,7 @@
     "ideas_scratchpad": "persisted_verified",
     "review_runs": "persisted_verified",
     "readback_verified": true,
-    "commit_sha": "e936aea71bc9ccff6ea49fd5378b5a8977994398",
+    "commit_sha": "cf19a86f69e57e06ee4f55be1c4e2ca9de5f9c8a",
     "limitations": []
   },
   "blockers": [],
