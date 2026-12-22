@@ -135,3 +135,12 @@ Cross-project repository edges use the contract in [schemas/repository-relations
 ## Derived knowledge graph
 
 A typed, provenance-linked knowledge graph is generated from Registry source records, review bundles, and append-only ledgers. The graph is a read-only projection; do not edit it directly. Run `python scripts/build_knowledge_graph.py` and `python scripts/validate_knowledge_graph.py` to regenerate and validate `registry/graph/graph.json`. Explore it through [the graph dashboard](dashboard/graph.html). See [the graph model and provenance contract](docs/KNOWLEDGE_GRAPH.md).
+
+
+## Public GitHub Pages graph explorer
+
+The read-only knowledge graph explorer is published through GitHub Pages at:
+
+- https://bradgeigermanager-sketch.github.io/Repository-Registry/
+
+The site root redirects to `dashboard/graph.html`. The deployment workflow in `.github/workflows/pages.yml` publishes the Registry branch `workspace/owner-wide-inventory` on pushes to that branch and supports manual dispatch. The graph remains a derived, read-only projection; rebuild and validate it with the commands above before changing its source data. The published site is public, consistent with the repository's public visibility.
