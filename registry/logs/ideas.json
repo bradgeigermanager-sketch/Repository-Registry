@@ -239,6 +239,28 @@
       ],
       "status": "recorded_scope_boundary",
       "speculative": false
+    },
+    {
+      "idea_id": "IDEA-REG-2026-12-21-DASH-001",
+      "created_at": "2026-12-21T22:05:00-07:00",
+      "origin": "Registry dashboard implementation run RUN-REG-2026-12-21-DASHBOARD-001",
+      "source_refs": [
+        "dashboard/index.html",
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json"
+      ],
+      "affected_projects": [
+        "Repository-Registry"
+      ],
+      "idea": "Keep the first dashboard intentionally read-only and focused on cross-run visibility. Defer graph visualizations and direct write actions until stable repository/artifact relationship records and explicit governance for edits exist.",
+      "confidence": "high",
+      "maturity": "scope_boundary",
+      "validation_needed": [
+        "Observe actual use of dashboard filters and run links",
+        "Define validated relationship-edge contracts before adding cross-project graph views"
+      ],
+      "status": "recorded_scope_boundary",
+      "speculative": false
     }
   ]
 }
