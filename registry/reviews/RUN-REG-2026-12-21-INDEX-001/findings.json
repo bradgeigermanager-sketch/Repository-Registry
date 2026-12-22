@@ -1,0 +1,24 @@
+[
+  {
+    "finding_id": "FIND-REG-INDEX-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "strength",
+    "statement": "The Registry now has a deterministic derived index and Markdown report generator with a separate schema and tests; source run bundles and append-only ledgers remain designated as authoritative.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-INDEX-SCRIPT-001",
+      "EV-REG-INDEX-SCHEMA-001",
+      "EV-REG-INDEX-TESTS-001",
+      "EV-REG-INDEX-DOCS-001"
+    ],
+    "severity": "medium",
+    "confidence": 1,
+    "impact": "Improves navigation and consistent reporting without creating a competing source of truth.",
+    "scope_limitations": [
+      "Code and tests were inspected but not yet executed in an observed test result."
+    ],
+    "disposition": "open"
+  }
+]
