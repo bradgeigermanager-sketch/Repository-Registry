@@ -59,6 +59,34 @@ def build_index(review_dir: Path = REVIEW_DIR) -> dict[str, Any]:
                 key: len(bundle[key]) if isinstance(bundle[key], list) else 0
                 for key in RECORD_FILES
             },
+            "finding_summaries": [
+                {
+                    "finding_id": item.get("finding_id"),
+                    "workstream": item.get("workstream"),
+                    "severity": item.get("severity"),
+                    "disposition": item.get("disposition"),
+                    "statement": item.get("statement"),
+                }
+                for item in bundle["findings"]
+            ],
+            "recommendation_summaries": [
+                {
+                    "recommendation_id": item.get("recommendation_id"),
+                    "title": item.get("title"),
+                    "status": item.get("status"),
+                    "priority": item.get("priority"),
+                    "target_repository_ids": item.get("target_repository_ids", []),
+                }
+                for item in bundle["recommendations"]
+            ],
+            "validation_summaries": [
+                {
+                    "validation_id": item.get("validation_id"),
+                    "status": item.get("status"),
+                    "result_summary": item.get("result_summary"),
+                }
+                for item in bundle["validations"]
+            ],
             "blockers": run.get("blockers", []),
             "ledger_persistence": run.get("ledger_persistence", {}),
             "refs": {
@@ -131,7 +159,8 @@ def render_report(bundle: dict[str, Any]) -> str:
         lines.append(f"- **{item.get('recommendation_id', 'unnamed')}** — {item.get('statement', item.get('title', 'No summary'))} (status: {item.get('status', 'unrecorded')})")
     lines += ["", "## Validation", ""]
     for item in bundle.get("validations", []):
-        lines.append(f"- **{item.get('validation_id', 'unnamed')}**: {item.get('status', 'unknown')} — {item.get('summary', item.get('method', 'No detail recorded'))}")
+        detail = item.get("result_summary") or item.get("summary") or item.get("method") or "No detail recorded"
+        lines.append(f"- **{item.get('validation_id', 'unnamed')}**: {item.get('status', 'unknown')} — {detail}")
     persistence = run.get("ledger_persistence", {})
     lines += [
         "",
