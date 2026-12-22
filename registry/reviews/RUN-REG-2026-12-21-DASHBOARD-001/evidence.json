@@ -254,5 +254,81 @@
     "limitations": [
       "The subsequently refreshed three-run index commit was not included in this exact tested revision."
     ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-REL-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "dashboard/index.html",
+      "locator": "workspace/owner-wide-inventory:dashboard/index.html",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/dashboard/index.html",
+      "revision": "0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4",
+      "blob_sha": "d93891fabc060d2987b6593ceccb83b7f0f5c81c",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:30:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Dashboard includes a read-only relationship browser for source/target repositories, relationship type/status/rationale/evidence references, and reusable component summaries with validation caveats and reuse constraints.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-REG-DASH-REL-CATALOG-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "registry/registry.json",
+      "locator": "workspace/owner-wide-inventory:registry/registry.json",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/registry/registry.json",
+      "revision": "13575d7616417c8dc78b7252c73156aeee694a22",
+      "blob_sha": "c8bbf68bfa3b4042ed4192f2ed7e6d7c85d27508",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:30:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Registry catalog contains seven candidate repository relationships and six reusable component records; the dashboard preserves their candidate/review/validation states and source references.",
+    "limitations": [
+      "Catalog relationships are proposals and do not prove implementation compatibility or successful reuse."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-CI-PASS-005",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions push run 50981066713",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50981066713",
+      "revision": "0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:30:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Workflow passed legacy Registry validation, structured evidence validation, pytest, derived index generation, and sample report rendering after adding the cross-project relationship browser and its contract test.",
+    "limitations": [
+      "Documentation/README-only commits after this revision were still undergoing CI at the last check."
+    ]
   }
 ]
