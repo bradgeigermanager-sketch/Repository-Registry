@@ -887,6 +887,58 @@
       ],
       "outcome": "partial",
       "supersedes_note": "Additive workflow integration record; latest generation-step CI result remains pending."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "record_type": "user_requested_registry_improvement",
+      "scheduled_at": null,
+      "started_at": "2026-12-21T22:05:00-07:00",
+      "completed_at": null,
+      "trigger": "user_requested",
+      "scope_attempted": [
+        "Repository-Registry review index summaries and read-only dashboard"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "294783f8e920dc6795d88fbc1d08481e82c00d11"
+        }
+      ],
+      "artifacts_reviewed": [
+        "dashboard/index.html",
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json",
+        "tests/test_review_reporting.py",
+        "docs/REVIEW_INDEX_AND_REPORTING.md",
+        "README.md",
+        "registry/indexes/review-index.json"
+      ],
+      "artifacts_inventoried": [],
+      "inventory_coverage": "not_applicable",
+      "findings": [
+        "Read-only dashboard added with run search, outcome/workstream/coverage filters, metrics, blockers, inventory completeness, ledger readback and record links.",
+        "Derived index currently contains two earlier run bundles; it should be rebuilt from the repository checkout after new bundles are added.",
+        "CI run 50980334132 passed on revision 89af960258f96e8f789e7686712254677a74d121; later docs/index commits await final CI."
+      ],
+      "recommendations_created": [
+        "REC-REG-006"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-21-DASH-001"
+      ],
+      "idea_entries": [
+        "IDEA-REG-2026-12-21-DASH-001"
+      ],
+      "blockers": [
+        "CI for later README/docs and generated-index commits has not yet been observed to finish."
+      ],
+      "validation": [
+        "CI run 50980334132 passed legacy validator, evidence validator, pytest, derived index generation and sample report rendering.",
+        "Run bundle and four ledger readback verification pending."
+      ],
+      "outcome": "partial",
+      "notes": "Focused Registry dashboard implementation only; not a full scheduled A-G review."
     }
   ]
 }
