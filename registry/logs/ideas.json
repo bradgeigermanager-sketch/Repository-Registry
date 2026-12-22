@@ -192,6 +192,31 @@
       ],
       "status": "scratchpad_only",
       "speculative": true
+    },
+    {
+      "idea_id": "IDEA-REG-2026-12-22-001",
+      "created_at": "2026-12-21T21:00:00-07:00",
+      "origin": "Review Evidence System design",
+      "source_refs": [
+        "REC-REG-004",
+        "schemas/review-evidence.schema.json"
+      ],
+      "affected_projects": [
+        "Repository-Registry",
+        "Memory-City",
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Explore a cross-repository provenance graph that links evidence observations, claims, derived findings, decisions, and implementation outcomes over time while preserving source-specific uncertainty and temporal validity.",
+      "confidence": "low",
+      "maturity": "hypothesis",
+      "validation_needed": [
+        "Compare with existing Memory City provenance and Nexus graph models",
+        "Define temporal and supersession semantics",
+        "Test whether graph edges add value beyond direct stable references",
+        "Avoid a single aggregate trust score"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
     }
   ]
 }
