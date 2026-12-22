@@ -139,8 +139,9 @@ A typed, provenance-linked knowledge graph is generated from Registry source rec
 
 ## Public GitHub Pages graph explorer
 
-The read-only knowledge graph explorer is published through GitHub Pages at:
+The read-only knowledge graph explorer is prepared for GitHub Pages at:
 
-- https://bradgeigermanager-sketch.github.io/Repository-Registry/
+- Intended site URL: https://bradgeigermanager-sketch.github.io/Repository-Registry/
+- Explorer path: `/dashboard/graph.html`
 
-The site root redirects to `dashboard/graph.html`. The deployment workflow in `.github/workflows/pages.yml` publishes the Registry branch `workspace/owner-wide-inventory` on pushes to that branch and supports manual dispatch. The graph remains a derived, read-only projection; rebuild and validate it with the commands above before changing its source data. The published site is public, consistent with the repository's public visibility.
+Before the first deployment, a repository administrator must enable Pages in **Settings → Pages → Build and deployment → Source → GitHub Actions**. The deployment workflow in `.github/workflows/pages.yml` publishes the Registry branch `workspace/owner-wide-inventory` on pushes to that branch and supports manual dispatch. The workflow cannot enable Pages itself when the GitHub Actions token lacks repository Pages-administration permission. After Pages is enabled, rerun the failed deployment job or push a new commit to the workspace branch. The site will be public, consistent with the repository's public visibility. The graph remains a derived, read-only projection; rebuild and validate it with the commands above before changing its source data.
