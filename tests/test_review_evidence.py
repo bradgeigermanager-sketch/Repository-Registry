@@ -56,3 +56,12 @@ def test_duplicate_workstream_coverage_is_rejected():
     ]}
     bundle["run"]["lane_coverage"][6]["workstream"] = "F"
     assert any("exactly one coverage declaration" in error for error in validate_bundle(bundle))
+
+def test_cross_run_evidence_is_rejected():
+    bundle = {key: read(filename) for key, filename in [
+        ("run", "run.json"), ("evidence", "evidence.json"), ("findings", "findings.json"),
+        ("coverage", "coverage.json"), ("validations", "validations.json"),
+        ("recommendations", "recommendations.json")
+    ]}
+    bundle["evidence"][0]["run_id"] = "RUN-OTHER"
+    assert any("mismatched run_id" in error for error in validate_bundle(bundle))
