@@ -37,6 +37,8 @@ def test_index_is_deterministic_and_derived(tmp_path):
     assert index["runs"][0]["run_id"] == "RUN-TEST-001"
     assert index["runs"][0]["record_counts"]["findings"] == 1
     assert index == build_index(tmp_path / "reviews")
+    schema = json.loads((Path(__file__).resolve().parents[1] / "schemas" / "review-index.schema.json").read_text())
+    assert list(Draft202012Validator(schema).iter_errors(index)) == []
 
 
 def test_report_preserves_partial_and_pending_statuses():
@@ -45,6 +47,9 @@ def test_report_preserves_partial_and_pending_statuses():
     assert "Outcome:** partial" in report
     assert "Pagination exhausted:** False" in report
     assert "CI not observed" in report
+    bundle["validations"] = [{"validation_id": "VAL-1", "status": "pending", "result_summary": "waiting for CI"}]
+    report = render_report(bundle)
+    assert "pending — waiting for CI" in report
     assert "does not upgrade partial coverage" in report
 
 
