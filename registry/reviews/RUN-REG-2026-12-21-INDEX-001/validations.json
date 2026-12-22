@@ -59,13 +59,15 @@
       "name": "Registry validation after finding-schema correction",
       "command": null
     },
-    "status": "pending",
+    "status": "passed",
     "observed_at": "2026-12-21T21:28:00-07:00",
-    "finished_at": null,
-    "result_summary": "New PR validation run is in progress after the finding schema was corrected.",
-    "evidence_refs": [],
+    "finished_at": "2026-12-21T21:32:00-07:00",
+    "result_summary": "Passed: legacy Registry validator, review evidence validator, and pytest all completed successfully on PR head 51050741c8719471566c8748441821ca2dc0a485.",
+    "evidence_refs": [
+      "EV-REG-INDEX-CI-PASS-001"
+    ],
     "limitations": [
-      "No final conclusion observed yet."
+      "Later append-only audit-record commits were not part of this tested revision."
     ]
   }
 ]
