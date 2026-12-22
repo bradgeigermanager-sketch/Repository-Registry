@@ -105,7 +105,8 @@
         "append changelog, recommendation, scratchpad and run records",
         "validate IDs and cross-references",
         "refresh derived index only after append validation",
-        "read back remote records and verify commit SHA"
+        "read back remote records and verify commit SHA",
+        "after all four ledger writes are validated and remotely read back, run python scripts/review_reporting.py index to rebuild the derived review index"
       ]
     },
     {
@@ -116,7 +117,8 @@
         "report A-G separately",
         "report inventory completeness and review depth",
         "report four-ledger persistence state",
-        "list blockers, discrepancies and next-run priorities"
+        "list blockers, discrepancies and next-run priorities",
+        "render the run's Markdown report with python scripts/review_reporting.py report <run_id>; reconcile the report to the persisted bundle and never treat generated output as source of truth"
       ]
     }
   ],
