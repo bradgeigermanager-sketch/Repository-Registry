@@ -142,5 +142,29 @@
     "limitations": [
       "The subsequently refreshed three-run index commit was not part of this exact tested revision."
     ]
+  },
+  {
+    "validation_id": "VAL-REG-DASH-CI-006",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation push run 50981066713",
+      "revision": "0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validators, pytest, index generation, report rendering, dashboard relationship contract",
+      "command": null
+    },
+    "status": "passed",
+    "observed_at": "2026-12-21T22:30:00-07:00",
+    "finished_at": "2026-12-21T22:30:00-07:00",
+    "result_summary": "All workflow steps passed, including legacy validator, structured evidence validator, pytest, derived index generation, and sample report rendering. Dashboard relationship contract test passed.",
+    "evidence_refs": [
+      "EV-REG-DASH-CI-PASS-005"
+    ],
+    "limitations": [
+      "Documentation/README-only commits after this revision remained in progress at last observation."
+    ]
   }
 ]
