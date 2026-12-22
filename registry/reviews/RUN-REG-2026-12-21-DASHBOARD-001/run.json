@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+  "trigger": "user_requested",
+  "scheduled_at": null,
+  "started_at": "2026-12-21T22:05:00-07:00",
+  "completed_at": null,
+  "timezone": "America/Denver",
+  "overall_outcome": "partial",
+  "lane_coverage": [
+    {
+      "workstream": "A",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [
+        "COV-REG-DASH-A-001"
+      ],
+      "summary": "Not attempted in this Registry dashboard development task."
+    },
+    {
+      "workstream": "B",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [
+        "COV-REG-DASH-B-001"
+      ],
+      "summary": "Not attempted in this Registry dashboard development task."
+    },
+    {
+      "workstream": "C",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [
+        "COV-REG-DASH-C-001"
+      ],
+      "summary": "Not attempted in this Registry dashboard development task."
+    },
+    {
+      "workstream": "D",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [
+        "COV-REG-DASH-D-001"
+      ],
+      "summary": "Not attempted in this Registry dashboard development task."
+    },
+    {
+      "workstream": "E",
+      "coverage_state": "inspected",
+      "coverage_refs": [
+        "COV-REG-DASH-E-001"
+      ],
+      "summary": "Implemented and reviewed the read-only dashboard and its generated index integration."
+    },
+    {
+      "workstream": "F",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [
+        "COV-REG-DASH-F-001"
+      ],
+      "summary": "Not attempted in this Registry dashboard development task."
+    },
+    {
+      "workstream": "G",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [
+        "COV-REG-DASH-G-001"
+      ],
+      "summary": "Not attempted in this Registry dashboard development task."
+    }
+  ],
+  "inventory_coverage": {
+    "scope": "Not applicable; focused Registry dashboard task.",
+    "completeness": "unknown",
+    "pages_attempted": 0,
+    "pagination_exhausted": false,
+    "repository_count": 0,
+    "counts_by_affiliation": {},
+    "limitations": [
+      "No owner-wide inventory attempted."
+    ],
+    "snapshot_ref": null
+  },
+  "evidence_refs": [
+    "EV-REG-DASH-HTML-001",
+    "EV-REG-DASH-INDEX-001",
+    "EV-REG-DASH-TEST-001",
+    "EV-REG-DASH-DOCS-001",
+    "EV-REG-DASH-CI-PASS-001",
+    "EV-REG-DASH-CI-PENDING-001"
+  ],
+  "finding_refs": [
+    "FIND-REG-DASH-001"
+  ],
+  "recommendation_refs": [
+    "REC-REG-006"
+  ],
+  "change_refs": [
+    "CHG-REG-2026-12-21-DASH-001"
+  ],
+  "validation_refs": [
+    "VAL-REG-DASH-CI-001",
+    "VAL-REG-DASH-CI-002"
+  ],
+  "ledger_persistence": {
+    "changelog": "pending",
+    "recommendations": "pending",
+    "ideas_scratchpad": "pending",
+    "review_runs": "pending",
+    "readback_verified": false,
+    "commit_sha": null,
+    "limitations": [
+      "Ledger writes and remote readback not yet completed."
+    ]
+  },
+  "blockers": [
+    "CI for the latest README/docs revision was in progress; latest generated-index commit has not yet been validated by CI."
+  ],
+  "notes": "Focused Registry dashboard implementation only; not a full scheduled A-G review."
+}
