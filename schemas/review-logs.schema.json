@@ -27,6 +27,37 @@
         "required": [],
         "additionalProperties": true
       }
+    },
+    "legacy_duplicate_id_disclosures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "entry_id",
+          "occurrences",
+          "correction_entry_id",
+          "reason"
+        ],
+        "properties": {
+          "entry_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "occurrences": {
+            "type": "integer",
+            "minimum": 2
+          },
+          "correction_entry_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
     }
   },
   "additionalProperties": false,
