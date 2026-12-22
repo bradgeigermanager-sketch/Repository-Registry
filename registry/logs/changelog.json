@@ -452,6 +452,30 @@
       "validation": "GitHub Actions run 50977371256 concluded success; all validation and pytest steps succeeded.",
       "commit_sha": "51050741c8719471566c8748441821ca2dc0a485",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-INDEX-WORKFLOW-001",
+      "occurred_at": "2026-12-21T21:36:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "daily_index_reporting_workflow_integrated",
+      "status": "committed_not_merged",
+      "summary": "Extended Registry CI to build the derived review index and render a sample run report. Updated the machine-readable daily workflow to rebuild the index after ledger readback and render/reconcile the current run report. Updated the existing daily automation instructions with the same ordering, source-of-truth, and failure-reporting rules.",
+      "paths": [
+        ".github/workflows/ci.yml",
+        "workflows/daily-review.workflow.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/run.json"
+      ],
+      "validation": "CI run 50977579734 passed the validators and pytest before the new generation steps were added. New workflow run 50977636325 was in progress at last observation. Daily automation update returned success.",
+      "commit_sha": "391c4410c3f3578fd14f8c9057d0c3dcf026a4b9",
+      "commit_shas": [
+        "22c4b9277d871dbb66723195595e1a0e4921d035",
+        "391c4410c3f3578fd14f8c9057d0c3dcf026a4b9"
+      ],
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
