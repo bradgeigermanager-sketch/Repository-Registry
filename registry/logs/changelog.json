@@ -476,6 +476,29 @@
         "391c4410c3f3578fd14f8c9057d0c3dcf026a4b9"
       ],
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-DASH-001",
+      "occurred_at": "2026-12-21T22:05:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "read_only_review_dashboard_added",
+      "status": "committed_not_merged",
+      "summary": "Added a dependency-free read-only dashboard with search, outcome/workstream/coverage filters, aggregate run metrics, blocker and inventory display, ledger-readback status, and links to authoritative per-run records. Expanded index projections/schema/tests, documented local serving, and added an initial derived index from remote readback.",
+      "paths": [
+        "dashboard/index.html",
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json",
+        "tests/test_review_reporting.py",
+        "docs/REVIEW_INDEX_AND_REPORTING.md",
+        "README.md",
+        "registry/indexes/review-index.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/"
+      ],
+      "validation": "CI run 50980334132 passed on revision 89af960258f96e8f789e7686712254677a74d121 including pytest, index generation and sample report rendering. CI run 50980351169 was in progress at last observation for revision 8854a2a3b2472efe1040a516d422fa94e32cf3d5; the initial index and dashboard docs were added after the passing revision.",
+      "commit_sha": "294783f8e920dc6795d88fbc1d08481e82c00d11",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
