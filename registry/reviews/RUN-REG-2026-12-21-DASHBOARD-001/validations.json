@@ -118,5 +118,29 @@
     "limitations": [
       "Later success-result addenda and refreshed index were not part of this exact tested revision."
     ]
+  },
+  {
+    "validation_id": "VAL-REG-DASH-CI-005",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation PR run 50980752715",
+      "revision": "8120d7de363c6fa50fb228c2b902dde465bc9a36"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validators, pytest, derived index generation, sample report rendering",
+      "command": null
+    },
+    "status": "passed",
+    "observed_at": "2026-12-21T22:20:00-07:00",
+    "finished_at": "2026-12-21T22:20:00-07:00",
+    "result_summary": "All validation steps passed on the revision containing the corrected run bundle and verified ledger readback.",
+    "evidence_refs": [
+      "EV-REG-DASH-CI-PASS-004"
+    ],
+    "limitations": [
+      "The subsequently refreshed three-run index commit was not part of this exact tested revision."
+    ]
   }
 ]
