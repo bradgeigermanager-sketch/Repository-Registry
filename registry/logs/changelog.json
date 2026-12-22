@@ -353,6 +353,22 @@
         "1ebe554d1e7f00726adbad5d513304f9d8f798b6"
       ],
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-003",
+      "occurred_at": "2026-12-21T21:10:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_coverage_blob_identity_pinned",
+      "status": "committed_not_merged",
+      "summary": "Pinned each inspected Registry artifact in the implementation run's coverage record to its exact Git blob SHA and corrected the owner-wide inventory lane label to an owner scope rather than a repository path.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json"
+      ],
+      "validation": "All referenced blob SHAs were returned by branch-specific file fetches; workflow CI remains unverified.",
+      "commit_sha": "da1f725681c32fc6a42a35a4f4d2362f240bef0f",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
