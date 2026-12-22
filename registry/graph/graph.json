@@ -4687,7 +4687,11 @@
         "relationship_type": "potential_component_source_for",
         "from_repository_id": "github:1253860515",
         "to_repository_id": "github:1485325778",
-        "rationale": "The OCR/EXIF coordinate parser keeps independent source observations separate from normalized derived coordinates; this pattern may inform provenance/evidence/derivation records."
+        "rationale": "The OCR/EXIF coordinate parser keeps independent source observations separate from normalized derived coordinates; this pattern may inform provenance/evidence/derivation records.",
+        "evidence_refs": [
+          "github:1253860515:main:README.md:a3a2c535b2ba663284449243fa511acf9a9f10a6",
+          "github:1253860515:main:pipeline.py:57ae4fe4e4594aee0a64f13ef31a41e85db988da"
+        ]
       },
       "source_refs": [
         "registry/registry.json#/relationships"
@@ -4702,7 +4706,10 @@
         "relationship_type": "potential_conceptual_model_source_for",
         "from_repository_id": "github:1253860515",
         "to_repository_id": "github:1485325778",
-        "rationale": "The source/claim distinction, evidence-dependency graph, circular corroboration, feedback-loop, and actionability concepts may complement the existing Memory City evidence/provenance architecture."
+        "rationale": "The source/claim distinction, evidence-dependency graph, circular corroboration, feedback-loop, and actionability concepts may complement the existing Memory City evidence/provenance architecture.",
+        "evidence_refs": [
+          "github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316"
+        ]
       },
       "source_refs": [
         "registry/registry.json#/relationships"
@@ -4717,7 +4724,10 @@
         "relationship_type": "potential_graph_model_source_for",
         "from_repository_id": "github:1253860515",
         "to_repository_id": "github:1437813835",
-        "rationale": "The proposed source-to-claim-to-evidence-to-decision lineage and dependency/cycle representation may inform graph edge types and traversal semantics."
+        "rationale": "The proposed source-to-claim-to-evidence-to-decision lineage and dependency/cycle representation may inform graph edge types and traversal semantics.",
+        "evidence_refs": [
+          "github:1253860515:main:Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System:817837630e501a2a666719fce70c3b5df2c52316"
+        ]
       },
       "source_refs": [
         "registry/registry.json#/relationships"
@@ -4732,7 +4742,11 @@
         "relationship_type": "potential_component_source_for",
         "from_repository_id": "github:1253860515",
         "to_repository_id": "github:1435185920",
-        "rationale": "Source-specific observations and their derivations may inform document/source extraction records and reconciliation."
+        "rationale": "Source-specific observations and their derivations may inform document/source extraction records and reconciliation.",
+        "evidence_refs": [
+          "github:1253860515:main:README.md:a3a2c535b2ba663284449243fa511acf9a9f10a6",
+          "github:1253860515:main:parser.py:7c9fcc66bcd0677342b66eeba7f490387a8bfbff"
+        ]
       },
       "source_refs": [
         "registry/registry.json#/relationships"
@@ -4747,7 +4761,10 @@
         "relationship_type": "potential_specification_source_for",
         "from_repository_id": "github:1253860515",
         "to_repository_id": "github:1500192889",
-        "rationale": "ASTA-TP contains explicit state, transition, and enforcement requirements; reuse requires independent threat-model and security validation."
+        "rationale": "ASTA-TP contains explicit state, transition, and enforcement requirements; reuse requires independent threat-model and security validation.",
+        "evidence_refs": [
+          "github:1253860515:main:ASTA-TP_Formal_Specification_Standard.txt:6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a"
+        ]
       },
       "source_refs": [
         "registry/registry.json#/relationships"
@@ -4762,7 +4779,11 @@
         "relationship_type": "potential_method_source_for",
         "from_repository_id": "github:1253860515",
         "to_repository_id": "github:1488122264",
-        "rationale": "The informant-handler game introduces parameterized incentive/payoff assumptions that could motivate sensitivity and scenario analysis, but the model is not yet mathematically complete."
+        "rationale": "The informant-handler game introduces parameterized incentive/payoff assumptions that could motivate sensitivity and scenario analysis, but the model is not yet mathematically complete.",
+        "evidence_refs": [
+          "github:1253860515:main:Informant_Handler_Game/main.tex:9478072bdc1869bb210ee09db1013b2e6b561983",
+          "github:1253860515:main:Informant_Handler_Game/sections/06_comparative_statics.tex:3254d2fbdcfc25cd1d725b25348347e99016ca7a"
+        ]
       },
       "source_refs": [
         "registry/registry.json#/relationships"
@@ -4777,7 +4798,11 @@
         "relationship_type": "potential_template_source_for",
         "from_repository_id": "github:1253860515",
         "to_repository_id": "github:1439221593",
-        "rationale": "The modular LaTeX/TikZ project may provide a reusable pattern for formal mathematical documents and diagrams."
+        "rationale": "The modular LaTeX/TikZ project may provide a reusable pattern for formal mathematical documents and diagrams.",
+        "evidence_refs": [
+          "github:1253860515:main:Informant_Handler_Game/main.tex:9478072bdc1869bb210ee09db1013b2e6b561983",
+          "github:1253860515:main:Informant_Handler_Game/tikz_stage_game.tex:fe66fe4542637a41781b516eac8ed2a3aa3775af"
+        ]
       },
       "source_refs": [
         "registry/registry.json#/relationships"
