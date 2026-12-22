@@ -57,5 +57,9 @@ def test_duplicate_directed_edge_is_rejected():
 def test_source_and_target_artifacts_must_match_edge_endpoints():
     data = registry()
     rel = data["relationships"][0]
-    rel["source_artifact_ids"] = [next(item["artifact_id"] for item in data["artifacts"] if item["repository_id"] == rel["to_repository_id"])]
+    target_artifact = dict(data["artifacts"][0])
+    target_artifact["artifact_id"] = "synthetic-target-artifact"
+    target_artifact["repository_id"] = rel["to_repository_id"]
+    data["artifacts"].append(target_artifact)
+    rel["source_artifact_ids"] = [target_artifact["artifact_id"]]
     assert any("source artifact" in error and "belongs to another repository" in error for error in validate_relationships(data))
