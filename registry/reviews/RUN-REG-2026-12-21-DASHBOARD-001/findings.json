@@ -1,0 +1,24 @@
+[
+  {
+    "finding_id": "FIND-REG-DASH-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "strength",
+    "statement": "The Registry now has a dependency-free, read-only dashboard that surfaces run outcomes, A–G lane coverage, inventory completeness, blockers, ledger readback, findings, recommendations, validation statuses, and direct links to authoritative per-run records.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-DASH-HTML-001",
+      "EV-REG-DASH-INDEX-001",
+      "EV-REG-DASH-TEST-001"
+    ],
+    "severity": "medium",
+    "confidence": 1,
+    "impact": "Improves cross-run navigation and makes incomplete or blocked review status visible without mutating source records.",
+    "scope_limitations": [
+      "Dashboard depends on a generated index; no public deployment is configured.",
+      "Latest index generation and current documentation commits await CI validation."
+    ],
+    "disposition": "open"
+  }
+]
