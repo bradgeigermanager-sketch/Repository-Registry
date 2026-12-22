@@ -12,7 +12,7 @@
     "statement",
     "epistemic_status",
     "evidence_refs",
-    "status"
+    "disposition"
   ],
   "properties": {
     "finding_id": {
