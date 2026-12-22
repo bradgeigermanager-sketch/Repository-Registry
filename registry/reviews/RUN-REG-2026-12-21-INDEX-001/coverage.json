@@ -1,0 +1,177 @@
+[
+  {
+    "coverage_id": "COV-REG-INDEX-A-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "workstream": "A",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Outside the focused Registry reporting-tools task."
+    ],
+    "blockers": [],
+    "next_action": "Attempt during the next full coordinated A-G review."
+  },
+  {
+    "coverage_id": "COV-REG-INDEX-B-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "workstream": "B",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Outside the focused Registry reporting-tools task."
+    ],
+    "blockers": [],
+    "next_action": "Attempt during the next full coordinated A-G review."
+  },
+  {
+    "coverage_id": "COV-REG-INDEX-C-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "workstream": "C",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Outside the focused Registry reporting-tools task."
+    ],
+    "blockers": [],
+    "next_action": "Attempt during the next full coordinated A-G review."
+  },
+  {
+    "coverage_id": "COV-REG-INDEX-D-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "workstream": "D",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Outside the focused Registry reporting-tools task."
+    ],
+    "blockers": [],
+    "next_action": "Attempt during the next full coordinated A-G review."
+  },
+  {
+    "coverage_id": "COV-REG-INDEX-F-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "workstream": "F",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/*",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Outside the focused Registry reporting-tools task."
+    ],
+    "blockers": [],
+    "next_action": "Attempt during the next full coordinated A-G review."
+  },
+  {
+    "coverage_id": "COV-REG-INDEX-G-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "workstream": "G",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Outside the focused Registry reporting-tools task."
+    ],
+    "blockers": [],
+    "next_action": "Attempt during the next full coordinated A-G review."
+  },
+  {
+    "coverage_id": "COV-REG-INDEX-E-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "workspace/owner-wide-inventory",
+        "commit_sha": "31b09506590c487eedc84979210aa2005dea7319",
+        "role": "reporting-layer implementation"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "scripts/review_reporting.py",
+        "blob_sha": "170d0585e685d79592484795546108935440be58",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "index builder",
+          "report renderer",
+          "CLI",
+          "schema validation"
+        ],
+        "limitations": [
+          "Not executed locally."
+        ]
+      },
+      {
+        "path": "schemas/review-index.schema.json",
+        "blob_sha": "662c4567272a4f7d24231a1dc168f9c7875b02ec",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "index contract"
+        ],
+        "limitations": []
+      },
+      {
+        "path": "tests/test_review_reporting.py",
+        "blob_sha": "32b24fc4cd79600555a34d7936bc74930d677937",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "determinism",
+          "status preservation",
+          "schema"
+        ],
+        "limitations": [
+          "Not executed locally."
+        ]
+      },
+      {
+        "path": "docs/REVIEW_INDEX_AND_REPORTING.md",
+        "blob_sha": "e16305300208cf4b92b1f4c87e16fc3f8a6831ca",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "usage",
+          "integrity rules"
+        ],
+        "limitations": []
+      }
+    ],
+    "excluded_scope": [
+      "No full Registry audit.",
+      "No owner-wide inventory."
+    ],
+    "blockers": [
+      "CI run in progress; no final result yet."
+    ],
+    "next_action": "Observe CI completion and run full Registry review."
+  }
+]
