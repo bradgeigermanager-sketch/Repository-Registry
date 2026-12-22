@@ -124,4 +124,4 @@ python scripts/review_reporting.py index
 python -m http.server 8000
 ```
 
-Open `http://localhost:8000/dashboard/`. The dashboard is read-only; source run bundles and append-only ledgers remain authoritative. See `docs/REVIEW_INDEX_AND_REPORTING.md` for its filters, links, and integrity rules.
+Open `http://localhost:8000/dashboard/`. The dashboard is read-only; source run bundles, the Registry catalog, and append-only ledgers remain authoritative. It also displays existing cross-project relationship candidates and reusable component records without promoting them to validated integrations. See `docs/REVIEW_INDEX_AND_REPORTING.md` for its filters, links, and integrity rules.
