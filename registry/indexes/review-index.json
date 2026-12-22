@@ -421,10 +421,10 @@
         "snapshot_ref": null
       },
       "record_counts": {
-        "evidence": 13,
+        "evidence": 14,
         "findings": 2,
         "coverage": 7,
-        "validations": 7,
+        "validations": 8,
         "recommendations": 1
       },
       "finding_summaries": [
@@ -489,10 +489,15 @@
           "validation_id": "VAL-REG-DASH-CI-006",
           "status": "passed",
           "result_summary": "All workflow steps passed, including legacy validator, structured evidence validator, pytest, derived index generation, and sample report rendering. Dashboard relationship contract test passed."
+        },
+        {
+          "validation_id": "VAL-REG-DASH-CI-007",
+          "status": "pending",
+          "result_summary": "CI for the latest derived index refresh was in progress; no terminal conclusion observed."
         }
       ],
       "blockers": [
-        "The latest README/documentation commits are still undergoing CI; the dashboard relationship browser and tests passed on revision 0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4."
+        "CI run 50981257264 for the latest three-run index refresh was in progress at last observation; no result is claimed for that revision."
       ],
       "ledger_persistence": {
         "changelog": "persisted_verified",
@@ -500,7 +505,7 @@
         "ideas_scratchpad": "persisted_verified",
         "review_runs": "persisted_verified",
         "readback_verified": true,
-        "commit_sha": "9aaa0410c73bf1b33cdd2a544e3d020683a09b85",
+        "commit_sha": "5bf74f6684347d545ae0aba911067f2cf6432b59",
         "limitations": []
       },
       "refs": {
@@ -517,7 +522,8 @@
           "EV-REG-DASH-CI-PASS-004",
           "EV-REG-DASH-REL-001",
           "EV-REG-DASH-REL-CATALOG-001",
-          "EV-REG-DASH-CI-PASS-005"
+          "EV-REG-DASH-CI-PASS-005",
+          "EV-REG-DASH-CI-PENDING-003"
         ],
         "findings": [
           "FIND-REG-DASH-001",
@@ -533,7 +539,8 @@
           "VAL-REG-DASH-CI-003",
           "VAL-REG-DASH-CI-004",
           "VAL-REG-DASH-CI-005",
-          "VAL-REG-DASH-CI-006"
+          "VAL-REG-DASH-CI-006",
+          "VAL-REG-DASH-CI-007"
         ],
         "changes": [
           "CHG-REG-2026-12-21-DASH-001"
