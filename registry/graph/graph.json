@@ -1346,6 +1346,788 @@
       ]
     },
     {
+      "node_id": "coverage:COV-REG-A-001",
+      "node_type": "coverage",
+      "label": "COV-REG-A-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-A-001",
+        "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "workstream": "A",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:00:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Not in scope for this Registry engineering task."
+        ],
+        "blockers": [],
+        "next_action": "Resume on the next coordinated daily review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-B-001",
+      "node_type": "coverage",
+      "label": "COV-REG-B-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-B-001",
+        "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "workstream": "B",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:00:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Not in scope for this Registry engineering task."
+        ],
+        "blockers": [],
+        "next_action": "Resume on the next coordinated daily review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-C-001",
+      "node_type": "coverage",
+      "label": "COV-REG-C-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-C-001",
+        "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "workstream": "C",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:00:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Not in scope for this Registry engineering task."
+        ],
+        "blockers": [],
+        "next_action": "Resume on the next coordinated daily review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-D-001",
+      "node_type": "coverage",
+      "label": "COV-REG-D-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-D-001",
+        "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "workstream": "D",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:00:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Not in scope for this Registry engineering task."
+        ],
+        "blockers": [],
+        "next_action": "Resume on the next coordinated daily review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-DASH-A-001",
+      "node_type": "coverage",
+      "label": "COV-REG-DASH-A-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-DASH-A-001",
+        "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "workstream": "A",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T22:05:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside focused Registry dashboard implementation."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-DASH-B-001",
+      "node_type": "coverage",
+      "label": "COV-REG-DASH-B-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-DASH-B-001",
+        "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "workstream": "B",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T22:05:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside focused Registry dashboard implementation."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-DASH-C-001",
+      "node_type": "coverage",
+      "label": "COV-REG-DASH-C-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-DASH-C-001",
+        "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "workstream": "C",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T22:05:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside focused Registry dashboard implementation."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-DASH-D-001",
+      "node_type": "coverage",
+      "label": "COV-REG-DASH-D-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-DASH-D-001",
+        "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "workstream": "D",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T22:05:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside focused Registry dashboard implementation."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-DASH-E-001",
+      "node_type": "coverage",
+      "label": "COV-REG-DASH-E-001",
+      "status": "inspected",
+      "attributes": {
+        "coverage_id": "COV-REG-DASH-E-001",
+        "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "workstream": "E",
+        "repository_id": "github:1501606606",
+        "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+        "coverage_state": "inspected",
+        "review_depth": "targeted_content",
+        "observed_at": "2026-12-21T22:05:00-07:00",
+        "inspected_revisions": [
+          {
+            "ref": "workspace/owner-wide-inventory",
+            "commit_sha": "294783f8e920dc6795d88fbc1d08481e82c00d11",
+            "role": "dashboard implementation"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "dashboard/index.html",
+            "blob_sha": "80072e67a317dfd7a33e301be78650a1380800bf",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [
+              "search",
+              "filters",
+              "aggregate metrics",
+              "record links",
+              "safe rendering"
+            ],
+            "limitations": []
+          },
+          {
+            "path": "scripts/review_reporting.py",
+            "blob_sha": "d0d46175ceb2824614be5a54a4108b43a3f918cf",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [
+              "index projections",
+              "schema validation",
+              "report rendering"
+            ],
+            "limitations": []
+          },
+          {
+            "path": "schemas/review-index.schema.json",
+            "blob_sha": "e5c052e8b27ef3980f5974b900d5d4ebc07644da",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [
+              "dashboard summary contract"
+            ],
+            "limitations": []
+          },
+          {
+            "path": "tests/test_review_reporting.py",
+            "blob_sha": "283edc8b7ac61c3f1146fe5b601b91ceb8c58a65",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [
+              "schema validation",
+              "dashboard contract smoke test"
+            ],
+            "limitations": [
+              "Latest test result is for earlier revision 89af960."
+            ]
+          },
+          {
+            "path": "docs/REVIEW_INDEX_AND_REPORTING.md",
+            "blob_sha": "42ba4fb1c8b0915cd69c61b997b2c79373e66f1a",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [
+              "dashboard use and integrity rules"
+            ],
+            "limitations": []
+          },
+          {
+            "path": "registry/indexes/review-index.json",
+            "blob_sha": "c139886fc84021df6f9a12224de2e6c6ee05c27e",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [
+              "two-run initial projection"
+            ],
+            "limitations": [
+              "Manually generated from remote readback; should be regenerated by the reporting script after checkout."
+            ]
+          }
+        ],
+        "excluded_scope": [
+          "No full Registry audit."
+        ],
+        "blockers": [],
+        "next_action": "Observe CI for latest revision and regenerate index through script."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-DASH-F-001",
+      "node_type": "coverage",
+      "label": "COV-REG-DASH-F-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-DASH-F-001",
+        "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "workstream": "F",
+        "repository_id": null,
+        "repository_full_name": "owner-scope:bradgeigermanager-sketch",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T22:05:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside focused Registry dashboard implementation."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-DASH-G-001",
+      "node_type": "coverage",
+      "label": "COV-REG-DASH-G-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-DASH-G-001",
+        "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "workstream": "G",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T22:05:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside focused Registry dashboard implementation."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-E-001",
+      "node_type": "coverage",
+      "label": "COV-REG-E-001",
+      "status": "inspected",
+      "attributes": {
+        "coverage_id": "COV-REG-E-001",
+        "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "workstream": "E",
+        "repository_id": "github:1501606606",
+        "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+        "coverage_state": "inspected",
+        "review_depth": "targeted_content",
+        "observed_at": "2026-12-21T21:00:00-07:00",
+        "inspected_revisions": [
+          {
+            "ref": "workspace/owner-wide-inventory",
+            "commit_sha": "c63b25fbd6738824888572cebd89fc6fffd7721b",
+            "role": "baseline"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "README.md",
+            "blob_sha": "7aea09f6e8d9d94ba7df6f25c39b62c06069fd91",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused inspection for evidence-system implementation."
+            ]
+          },
+          {
+            "path": "schemas/registry.schema.json",
+            "blob_sha": "5243f40c2baf7b04ab8eb13ac785230c1a453ac4",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused inspection for evidence-system implementation."
+            ]
+          },
+          {
+            "path": "schemas/inventory-snapshot.schema.json",
+            "blob_sha": "84e8d1e787462d9e3d2670667c6a6913b7b751e8",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused inspection for evidence-system implementation."
+            ]
+          },
+          {
+            "path": "schemas/review-logs.schema.json",
+            "blob_sha": "ef17f5f40666e0738db968f4178abf06e74bd7fe",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused inspection for evidence-system implementation."
+            ]
+          },
+          {
+            "path": "scripts/validate_registry.py",
+            "blob_sha": "cbd53866315538c526f9b06c419a8ab51be589f4",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused inspection for evidence-system implementation."
+            ]
+          },
+          {
+            "path": "tests/test_registry.py",
+            "blob_sha": "ebdb13cdd7cb66b5a09aa25e79167a8443386758",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused inspection for evidence-system implementation."
+            ]
+          },
+          {
+            "path": ".github/workflows/ci.yml",
+            "blob_sha": "adc35806ca15d49fd98527b7bfe2a7797ca303db",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused inspection for evidence-system implementation."
+            ]
+          },
+          {
+            "path": "registry/logs/changelog.json",
+            "blob_sha": "a9e4dccaa5c83318704cfa098a20cafb13a7bde3",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused inspection for evidence-system implementation."
+            ]
+          },
+          {
+            "path": "registry/logs/recommendations.json",
+            "blob_sha": "076dc0d916745006bd8acc3bb9a2f8eace0f3dc0",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused inspection for evidence-system implementation."
+            ]
+          },
+          {
+            "path": "registry/logs/ideas.json",
+            "blob_sha": "fddda751c12f42744206a9bf79ecf13bc94f98a5",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused inspection for evidence-system implementation."
+            ]
+          },
+          {
+            "path": "registry/logs/runs.json",
+            "blob_sha": "cfedc1136d98f787841a19556b99e44c32e43e38",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [],
+            "limitations": [
+              "Focused inspection for evidence-system implementation."
+            ]
+          }
+        ],
+        "excluded_scope": [
+          "Full owner-wide inventory and other workstreams were outside this user-requested Registry engineering task."
+        ],
+        "blockers": [
+          "CI result unavailable at observation time."
+        ],
+        "next_action": "Verify CI and integrate the new run artifacts into the daily automation."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-F-001",
+      "node_type": "coverage",
+      "label": "COV-REG-F-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-F-001",
+        "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "workstream": "F",
+        "repository_id": null,
+        "repository_full_name": "owner-scope:bradgeigermanager-sketch",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:00:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Not in scope for this Registry engineering task."
+        ],
+        "blockers": [],
+        "next_action": "Resume on the next coordinated daily review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-G-001",
+      "node_type": "coverage",
+      "label": "COV-REG-G-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-G-001",
+        "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "workstream": "G",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:00:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Not in scope for this Registry engineering task."
+        ],
+        "blockers": [],
+        "next_action": "Resume on the next coordinated daily review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-INDEX-A-001",
+      "node_type": "coverage",
+      "label": "COV-REG-INDEX-A-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-INDEX-A-001",
+        "run_id": "RUN-REG-2026-12-21-INDEX-001",
+        "workstream": "A",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:25:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside the focused Registry reporting-tools task."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during the next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-INDEX-B-001",
+      "node_type": "coverage",
+      "label": "COV-REG-INDEX-B-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-INDEX-B-001",
+        "run_id": "RUN-REG-2026-12-21-INDEX-001",
+        "workstream": "B",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:25:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside the focused Registry reporting-tools task."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during the next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-INDEX-C-001",
+      "node_type": "coverage",
+      "label": "COV-REG-INDEX-C-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-INDEX-C-001",
+        "run_id": "RUN-REG-2026-12-21-INDEX-001",
+        "workstream": "C",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:25:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside the focused Registry reporting-tools task."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during the next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-INDEX-D-001",
+      "node_type": "coverage",
+      "label": "COV-REG-INDEX-D-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-INDEX-D-001",
+        "run_id": "RUN-REG-2026-12-21-INDEX-001",
+        "workstream": "D",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:25:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside the focused Registry reporting-tools task."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during the next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-INDEX-E-001",
+      "node_type": "coverage",
+      "label": "COV-REG-INDEX-E-001",
+      "status": "inspected",
+      "attributes": {
+        "coverage_id": "COV-REG-INDEX-E-001",
+        "run_id": "RUN-REG-2026-12-21-INDEX-001",
+        "workstream": "E",
+        "repository_id": "github:1501606606",
+        "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+        "coverage_state": "inspected",
+        "review_depth": "targeted_content",
+        "observed_at": "2026-12-21T21:25:00-07:00",
+        "inspected_revisions": [
+          {
+            "ref": "workspace/owner-wide-inventory",
+            "commit_sha": "31b09506590c487eedc84979210aa2005dea7319",
+            "role": "reporting-layer implementation"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "scripts/review_reporting.py",
+            "blob_sha": "170d0585e685d79592484795546108935440be58",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [
+              "index builder",
+              "report renderer",
+              "CLI",
+              "schema validation"
+            ],
+            "limitations": [
+              "Not executed locally."
+            ]
+          },
+          {
+            "path": "schemas/review-index.schema.json",
+            "blob_sha": "662c4567272a4f7d24231a1dc168f9c7875b02ec",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [
+              "index contract"
+            ],
+            "limitations": []
+          },
+          {
+            "path": "tests/test_review_reporting.py",
+            "blob_sha": "32b24fc4cd79600555a34d7936bc74930d677937",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [
+              "determinism",
+              "status preservation",
+              "schema"
+            ],
+            "limitations": [
+              "Not executed locally."
+            ]
+          },
+          {
+            "path": "docs/REVIEW_INDEX_AND_REPORTING.md",
+            "blob_sha": "e16305300208cf4b92b1f4c87e16fc3f8a6831ca",
+            "review_state": "content_reviewed",
+            "reviewed_sections": [
+              "usage",
+              "integrity rules"
+            ],
+            "limitations": []
+          }
+        ],
+        "excluded_scope": [
+          "No full Registry audit.",
+          "No owner-wide inventory."
+        ],
+        "blockers": [
+          "CI run in progress; no final result yet."
+        ],
+        "next_action": "Observe CI completion and run full Registry review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-INDEX-F-001",
+      "node_type": "coverage",
+      "label": "COV-REG-INDEX-F-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-INDEX-F-001",
+        "run_id": "RUN-REG-2026-12-21-INDEX-001",
+        "workstream": "F",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/*",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:25:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside the focused Registry reporting-tools task."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during the next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json"
+      ]
+    },
+    {
+      "node_id": "coverage:COV-REG-INDEX-G-001",
+      "node_type": "coverage",
+      "label": "COV-REG-INDEX-G-001",
+      "status": "not_attempted",
+      "attributes": {
+        "coverage_id": "COV-REG-INDEX-G-001",
+        "run_id": "RUN-REG-2026-12-21-INDEX-001",
+        "workstream": "G",
+        "repository_id": null,
+        "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+        "coverage_state": "not_attempted",
+        "review_depth": "not_applicable",
+        "observed_at": "2026-12-21T21:25:00-07:00",
+        "inspected_revisions": [],
+        "artifacts": [],
+        "excluded_scope": [
+          "Outside the focused Registry reporting-tools task."
+        ],
+        "blockers": [],
+        "next_action": "Attempt during the next full coordinated A-G review."
+      },
+      "source_refs": [
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json"
+      ]
+    },
+    {
       "node_id": "evidence:EV-REG-CI-OBS-001",
       "node_type": "evidence",
       "label": ".github/workflows/ci.yml",
@@ -9865,6 +10647,20 @@
   ],
   "edges": [
     {
+      "edge_id": "edge:00981efc01cc58a4",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
+      "target_node_id": "coverage:COV-REG-INDEX-E-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:00df02f2a6806557",
       "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
       "target_node_id": "validation:VAL-REG-CI-001",
@@ -9916,6 +10712,20 @@
       "provenance": {
         "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/validations.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:0411b8b22e193072",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
+      "target_node_id": "coverage:COV-REG-INDEX-C-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json",
         "source_revision": null,
         "epistemic_status": "observed"
       }
@@ -10341,6 +11151,20 @@
       }
     },
     {
+      "edge_id": "edge:1e736fffa92145c8",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "target_node_id": "coverage:COV-REG-B-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:1fa0ea2c69e07560",
       "source_node_id": "change:CHG-REG-2026-12-21-DASH-CORR-001",
       "target_node_id": "repository:github:1501606606",
@@ -10747,6 +11571,20 @@
       }
     },
     {
+      "edge_id": "edge:381e8c34d715d3ce",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
+      "target_node_id": "coverage:COV-REG-INDEX-G-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:38b5550746329156",
       "source_node_id": "change:CHG-REG-2026-12-21-INDEX-CORR-001",
       "target_node_id": "repository:github:1501606606",
@@ -11139,6 +11977,20 @@
       }
     },
     {
+      "edge_id": "edge:580d1eb7888fc765",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "target_node_id": "coverage:COV-REG-G-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:5a8abc4a7998948b",
       "source_node_id": "idea:IDEA-REG-2026-12-21-DASH-001",
       "target_node_id": "repository:github:1501606606",
@@ -11265,6 +12117,34 @@
       }
     },
     {
+      "edge_id": "edge:5eb8dd031ca9f624",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "target_node_id": "coverage:COV-REG-F-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:60bc700f32bf2c10",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
+      "target_node_id": "coverage:COV-REG-DASH-A-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:61b683091d6c4b1c",
       "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
       "target_node_id": "recommendation:REC-REG-006",
@@ -11293,6 +12173,20 @@
       }
     },
     {
+      "edge_id": "edge:643e1a4acea62233",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "target_node_id": "coverage:COV-REG-E-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:65fcdc41c261e342",
       "source_node_id": "finding:FIND-REG-DASH-VALIDATION-001",
       "target_node_id": "evidence:EV-REG-DASH-CI-FAIL-001",
@@ -11317,6 +12211,20 @@
         "source_record_id": "EV-REG-INDEX-CI-PASS-002",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
         "source_revision": "88272a8f0504b6aaeebb3b47cfee3ba8ff318761",
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:67db7b51efbb3877",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
+      "target_node_id": "coverage:COV-REG-DASH-B-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json",
+        "source_revision": null,
         "epistemic_status": "observed"
       }
     },
@@ -11472,6 +12380,20 @@
         "source_path": "registry/logs/recommendations.json",
         "source_revision": null,
         "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:75a491fe312cd347",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "target_node_id": "coverage:COV-REG-A-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -11811,6 +12733,20 @@
       }
     },
     {
+      "edge_id": "edge:876088737b738428",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
+      "target_node_id": "coverage:COV-REG-INDEX-A-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:888d5255f313b8e6",
       "source_node_id": "recommendation:REC-MEM-002",
       "target_node_id": "repository:github:1485325778",
@@ -11923,6 +12859,20 @@
       }
     },
     {
+      "edge_id": "edge:8ed74718426f5273",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
+      "target_node_id": "coverage:COV-REG-INDEX-F-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:8f0684ac8a1fa1e9",
       "source_node_id": "idea:IDEA-REG-2026-12-22-001",
       "target_node_id": "repository:github:1501606606",
@@ -12017,6 +12967,20 @@
         "source_record_id": "EV-REG-INDEX-DOCS-001",
         "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
         "source_revision": "31b09506590c487eedc84979210aa2005dea7319",
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:940438d1d155d1ca",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "target_node_id": "coverage:COV-REG-D-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json",
+        "source_revision": null,
         "epistemic_status": "observed"
       }
     },
@@ -12189,6 +13153,20 @@
       }
     },
     {
+      "edge_id": "edge:9d7db589c8c05d44",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
+      "target_node_id": "coverage:COV-REG-DASH-E-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:9db4ec71918dcdac",
       "source_node_id": "repository:github:1253860515",
       "target_node_id": "artifact:github:1253860515:main:Informant_Handler_Game/tikz_stage_game.tex:fe66fe4542637a41781b516eac8ed2a3aa3775af",
@@ -12269,6 +13247,20 @@
         "source_record_id": "github:1253860515:main:Informant_Handler_Game/sections/06_comparative_statics.tex:3254d2fbdcfc25cd1d725b25348347e99016ca7a",
         "source_path": "registry/registry.json#/artifacts",
         "source_revision": "3254d2fbdcfc25cd1d725b25348347e99016ca7a",
+        "epistemic_status": "observed"
+      }
+    },
+    {
+      "edge_id": "edge:a18814637123c3d7",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
+      "target_node_id": "coverage:COV-REG-INDEX-B-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json",
+        "source_revision": null,
         "epistemic_status": "observed"
       }
     },
@@ -12511,6 +13503,20 @@
       }
     },
     {
+      "edge_id": "edge:af79091070b03079",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-INDEX-001",
+      "target_node_id": "coverage:COV-REG-INDEX-D-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-INDEX-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:afc64797f18b7697",
       "source_node_id": "finding:FIND-REG-EVIDENCE-001",
       "target_node_id": "evidence:EV-REG-SCHEMA-BASE-001",
@@ -12564,6 +13570,20 @@
         "source_path": "registry/registry.json#/relationships",
         "source_revision": null,
         "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:b380350e627b45ab",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
+      "target_node_id": "coverage:COV-REG-DASH-F-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -12735,6 +13755,20 @@
       }
     },
     {
+      "edge_id": "edge:bd2664f5efc7f0ce",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
+      "target_node_id": "coverage:COV-REG-DASH-C-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:bd2e829823fa3489",
       "source_node_id": "recommendation:REC-REG-004",
       "target_node_id": "repository:github:1501606606",
@@ -12746,6 +13780,20 @@
         "source_path": "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/recommendations.json",
         "source_revision": null,
         "epistemic_status": "source_claim"
+      }
+    },
+    {
+      "edge_id": "edge:bd56fa43ac516c25",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
+      "target_node_id": "coverage:COV-REG-DASH-D-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -12844,6 +13892,20 @@
         "source_path": "registry/logs/ideas.json",
         "source_revision": null,
         "epistemic_status": "hypothesis"
+      }
+    },
+    {
+      "edge_id": "edge:c652ffc3ff2fd1a9",
+      "source_node_id": "review_run:RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "target_node_id": "coverage:COV-REG-C-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
       }
     },
     {
@@ -13365,6 +14427,20 @@
       }
     },
     {
+      "edge_id": "edge:df9e670be7e08a82",
+      "source_node_id": "review_run:RUN-REG-2026-12-21-DASHBOARD-001",
+      "target_node_id": "coverage:COV-REG-DASH-G-001",
+      "edge_type": "has_coverage_record",
+      "status": null,
+      "evidence_node_ids": [],
+      "provenance": {
+        "source_record_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+        "source_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/coverage.json",
+        "source_revision": null,
+        "epistemic_status": "observed"
+      }
+    },
+    {
       "edge_id": "edge:e01420d145b68f44",
       "source_node_id": "evidence:EV-REG-DASH-CI-PASS-004",
       "target_node_id": "repository:github:1501606606",
@@ -13817,6 +14893,7 @@
     "nodes_artifact": 17,
     "nodes_change": 28,
     "nodes_component": 6,
+    "nodes_coverage": 21,
     "nodes_evidence": 26,
     "nodes_finding": 6,
     "nodes_idea": 11,
@@ -13825,6 +14902,7 @@
     "nodes_repository": 191,
     "nodes_review_run": 24,
     "nodes_validation": 15,
+    "edges_has_coverage_record": 21,
     "edges_has_validation": 15,
     "edges_change_in_repository": 28,
     "edges_evidence_about_repository": 26,
