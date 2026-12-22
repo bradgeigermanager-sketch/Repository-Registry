@@ -297,6 +297,34 @@
       "validation": "JSON serialization and duplicate run-ID check performed before commit; Registry CI pending.",
       "commit_sha": "60aba78f9b41af5b9b156ec8f3ef1e1bf06244f8",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-001",
+      "occurred_at": "2026-12-21T21:00:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "structured_review_evidence_system_added",
+      "status": "committed_not_merged",
+      "summary": "Added versioned schemas for evidence, findings, review coverage, validation results, coordinated runs, and evidence-linked recommendations; added machine-readable daily workflow, documentation, fixtures, semantic validator, tests, and CI integration.",
+      "paths": [
+        "schemas/review-evidence.schema.json",
+        "schemas/review-finding.schema.json",
+        "schemas/review-coverage.schema.json",
+        "schemas/review-validation.schema.json",
+        "schemas/review-run.schema.json",
+        "schemas/recommendation-evidence.schema.json",
+        "workflows/daily-review.workflow.json",
+        "docs/REVIEW_EVIDENCE_SYSTEM.md",
+        "scripts/validate_review_evidence.py",
+        "tests/test_review_evidence.py",
+        "fixtures/review-system/",
+        "README.md",
+        ".github/workflows/ci.yml"
+      ],
+      "validation": "Schema fixtures and semantic checks added; GitHub Actions result pending verification at record creation.",
+      "commit_sha": "a004729fe46ff4e7922fedddddcd40a1eff772bf",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
