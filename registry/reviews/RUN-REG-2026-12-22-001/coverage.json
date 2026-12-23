@@ -1,0 +1,204 @@
+[
+  {
+    "coverage_id": "COV-1222-A",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "A",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "data/principles.json",
+        "blob_sha": "781b4c9ed62b5602b54e099cbc8adf84bb80921a",
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "All principle text and proposal/revision files not reviewed."
+    ],
+    "blockers": [],
+    "next_action": "Obtain exact canonical source text."
+  },
+  {
+    "coverage_id": "COV-1222-B",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "B",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+    "coverage_state": "inventory_only",
+    "review_depth": "tree_inventory",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+      }
+    ],
+    "artifacts": [],
+    "excluded_scope": [
+      "No v3.2 branch file-level review, PR, issues or CI this run."
+    ],
+    "blockers": [],
+    "next_action": "Inspect v3.2 diffs and tests."
+  },
+  {
+    "coverage_id": "COV-1222-C",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "C",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+    "coverage_state": "inventory_only",
+    "review_depth": "metadata_only",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "c6a339e9c8ece64f26332d9be5962036d03dc421"
+      }
+    ],
+    "artifacts": [],
+    "excluded_scope": [
+      "No executable-core branch/PR review or workflow inspection this run."
+    ],
+    "blockers": [],
+    "next_action": "Inspect executable-core draft and conformance tests."
+  },
+  {
+    "coverage_id": "COV-1222-D",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "D",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+    "coverage_state": "inventory_only",
+    "review_depth": "tree_inventory",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Tree inventory was previously known; no fresh full tree or content batch was completed this run."
+    ],
+    "blockers": [],
+    "next_action": "Rotate to PDF/image and source-code artifacts in next batch."
+  },
+  {
+    "coverage_id": "COV-1222-E",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "c63b25fbd6738824888572cebd89fc6fffd7721b"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "docs/REVIEW_EVIDENCE_SYSTEM.md",
+        "blob_sha": "184dc929d03a73fa6716688122229287338e5da8",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "workflows/daily-review.workflow.json",
+        "blob_sha": "2eb1f6ba8dde6372f26761336091bbc75986e48a",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "schemas/knowledge-graph.schema.json",
+        "blob_sha": "03625bf1f2098683aae7ccde43ef1cfb2d0cb129",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "schemas/review-index.schema.json",
+        "blob_sha": "e5c052e8b27ef3980f5974b900d5d4ebc07644da",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "schemas/repository-relationship.schema.json",
+        "blob_sha": "5dd839394795ee85edb9b6fe6909b88dea3408ba",
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "Four ledgers read and append attempted; full bundle validators, index/graph build and CI not executed."
+    ],
+    "blockers": [],
+    "next_action": "Run semantic validators and verify all bundle/ledger refs."
+  },
+  {
+    "coverage_id": "COV-1222-F",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "F",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "partially_inspected",
+    "review_depth": "metadata_only",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Offset listing returned 100/0/0; no Link headers or total_count; visibility and affiliation scope uncertain."
+    ],
+    "blockers": [],
+    "next_action": "Use authenticated REST pagination with verified scope and stable-ID reconciliation."
+  },
+  {
+    "coverage_id": "COV-1222-G",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "865f6fa43491e8eaa0c196a684466f3c80e7c719"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "94927861829cce294a412d09e36f7336b5707bdb",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "cases.json",
+        "blob_sha": "c78b35a27d3610efdfe662bf57f457bd88074534",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "films.json",
+        "blob_sha": "edb8d6da81dc35945305d5c624b444e1dcb8154b",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "official_sources.md",
+        "blob_sha": "0aced6cdc180a20958434c7e3b537485f9b03e8a",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "syllabus.csv",
+        "blob_sha": "1362f19492a1cc9da498f9c31d20e0bd07ef29df",
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "No primary case citations independently verified; books/streaming not checked; no tests/link checker run. Legal Skills Open fork README/schema only; tree truncated and sample skill path unresolved."
+    ],
+    "blockers": [],
+    "next_action": "Audit all internal refs and validate cases/films against primary sources."
+  }
+]
