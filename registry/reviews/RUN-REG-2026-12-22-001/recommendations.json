@@ -1,0 +1,30 @@
+[
+  {
+    "recommendation_id": "REC-G-2026-12-22-001",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "G",
+    "title": "Repair or explicitly redirect syllabus source-file references after consumer audit",
+    "rationale": "README.md and cases.json refer to sources.md, but recursive tree has official_sources.md and no sources.md.",
+    "evidence_refs": [
+      "EV-1222-G-001",
+      "EV-1222-G-002",
+      "EV-1222-G-003"
+    ],
+    "target_repository_ids": [
+      "github:1506569821"
+    ],
+    "priority": "P1",
+    "impact": "Restore reliable legal source navigation.",
+    "effort": "S",
+    "dependencies": [
+      "Audit every internal and external reference"
+    ],
+    "risks": [
+      "A blind rename can break inbound references"
+    ],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": [],
+    "created_at": "2026-12-22T17:24:49-07:00"
+  }
+]
