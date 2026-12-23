@@ -597,6 +597,26 @@
       "validation": "PR CI run 50983255680 passed all steps on the recorded head; push CI run 50983248318 was pending at observation.",
       "commit_sha": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-003",
+      "occurred_at": "2026-12-22T17:24:49-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scheduled_review_ledger_append",
+      "status": "committed_pending_validation",
+      "summary": "Persisted the December 22 A–G coordinated review records; no repository implementation changes were made.",
+      "paths": [
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json",
+        "registry/reviews/RUN-REG-2026-12-22-001/"
+      ],
+      "validation": "Remote append and bundle validation not yet completed; local scripts/pytest/index/relationship/graph validators unavailable in this execution context.",
+      "commit_sha": null,
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
