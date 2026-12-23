@@ -572,6 +572,28 @@
       "implementation_refs": [
         "CHG-REG-2026-12-22-GRAPH-001"
       ]
+    },
+    {
+      "recommendation_id": "REC-G-2026-12-22-001",
+      "created_at": "2026-12-22T17:24:49-07:00",
+      "workstream": "G",
+      "source": "law-films-syllabus@865f6fa43491e8eaa0c196a684466f3c80e7c719",
+      "source_revision": "865f6fa43491e8eaa0c196a684466f3c80e7c719",
+      "target_repository": "bradgeigermanager-sketch/law-films-syllabus",
+      "title": "Repair or explicitly redirect the syllabus source-file references",
+      "rationale": "README.md and cases.json name sources.md as the source-of-truth file, while the observed repository tree contains official_sources.md and no sources.md. Internal consumers may therefore encounter broken references.",
+      "priority": "high",
+      "impact": "Restores discoverability of primary legal-source links and prevents broken internal navigation.",
+      "effort": "low",
+      "dependencies": [
+        "Inspect all references and confirm canonical file naming"
+      ],
+      "risks": [
+        "A blind rename could break existing external links or paths"
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
     }
   ]
 }
