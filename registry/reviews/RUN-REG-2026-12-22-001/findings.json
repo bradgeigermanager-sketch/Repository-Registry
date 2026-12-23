@@ -1,0 +1,81 @@
+[
+  {
+    "finding_id": "FIND-1222-A-001",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "A",
+    "repository_id": "github:1501606606",
+    "category": "blocker",
+    "statement": "Canonical principles 1–100 are declared established but exact text is absent; semantic review remains blocked.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-1222-A-001"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "Cannot reliably assess duplication, contradictions, or coverage without exact wording.",
+    "scope_limitations": [
+      "Only data/principles.json inspected."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FIND-1222-G-001",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "category": "inconsistency",
+    "statement": "README.md and cases.json refer to sources.md, but the repository tree contains official_sources.md and no sources.md; verify all consumers before selecting a non-destructive fix.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-1222-G-001",
+      "EV-1222-G-002",
+      "EV-1222-G-003"
+    ],
+    "severity": "high",
+    "confidence": 0.99,
+    "impact": "Potential broken source navigation and misleading source-of-truth metadata.",
+    "scope_limitations": [
+      "No link checker run; only README, cases.json, official_sources.md and tree inspected."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FIND-1222-S-001",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "G",
+    "repository_id": "github:1506583559",
+    "category": "opportunity",
+    "statement": "The fork's schema offers structured fields for jurisdiction, practice area, version, author, license and execution mode that could inform syllabus exercise metadata, but an individual U.S. skill was not fetched and no legal validity is established.",
+    "epistemic_status": "inference",
+    "evidence_refs": [
+      "EV-1222-S-001",
+      "EV-1222-S-002"
+    ],
+    "severity": "medium",
+    "confidence": 0.82,
+    "impact": "Could improve case-to-skill mapping and teaching rubrics if jurisdiction, source citations and licensing are validated.",
+    "scope_limitations": [
+      "Tree truncated at 57,550 entries; no skill content review; no primary legal authority checked."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FIND-1222-F-001",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "workstream": "F",
+    "repository_id": null,
+    "category": "coverage",
+    "statement": "Owner affiliation enumeration is incomplete/unverifiable: 100 owner results at offset 0, zero at offsets 100 and 200, and zero collaborator/organization-member results; connector did not expose pagination headers or totals.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-1222-F-001"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "Cannot claim complete inventory or infer repository removals.",
+    "scope_limitations": [
+      "Visibility scope and pagination exhaustion not established."
+    ],
+    "disposition": "open"
+  }
+]
