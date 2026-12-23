@@ -1105,6 +1105,99 @@
       ],
       "outcome": "partial",
       "notes": "Focused Registry engineering task; not a full A–G coordinated review."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-22-001",
+      "scheduled_at": "2026-12-22T17:17:00-07:00",
+      "started_at": "2026-12-22T17:24:49-07:00",
+      "completed_at": null,
+      "trigger": "scheduled_automation",
+      "scope_attempted": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "legal-skills-open reference"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "c63b25fbd6738824888572cebd89fc6fffd7721b"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/universal-llm-operating-principles",
+          "branch": "main",
+          "commit": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "branch": "main",
+          "commit": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "branch": "main",
+          "commit": "c6a339e9c8ece64f26332d9be5962036d03dc421"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Research-Papers",
+          "branch": "main",
+          "commit": "not_retrieved_this_run"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/law-films-syllabus",
+          "branch": "main",
+          "commit": "865f6fa43491e8eaa0c196a684466f3c80e7c719"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/legal-skills-open",
+          "branch": "main",
+          "commit": "43e01b0ac42df84e550a3e54219fb33106bdc246"
+        }
+      ],
+      "artifacts_reviewed": [
+        "universal-llm-operating-principles/data/principles.json",
+        "law-films-syllabus/README.md",
+        "law-films-syllabus/cases.json",
+        "law-films-syllabus/films.json",
+        "law-films-syllabus/official_sources.md",
+        "law-films-syllabus/syllabus.csv",
+        "legal-skills-open/README.md",
+        "legal-skills-open/schemas/skill-frontmatter.schema.json"
+      ],
+      "artifacts_inventoried": [
+        "Research-Papers recursive tree",
+        "law-films-syllabus recursive tree",
+        "legal-skills-open recursive tree (truncated)"
+      ],
+      "inventory_coverage": "partial",
+      "findings": [
+        "A canonical principles source remains intentionally empty and exact-text import is still blocked.",
+        "The syllabus references sources.md but its tree contains official_sources.md instead; confirm and repair reference mismatch.",
+        "Legal Skills Open is a newly created fork of ThomasMoreAI/legal-skills-open; skill repository claims and skill instructions are not legal authority.",
+        "Owner affiliation listing returned 100 owner repositories on offset 0 and zero on offsets 100 and 200; collaborator and organization_member each returned zero."
+      ],
+      "recommendations_created": [
+        "REC-G-2026-12-22-001"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-22-003"
+      ],
+      "blockers": [
+        "Full content/reconnaissance and workflow inspection not completed for A-D.",
+        "Research-Papers content batch not completed this run.",
+        "Owner-wide pagination metadata/visibility coverage cannot be independently verified from offset-list API; private/collaborator/org-member scope uncertain.",
+        "Registry evidence bundle validators, pytest, review index, relationship validator, graph builder/validator and final CI not executed in this context."
+      ],
+      "validation": {
+        "status": "pending",
+        "details": "GitHub remote reads succeeded; no local execution environment for Registry Python scripts or pytest was available. GitHub Actions final-head status not checked."
+      },
+      "outcome": "partial"
     }
   ]
 }
