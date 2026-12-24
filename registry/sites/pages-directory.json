@@ -13,7 +13,7 @@
     ],
     "url_semantics": "A predictable GitHub Pages URL is a destination candidate until an actual successful deployment and HTTP availability are verified.",
     "owner": "bradgeigermanager-sketch",
-    "note": "Repository Registry now has its canonical main-only Pages workflow and a successful main-branch deployment, but remains configured_unverified until public HTTP availability and Pages source configuration are confirmed. A duplicate legacy Pages workflow was also found and is being removed."
+    "note": "Research Papers — Digital Reading Room has a successful GitHub Pages deployment and the publication workflow reported success. Its long-path text source remains available through a raw GitHub fallback; source files remain unchanged."
   },
   "sites": [
     {
@@ -92,9 +92,9 @@
       "name": "Research Papers — Digital Reading Room",
       "repository": "bradgeigermanager-sketch/Research-Papers",
       "url": "https://bradgeigermanager-sketch.github.io/Research-Papers/",
-      "status": "planned",
+      "status": "live_verified",
       "category": "research_libraries",
-      "description": "Searchable, accessible reading room for research papers, PDFs, technical documents, LaTeX, code and supporting artifacts, with document-level provenance and original-file access.",
+      "description": "Live searchable, accessible reading room for research papers, PDFs, technical documents, LaTeX, code and supporting artifacts, with document-level provenance and original-file access.",
       "features": [
         "86 PDF documents indexed",
         "202 readable text and source files",
