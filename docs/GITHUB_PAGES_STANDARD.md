@@ -146,4 +146,8 @@ The State Machine repository's observed `portal-preview.yml` run built and uploa
 
 ## Post-merge reconciliation (2026-12-24)
 
-PR #2 was merged into `main` at `8beae330b52caa121a9942b0c99079a86554e816`. The canonical `pages.yml` workflow completed a successful main-branch build and deployment (run 51488360519). A second legacy workflow (`static.yml`) also deployed from the same commit and is being removed to prevent competing Pages publishers. The public site could not be independently checked through the available HTTP inspection path, so its status remains `configured_unverified` rather than `live_verified`.
+PR #2 was merged into `main` at `8beae330b52caa121a9942b0c99079a86554e816`. The canonical `pages.yml` workflow completed a successful main-branch build and deployment (run 51488360519). A second legacy workflow (`static.yml`) also deployed from the same commit and was subsequently removed in PR #3.
+
+PR #3 was merged at `49cd282a7c8aee5f67edf15526cddf3068e24e82`. The main branch now contains `pages.yml` as the sole Pages deployment workflow alongside `ci.yml`; the competing `static.yml` workflow is absent. The post-PR-3 push triggered run [51488722660](https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/51488722660). Its build job, artifact upload, deploy job and `Deploy to GitHub Pages` step all completed successfully. The GitHub repository API also reports `has_pages: true`.
+
+The public Pages URL could not be independently fetched through the available HTTP inspection path. The Pages source setting remains unknown. Accordingly, the publication status remains `configured_unverified`; do not promote it to `live_verified` until a public HTTP check and source-setting confirmation are recorded.
