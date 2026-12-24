@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import fnmatch
 import hashlib
+import posixpath
 import html
 import json
 import mimetypes
@@ -12,9 +13,10 @@ import os
 import re
 import subprocess
 import sys
+from html.parser import HTMLParser
 from datetime import datetime, timezone
 from pathlib import Path, PurePosixPath
-from urllib.parse import quote
+from urllib.parse import quote, unquote, urlsplit, urlunsplit
 
 GENERATOR_VERSION = "1.0.0"
 SKIP_DIRS = {".git", ".venv", "venv", "__pycache__", "node_modules",
@@ -144,6 +146,91 @@ def page(title: str, body: str, base: str = ".") -> str:
 <script src="{base}/assets/portal.js" defer></script></body></html>"""
 
 
+
+class LocalReferenceRewriter(HTMLParser):
+    """Rewrite local Markdown links/images to immutable GitHub source URLs."""
+
+    def __init__(self, root: Path, source_path: str, remote: str, commit: str):
+        super().__init__(convert_charrefs=False)
+        self.root = root
+        self.source_path = source_path
+        self.remote = remote.rstrip("/")
+        self.commit = commit
+        self.parts: list[str] = []
+
+    def _rewrite(self, value: str, attribute: str) -> str:
+        parsed = urlsplit(value)
+        if parsed.scheme or parsed.netloc or value.startswith("#") or not parsed.path:
+            return value
+        if not self.remote.startswith("https://github.com/") or not self.commit:
+            return value
+        decoded = unquote(parsed.path)
+        if decoded.startswith("/"):
+            target = posixpath.normpath(decoded.lstrip("/"))
+        else:
+            target = posixpath.normpath(posixpath.join(posixpath.dirname(self.source_path), decoded))
+        if target in {".", ".."} or target.startswith("../") or target.startswith("/"):
+            return value
+        candidate = self.root.joinpath(*PurePosixPath(target).parts)
+        if not candidate.is_file():
+            return value
+        encoded = quote(target, safe="/")
+        if attribute == "src":
+            raw_base = self.remote.replace("https://github.com/", "https://raw.githubusercontent.com/", 1)
+            rewritten = f"{raw_base}/{quote(self.commit, safe='')}/{encoded}"
+        else:
+            rewritten = f"{self.remote}/blob/{quote(self.commit, safe='')}/{encoded}"
+        return urlunsplit((urlsplit(rewritten).scheme, urlsplit(rewritten).netloc,
+                           urlsplit(rewritten).path, parsed.query, parsed.fragment))
+
+    def handle_starttag(self, tag, attrs):
+        rendered = []
+        for name, value in attrs:
+            if value is not None and name in {"href", "src"}:
+                value = self._rewrite(value, name)
+            rendered.append((name, value))
+        self.parts.append("<" + tag + "".join(
+            f' {name}="{html.escape(value, quote=True)}"' if value is not None else f" {name}"
+            for name, value in rendered
+        ) + ">")
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if self.parts and self.parts[-1].endswith(">"):
+            self.parts[-1] = self.parts[-1][:-1] + " />"
+
+    def handle_endtag(self, tag):
+        self.parts.append(f"</{tag}>")
+
+    def handle_data(self, data):
+        self.parts.append(data)
+
+    def handle_entityref(self, name):
+        self.parts.append(f"&{name};")
+
+    def handle_charref(self, name):
+        self.parts.append(f"&#{name};")
+
+    def handle_comment(self, data):
+        self.parts.append(f"<!--{data}-->")
+
+    def result(self) -> str:
+        return "".join(self.parts)
+
+
+def rewrite_local_references(rendered_html: str, root: Path, source_path: str,
+                              remote: str, commit: str) -> str:
+    """Pin repository-relative anchors and images to the source commit.
+
+    External URLs, mail links, fragment-only links, missing targets and paths
+    escaping the repository are left unchanged.
+    """
+    parser = LocalReferenceRewriter(root, source_path, remote, commit)
+    parser.feed(rendered_html)
+    parser.close()
+    return parser.result()
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", default=".")
@@ -224,6 +311,7 @@ def main() -> int:
             is_markdown = suffix in {".md", ".markdown"}
             if is_markdown:
                 rendered = markdown_html(text)
+                rendered = rewrite_local_references(rendered, root, rel, remote, commit)
                 display = f'<article class="document">{rendered}</article>'
             else:
                 language = suffix.lstrip(".") or "text"
