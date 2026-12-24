@@ -15,10 +15,10 @@
     "inventory_snapshot": "registry/inventory/snapshots/2026-12-24-owner-inventory.json"
   },
   "counts": {
-    "not_assessed": 195,
+    "not_assessed": 194,
     "eligible": 0,
     "configured": 0,
-    "preview_validated": 0,
+    "preview_validated": 1,
     "publication_review_required": 0,
     "published_verified": 0,
     "blocked": 0,
@@ -2521,14 +2521,28 @@
       "default_branch": "main",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T02:31:25Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/pull/3",
+          "head_commit": "e9f7114b62765baf9a3f8fc82870d2c3eb44e5ea"
+        },
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/actions/runs/51492147151",
+          "status": "success",
+          "included_files": 159,
+          "excluded_files": 0,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Production deployment is not approved; pull request #3 remains open and unmerged.",
+      "notes": "Pilot portal configured on a draft branch. CI generated 159 source-linked pages, with 0 exclusions and 0 warnings. Categories are curated navigation aids, not content approval."
     },
     {
       "repository_id": "github:1488122264",
