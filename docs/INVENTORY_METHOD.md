@@ -25,3 +25,12 @@ The initial connected listing returned 100 owner-filtered records at offset 0 an
 ## Public search cross-check (2026-12-18)
 
 Owner-scoped GitHub repository search returned 100 results on page 1, 91 on page 2, and zero on page 3: 191 public repository records. This improves discovery coverage over the connected list action's 100-record cap. It does not establish private-repository coverage, and search indexing may not be exhaustive. The current registry therefore retains `partial` completeness. The next authenticated inventory run should use `/user/repos?visibility=all&affiliation=owner` with a token authorized to read repository metadata, follow every `Link` header, and record any permission or rate-limit errors.
+
+
+## Owner-wide reconciliation (2026-12-24)
+
+The connected GitHub repository listing was queried with an owner filter for `bradgeigermanager-sketch` and a requested page size of 250. It returned 195 repository records in one response. An independent owner-scoped repository search cross-check returned the same 195 unique names (100 on page 1, 95 on page 2, and zero on page 3). The prior canonical registry contained 191 unique records; reconciliation added four missing records: `legal-skills-open`, `legal_eval`, `ancestry-and-kinship-tools`, and `law-films-syllabus`.
+
+The resulting immutable snapshot is `registry/inventory/snapshots/2026-12-24-owner-inventory.json` and is marked `complete` for the owner-filtered scope visible to the connected GitHub account at observation time. All 195 returned repositories reported public visibility. This does not establish semantic review completeness; purpose, domains, technologies, components, and relationships remain separate curation tasks. Do not infer private-repository coverage beyond the connected account's permissions.
+
+The earlier 100-record initial snapshot and 191-record public-search snapshot remain unchanged as historical evidence. New snapshots must be additive, and a missing repository in a later response must be investigated rather than silently deleted from the canonical registry.
