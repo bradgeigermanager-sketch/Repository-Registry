@@ -19,7 +19,10 @@ The Repository Registry root site is the central navigation hub for the reposito
 
 - Central hub: https://bradgeigermanager-sketch.github.io/Repository-Registry/
 - Resource explorer: https://bradgeigermanager-sketch.github.io/Repository-Registry/resources/
+- Pages operations dashboard: `operations/` (configuration evidence, blockers and planned sections)
 - Structured Pages directory: [registry/sites/pages-directory.json](registry/sites/pages-directory.json)
+- Publication operations data: [registry/sites/publication-operations.json](registry/sites/publication-operations.json)
+- Publication operations schema: [schemas/publication-operations.schema.json](schemas/publication-operations.schema.json)
 
 The Software & Computational Resources portal is designed for GitHub Pages:
 
