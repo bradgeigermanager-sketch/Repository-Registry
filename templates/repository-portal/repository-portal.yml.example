@@ -1,0 +1,35 @@
+# Optional repository-level curation. Copy to .repository-portal.yml.
+version: 1
+title: "Repository title"
+description: "A concise description grounded in the repository's actual purpose."
+welcome: "Start with the overview, then browse the specifications and guides."
+start_here:
+  - README.md
+sections:
+  - id: architecture
+    title: Architecture and design
+    include:
+      - "docs/architecture/**"
+      - "docs/design/**"
+  - id: workflows
+    title: Workflows and procedures
+    include:
+      - "docs/workflows/**"
+      - "docs/procedures/**"
+overrides:
+  "docs/procedures/**":
+    category: procedure
+    tags: ["operations"]
+  "docs/workflows/**":
+    category: workflow
+    tags: ["operations"]
+exclude:
+  - "private/**"
+  - "secrets/**"
+  - "*.env"
+  - "**/*.pem"
+  - "**/*credentials*"
+  - "**/*secret*"
+labels:
+  "draft/**": draft
+  "experimental/**": experimental
