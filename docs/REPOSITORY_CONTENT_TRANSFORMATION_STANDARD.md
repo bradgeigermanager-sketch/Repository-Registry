@@ -70,6 +70,7 @@ Repositories may add `.repository-portal.yml` to provide reviewed metadata:
 - welcome text and preferred starting points;
 - named sections and curated ordering;
 - path-to-category overrides and tags;
+- exact-path display-title overrides for files whose source filenames are opaque, numbered or otherwise unsuitable as reader-facing titles;
 - files to exclude from the public portal;
 - public/draft/experimental/archived status labels;
 - related repositories and cross-links;
