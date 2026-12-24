@@ -1,0 +1,29 @@
+[
+  {
+    "recommendation_id": "REC-C-2026-12-23-001",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "C",
+    "title": "Gate executable-core promotion on an explicit adversarial conformance matrix",
+    "rationale": "The open foundation draft is large and still marked draft; require executable evidence for transition legality, replay determinism, idempotency, concurrency, policy precedence, authorization, uncertainty, cycle termination and auditability before considering readiness.",
+    "evidence_refs": [
+      "EV-REG-2026-12-23-004"
+    ],
+    "target_repository_ids": [
+      "github:1500192889"
+    ],
+    "priority": "P1",
+    "impact": "Reduces risk of treating broad draft architecture as production-ready without semantic guarantees.",
+    "effort": "M",
+    "dependencies": [
+      "Inspect executable-core PR and runtime source",
+      "Define normative conformance vectors"
+    ],
+    "risks": [
+      "A test matrix may still miss implementation-specific concurrency or security defects"
+    ],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": [],
+    "created_at": "2026-12-23T17:36:49-07:00"
+  }
+]
