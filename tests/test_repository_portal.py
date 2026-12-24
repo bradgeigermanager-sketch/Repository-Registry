@@ -66,6 +66,11 @@ def test_owner_wide_portal_adoption_ledger_matches_inventory():
     assert not errors
     assert ledger["inventory_scope"]["repository_count"] == 195
     assert len(ledger["repositories"]) == 195
-    assert ledger["counts"]["not_assessed"] == 195
-    assert all(item["status"] == "not_assessed" for item in ledger["repositories"])
+    assert ledger["counts"]["not_assessed"] == 194
+    assert ledger["counts"]["preview_validated"] == 1
+    assert sum(item["status"] == "not_assessed" for item in ledger["repositories"]) == 194
+    assert sum(item["status"] == "preview_validated" for item in ledger["repositories"]) == 1
     assert all(item["public_deployment_approved"] is False for item in ledger["repositories"])
+    state_machine = next(item for item in ledger["repositories"] if item["full_name"] == "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine")
+    assert state_machine["status"] == "preview_validated"
+    assert state_machine["evidence"][1]["status"] == "success"
