@@ -13,7 +13,7 @@
     ],
     "url_semantics": "A predictable GitHub Pages URL is a destination candidate until an actual successful deployment and HTTP availability are verified.",
     "owner": "bradgeigermanager-sketch",
-    "note": "Repository Registry now has its canonical main-only Pages workflow and a successful main-branch deployment, but remains configured_unverified until public HTTP availability and Pages source configuration are confirmed. A duplicate legacy Pages workflow was also found and is being removed."
+    "note": "Repository Registry has its canonical main-only Pages workflow and a successful post-PR-3 main-branch deployment. The repository API reports Pages enabled (has_pages=true). Public HTTP availability remains unverified, so status remains configured_unverified."
   },
   "sites": [
     {
