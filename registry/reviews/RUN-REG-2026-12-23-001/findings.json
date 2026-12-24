@@ -1,0 +1,114 @@
+[
+  {
+    "finding_id": "FIND-REG-2026-12-23-001",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "A",
+    "repository_id": "github:1480034543",
+    "category": "canonical_source_blocker",
+    "statement": "The repository README explicitly says canonical principles 1–100 are not present and must be imported from the originating collection; no canonical text review can be complete until exact import.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-23-002"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "Prevents validating duplication, contradiction, ambiguity or proposed revisions against the true canonical baseline.",
+    "scope_limitations": [],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FIND-REG-2026-12-23-002",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "B",
+    "repository_id": "github:1485325778",
+    "category": "review_coverage",
+    "statement": "The repository currently presents a large numbered-file collection and a minimal README; inventory alone does not establish v3.2 schema, provenance, migration or runtime invariants.",
+    "epistemic_status": "inference",
+    "evidence_refs": [
+      "EV-REG-2026-12-23-003"
+    ],
+    "severity": "medium",
+    "confidence": 0.95,
+    "impact": "Requires structured source catalog and semantic review before assessing v3.2 readiness.",
+    "scope_limitations": [
+      "No code content inspected this cycle."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FIND-REG-2026-12-23-003",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "C",
+    "repository_id": "github:1500192889",
+    "category": "draft_readiness",
+    "statement": "The open USMS foundation PR remains draft with substantial scope (168 commits/49 files); its draft status and size warrant a staged conformance audit rather than production-readiness assumptions.",
+    "epistemic_status": "inference",
+    "evidence_refs": [
+      "EV-REG-2026-12-23-004"
+    ],
+    "severity": "high",
+    "confidence": 0.9,
+    "impact": "Review lifecycle, event replay, determinism, authorization, concurrency, termination and guard semantics before promotion.",
+    "scope_limitations": [
+      "PR diff and runtime not reviewed."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FIND-REG-2026-12-23-004",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "D",
+    "repository_id": "github:1253860515",
+    "category": "research_evidence_quality",
+    "statement": "The prior Research-Papers review of Informant_Handler_Game identifies underspecified likelihood/observation models, joint priors, payoff functions and PBE consistency; equilibrium and comparative-statics claims remain unvalidated.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-23-005"
+    ],
+    "severity": "high",
+    "confidence": 0.98,
+    "impact": "Do not transfer its probabilistic concepts into production decision logic without formal specification and independent reproduction.",
+    "scope_limitations": [
+      "This finding reuses prior review; no new artifact reviewed."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FIND-REG-2026-12-23-005",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "F",
+    "repository_id": "github:280817347",
+    "category": "inventory_completeness",
+    "statement": "The connector's affiliation-list responses do not expose total_count or Link pagination metadata; observed 100 owner repositories cannot be treated as verified complete owner-wide enumeration.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-23-001"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "Inventory deltas and absence-based removals remain unsafe until exhaustive scope is verified.",
+    "scope_limitations": [
+      "Only connector affiliation endpoint available in this run."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FIND-REG-2026-12-23-006",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "category": "data_freshness",
+    "statement": "Film metadata stores streaming availability/pricing-style summaries as static fields; these require dated external verification and should not be treated as durable facts.",
+    "epistemic_status": "inference",
+    "evidence_refs": [
+      "EV-REG-2026-12-23-006"
+    ],
+    "severity": "medium",
+    "confidence": 0.94,
+    "impact": "Stale availability claims can mislead learners; preserve checked_at, territory, provider and source URL per offer.",
+    "scope_limitations": [
+      "No streaming providers checked externally."
+    ],
+    "disposition": "open"
+  }
+]
