@@ -1,5 +1,6 @@
 # Copy to .github/workflows/repository-portal.yml in a target repository.
-# This template builds a preview for pull requests and deploys only from main.
+# This template builds a preview for pull requests and deploys only from the repository default branch.
+# Add optional titles: { "path/to/file.py": "Reader-facing title" } to .repository-portal.yml when filenames are opaque.
 name: Build repository content portal
 
 on:
