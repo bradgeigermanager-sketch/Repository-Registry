@@ -15,9 +15,15 @@ The registry tracks repositories, components and artifacts, repository relations
 
 ## Public portal
 
+The Repository Registry root site is the central navigation hub for the repository ecosystem. Its project directory links to independent project Pages sites and distinguishes verified, configured-but-unverified and planned destinations. The Software & Computational Resources explorer is a separate subpage:
+
+- Central hub: https://bradgeigermanager-sketch.github.io/Repository-Registry/
+- Resource explorer: https://bradgeigermanager-sketch.github.io/Repository-Registry/resources/
+- Structured Pages directory: [registry/sites/pages-directory.json](registry/sites/pages-directory.json)
+
 The Software & Computational Resources portal is designed for GitHub Pages:
 
-- Portal: https://bradgeigermanager-sketch.github.io/Repository-Registry/
+- Portal: https://bradgeigermanager-sketch.github.io/Repository-Registry/resources/
 - Portal documentation: [docs/SOFTWARE_RESOURCE_PORTAL.md](docs/SOFTWARE_RESOURCE_PORTAL.md)
 - Canonical software catalogue: [registry/resources/census-bureau-software.json](registry/resources/census-bureau-software.json)
 
