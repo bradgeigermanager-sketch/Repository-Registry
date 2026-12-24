@@ -1,0 +1,551 @@
+{
+  "index_schema_version": "1.0.0",
+  "projection_type": "derived_review_index",
+  "source_of_truth": "registry/reviews/<run_id>/*.json and registry/logs/*.json",
+  "generated_from": "remote_github_branch_readback",
+  "run_count": 3,
+  "runs": [
+    {
+      "run_id": "RUN-REG-2026-12-21-INDEX-001",
+      "run_path": "registry/reviews/RUN-REG-2026-12-21-INDEX-001/",
+      "trigger": "user_requested",
+      "started_at": "2026-12-21T21:25:00-07:00",
+      "completed_at": null,
+      "overall_outcome": "partial",
+      "lane_coverage": [
+        {
+          "workstream": "A",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-INDEX-A-001"
+          ],
+          "summary": "Not attempted in this Registry reporting-tools task."
+        },
+        {
+          "workstream": "B",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-INDEX-B-001"
+          ],
+          "summary": "Not attempted in this Registry reporting-tools task."
+        },
+        {
+          "workstream": "C",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-INDEX-C-001"
+          ],
+          "summary": "Not attempted in this Registry reporting-tools task."
+        },
+        {
+          "workstream": "D",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-INDEX-D-001"
+          ],
+          "summary": "Not attempted in this Registry reporting-tools task."
+        },
+        {
+          "workstream": "E",
+          "coverage_state": "inspected",
+          "coverage_refs": [
+            "COV-REG-INDEX-E-001"
+          ],
+          "summary": "Focused review-index and report-generator implementation."
+        },
+        {
+          "workstream": "F",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-INDEX-F-001"
+          ],
+          "summary": "Owner-wide inventory not attempted."
+        },
+        {
+          "workstream": "G",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-INDEX-G-001"
+          ],
+          "summary": "Not attempted in this Registry reporting-tools task."
+        }
+      ],
+      "inventory_coverage": {
+        "scope": "Not applicable; Registry reporting-tool task only.",
+        "completeness": "unknown",
+        "pages_attempted": 0,
+        "pagination_exhausted": false,
+        "repository_count": 0,
+        "counts_by_affiliation": {},
+        "limitations": [
+          "No owner-wide inventory attempted."
+        ],
+        "snapshot_ref": null
+      },
+      "record_counts": {
+        "evidence": 9,
+        "findings": 2,
+        "coverage": 7,
+        "validations": 5,
+        "recommendations": 1
+      },
+      "finding_summaries": [
+        {
+          "finding_id": "FIND-REG-INDEX-001",
+          "workstream": "E",
+          "severity": "medium",
+          "disposition": "open",
+          "statement": "The Registry now has a deterministic derived index and Markdown report generator with a separate schema and tests; source run bundles and append-only ledgers remain designated as authoritative."
+        },
+        {
+          "finding_id": "FIND-REG-INDEX-CI-SCHEMA-001",
+          "workstream": "E",
+          "severity": "high",
+          "disposition": "resolved",
+          "statement": "The first CI attempt exposed an existing finding-schema contract defect: status was listed as required although disposition was the defined property and was already present in persisted finding records. The schema was corrected to require disposition."
+        }
+      ],
+      "recommendation_summaries": [
+        {
+          "recommendation_id": "REC-REG-005",
+          "title": "Use the derived review index and report generator as the standard navigation/reporting layer",
+          "status": "accepted",
+          "priority": "P1",
+          "target_repository_ids": [
+            "github:1501606606"
+          ]
+        }
+      ],
+      "validation_summaries": [
+        {
+          "validation_id": "VAL-REG-INDEX-CI-001",
+          "status": "failed",
+          "result_summary": "Failed: review-evidence validator rejected two existing finding records because the schema required status instead of disposition; pytest was skipped."
+        },
+        {
+          "validation_id": "VAL-REG-INDEX-TEST-001",
+          "status": "unavailable",
+          "result_summary": "No local execution environment was used for this review."
+        },
+        {
+          "validation_id": "VAL-REG-INDEX-CI-002",
+          "status": "passed",
+          "result_summary": "Passed: legacy Registry validator, review evidence validator, and pytest all completed successfully on PR head 51050741c8719471566c8748441821ca2dc0a485."
+        },
+        {
+          "validation_id": "VAL-REG-INDEX-CI-003",
+          "status": "passed",
+          "result_summary": "Passed: legacy Registry validator, review evidence validator, and pytest all succeeded."
+        },
+        {
+          "validation_id": "VAL-REG-INDEX-CI-004",
+          "status": "pending",
+          "result_summary": "Workflow run is in progress after adding explicit index generation and sample report rendering to CI."
+        }
+      ],
+      "blockers": [
+        "Final CI for the new index-build and report-render workflow steps is still pending."
+      ],
+      "ledger_persistence": {
+        "changelog": "persisted_verified",
+        "recommendations": "persisted_verified",
+        "ideas_scratchpad": "persisted_verified",
+        "review_runs": "persisted_verified",
+        "readback_verified": true,
+        "commit_sha": "b829f31facb78bea55e731fbbb9cb5c9b18ed990",
+        "limitations": []
+      },
+      "refs": {
+        "evidence": [
+          "EV-REG-INDEX-SCRIPT-001",
+          "EV-REG-INDEX-SCHEMA-001",
+          "EV-REG-INDEX-TESTS-001",
+          "EV-REG-INDEX-DOCS-001",
+          "EV-REG-INDEX-CI-001",
+          "EV-REG-INDEX-CI-FAIL-001",
+          "EV-REG-INDEX-CI-PASS-001",
+          "EV-REG-INDEX-CI-PASS-002",
+          "EV-REG-INDEX-CI-PENDING-002"
+        ],
+        "findings": [
+          "FIND-REG-INDEX-001",
+          "FIND-REG-INDEX-CI-SCHEMA-001"
+        ],
+        "recommendations": [
+          "REC-REG-005"
+        ],
+        "validations": [
+          "VAL-REG-INDEX-CI-001",
+          "VAL-REG-INDEX-TEST-001",
+          "VAL-REG-INDEX-CI-002",
+          "VAL-REG-INDEX-CI-003",
+          "VAL-REG-INDEX-CI-004"
+        ],
+        "changes": [
+          "CHG-REG-2026-12-21-INDEX-001"
+        ]
+      }
+    },
+    {
+      "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "run_path": "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/",
+      "trigger": "user_requested",
+      "started_at": "2026-12-21T20:45:00-07:00",
+      "completed_at": null,
+      "overall_outcome": "partial",
+      "lane_coverage": [
+        {
+          "workstream": "A",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-A-001"
+          ],
+          "summary": "Not attempted in this Registry-only task."
+        },
+        {
+          "workstream": "B",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-B-001"
+          ],
+          "summary": "Not attempted in this Registry-only task."
+        },
+        {
+          "workstream": "C",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-C-001"
+          ],
+          "summary": "Not attempted in this Registry-only task."
+        },
+        {
+          "workstream": "D",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-D-001"
+          ],
+          "summary": "Not attempted in this Registry-only task."
+        },
+        {
+          "workstream": "E",
+          "coverage_state": "inspected",
+          "coverage_refs": [
+            "COV-REG-E-001"
+          ],
+          "summary": "Focused Registry schema/workflow implementation."
+        },
+        {
+          "workstream": "F",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-F-001"
+          ],
+          "summary": "Not attempted in this Registry-only task."
+        },
+        {
+          "workstream": "G",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-G-001"
+          ],
+          "summary": "Not attempted in this Registry-only task."
+        }
+      ],
+      "inventory_coverage": {
+        "scope": "Not applicable to this Registry-only engineering task.",
+        "completeness": "unknown",
+        "pages_attempted": 0,
+        "pagination_exhausted": false,
+        "repository_count": 0,
+        "counts_by_affiliation": {},
+        "limitations": [
+          "No owner-wide inventory was attempted in this task."
+        ],
+        "snapshot_ref": null
+      },
+      "record_counts": {
+        "evidence": 3,
+        "findings": 2,
+        "coverage": 7,
+        "validations": 2,
+        "recommendations": 1
+      },
+      "finding_summaries": [
+        {
+          "finding_id": "FIND-REG-EVIDENCE-001",
+          "workstream": "E",
+          "severity": "high",
+          "disposition": "resolved",
+          "statement": "The prior Registry used a generic review-log envelope and broad registry review objects; it did not provide normalized standalone contracts for evidence, findings, coverage, validation results, and coordinated run gates."
+        },
+        {
+          "finding_id": "FIND-REG-CI-001",
+          "workstream": "E",
+          "severity": "medium",
+          "disposition": "open",
+          "statement": "The new CI step is committed, but the available commit workflow-run lookup returned no runs for the latest implementation commit; validation must remain unverified until an actual workflow result is observed."
+        }
+      ],
+      "recommendation_summaries": [
+        {
+          "recommendation_id": "REC-REG-004",
+          "title": "Adopt machine-checkable evidence-linked review records and workflow gates",
+          "status": "accepted",
+          "priority": "P1",
+          "target_repository_ids": [
+            "github:1501606606"
+          ]
+        }
+      ],
+      "validation_summaries": [
+        {
+          "validation_id": "VAL-REG-CI-001",
+          "status": "unavailable",
+          "result_summary": "No workflow run record was returned by the available commit-scoped lookup; no pass is claimed."
+        },
+        {
+          "validation_id": "VAL-REG-FIXTURE-001",
+          "status": "pending",
+          "result_summary": "Fixtures were authored and schema mappings corrected in code, but no local or CI execution result has yet been observed."
+        }
+      ],
+      "blockers": [
+        "GitHub Actions workflow run and executable test results have not yet been observed."
+      ],
+      "ledger_persistence": {
+        "changelog": "persisted_verified",
+        "recommendations": "persisted_verified",
+        "ideas_scratchpad": "persisted_verified",
+        "review_runs": "persisted_verified",
+        "readback_verified": true,
+        "commit_sha": "e6191b351d412e99b6ae6be61871a4156b51bf76",
+        "limitations": []
+      },
+      "refs": {
+        "evidence": [
+          "EV-REG-SCHEMA-BASE-001",
+          "EV-REG-SCHEMA-NEW-001",
+          "EV-REG-CI-OBS-001"
+        ],
+        "findings": [
+          "FIND-REG-EVIDENCE-001",
+          "FIND-REG-CI-001"
+        ],
+        "recommendations": [
+          "REC-REG-004"
+        ],
+        "validations": [
+          "VAL-REG-CI-001",
+          "VAL-REG-FIXTURE-001"
+        ],
+        "changes": [
+          "CHG-REG-2026-12-22-001"
+        ]
+      }
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "run_path": "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/",
+      "trigger": "user_requested",
+      "started_at": "2026-12-21T22:05:00-07:00",
+      "completed_at": null,
+      "overall_outcome": "partial",
+      "lane_coverage": [
+        {
+          "workstream": "A",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-DASH-A-001"
+          ],
+          "summary": "Not attempted in this Registry dashboard development task."
+        },
+        {
+          "workstream": "B",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-DASH-B-001"
+          ],
+          "summary": "Not attempted in this Registry dashboard development task."
+        },
+        {
+          "workstream": "C",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-DASH-C-001"
+          ],
+          "summary": "Not attempted in this Registry dashboard development task."
+        },
+        {
+          "workstream": "D",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-DASH-D-001"
+          ],
+          "summary": "Not attempted in this Registry dashboard development task."
+        },
+        {
+          "workstream": "E",
+          "coverage_state": "inspected",
+          "coverage_refs": [
+            "COV-REG-DASH-E-001"
+          ],
+          "summary": "Implemented and reviewed the read-only dashboard and its generated index integration."
+        },
+        {
+          "workstream": "F",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-DASH-F-001"
+          ],
+          "summary": "Not attempted in this Registry dashboard development task."
+        },
+        {
+          "workstream": "G",
+          "coverage_state": "not_attempted",
+          "coverage_refs": [
+            "COV-REG-DASH-G-001"
+          ],
+          "summary": "Not attempted in this Registry dashboard development task."
+        }
+      ],
+      "inventory_coverage": {
+        "scope": "Not applicable; focused Registry dashboard task.",
+        "completeness": "unknown",
+        "pages_attempted": 0,
+        "pagination_exhausted": false,
+        "repository_count": 0,
+        "counts_by_affiliation": {},
+        "limitations": [
+          "No owner-wide inventory attempted."
+        ],
+        "snapshot_ref": null
+      },
+      "record_counts": {
+        "evidence": 14,
+        "findings": 2,
+        "coverage": 7,
+        "validations": 8,
+        "recommendations": 1
+      },
+      "finding_summaries": [
+        {
+          "finding_id": "FIND-REG-DASH-001",
+          "workstream": "E",
+          "severity": "medium",
+          "disposition": "open",
+          "statement": "The Registry now has a dependency-free, read-only dashboard that surfaces run outcomes, A–G lane coverage, inventory completeness, blockers, ledger readback, findings, recommendations, validation statuses, and direct links to authoritative per-run records."
+        },
+        {
+          "finding_id": "FIND-REG-DASH-VALIDATION-001",
+          "workstream": "E",
+          "severity": "high",
+          "disposition": "resolved",
+          "statement": "The initial dashboard run bundle used pending for ledger persistence, but the schema's allowed states require not_attempted or persisted_unverified until readback, followed by persisted_verified. The bundle was corrected after all four ledgers were remotely read back."
+        }
+      ],
+      "recommendation_summaries": [
+        {
+          "recommendation_id": "REC-REG-006",
+          "title": "Use the read-only dashboard as the default navigation layer for coordinated review records",
+          "status": "accepted",
+          "priority": "P1",
+          "target_repository_ids": [
+            "github:1501606606"
+          ]
+        }
+      ],
+      "validation_summaries": [
+        {
+          "validation_id": "VAL-REG-DASH-CI-001",
+          "status": "passed",
+          "result_summary": "All steps passed, including legacy validator, evidence validator, pytest, derived index generation, and sample report rendering."
+        },
+        {
+          "validation_id": "VAL-REG-DASH-CI-002",
+          "status": "pending",
+          "result_summary": "Workflow was in progress; no terminal result observed."
+        },
+        {
+          "validation_id": "VAL-REG-DASH-CI-FAIL-001",
+          "status": "failed",
+          "result_summary": "Failed in validate_review_evidence.py because four ledger persistence fields had unsupported value pending; pytest and index/report steps were skipped."
+        },
+        {
+          "validation_id": "VAL-REG-DASH-CI-003",
+          "status": "passed",
+          "result_summary": "Passed: legacy validator, review evidence validator, pytest, derived index generation, and sample report rendering all succeeded on revision edf4a26cfb5d9d4935fa2c9c983617e4820aa7da."
+        },
+        {
+          "validation_id": "VAL-REG-DASH-CI-004",
+          "status": "passed",
+          "result_summary": "All steps passed, including legacy validator, structured review evidence validator, pytest, derived index generation, and sample report rendering. Corrected run bundle ledger states and failure history passed validation."
+        },
+        {
+          "validation_id": "VAL-REG-DASH-CI-005",
+          "status": "passed",
+          "result_summary": "All validation steps passed on the revision containing the corrected run bundle and verified ledger readback."
+        },
+        {
+          "validation_id": "VAL-REG-DASH-CI-006",
+          "status": "passed",
+          "result_summary": "All workflow steps passed, including legacy validator, structured evidence validator, pytest, derived index generation, and sample report rendering. Dashboard relationship contract test passed."
+        },
+        {
+          "validation_id": "VAL-REG-DASH-CI-007",
+          "status": "pending",
+          "result_summary": "CI for the latest derived index refresh was in progress; no terminal conclusion observed."
+        }
+      ],
+      "blockers": [
+        "CI run 50981257264 for the latest three-run index refresh was in progress at last observation; no result is claimed for that revision."
+      ],
+      "ledger_persistence": {
+        "changelog": "persisted_verified",
+        "recommendations": "persisted_verified",
+        "ideas_scratchpad": "persisted_verified",
+        "review_runs": "persisted_verified",
+        "readback_verified": true,
+        "commit_sha": "5bf74f6684347d545ae0aba911067f2cf6432b59",
+        "limitations": []
+      },
+      "refs": {
+        "evidence": [
+          "EV-REG-DASH-HTML-001",
+          "EV-REG-DASH-INDEX-001",
+          "EV-REG-DASH-TEST-001",
+          "EV-REG-DASH-DOCS-001",
+          "EV-REG-DASH-CI-PASS-001",
+          "EV-REG-DASH-CI-PENDING-001",
+          "EV-REG-DASH-CI-FAIL-001",
+          "EV-REG-DASH-CI-PASS-002",
+          "EV-REG-DASH-CI-PASS-003",
+          "EV-REG-DASH-CI-PASS-004",
+          "EV-REG-DASH-REL-001",
+          "EV-REG-DASH-REL-CATALOG-001",
+          "EV-REG-DASH-CI-PASS-005",
+          "EV-REG-DASH-CI-PENDING-003"
+        ],
+        "findings": [
+          "FIND-REG-DASH-001",
+          "FIND-REG-DASH-VALIDATION-001"
+        ],
+        "recommendations": [
+          "REC-REG-006"
+        ],
+        "validations": [
+          "VAL-REG-DASH-CI-001",
+          "VAL-REG-DASH-CI-002",
+          "VAL-REG-DASH-CI-FAIL-001",
+          "VAL-REG-DASH-CI-003",
+          "VAL-REG-DASH-CI-004",
+          "VAL-REG-DASH-CI-005",
+          "VAL-REG-DASH-CI-006",
+          "VAL-REG-DASH-CI-007"
+        ],
+        "changes": [
+          "CHG-REG-2026-12-21-DASH-001"
+        ]
+      }
+    }
+  ]
+}

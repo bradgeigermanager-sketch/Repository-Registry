@@ -3,7 +3,7 @@
   "registry_id": "registry:bradgeigermanager-sketch",
   "owner": "bradgeigermanager-sketch",
   "created_at": "2026-12-18T05:49:59.854Z",
-  "updated_at": "2026-12-18T05:55:33.090Z",
+  "updated_at": "2026-12-21T17:35:04-07:00",
   "repositories": [
     {
       "repository_id": "github:1429103756",
@@ -28,7 +28,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1247066866",
@@ -54,7 +58,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1239314898",
@@ -80,7 +88,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1296983753",
@@ -105,7 +117,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1436352158",
@@ -130,7 +146,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1280935385",
@@ -156,7 +176,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1232417926",
@@ -182,7 +206,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1248864418",
@@ -208,7 +236,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259899152",
@@ -234,7 +266,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1275768894",
@@ -260,7 +296,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1423955268",
@@ -285,7 +325,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1271802467",
@@ -311,7 +355,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1260868301",
@@ -337,7 +385,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1272868911",
@@ -363,7 +415,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1247111512",
@@ -389,7 +445,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1288837697",
@@ -414,7 +474,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1407427534",
@@ -439,7 +503,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1319758725",
@@ -464,7 +532,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1413863730",
@@ -489,7 +561,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259415077",
@@ -515,7 +591,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1307178192",
@@ -540,7 +620,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1501559027",
@@ -565,7 +649,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1268758268",
@@ -591,7 +679,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1436359614",
@@ -616,7 +708,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1252842854",
@@ -642,7 +738,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1270591777",
@@ -668,7 +768,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1260664659",
@@ -694,7 +798,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1273792297",
@@ -720,7 +828,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1431487435",
@@ -745,7 +857,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1254780608",
@@ -771,7 +887,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1256718812",
@@ -797,7 +917,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1247230455",
@@ -823,7 +947,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1430664723",
@@ -848,7 +976,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1368004327",
@@ -873,7 +1005,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1268913357",
@@ -899,7 +1035,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1246167711",
@@ -925,7 +1065,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1246368725",
@@ -951,7 +1095,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1262330283",
@@ -977,7 +1125,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1255472350",
@@ -1003,7 +1155,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1247941606",
@@ -1029,7 +1185,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1436289113",
@@ -1054,7 +1214,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1260803546",
@@ -1080,7 +1244,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1241009456",
@@ -1106,7 +1274,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1238332990",
@@ -1132,7 +1304,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1431486501",
@@ -1157,7 +1333,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1310375327",
@@ -1182,7 +1362,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1247145410",
@@ -1208,7 +1392,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1380301419",
@@ -1233,7 +1421,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1291604504",
@@ -1258,7 +1450,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1430553912",
@@ -1283,7 +1479,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259415691",
@@ -1309,7 +1509,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1501563692",
@@ -1334,7 +1538,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1431454490",
@@ -1359,7 +1567,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259909501",
@@ -1385,7 +1597,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1457288940",
@@ -1410,7 +1626,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1247943379",
@@ -1436,7 +1656,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1457288396",
@@ -1461,7 +1685,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1409411703",
@@ -1486,7 +1714,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1409421920",
@@ -1511,7 +1743,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1260031345",
@@ -1537,7 +1773,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1268900528",
@@ -1563,7 +1803,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1433518184",
@@ -1588,7 +1832,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1295922329",
@@ -1613,7 +1861,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1257703912",
@@ -1639,7 +1891,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1260869036",
@@ -1665,7 +1921,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1258958937",
@@ -1691,7 +1951,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1501563398",
@@ -1716,7 +1980,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1317994897",
@@ -1741,7 +2009,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1260943917",
@@ -1767,7 +2039,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1421217059",
@@ -1792,7 +2068,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1431460157",
@@ -1817,7 +2097,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1440336625",
@@ -1842,7 +2126,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1364735521",
@@ -1867,7 +2155,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1402572431",
@@ -1892,7 +2184,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1310444061",
@@ -1917,7 +2213,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1279439027",
@@ -1943,7 +2243,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1279795208",
@@ -1969,7 +2273,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1279502124",
@@ -1995,7 +2303,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1274892605",
@@ -2021,7 +2333,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1258760176",
@@ -2047,7 +2363,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1247125105",
@@ -2073,7 +2393,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1258857150",
@@ -2099,7 +2423,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1253951848",
@@ -2125,7 +2453,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1483199380",
@@ -2150,7 +2482,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1431466946",
@@ -2175,7 +2511,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1258799603",
@@ -2201,7 +2541,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1409409729",
@@ -2226,7 +2570,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1256873847",
@@ -2252,7 +2600,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1436660296",
@@ -2277,7 +2629,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1282341080",
@@ -2302,7 +2658,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1251926491",
@@ -2328,7 +2688,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1277457733",
@@ -2354,7 +2718,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1268778874",
@@ -2380,7 +2748,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259418160",
@@ -2406,7 +2778,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259418774",
@@ -2432,7 +2808,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259419495",
@@ -2458,7 +2838,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1445156894",
@@ -2483,7 +2867,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259450318",
@@ -2509,7 +2897,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1317993908",
@@ -2534,7 +2926,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1423956985",
@@ -2559,7 +2955,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1241156798",
@@ -2585,7 +2985,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259416457",
@@ -2611,7 +3015,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1381101268",
@@ -2636,7 +3044,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1485325778",
@@ -2659,13 +3071,45 @@
       "metadata_source": "github_repository_api",
       "observed_at": "2026-12-18T05:53:22.440Z",
       "metadata_completeness": "full_api_metadata",
-      "latest_inspected_commit": null,
+      "latest_inspected_commit": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843",
       "review_status": "not_reviewed",
       "notes": "Live API metadata enrichment.",
       "created_at": "2026-12-06T02:49:05Z",
       "updated_at": "2026-12-06T02:50:46Z",
       "pushed_at": "2026-12-08T07:26:15Z",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "branches_observed": [
+        {
+          "name": "main",
+          "head_sha": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+        },
+        {
+          "name": "memory-city-v3.2-core-interchange",
+          "head_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9"
+        }
+      ],
+      "open_prs_observed": [
+        {
+          "number": 1,
+          "state": "open",
+          "draft": true,
+          "head": "memory-city-v3.2-core-interchange",
+          "head_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+          "url": "https://github.com/bradgeigermanager-sketch/Memory-City/pull/1"
+        }
+      ],
+      "open_issues_observed": [],
+      "repository_state_observed_at": "2026-12-18T18:20:00-07:00",
+      "ci_observation": {
+        "head_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+        "status": "success",
+        "check_count": 2,
+        "observed_at": "2026-12-18T18:20:00-07:00"
+      },
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1251963555",
@@ -2691,7 +3135,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1268008264",
@@ -2717,7 +3165,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1260734109",
@@ -2743,7 +3195,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1473590101",
@@ -2768,7 +3224,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1256568772",
@@ -2794,7 +3254,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1268708643",
@@ -2820,7 +3284,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1257958237",
@@ -2846,7 +3314,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1407933534",
@@ -2871,7 +3343,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1263425970",
@@ -2897,7 +3373,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1248860598",
@@ -2923,7 +3403,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1430282708",
@@ -2948,7 +3432,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259990460",
@@ -2974,7 +3462,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1279542216",
@@ -3000,7 +3492,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1437813835",
@@ -3029,7 +3525,11 @@
       "created_at": "2026-10-29T01:24:48Z",
       "updated_at": "2026-10-29T23:44:13Z",
       "pushed_at": "2026-10-29T23:44:10Z",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1256901016",
@@ -3055,7 +3555,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1407865210",
@@ -3080,7 +3584,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1407431509",
@@ -3105,7 +3613,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1501560536",
@@ -3130,7 +3642,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259990248",
@@ -3156,7 +3672,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259420423",
@@ -3182,7 +3702,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1431699316",
@@ -3207,7 +3731,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1430290826",
@@ -3232,7 +3760,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1260892621",
@@ -3258,7 +3790,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1402769629",
@@ -3283,7 +3819,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1433708580",
@@ -3308,7 +3848,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1281714745",
@@ -3333,7 +3877,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1286655588",
@@ -3358,7 +3906,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1250020453",
@@ -3384,7 +3936,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1310471863",
@@ -3409,7 +3965,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1258751192",
@@ -3435,7 +3995,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1254654353",
@@ -3461,7 +4025,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1258737008",
@@ -3487,7 +4055,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1260009389",
@@ -3513,7 +4085,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1247883433",
@@ -3539,7 +4115,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1436313589",
@@ -3564,7 +4144,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1435010956",
@@ -3589,7 +4173,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1255423107",
@@ -3615,7 +4203,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1435176589",
@@ -3640,7 +4232,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1429326134",
@@ -3665,7 +4261,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1433576039",
@@ -3690,7 +4290,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1432611295",
@@ -3715,7 +4319,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1408029534",
@@ -3740,7 +4348,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1435185920",
@@ -3769,7 +4381,11 @@
       "created_at": "2026-10-27T03:09:47Z",
       "updated_at": "2026-10-27T05:10:08Z",
       "pushed_at": "2026-10-27T05:10:04Z",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1501606606",
@@ -3800,10 +4416,43 @@
       "metadata_source": "github_repository_api",
       "observed_at": "2026-12-18T05:53:22.440Z",
       "metadata_completeness": "full_api_metadata",
-      "latest_inspected_commit": null,
+      "latest_inspected_commit": "e2d1fd22583251d8cd2ce5005f56c4c5eee6197f",
       "review_status": "implementation_started",
       "notes": "Newly created repository; initial inventory implementation is being committed.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "branches_observed": [
+        {
+          "name": "main",
+          "head_sha": "e2d1fd22583251d8cd2ce5005f56c4c5eee6197f"
+        },
+        {
+          "name": "workspace/owner-wide-inventory",
+          "head_sha": "154011b03cb1f8fed80792318f2d79ccb14dea13"
+        }
+      ],
+      "open_prs_observed": [
+        {
+          "number": 1,
+          "state": "open",
+          "draft": true,
+          "head": "workspace/owner-wide-inventory",
+          "head_sha": "154011b03cb1f8fed80792318f2d79ccb14dea13",
+          "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+        }
+      ],
+      "open_issues_observed": [],
+      "repository_state_observed_at": "2026-12-18T18:24:00-07:00",
+      "ci_observation": {
+        "last_successful_head": "1008a94630efa195d7ab2e65f511461b275c95b6",
+        "last_successful_check_count": 2,
+        "latest_head": "154011b03cb1f8fed80792318f2d79ccb14dea13",
+        "latest_status": "queued",
+        "observed_at": "2026-12-18T18:24:00-07:00"
+      },
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1253860515",
@@ -3826,10 +4475,23 @@
       "metadata_source": "github_list_repositories",
       "observed_at": "2026-12-18T05:53:22.440Z",
       "metadata_completeness": "partial",
-      "latest_inspected_commit": null,
+      "latest_inspected_commit": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "branches_observed": [
+        {
+          "name": "main",
+          "head_sha": "e3d1bb12b8ce073693ce5058d906faffee7ad359"
+        }
+      ],
+      "open_prs_observed": [],
+      "open_issues_observed": [],
+      "repository_state_observed_at": "2026-12-18T18:20:00-07:00",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1436122342",
@@ -3854,7 +4516,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1262520631",
@@ -3880,7 +4546,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1430324966",
@@ -3905,7 +4575,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1302096221",
@@ -3930,7 +4604,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1501559875",
@@ -3955,7 +4633,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1256838878",
@@ -3981,7 +4663,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1279548665",
@@ -4007,7 +4693,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1256949561",
@@ -4033,7 +4723,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1473457311",
@@ -4058,7 +4752,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1249407208",
@@ -4084,7 +4782,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1431448693",
@@ -4109,7 +4811,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259899471",
@@ -4135,7 +4841,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1260638527",
@@ -4161,7 +4871,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1500192889",
@@ -4184,13 +4898,45 @@
       "metadata_source": "github_repository_api",
       "observed_at": "2026-12-18T05:53:22.440Z",
       "metadata_completeness": "full_api_metadata",
-      "latest_inspected_commit": null,
+      "latest_inspected_commit": "32b5b87abf3b5d53dcf4433b6c6b1ed21ab9b37a",
       "review_status": "not_reviewed",
       "notes": "Live API metadata enrichment.",
       "created_at": "2026-12-17T05:20:57Z",
       "updated_at": "2026-12-17T05:21:00Z",
       "pushed_at": "2026-12-18T05:48:09Z",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "branches_observed": [
+        {
+          "name": "main",
+          "head_sha": "32b5b87abf3b5d53dcf4433b6c6b1ed21ab9b37a"
+        },
+        {
+          "name": "feature/executable-state-machine-core",
+          "head_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591"
+        }
+      ],
+      "open_prs_observed": [
+        {
+          "number": 1,
+          "state": "open",
+          "draft": true,
+          "head": "feature/executable-state-machine-core",
+          "head_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+          "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/pull/1"
+        }
+      ],
+      "open_issues_observed": [],
+      "repository_state_observed_at": "2026-12-18T18:20:00-07:00",
+      "ci_observation": {
+        "head_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+        "status": "success",
+        "check_count": 2,
+        "observed_at": "2026-12-18T18:20:00-07:00"
+      },
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1488122264",
@@ -4219,7 +4965,11 @@
       "created_at": "2026-12-08T07:41:21Z",
       "updated_at": "2026-12-08T07:45:38Z",
       "pushed_at": "2026-12-08T08:17:08Z",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1309271702",
@@ -4244,7 +4994,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1439266439",
@@ -4269,7 +5023,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259420050",
@@ -4295,7 +5053,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1439221593",
@@ -4324,7 +5086,11 @@
       "created_at": "2026-10-30T03:17:51Z",
       "updated_at": "2026-10-30T05:03:13Z",
       "pushed_at": "2026-10-30T05:03:09Z",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1252030437",
@@ -4350,7 +5116,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1226001627",
@@ -4376,7 +5146,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1410623914",
@@ -4401,7 +5175,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1271296071",
@@ -4427,7 +5205,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1407870926",
@@ -4452,7 +5234,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1376565926",
@@ -4477,7 +5263,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1248872349",
@@ -4503,7 +5293,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1439016871",
@@ -4528,7 +5322,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1268865748",
@@ -4554,7 +5352,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1244220830",
@@ -4580,7 +5382,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1437695530",
@@ -4605,7 +5411,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1268026613",
@@ -4631,7 +5441,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1480034543",
@@ -4654,13 +5468,26 @@
       "metadata_source": "github_repository_api",
       "observed_at": "2026-12-18T05:53:22.440Z",
       "metadata_completeness": "full_api_metadata",
-      "latest_inspected_commit": null,
+      "latest_inspected_commit": "154a473f199055ca74e3a4b8d8cc1093f6054919",
       "review_status": "not_reviewed",
       "notes": "Live API metadata enrichment.",
       "created_at": "2026-12-02T00:20:51Z",
       "updated_at": "2026-12-02T00:22:16Z",
       "pushed_at": "2026-12-02T00:22:33Z",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "branches_observed": [
+        {
+          "name": "main",
+          "head_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+        }
+      ],
+      "open_prs_observed": [],
+      "open_issues_observed": [],
+      "repository_state_observed_at": "2026-12-18T18:20:00-07:00",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1375437716",
@@ -4685,7 +5512,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1239370008",
@@ -4711,7 +5542,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1501595069",
@@ -4736,7 +5571,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1260868454",
@@ -4762,7 +5601,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1259439744",
@@ -4788,7 +5631,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1457203037",
@@ -4813,7 +5660,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1273808898",
@@ -4839,7 +5690,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1434778922",
@@ -4864,7 +5719,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1320997598",
@@ -4889,7 +5748,11 @@
       "metadata_completeness": "partial",
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
-      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata."
+      "notes": "Public repository discovered through owner-scoped GitHub repository search; list endpoint did not provide full metadata.",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 2,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     },
     {
       "repository_id": "github:1258725038",
@@ -4915,7 +5778,11 @@
       "latest_inspected_commit": null,
       "review_status": "not_reviewed",
       "notes": "Initial owner-filtered inventory record. Fields not returned by the list action are intentionally null/empty rather than inferred.",
-      "search_observed_at": "2026-12-18T05:53:22.440Z"
+      "search_observed_at": "2026-12-18T05:53:22.440Z",
+      "public_search_observed_at": "2026-12-19T19:16:00-07:00",
+      "public_search_page": 1,
+      "public_search_visibility": "public",
+      "public_search_archived": false
     }
   ],
   "relationships": [
@@ -5399,6 +6266,211 @@
         "Add a state-engine actionability contract candidate that keeps claim truth, probability, risk, and actionability separate.",
         "Review STRIDE threat-model format for possible reuse as a template only after adding threat assumptions, assets, trust boundaries, attack trees, controls, verification evidence, and residual risk."
       ]
+    },
+    {
+      "review_id": "REV-ULOP-2026-12-18-01",
+      "repository_id": "github:1480034543",
+      "reviewed_at": "2026-12-18T06:04:36.401Z",
+      "scope": "Default-branch governance, README, machine-readable canonical manifest, and repository tree; canonical principle source text not available.",
+      "status": "partial_review_blocked_on_source_import",
+      "commit_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+      "findings": [
+        "Canonical baseline 1–100 is declared established, but data/principles.json has an empty principles array and source_text_status awaiting_exact_source_import.",
+        "No exact semantic review of duplication, contradiction, or overlap can be completed without the original text; no principles were synthesized or changed.",
+        "Governance preserves stable identifiers and proposal/canonical separation; proposals remain unaccepted."
+      ],
+      "next_actions": [
+        "Import exact original text of principles 1–100 and proposals 101–112 from the authoritative originating source.",
+        "Then perform item-level semantic comparison and relationship analysis; do not add more numbered principles before source recovery."
+      ]
+    },
+    {
+      "review_id": "REV-MEMORY-CITY-2026-12-18-01",
+      "repository_id": "github:1485325778",
+      "reviewed_at": "2026-12-18T06:04:36.401Z",
+      "scope": "v3.2 branch README, core models, serialization, serialization tests, CI workflow, draft PR metadata, and PR-head checks.",
+      "status": "draft_implementation_reviewed",
+      "commit_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "findings": [
+        "v3.2 remains isolated on memory-city-v3.2-core-interchange; draft PR #1 is open and unmerged.",
+        "Current PR-head GitHub Actions checks passed (2 check runs).",
+        "Domain separation between Engram identity/version, sources/source versions, provenance, evidence, accuracy assessment, events, retrieval, FSRS, traces, and adapters is coherent.",
+        "Referential integrity and transactional invariants remain service/persistence-layer responsibilities; JSON Schema alone cannot enforce cross-record existence or ownership.",
+        "CI currently tests Python 3.11 while pyproject declares Python 3.10 or later; add a supported-version matrix before claiming full declared-version coverage.",
+        "Legacy numbered files remain preserved and no migration or production persistence is established."
+      ],
+      "next_actions": [
+        "Add Python-version CI coverage consistent with the declared support range.",
+        "Add repository/service-layer referential integrity, uniqueness, and transaction tests.",
+        "Review schema/model parity and FSRS behavior; keep PR draft until reviewed and approved."
+      ]
+    },
+    {
+      "review_id": "REV-STATE-MACHINE-2026-12-18-01",
+      "repository_id": "github:1500192889",
+      "reviewed_at": "2026-12-18T06:04:36.401Z",
+      "scope": "Executable-core branch source tree, evaluator, in-memory event store, draft PR metadata, and PR-head CI checks.",
+      "status": "draft_mvp_reviewed_not_production_ready",
+      "commit_sha": "e87dd8844f2f1635b6aa229791e198b5dd17519d",
+      "findings": [
+        "feature/executable-state-machine-core is isolated in draft PR #1; latest two GitHub Actions checks passed.",
+        "Lifecycle state and decision outcome are separate; transition evaluation is pure and guarded by expected aggregate version and trusted context.",
+        "Correction events append rather than rewrite history; event store supports sequencing, idempotency, and replay in memory.",
+        "The in-memory event store is non-durable; TransitionContext role fields are not authentication and must be populated by a trusted authorization adapter.",
+        "Durable transactional append, compare-and-swap, concurrency behavior, persisted replay, and cryptographic tamper evidence remain unimplemented."
+      ],
+      "next_actions": [
+        "Implement a durable persistence adapter with transaction and optimistic concurrency tests.",
+        "Define and test the authentication/authorization adapter boundary; do not trust caller-supplied roles.",
+        "Add replay, idempotency, correction, and concurrent append property tests against durable storage."
+      ]
+    },
+    {
+      "review_id": "REV-REGISTRY-2026-12-18-01",
+      "repository_id": "github:1501606606",
+      "reviewed_at": "2026-12-18T06:04:36.401Z",
+      "scope": "main registry data model, schemas, inventory script, snapshots, Research Papers index, tests, CI workflow, and workspace branch implementation.",
+      "status": "workspace_improvement_in_progress",
+      "commit_sha": "e2d1fd22583251d8cd2ce5005f56c4c5eee6197f",
+      "findings": [
+        "main contains 191 repository records, 7 repository relationships, 17 top-level artifact records, 9 contribution candidates, 6 components, 1 review record, and 1 open inventory blocker.",
+        "Research-Papers index tracks 293 file artifacts at the inspected main tree revision; inventory does not mean all contents have been reviewed.",
+        "Current connected repository listing returns 100 owner-affiliated entries and zero at offset 100; public repository search returns 191 results over two pages. Private and collaborator/organization-member scope is not proven complete.",
+        "Existing inventory script used authenticated owner-only scope and could mark anonymous public-only results complete; workspace branch changes address both issues by requesting owner/collaborator/organization_member and marking anonymous scope partial."
+      ],
+      "next_actions": [
+        "Validate the workspace branch and draft PR #1 CI; preserve partial status until authenticated pagination across the intended affiliations is verified.",
+        "Run an authenticated inventory snapshot with repository metadata read permissions and reconcile stable repository IDs.",
+        "Expand semantic registry validation for review/decision/blocker references and inventory deltas."
+      ]
+    },
+    {
+      "review_id": "REV-ULOP-2026-12-18-02",
+      "repository_id": "github:1480034543",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "Canonical manifest and proposal register inspected; source text unavailable.",
+      "status": "partial",
+      "commit_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+      "findings": [
+        "Manifest principles array is empty; canonical source text and exact proposal wording are not present.",
+        "Change register lists 8 additions, 4 merges, and 11 refinements, all pending."
+      ],
+      "next_actions": [
+        "Import exact original principles and proposal text without paraphrase."
+      ]
+    },
+    {
+      "review_id": "REV-MEMORY-CITY-2026-12-18-02",
+      "repository_id": "github:1485325778",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "main and v3.2 draft branch, schemas, models, tests, CI inspected.",
+      "status": "partial",
+      "commit_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "findings": [
+        "v3.2 branch and draft PR remain intact; two CI checks pass.",
+        "MemoryEvent context and Engram status are defaults in Python but required in JSON Schema; from_envelope does not validate payload against schema.",
+        "FSRSCard is a minimal scheduler-state snapshot, not a full review-history/scheduler contract.",
+        "Prior Python 3.10 trailing-Z concern was withdrawn because the code normalizes Z to +00:00."
+      ],
+      "next_actions": [
+        "Add schema/model parity and envelope validation tests.",
+        "Specify service-layer referential integrity and FSRS review-history boundary."
+      ]
+    },
+    {
+      "review_id": "REV-STATE-MACHINE-2026-12-18-02",
+      "repository_id": "github:1500192889",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "main and executable-core draft branch inspected; idempotency fix committed; latest CI pending.",
+      "status": "partial",
+      "commit_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+      "findings": [
+        "Idempotency signature was hardened on the existing feature branch; two CI checks pass.",
+        "System specification contains policy precedence/FORBID/emergency contradictions and invalid p-value and uncertainty claims.",
+        "Transition schema includes fields not represented in executable TransitionRule; correction authorization and replay sequence validation remain open."
+      ],
+      "next_actions": [
+        "Resolve policy precedence and immutable prohibition semantics.",
+        "Correct statistical decision rules and define dependence/uncertainty.",
+        "Add correction authorization and replay sequence validation."
+      ]
+    },
+    {
+      "review_id": "REV-RP-2026-12-18-01",
+      "repository_id": "github:1253860515",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "Repository inventory of 293 file artifacts; two grouped artifacts deeply reviewed.",
+      "status": "partial",
+      "commit_sha": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
+      "findings": [
+        "293 file artifacts inventoried; 14 artifacts from two grouped works reviewed in depth.",
+        "Informant–Handler Game is conceptual and not fully specified for reproducible Bayesian equilibrium analysis.",
+        "Communication text overstates Shannon theory as proving semantic impossibility; BibTeX has book/article and key/year inconsistencies."
+      ],
+      "next_actions": [
+        "Review next high-value PDF/TeX batch with source/blob metadata.",
+        "Verify all bibliography entries and licensing/provenance."
+      ]
+    },
+    {
+      "review_id": "REV-REG-2026-12-18-02",
+      "repository_id": "github:1501606606",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "Registry main and workspace branch, schemas, scripts, ledgers, inventory and PR inspected.",
+      "status": "partial",
+      "commit_sha": "f27bdc71fea1d11b86c192213aabc15ea3d2c15d",
+      "findings": [
+        "Four append-only ledgers and structured review artifacts are present on workspace branch.",
+        "Initial CI failed at registry validator; an immutable corrected snapshot and validator/test updates were added; latest CI now passes.",
+        "Latest Registry workspace head 7d4b164a1a40d25646bdc0b30188a3d07d52c782 passed both CI checks.",
+        "Append-only ledgers now contain 10 changelog entries, 19 recommendations, 7 scratchpad ideas, and 8 run/addendum records.",
+        "Bidirectional idea mining added two scratchpad-only hypotheses: a narrow Memory City evidence-reference adapter and a formal policy-precedence research topic."
+      ],
+      "next_actions": [
+        "Review validator changes and merge only after human approval.",
+        "Expand semantic validation for cross-log references and correction chains.",
+        "Await CI for final ledger and summary addendum before human review of draft PR.",
+        "Observe CI for latest branch head 154011b03cb1f8fed80792318f2d79ccb14dea13 before proposing draft PR review."
+      ]
+    },
+    {
+      "review_id": "REV-OWNER-2026-12-18-02",
+      "repository_id": "github:1501606606",
+      "reviewed_at": "2026-12-18T18:15:33-07:00",
+      "scope": "191 public repositories discovered across two search pages; complete authenticated access scope not established.",
+      "status": "partial",
+      "commit_sha": "833676dcd32e82b2e60fdb32323b9041ccfdd00b",
+      "findings": [
+        "191 public repositories found through two search pages and reconciled exactly with 191 registry IDs.",
+        "No public-scope additions/removals detected in this comparison; private and complete collaborator/organization-member scope remains unverified.",
+        "Default branches are known for 191; latest commits/branch lists/PRs/CI were inspected only for five priority repositories."
+      ],
+      "next_actions": [
+        "Obtain complete authenticated pagination and private scope.",
+        "Expand branch/latest-commit/PR/issue/CI metadata collection beyond the five priority repositories."
+      ]
+    },
+    {
+      "review_id": "REV-COORD-2026-12-21-001",
+      "repository_id": "github:1501606606",
+      "reviewed_at": "2026-12-21T17:35:04-07:00",
+      "scope": "Coordinated A-F review; five priority repositories, Research-Papers tree and targeted artifacts, Registry audit ledgers and CI, partial owner-wide listing.",
+      "status": "partial",
+      "commit_sha": "a4f5096dac3a3acd4a683961253d999dab14ae11",
+      "findings": [
+        "A: exact canonical principles 1-100 text remains unavailable; no reconstruction.",
+        "B: Memory City v3.2 draft PR remains open; latest observed CI passed; Python support matrix and service-level referential integrity remain recommendations.",
+        "C: executable-core and universal-foundation draft PRs remain open; latest observed universal-foundation CI passed; production persistence, authorization and concurrency boundaries remain open.",
+        "D: 293 Research-Papers file blobs inventoried; five additional text/TeX artifacts reviewed by exact path and blob; PDFs and images remain unreviewed.",
+        "E: prior Registry validator failure traced to duplicate CHG-REG-2026-12-20-001 changelog IDs. Append-only correction disclosure, schema, validator and regression test committed; latest validation is queued/in progress.",
+        "F: current owner-wide pagination and affiliation scopes remain unverified; 100 then 0 connector results do not reconcile with the historical 191-public-repository snapshot."
+      ],
+      "next_actions": [
+        "Obtain exact principles 1-100 source text.",
+        "Run PDF-capable artifact review batches and validate bibliography/provenance.",
+        "Expand authenticated repository enumeration and metadata enrichment across the full accessible scope.",
+        "Confirm Registry CI on the latest workspace head and review the draft PR without merging."
+      ]
     }
   ],
   "decisions": [],
@@ -5553,6 +6625,46 @@
         "Pin toolchain and dependencies for reproducible builds."
       ],
       "review_status": "partial_content_reviewed"
+    }
+  ],
+  "log_index": {
+    "changelog": "registry/logs/changelog.json",
+    "recommendations": "registry/logs/recommendations.json",
+    "ideas_scratchpad": "registry/logs/ideas.json",
+    "review_runs": "registry/logs/runs.json",
+    "policy": "Append-only; corrections are new entries referencing superseded IDs."
+  },
+  "inventory_observations": [
+    {
+      "inventory_id": "inventory:bradgeigermanager-sketch:2026-12-19-public-search-reconciliation-001",
+      "observed_at": "2026-12-19T19:16:00-07:00",
+      "scope": "public_repositories_visible_in_authenticated_repository_search",
+      "completeness": "partial",
+      "repository_count": 191,
+      "snapshot_path": "registry/inventory/snapshots/2026-12-19-public-search-reconciliation-001.json",
+      "reconciliation": {
+        "registry_repository_count": 191,
+        "matched_registry_ids": 191,
+        "search_ids_missing_from_registry": 0,
+        "registry_ids_missing_from_search": 0
+      },
+      "coverage_limits": [
+        "Public repositories only",
+        "Private repositories not established",
+        "Collaborator and organization-member access not established",
+        "Repository branch/commit/PR/issue/CI coverage remains incomplete",
+        "GitHub search result ceiling is 1,000"
+      ],
+      "coverage_metrics": {
+        "repositories": 191,
+        "latest_commit_observations": 5,
+        "branch_observations": 5,
+        "open_pr_observations": 5,
+        "open_issue_observations": 5,
+        "ci_observations": 3,
+        "full_api_metadata": 8,
+        "partial_metadata": 183
+      }
     }
   ]
 }

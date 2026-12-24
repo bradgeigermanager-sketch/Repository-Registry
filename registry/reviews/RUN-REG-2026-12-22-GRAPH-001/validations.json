@@ -1,0 +1,48 @@
+[
+  {
+    "validation_id": "VAL-REG-GRAPH-CI-PR-001",
+    "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "GitHub Actions PR run 50983255680",
+      "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation workflow including graph build, graph snapshot validation, evidence validation, pytest, index and report rendering",
+      "command": null
+    },
+    "status": "passed",
+    "observed_at": "2026-12-22T05:42:31.364Z",
+    "finished_at": "2026-12-22T05:42:31.364Z",
+    "result_summary": "Pull-request workflow completed successfully; all validation and test steps passed.",
+    "evidence_refs": [
+      "EV-REG-GRAPH-CI-PASS-001"
+    ],
+    "limitations": []
+  },
+  {
+    "validation_id": "VAL-REG-GRAPH-CI-PUSH-001",
+    "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "GitHub Actions push run 50983248318",
+      "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation workflow",
+      "command": null
+    },
+    "status": "pending",
+    "observed_at": "2026-12-22T05:42:31.364Z",
+    "finished_at": null,
+    "result_summary": "Push-triggered workflow was in progress at the last status check.",
+    "evidence_refs": [
+      "EV-REG-GRAPH-CI-PUSH-PENDING-001"
+    ],
+    "limitations": [
+      "Do not treat as passed until terminal success is observed."
+    ]
+  }
+]

@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bradgeigermanager-sketch.github.io/Repository-Registry/schemas/review-coverage.schema.json",
+  "title": "Repository Review Coverage",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "coverage_id",
+    "run_id",
+    "workstream",
+    "repository_full_name",
+    "coverage_state",
+    "review_depth",
+    "observed_at",
+    "inspected_revisions",
+    "artifacts"
+  ],
+  "properties": {
+    "coverage_id": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "workstream": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "cross_project"
+      ]
+    },
+    "repository_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "repository_full_name": {
+      "type": "string"
+    },
+    "coverage_state": {
+      "enum": [
+        "inspected",
+        "partially_inspected",
+        "inventory_only",
+        "blocked",
+        "inaccessible",
+        "not_attempted",
+        "no_change_after_inspection"
+      ]
+    },
+    "review_depth": {
+      "enum": [
+        "metadata_only",
+        "tree_inventory",
+        "targeted_content",
+        "deep_content",
+        "technical_validation",
+        "external_corroboration",
+        "not_applicable"
+      ]
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "inspected_revisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ref",
+          "commit_sha"
+        ],
+        "properties": {
+          "ref": {
+            "type": "string"
+          },
+          "commit_sha": {
+            "type": "string"
+          },
+          "role": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "review_state"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "blob_sha": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "review_state": {
+            "enum": [
+              "inventoried",
+              "metadata_reviewed",
+              "content_reviewed",
+              "technically_validated",
+              "externally_corroborated",
+              "not_reviewed"
+            ]
+          },
+          "reviewed_sections": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "excluded_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_action": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

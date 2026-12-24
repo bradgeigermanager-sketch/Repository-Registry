@@ -1,0 +1,144 @@
+{
+  "workflow_id": "daily-coordinated-review-v1",
+  "schema_version": "1.0.0",
+  "title": "Daily coordinated repository review",
+  "principles": [
+    "attempt every A-G lane",
+    "record observed facts separately from inference and source claims",
+    "preserve immutable source revisions",
+    "never overstate coverage or validation",
+    "append ledgers before refreshing derived summaries"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "id": "preflight",
+      "required": true,
+      "actions": [
+        "verify GitHub identity and read access",
+        "verify Registry branch read/write access",
+        "create run identifier",
+        "record tool and scope limitations"
+      ],
+      "gate": "If Registry write access is unavailable, continue review but mark persistence failed."
+    },
+    {
+      "step": 2,
+      "id": "baseline",
+      "required": true,
+      "actions": [
+        "read latest run and inventory snapshot",
+        "read all four ledgers",
+        "load open recommendations and scratchpad items",
+        "record prior revisions and branch/PR state"
+      ]
+    },
+    {
+      "step": 3,
+      "id": "inventory",
+      "required": true,
+      "actions": [
+        "enumerate repositories by authorized affiliation and visibility",
+        "exhaust pagination where supported",
+        "reconcile stable repository IDs",
+        "record exact counts and scope limitations"
+      ]
+    },
+    {
+      "step": 4,
+      "id": "reconnaissance",
+      "required": true,
+      "actions": [
+        "inspect default and workspace branch heads",
+        "inspect open PRs/issues and recent commits",
+        "inspect workflows and changed paths since baseline"
+      ]
+    },
+    {
+      "step": 5,
+      "id": "content_review",
+      "required": true,
+      "actions": [
+        "review source contents rather than titles alone",
+        "record artifact path and immutable revision",
+        "assign coverage depth and exclusions",
+        "create evidence records before factual findings"
+      ]
+    },
+    {
+      "step": 6,
+      "id": "analysis",
+      "required": true,
+      "actions": [
+        "classify epistemic status",
+        "link findings to evidence",
+        "check prior recommendations for duplicates",
+        "score candidates by impact, risk, evidence, effort, dependencies, reversibility"
+      ]
+    },
+    {
+      "step": 7,
+      "id": "implementation",
+      "required": false,
+      "actions": [
+        "make smallest justified additive change on isolated workspace branch",
+        "preserve existing drafts",
+        "record branch, commit, paths and dependencies"
+      ],
+      "gate": "No destructive, default-branch, merge, release, deployment, access, secret or protection changes."
+    },
+    {
+      "step": 8,
+      "id": "validation",
+      "required": true,
+      "actions": [
+        "run applicable schema, semantic, unit, integration and CI checks",
+        "record exact target revision and terminal status",
+        "treat queued/running as pending, not passed"
+      ]
+    },
+    {
+      "step": 9,
+      "id": "registry_persistence",
+      "required": true,
+      "actions": [
+        "append changelog, recommendation, scratchpad and run records",
+        "validate IDs and cross-references",
+        "refresh derived index only after append validation",
+        "read back remote records and verify commit SHA",
+        "after all four ledger writes are validated and remotely read back, run python scripts/review_reporting.py index to rebuild the derived review index"
+      ]
+    },
+    {
+      "step": 10,
+      "id": "report",
+      "required": true,
+      "actions": [
+        "report A-G separately",
+        "report inventory completeness and review depth",
+        "report four-ledger persistence state",
+        "list blockers, discrepancies and next-run priorities",
+        "render the run's Markdown report with python scripts/review_reporting.py report <run_id>; reconcile the report to the persisted bundle and never treat generated output as source of truth"
+      ]
+    }
+  ],
+  "completion_rules": {
+    "complete": [
+      "all seven lanes attempted with substantive coverage or explicit no-change-after-inspection",
+      "inventory scope and pagination verified complete",
+      "all required validations terminal",
+      "all four ledgers persisted and read-back verified",
+      "report reconciles to persisted records"
+    ],
+    "partial": [
+      "one or more lanes incomplete, inventory partial, validations pending, or only some ledgers persisted"
+    ],
+    "blocked": [
+      "critical required access or dependency prevents meaningful execution"
+    ],
+    "failed": [
+      "execution or data integrity failure prevents reliable results"
+    ],
+    "no_change": "valid only when inspection occurred and no justified change was selected"
+  }
+}

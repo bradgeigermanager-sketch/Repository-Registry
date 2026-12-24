@@ -1,0 +1,184 @@
+[
+  {
+    "evidence_id": "EV-1222-A-001",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+      "path": "data/principles.json",
+      "locator": "main@154a473f199055ca74e3a4b8d8cc1093f6054919:data/principles.json",
+      "url": "https://github.com/bradgeigermanager-sketch/universal-llm-operating-principles/blob/main/data/principles.json",
+      "revision": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+      "blob_sha": "781b4c9ed62b5602b54e099cbc8adf84bb80921a"
+    },
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "canonical_baseline count 100; source_text_status awaiting_exact_source_import; principles array empty.",
+    "limitations": [
+      "Only the data file was reviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-1222-G-001",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506569821",
+      "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+      "path": "README.md",
+      "locator": "main@865f6fa43491e8eaa0c196a684466f3c80e7c719:README.md",
+      "url": "https://github.com/bradgeigermanager-sketch/law-films-syllabus/blob/main/README.md",
+      "revision": "865f6fa43491e8eaa0c196a684466f3c80e7c719",
+      "blob_sha": "94927861829cce294a412d09e36f7336b5707bdb"
+    },
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "README points to sources.md as full links/source file.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-1222-G-002",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506569821",
+      "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+      "path": "official_sources.md",
+      "locator": "main@865f6fa43491e8eaa0c196a684466f3c80e7c719:official_sources.md",
+      "url": "https://github.com/bradgeigermanager-sketch/law-films-syllabus/blob/main/official_sources.md",
+      "revision": "865f6fa43491e8eaa0c196a684466f3c80e7c719",
+      "blob_sha": "0aced6cdc180a20958434c7e3b537485f9b03e8a"
+    },
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Official-source catalog is stored under official_sources.md.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-1222-G-003",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506569821",
+      "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+      "path": "cases.json",
+      "locator": "main@865f6fa43491e8eaa0c196a684466f3c80e7c719:cases.json",
+      "url": "https://github.com/bradgeigermanager-sketch/law-films-syllabus/blob/main/cases.json",
+      "revision": "865f6fa43491e8eaa0c196a684466f3c80e7c719",
+      "blob_sha": "c78b35a27d3610efdfe662bf57f457bd88074534"
+    },
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "cases.json metadata identifies sources.md as source_of_truth and links_file.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-1222-S-001",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506583559",
+      "repository_full_name": "bradgeigermanager-sketch/legal-skills-open",
+      "path": "README.md",
+      "locator": "main@43e01b0ac42df84e550a3e54219fb33106bdc246:README.md",
+      "url": "https://github.com/bradgeigermanager-sketch/legal-skills-open/blob/main/README.md",
+      "revision": "43e01b0ac42df84e550a3e54219fb33106bdc246",
+      "blob_sha": "c447bfb4dd6c0ce89972299806f7bff8476d1bdb"
+    },
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "README describes Anthropic Skills frontmatter, jurisdiction/practice path conventions, and claims 18,000+ skills across 54 jurisdictions.",
+    "limitations": [
+      "Repository is a fork; README statements are source claims, not independently audited counts."
+    ]
+  },
+  {
+    "evidence_id": "EV-1222-S-002",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506583559",
+      "repository_full_name": "bradgeigermanager-sketch/legal-skills-open",
+      "path": "schemas/skill-frontmatter.schema.json",
+      "locator": "main@43e01b0ac42df84e550a3e54219fb33106bdc246:schemas/skill-frontmatter.schema.json",
+      "url": "https://github.com/bradgeigermanager-sketch/legal-skills-open/blob/main/schemas/skill-frontmatter.schema.json",
+      "revision": "43e01b0ac42df84e550a3e54219fb33106bdc246"
+    },
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Schema requires author, license, version, execution_mode, jurisdiction, practice, and language fields.",
+    "limitations": [
+      "No individual skill was successfully fetched; selected path attempt returned 404."
+    ]
+  },
+  {
+    "evidence_id": "EV-1222-F-001",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "evidence_type": "inventory_page",
+    "source": {
+      "source_type": "tool_result",
+      "repository_id": null,
+      "repository_full_name": null,
+      "path": null,
+      "locator": "GitHub list_repositories_by_affiliation(owner, collaborator, organization_member), page_size=100 offsets 0,100,200",
+      "url": null,
+      "revision": null
+    },
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Owner results: 100 at offset 0, zero at offsets 100 and 200; collaborator: zero; organization_member: zero.",
+    "limitations": [
+      "Connector does not expose Link headers/total_count in this result; empty later pages do not establish complete pagination or visibility scope."
+    ]
+  },
+  {
+    "evidence_id": "EV-1222-E-001",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "workflows/daily-review.workflow.json",
+      "locator": "workspace/owner-wide-inventory@c63b25fbd6738824888572cebd89fc6fffd7721b:workflows/daily-review.workflow.json",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/workflows/daily-review.workflow.json",
+      "revision": "c63b25fbd6738824888572cebd89fc6fffd7721b",
+      "blob_sha": "2eb1f6ba8dde6372f26761336091bbc75986e48a"
+    },
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Machine-readable workflow requires preflight, baseline, inventory, reconnaissance, content review, analysis, validation, Registry persistence and reporting.",
+    "limitations": []
+  }
+]

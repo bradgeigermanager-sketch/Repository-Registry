@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "RUN-REG-2026-12-22-001",
+  "trigger": "scheduled_automation",
+  "scheduled_at": "2026-12-22T17:17:00-07:00",
+  "started_at": "2026-12-22T17:24:49-07:00",
+  "completed_at": null,
+  "timezone": "America/Denver",
+  "overall_outcome": "partial",
+  "lane_coverage": [
+    {
+      "workstream": "A",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-1222-A"
+      ],
+      "summary": "Obtain exact canonical source text."
+    },
+    {
+      "workstream": "B",
+      "coverage_state": "inventory_only",
+      "coverage_refs": [
+        "COV-1222-B"
+      ],
+      "summary": "Inspect v3.2 diffs and tests."
+    },
+    {
+      "workstream": "C",
+      "coverage_state": "inventory_only",
+      "coverage_refs": [
+        "COV-1222-C"
+      ],
+      "summary": "Inspect executable-core draft and conformance tests."
+    },
+    {
+      "workstream": "D",
+      "coverage_state": "inventory_only",
+      "coverage_refs": [
+        "COV-1222-D"
+      ],
+      "summary": "Rotate to PDF/image and source-code artifacts in next batch."
+    },
+    {
+      "workstream": "E",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-1222-E"
+      ],
+      "summary": "Run semantic validators and verify all bundle/ledger refs."
+    },
+    {
+      "workstream": "F",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-1222-F"
+      ],
+      "summary": "Use authenticated REST pagination with verified scope and stable-ID reconciliation."
+    },
+    {
+      "workstream": "G",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-1222-G"
+      ],
+      "summary": "Audit all internal refs and validate cases/films against primary sources."
+    }
+  ],
+  "inventory_coverage": {
+    "scope": "Authenticated GitHub account affiliation listings: owner, collaborator, organization_member; page_size=100, offsets 0/100/200.",
+    "completeness": "partial",
+    "pages_attempted": 5,
+    "pagination_exhausted": false,
+    "repository_count": 100,
+    "counts_by_affiliation": {
+      "owner": 100,
+      "collaborator": 0,
+      "organization_member": 0
+    },
+    "limitations": [
+      "No pagination headers or total_count surfaced by connector.",
+      "Private visibility scope not separately verified.",
+      "Prior Registry snapshot records 191 public-search repos; no complete current reconciliation."
+    ],
+    "snapshot_ref": null
+  },
+  "evidence_refs": [
+    "EV-1222-A-001",
+    "EV-1222-G-001",
+    "EV-1222-G-002",
+    "EV-1222-G-003",
+    "EV-1222-S-001",
+    "EV-1222-S-002",
+    "EV-1222-F-001",
+    "EV-1222-E-001"
+  ],
+  "finding_refs": [
+    "FIND-1222-A-001",
+    "FIND-1222-G-001",
+    "FIND-1222-S-001",
+    "FIND-1222-F-001"
+  ],
+  "recommendation_refs": [
+    "REC-G-2026-12-22-001"
+  ],
+  "change_refs": [
+    "CHG-REG-2026-12-22-003"
+  ],
+  "validation_refs": [
+    "VAL-1222-REG-EVIDENCE",
+    "VAL-1222-REG-PYTEST",
+    "VAL-1222-REG-RELATIONSHIPS",
+    "VAL-1222-REG-GRAPH",
+    "VAL-1222-REG-CI",
+    "VAL-1222-G-LINKS"
+  ],
+  "ledger_persistence": {
+    "changelog": "persisted_unverified",
+    "recommendations": "persisted_unverified",
+    "ideas_scratchpad": "persisted_unverified",
+    "review_runs": "persisted_unverified",
+    "readback_verified": false,
+    "commit_sha": "cd2c9e80d04dc6ca03cb13483628dffe122cd3c1",
+    "limitations": [
+      "Four ledger updates returned commit SHAs; final remote readback after these updates not yet completed.",
+      "Bundle files not yet committed at time this run record was authored."
+    ]
+  },
+  "blockers": [
+    "A–D substantive review not completed this run.",
+    "Research-Papers content batch not completed this run.",
+    "Owner-wide inventory pagination and visibility scope unverified.",
+    "Registry validators, pytest, index generation, relationship validation, graph build/validation, and final CI not executed/confirmed.",
+    "No changes made to the law syllabus; sources.md reference mismatch requires full consumer audit before a safe alias/redirect."
+  ],
+  "notes": "Partial scheduled review. No repository implementation changes. All claims scoped to the artifacts and API results actually inspected."
+}

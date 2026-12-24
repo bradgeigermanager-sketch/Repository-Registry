@@ -1,0 +1,229 @@
+[
+  {
+    "coverage_id": "COV-REG-A-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "workstream": "A",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Not in scope for this Registry engineering task."
+    ],
+    "blockers": [],
+    "next_action": "Resume on the next coordinated daily review."
+  },
+  {
+    "coverage_id": "COV-REG-B-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "workstream": "B",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Not in scope for this Registry engineering task."
+    ],
+    "blockers": [],
+    "next_action": "Resume on the next coordinated daily review."
+  },
+  {
+    "coverage_id": "COV-REG-C-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "workstream": "C",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Not in scope for this Registry engineering task."
+    ],
+    "blockers": [],
+    "next_action": "Resume on the next coordinated daily review."
+  },
+  {
+    "coverage_id": "COV-REG-D-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "workstream": "D",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Not in scope for this Registry engineering task."
+    ],
+    "blockers": [],
+    "next_action": "Resume on the next coordinated daily review."
+  },
+  {
+    "coverage_id": "COV-REG-E-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "workspace/owner-wide-inventory",
+        "commit_sha": "c63b25fbd6738824888572cebd89fc6fffd7721b",
+        "role": "baseline"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "7aea09f6e8d9d94ba7df6f25c39b62c06069fd91",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused inspection for evidence-system implementation."
+        ]
+      },
+      {
+        "path": "schemas/registry.schema.json",
+        "blob_sha": "5243f40c2baf7b04ab8eb13ac785230c1a453ac4",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused inspection for evidence-system implementation."
+        ]
+      },
+      {
+        "path": "schemas/inventory-snapshot.schema.json",
+        "blob_sha": "84e8d1e787462d9e3d2670667c6a6913b7b751e8",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused inspection for evidence-system implementation."
+        ]
+      },
+      {
+        "path": "schemas/review-logs.schema.json",
+        "blob_sha": "ef17f5f40666e0738db968f4178abf06e74bd7fe",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused inspection for evidence-system implementation."
+        ]
+      },
+      {
+        "path": "scripts/validate_registry.py",
+        "blob_sha": "cbd53866315538c526f9b06c419a8ab51be589f4",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused inspection for evidence-system implementation."
+        ]
+      },
+      {
+        "path": "tests/test_registry.py",
+        "blob_sha": "ebdb13cdd7cb66b5a09aa25e79167a8443386758",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused inspection for evidence-system implementation."
+        ]
+      },
+      {
+        "path": ".github/workflows/ci.yml",
+        "blob_sha": "adc35806ca15d49fd98527b7bfe2a7797ca303db",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused inspection for evidence-system implementation."
+        ]
+      },
+      {
+        "path": "registry/logs/changelog.json",
+        "blob_sha": "a9e4dccaa5c83318704cfa098a20cafb13a7bde3",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused inspection for evidence-system implementation."
+        ]
+      },
+      {
+        "path": "registry/logs/recommendations.json",
+        "blob_sha": "076dc0d916745006bd8acc3bb9a2f8eace0f3dc0",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused inspection for evidence-system implementation."
+        ]
+      },
+      {
+        "path": "registry/logs/ideas.json",
+        "blob_sha": "fddda751c12f42744206a9bf79ecf13bc94f98a5",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused inspection for evidence-system implementation."
+        ]
+      },
+      {
+        "path": "registry/logs/runs.json",
+        "blob_sha": "cfedc1136d98f787841a19556b99e44c32e43e38",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Focused inspection for evidence-system implementation."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "Full owner-wide inventory and other workstreams were outside this user-requested Registry engineering task."
+    ],
+    "blockers": [
+      "CI result unavailable at observation time."
+    ],
+    "next_action": "Verify CI and integrate the new run artifacts into the daily automation."
+  },
+  {
+    "coverage_id": "COV-REG-F-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "workstream": "F",
+    "repository_id": null,
+    "repository_full_name": "owner-scope:bradgeigermanager-sketch",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Not in scope for this Registry engineering task."
+    ],
+    "blockers": [],
+    "next_action": "Resume on the next coordinated daily review."
+  },
+  {
+    "coverage_id": "COV-REG-G-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "workstream": "G",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+    "coverage_state": "not_attempted",
+    "review_depth": "not_applicable",
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Not in scope for this Registry engineering task."
+    ],
+    "blockers": [],
+    "next_action": "Resume on the next coordinated daily review."
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "evidence_id": "EV-REG-INDEX-SCRIPT-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "scripts/review_reporting.py",
+      "locator": "scripts/review_reporting.py at workspace/owner-wide-inventory",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/scripts/review_reporting.py",
+      "revision": "31b09506590c487eedc84979210aa2005dea7319",
+      "blob_sha": "170d0585e685d79592484795546108935440be58",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Builds deterministic review index and Markdown reports from per-run review bundles.",
+    "limitations": [
+      "Source inspected; executable tests not yet observed."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-INDEX-SCHEMA-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "schemas/review-index.schema.json",
+      "locator": "schemas/review-index.schema.json at workspace/owner-wide-inventory",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/schemas/review-index.schema.json",
+      "revision": "31b09506590c487eedc84979210aa2005dea7319",
+      "blob_sha": "662c4567272a4f7d24231a1dc168f9c7875b02ec",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Defines the versioned contract for the derived review index.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-REG-INDEX-TESTS-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "tests/test_review_reporting.py",
+      "locator": "tests/test_review_reporting.py at workspace/owner-wide-inventory",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/tests/test_review_reporting.py",
+      "revision": "31b09506590c487eedc84979210aa2005dea7319",
+      "blob_sha": "32b24fc4cd79600555a34d7936bc74930d677937",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Adds tests for deterministic indexing, report status preservation, and schema conformance.",
+    "limitations": [
+      "Test execution not yet observed."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-INDEX-DOCS-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "docs/REVIEW_INDEX_AND_REPORTING.md",
+      "locator": "docs/REVIEW_INDEX_AND_REPORTING.md at workspace/owner-wide-inventory",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/docs/REVIEW_INDEX_AND_REPORTING.md",
+      "revision": "31b09506590c487eedc84979210aa2005dea7319",
+      "blob_sha": "e16305300208cf4b92b1f4c87e16fc3f8a6831ca",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Documents source-of-truth boundaries, commands, and reporting interpretation rules.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-REG-INDEX-CI-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions push workflow run 50977161374",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50977161374",
+      "revision": "31b09506590c487eedc84979210aa2005dea7319",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:25:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Registry validation workflow run 50977161374 was returned with status in_progress and no conclusion.",
+    "limitations": [
+      "Run was still in progress at observation time."
+    ],
+    "retrieval": {
+      "method": "GitHub Actions run lookup",
+      "http_status": null,
+      "pagination_complete": null,
+      "tool_operation": "fetch_commit_workflow_runs"
+    }
+  },
+  {
+    "evidence_id": "EV-REG-INDEX-CI-FAIL-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions run 50977161374 job 157376278447",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50977161374",
+      "revision": "31b09506590c487eedc84979210aa2005dea7319",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:28:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "The CI job failed in validate_review_evidence.py because the finding schema required a status field while the records and schema properties used disposition; pytest was skipped.",
+    "limitations": [
+      "Failure was in the review evidence validator before pytest ran."
+    ],
+    "retrieval": {
+      "method": "GitHub Actions job log retrieval",
+      "http_status": null,
+      "pagination_complete": null,
+      "tool_operation": "fetch_workflow_job_logs"
+    }
+  },
+  {
+    "evidence_id": "EV-REG-INDEX-CI-PASS-001",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions PR workflow run 50977371256",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50977371256",
+      "revision": "51050741c8719471566c8748441821ca2dc0a485",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:32:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Registry validation workflow completed successfully; legacy validator, review evidence validator, and pytest steps all succeeded.",
+    "limitations": [
+      "Validation is for PR head 51050741c8719471566c8748441821ca2dc0a485; later append-only run/ledger records are not included in that exact tested revision."
+    ],
+    "retrieval": {
+      "method": "GitHub Actions workflow run and job inspection",
+      "http_status": null,
+      "pagination_complete": null,
+      "tool_operation": "fetch_commit_workflow_runs and fetch_workflow_run_jobs"
+    }
+  },
+  {
+    "evidence_id": "EV-REG-INDEX-CI-PASS-002",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions PR workflow run 50977579734",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50977579734",
+      "revision": "88272a8f0504b6aaeebb3b47cfee3ba8ff318761",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:36:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Registry validation workflow passed legacy Registry validation, review evidence validation, and pytest on the reporting-layer branch head.",
+    "limitations": [
+      "This run preceded the later CI workflow additions for explicitly generating the index and rendering a sample report."
+    ],
+    "retrieval": {
+      "method": "GitHub Actions run/job inspection",
+      "http_status": null,
+      "pagination_complete": null,
+      "tool_operation": "fetch_workflow_run_jobs"
+    }
+  },
+  {
+    "evidence_id": "EV-REG-INDEX-CI-PENDING-002",
+    "run_id": "RUN-REG-2026-12-21-INDEX-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions push workflow run 50977636325",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50977636325",
+      "revision": "391c4410c3f3578fd14f8c9057d0c3dcf026a4b9",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:36:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "CI run for the updated workflow that explicitly builds the derived index and renders a sample report was queued/in progress at observation.",
+    "limitations": [
+      "No terminal result observed."
+    ],
+    "retrieval": {
+      "method": "GitHub Actions workflow run listing",
+      "http_status": null,
+      "pagination_complete": null,
+      "tool_operation": "fetch"
+    }
+  }
+]

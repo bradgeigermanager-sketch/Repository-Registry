@@ -1,0 +1,28 @@
+[
+  {
+    "finding_id": "FIND-REG-GRAPH-001",
+    "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "strength",
+    "statement": "The Registry now has a typed, provenance-linked graph projection and read-only explorer connecting repository inventory, artifacts, components, relationship candidates, review runs, evidence, findings, recommendations, validations, changes, ideas, and coverage records.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-GRAPH-SCHEMA-001",
+      "EV-REG-GRAPH-BUILDER-001",
+      "EV-REG-GRAPH-EXPLORER-001",
+      "EV-REG-GRAPH-SNAPSHOT-001",
+      "EV-REG-GRAPH-CI-PASS-001"
+    ],
+    "severity": "medium",
+    "confidence": 1,
+    "impact": "Provides traceable navigation from source artifacts and review evidence through recommendations and implementation records while retaining the Registry's source-of-truth boundaries.",
+    "scope_limitations": [
+      "The graph is a derived snapshot, not an independently authoritative database.",
+      "Only existing explicit references produce edges; missing relationships are not inferred.",
+      "The current work was scoped to Registry engineering, not a full A–G review.",
+      "The push-triggered CI run for the latest head was still running."
+    ],
+    "disposition": "open"
+  }
+]

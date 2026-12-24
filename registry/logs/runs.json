@@ -1,0 +1,1306 @@
+{
+  "log_type": "review_runs",
+  "schema_version": "1.0.0",
+  "entries": [
+    {
+      "run_id": "RUN-REG-2026-12-17-001",
+      "scheduled_at": null,
+      "started_at": "2026-12-17T23:08:00-07:00",
+      "completed_at": null,
+      "trigger": "user_requested_improvement",
+      "scope_attempted": [
+        "Repository-Registry logging framework",
+        "Daily coordinated automation prompt"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "aad6a047d4795f3c8521cdc622d4e7bb6f950b6b"
+        }
+      ],
+      "artifacts_reviewed": [
+        "registry/registry.json",
+        "schemas/registry.schema.json",
+        "README.md"
+      ],
+      "artifacts_inventoried": [],
+      "inventory_coverage": "not_applicable",
+      "findings": [
+        "Daily automation was enabled but did not explicitly require append-only changelog, recommendation, scratchpad, and per-run records.",
+        "Registry had review records but no dedicated four-ledger structure."
+      ],
+      "recommendations_created": [
+        "REC-ULOP-001",
+        "REC-MEM-001",
+        "REC-MEM-002",
+        "REC-SME-001",
+        "REC-SME-002",
+        "REC-REG-001"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-17-001"
+      ],
+      "idea_entries": [
+        "IDEA-REG-001",
+        "IDEA-REG-002",
+        "IDEA-REG-003"
+      ],
+      "blockers": [
+        "Registry CI validation pending"
+      ],
+      "validation": [
+        "Automation update succeeded",
+        "Registry CI run 50237718781 was triggered and was still in progress at last check"
+      ],
+      "outcome": "partial",
+      "notes": "Initial log framework setup; follow-up CI and schema validation required.",
+      "ci_run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50237718781"
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001",
+      "scheduled_at": "2026-12-18T17:17:00-07:00",
+      "started_at": "2026-12-18T18:15:33-07:00",
+      "completed_at": "2026-12-18T18:17:00-07:00",
+      "trigger": "scheduled_automation",
+      "scope_attempted": [
+        "A Universal LLM Operating Principles Library",
+        "B Memory City",
+        "C State Machine and Heuristics Rules Engine",
+        "D Research-Papers",
+        "E Repository Registry",
+        "F owner-wide inventory"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/universal-llm-operating-principles",
+          "branch": "main",
+          "commit": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "branch": "main",
+          "commit": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "branch": "memory-city-v3.2-core-interchange",
+          "commit": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "branch": "main",
+          "commit": "32b5b87abf3b5d53dcf4433b6c6b1ed21ab9b37a"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "branch": "feature/executable-state-machine-core",
+          "commit": "1052b4c477bc1d0cc5c08701cd61edad9e838591"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Research-Papers",
+          "branch": "main",
+          "commit": "e3d1bb12b8ce073693ce5058d906faffee7ad359"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "main",
+          "commit": "e2d1fd22583251d8cd2ce5005f56c4c5eee6197f"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "4337b679c98d2f05e214ea3499cf17e975c90942"
+        }
+      ],
+      "artifacts_reviewed": [
+        "universal-llm-operating-principles/data/principles.json",
+        "universal-llm-operating-principles/data/change-register.json",
+        "universal-llm-operating-principles/README.md",
+        "Memory-City v3.2: schemas/*.json; src/memory_city/core/models.py; serialization.py; validation.py; scheduling/fsrs_card.py; traces/models.py; adapters/models.py; tests/*.py; .github/workflows/ci.yml",
+        "State-Machine-and-Heuristics-Rules-Engine: src/decision_engine/engine.py; event_store.py; transitions.py; models.py; schemas/case-event.schema.json; schemas/transition-rule.schema.json; tests/test_state_machine.py",
+        "Research-Papers/Informant_Handler_Game/main.tex and supporting sections 01–08, macros.tex, Makefile, references.bib",
+        "Research-Papers/LaTeX_and_Numerical_Examples_Informant_-_Handler_Modeling_Game.txt",
+        "Research-Papers/communication_theory_and_the_limits_of_intent_transmission.txt",
+        "Repository-Registry schemas/registry.schema.json; schemas/review-logs.schema.json; scripts/inventory_github.py; registry/logs/*.json; registry/artifacts/research-papers-index.json"
+      ],
+      "artifacts_inventoried": [
+        "Research-Papers tree at e3d1bb12b8ce073693ce5058d906faffee7ad359: 296 tree entries, 293 file artifacts; 176 TXT, 86 PDF, 13 TEX, 9 PY, 2 PNG, 2 MD, 1 BIB, plus 2 extensionless? (format counts from tree include directories separately; artifact index lists 293 files)",
+        "Owner public repository search: page 1=100, page 2=91, page 3=0; total 191 public repositories",
+        "Connected owner-affiliation listing: 100 at offset 0, 0 at offset 100; collaborator=0; organization_member=0"
+      ],
+      "inventory_coverage": "partial",
+      "findings": [
+        "A: canonical manifest has empty principles array and source_text_status awaiting_exact_source_import; change register contains 8 proposed additions, 4 proposed merges, and 11 proposed refinements, all without exact proposal text.",
+        "B: v3.2 branch unchanged since 2026-12-08; PR #1 remains draft with two successful historical CI checks; cross-record referential integrity and schema/model parity remain unproven.",
+        "C: executable-core PR #1 remains draft; 17 tests were claimed in PR description and existing checks passed for earlier head; idempotency signature omitted materially relevant event and trusted context fields. Additive fix and three regression tests committed to existing branch; latest CI queued.",
+        "D: 293 artifacts indexed; two grouped paper artifacts deeply reviewed. Bayesian game lacks likelihood/complete equilibrium primitives; communication paper overstates what Shannon theory establishes; BibTeX metadata has inconsistencies.",
+        "E: Registry main contains initial inventory and catalog; workspace branch contains four append-only logs, schemas, and a draft PR. This run added a public-search snapshot and paper review record; ledgers are being updated for this run.",
+        "F: 191 public repositories found with paginated search; private and all collaborator/organization-member scopes not established. Search is not a complete authenticated owner-wide inventory."
+      ],
+      "recommendations_created": [
+        "REC-SME-003",
+        "REC-SME-004",
+        "REC-MEM-003",
+        "REC-RP-001",
+        "REC-RP-002",
+        "REC-REG-002"
+      ],
+      "changelog_entries": [
+        "CHG-SME-2026-12-18-001",
+        "CHG-REG-2026-12-18-001"
+      ],
+      "idea_entries": [
+        "IDEA-RP-001",
+        "IDEA-RP-002"
+      ],
+      "blockers": [
+        "Canonical principles 1–100 and exact proposal wording unavailable in accessible source context.",
+        "Authenticated owner/private and collaborator/organization-member inventory completeness not established.",
+        "Research-Papers content review is partial: 2 of 293 indexed artifacts reviewed in depth.",
+        "Latest CI for State-Machine branch head is queued; Registry workspace CI after latest additions has not been observed."
+      ],
+      "validation": [
+        "Repository tree and branch/PR metadata fetched for all five named repositories.",
+        "Research-Papers index confirms 293 file artifacts; recursive tree reports 296 entries including directories.",
+        "State-Machine branch updated with idempotency signature and regression tests; final CI queued.",
+        "Registry snapshot and paper review JSON committed to workspace branch; registry log schema is generic envelope with semantic validation documented."
+      ],
+      "outcome": "partial",
+      "notes": "All A–F scopes were attempted. No default branch was modified. Existing draft PRs were preserved. Registry persistence updates are being committed on its existing workspace branch."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-001",
+      "record_type": "correction_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:15:33-07:00",
+      "completed_at": "2026-12-18T18:18:00-07:00",
+      "reason": "Additional inspection after the initial run record identified more precise policy/statistics issues and corrected one earlier Memory City compatibility concern.",
+      "additional_findings": [
+        "Memory City serialization explicitly replaces trailing Z with +00:00 before fromisoformat; withdraw the Python 3.10 compatibility concern from REC-MEM-003. Keep schema parity and from_envelope schema-validation gaps.",
+        "State-machine system_specification.md has conflicting precedence statements for authority, specificity, FORBID, and emergency exceptions.",
+        "State-machine system specification incorrectly equates p<0.05 with a real effect; its p-value-based policy-change rule is not a valid general decision criterion.",
+        "The 90% interval is interpreted as a probability statement about outcomes rather than a frequentist confidence interval; the at-least-one formula assumes independence.",
+        "The transition-rule schema contains authority/effective-date/provenance fields absent from the executable TransitionRule model."
+      ],
+      "recommendations_added": [
+        "REC-MEM-004",
+        "REC-SME-005",
+        "REC-SME-006",
+        "REC-SME-007"
+      ],
+      "validation": [
+        "Python 3.10 documentation confirms trailing Z is not natively supported; inspected code normalizes Z to +00:00 before parsing.",
+        "ASA statement confirms p-values do not measure probability a hypothesis is true and decisions should not rely solely on thresholds."
+      ],
+      "supersedes_note": "Additive correction only; original run record remains unchanged."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-002",
+      "record_type": "correction_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:18:00-07:00",
+      "completed_at": "2026-12-18T18:20:00-07:00",
+      "reason": "Verify format counts and stable-ID reconciliation after snapshot creation.",
+      "corrected_inventory": {
+        "research_papers": {
+          "total_files": 293,
+          "counts_by_format": {
+            "txt": 176,
+            "pdf": 86,
+            "no_extension": 3,
+            "png": 2,
+            "latex": 1,
+            "tex": 13,
+            "bib": 1,
+            "md": 2,
+            "py": 9
+          },
+          "reviewed_artifacts": 14,
+          "deep_review_groups": 2
+        },
+        "owner_public_repositories": {
+          "page_1": 100,
+          "page_2": 91,
+          "page_3": 0,
+          "total": 191,
+          "registry_matches": 191,
+          "not_in_registry": 0,
+          "registry_not_in_public_search": 0
+        },
+        "authenticated_scope": {
+          "owner_affiliation_first_page": 100,
+          "owner_affiliation_second_page": 0,
+          "collaborator": 0,
+          "organization_member": 0,
+          "private_scope_confirmed": false
+        }
+      },
+      "corrected_notes": [
+        "Research-Papers index contains 293 file artifacts: TXT 176, PDF 86, no extension 3, PNG 2, LaTeX 1, TEX 13, BIB 1, MD 2, PY 9.",
+        "Live paginated public search returned 191 repositories and stable GitHub IDs reconciled exactly with 191 registry repository records; no public-scope additions/removals were detected in this comparison.",
+        "Private and all-accessible collaborator/organization-member scope remains unverified; 191 is the public owner repository count observed, not a complete authenticated account inventory.",
+        "State-Machine branch head 1052b4c477bc1d0cc5c08701cd61edad9e838591 has two successful CI check runs.",
+        "Repository-Registry workspace head c04a24485a165247a606c772758792a42295798c has two CI check runs queued at final observation."
+      ],
+      "supersedes_note": "Corrects the Research-Papers format-count wording in the original run entry; all other scope and findings remain."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-003",
+      "record_type": "validation_and_coverage_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:20:00-07:00",
+      "completed_at": "2026-12-18T18:22:00-07:00",
+      "additional_findings": [
+        "Repository-Registry CI initially failed at validate_registry.py after the new snapshot and correction entry were added. The validator step was observed failing; source inspection identified the new snapshot's repository_id field mismatch and a correction-explanation rule that was stricter than the existing recommendation record.",
+        "A corrected immutable snapshot was added with repository_id fields and supersedes_inventory_id. The prior invalid snapshot was retained and the validator was updated to skip superseded snapshots while validating the correction.",
+        "Correction validation now accepts an explicit rationale or disposition_rationale as the explanation for a superseding recommendation.",
+        "Registry CI passed on workspace branch head 6f697e64fdcb41e6766d4247fc2396d198f60bb1. A subsequent derived registry-summary commit 3dc3c86040ab13ba70d8d72eaae24acbf922ebd3 had no check runs at final observation."
+      ],
+      "recommendations_added": [
+        "REC-REG-003",
+        "REC-MEM-005",
+        "REC-SME-008"
+      ],
+      "validation": [
+        "Two Registry CI check runs completed successfully at head 6f697e64fdcb41e6766d4247fc2396d198f60bb1.",
+        "Two State-Machine CI check runs completed successfully at head 1052b4c477bc1d0cc5c08701cd61edad9e838591.",
+        "Two Memory City CI check runs remain successful at v3.2 head ce413f118c9ed6f07cdb44e8c01e9e6c59809be9.",
+        "191 public repository IDs match the 191 registry repository records exactly; no public-scope additions/removals detected."
+      ],
+      "blockers": [
+        "Final Registry derived-summary commit 3dc3c86040ab13ba70d8d72eaae24acbf922ebd3 awaits CI observation.",
+        "Per-repository latest commits, branch inventories, open issues, and CI are incomplete outside five priority repositories.",
+        "Private and complete collaborator/organization-member repository scope remains unverified."
+      ],
+      "supersedes_note": "Additive run correction; original run and earlier addenda remain unchanged."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-004",
+      "record_type": "final_validation_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:24:00-07:00",
+      "completed_at": "2026-12-18T18:24:00-07:00",
+      "final_state": {
+        "registry_workspace_branch": "workspace/owner-wide-inventory",
+        "registry_head_before_this_addendum": "7d4b164a1a40d25646bdc0b30188a3d07d52c782",
+        "registry_ci": "success",
+        "registry_ci_runs": [
+          "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50425074874",
+          "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50425071153"
+        ],
+        "state_machine_branch_head": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+        "state_machine_ci": "success",
+        "memory_city_v32_head": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+        "memory_city_ci": "success",
+        "inventory_public_repositories": 191,
+        "registry_repository_records": 191,
+        "latest_commit_metadata_known": 5,
+        "deep_research_artifact_groups_reviewed": 2,
+        "research_papers_files_reviewed": 14,
+        "research_papers_total_files": 293,
+        "ledgers": {
+          "changelog": 7,
+          "recommendations": 19,
+          "ideas_scratchpad": 5,
+          "review_runs": 5
+        }
+      },
+      "blockers": [
+        "Authenticated private and all collaborator/organization-member repository scope remains unverified.",
+        "Per-repository branch/latest-commit/PR/issue/CI coverage remains partial beyond five priority repositories.",
+        "The final Registry log/summary commits in this addendum will trigger a new CI run; the just-verified head 7d4b passed."
+      ],
+      "supersedes_note": "Final validation and coverage status for this scheduled cycle; earlier addenda remain part of the audit trail."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-005",
+      "record_type": "ledger_count_correction",
+      "correction_of": "RUN-REG-2026-12-18-001-CORR-004",
+      "started_at": "2026-12-18T18:24:00-07:00",
+      "completed_at": "2026-12-18T18:24:00-07:00",
+      "correction_reason": "The previous addendum reported ledger counts before the final changelog entry and before accounting for all run addenda. This record supplies the observed counts and states its own append effect.",
+      "observed_counts_before_this_record": {
+        "changelog": 8,
+        "recommendations": 19,
+        "ideas_scratchpad": 5,
+        "review_runs": 6
+      },
+      "expected_counts_after_this_record": {
+        "changelog": 8,
+        "recommendations": 19,
+        "ideas_scratchpad": 5,
+        "review_runs": 7
+      },
+      "final_ci_at_prior_head": {
+        "commit": "1008a94630efa195d7ab2e65f511461b275c95b6",
+        "status": "success",
+        "check_runs": 2
+      },
+      "supersedes_note": "Corrects only the ledger-count fields in RUN-REG-2026-12-18-001-CORR-004; all other findings remain."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-18-001-CORR-006",
+      "record_type": "idea_mining_addendum",
+      "correction_of": "RUN-REG-2026-12-18-001",
+      "started_at": "2026-12-18T18:24:00-07:00",
+      "completed_at": "2026-12-18T18:24:00-07:00",
+      "ideas_added": [
+        "IDEA-XPROJ-001",
+        "IDEA-PAPER-003"
+      ],
+      "details": [
+        "Memory City provenance/evidence identifiers and State Machine event input-version references may support a narrow adapter, while preserving separate domain aggregates and authority.",
+        "State Machine policy precedence conflicts may become a formal methods research question, but the current model is unresolved and speculative."
+      ],
+      "status": "scratchpad_only",
+      "supersedes_note": "Adds bidirectional project-to-project and project-to-paper hypotheses without promoting them to recommendations or accepted designs."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-19-INVENTORY-ENH-001",
+      "record_type": "targeted_inventory_coverage_enhancement",
+      "started_at": "2026-12-19T19:16:00-07:00",
+      "completed_at": "2026-12-19T19:16:00-07:00",
+      "status": "partial",
+      "scope_attempted": [
+        "Public repository search pagination",
+        "Registry stable-ID reconciliation",
+        "Repository metadata coverage audit",
+        "Inventory schema/docs/tests"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "base_commit": "4d26895825b1e88239e4b87d3c3a1bf0dab15fdb",
+          "implementation_head": "c032cbaab46f06dbe2413a4badcc24b7f2d50d67"
+        }
+      ],
+      "inventory": {
+        "public_search_pages": [
+          {
+            "page": 1,
+            "returned": 100
+          },
+          {
+            "page": 2,
+            "returned": 91
+          },
+          {
+            "page": 3,
+            "returned": 0
+          }
+        ],
+        "public_repositories": 191,
+        "unique_ids": 191,
+        "registry_records": 191,
+        "matched_ids": 191,
+        "search_only": 0,
+        "registry_only": 0,
+        "public": 191,
+        "private": 0,
+        "archived": 0,
+        "rename_or_default_branch_or_archive_deltas": 0,
+        "owner_affiliation_connector_page0": 100,
+        "owner_affiliation_connector_page100": 0,
+        "collaborator": 0,
+        "organization_member": 0,
+        "private_scope": "unverified"
+      },
+      "enrichment_coverage": {
+        "repositories": 191,
+        "latest_commit_observations": 5,
+        "branch_observations": 5,
+        "open_pr_observations": 5,
+        "open_issue_observations": 5,
+        "ci_observations": 3,
+        "full_api_metadata": 8,
+        "partial_metadata": 183
+      },
+      "changes": [
+        "Added immutable public-search reconciliation snapshot",
+        "Added inventory_observations to registry schema and derived index",
+        "Clarified connector pagination and public-search scope",
+        "Added regression tests for stable-ID reconciliation and enrichment coverage"
+      ],
+      "recommendations_created": [],
+      "recommendations_still_open": [
+        "REC-REG-003"
+      ],
+      "blockers": [
+        "Private repository and collaborator/organization-member coverage remains unverified because authenticated /user/repos enumeration was not exposed by the connected listing operation.",
+        "Latest commits, branches, PRs, issues, and CI observations remain populated for only a small subset of 191 repositories."
+      ],
+      "validation": {
+        "identity_reconciliation": "passed",
+        "github_actions": "pending_at_record_creation"
+      },
+      "outcome": "partial"
+    },
+    {
+      "run_id": "RUN-REG-2026-12-20-001",
+      "scheduled_at": "2026-12-20T17:17:00-07:00",
+      "started_at": "2026-12-20T18:13:10-07:00",
+      "completed_at": "2026-12-20T18:13:10-07:00",
+      "trigger": "scheduled_automation",
+      "scope_attempted": [
+        "A Universal LLM Operating Principles Library",
+        "B Memory City v3.2",
+        "C State Machine and Heuristics Rules Engine including executable-core draft PR",
+        "D Research-Papers full inventory and targeted content review",
+        "E Repository Registry",
+        "F owner-wide accessible repository inventory"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/universal-llm-operating-principles",
+          "branch": "main",
+          "commit": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "branch": "main",
+          "commit": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "branch": "memory-city-v3.2-core-interchange",
+          "commit": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "branch": "main",
+          "commit": "c6a339e9c8ece64f26332d9be5962036d03dc421"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "branch": "feature/executable-state-machine-core",
+          "commit": "1052b4c477bc1d0cc5c08701cd61edad9e838591"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "branch": "feature/universal-state-machine-foundation-v1",
+          "commit": "c9281555f8ad51b0d2525347e937514ee7e25b0b"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Research-Papers",
+          "branch": "main",
+          "commit": "e3d1bb12b8ce073693ce5058d906faffee7ad359"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "b3c2796c783f2e30e5d6201b3105037d1ab00620"
+        }
+      ],
+      "artifacts_reviewed": [
+        "Research-Papers: ASTA-TP_Formal_Specification_Standard.txt @ blob 6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a",
+        "Research-Papers: Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System @ blob 817837630e501a2a666719fce70c3b5df2c52316",
+        "Research-Papers: Research_Paper_-_Architectural_Paradigms_for_LLM_Long-Term_Memory_and_Operational_Automation_Using_GitHub_APIs.txt @ blob 9f00a637420abba61eb0c0f280dd277e1775b452",
+        "Memory-City: v3.2 CI workflow and pyproject.toml",
+        "State-Machine: executable-core MVP contract and architecture.md",
+        "Universal Principles: canonical import README and data/principles.json"
+      ],
+      "artifacts_inventoried": [
+        "Research-Papers recursive tree: 293 blobs at e3d1bb12b8ce073693ce5058d906faffee7ad359; prior index format counts retained; PDF and image binaries not content-reviewed this run."
+      ],
+      "inventory_coverage": "partial: connected list_repositories owner filter returned 100 at offset 0 and 0 at offset 100; cannot infer 100 is complete because earlier recorded public search snapshot had 191. Owner/collaborator/org-member affiliation scopes and authenticated /user/repos Link-header pagination not independently established. Five priority repositories confirmed accessible.",
+      "findings": [
+        "Universal Principles exact canonical wording remains absent: data/principles.json has an empty principles array and source_text_status awaiting_exact_source_import; no reconstructed content used.",
+        "Memory City v3.2 PR #1 remains open; branch adds domain models and schemas while preserving legacy files. CI currently tests Python 3.11 only although pyproject declares >=3.10. JSON Schema alone does not enforce cross-record referential integrity; persistence and transactional invariants remain future work.",
+        "State Machine has two separate draft PR workstreams. Executable-core MVP explicitly identifies in-memory non-durable storage, untrusted-context/authentication boundary, and missing production persistence, serialization, tamper-evidence, policy version, concurrency and migration verification. Main changed at c6a339e with a brane cosmology note; no PR review feedback returned for PR #2.",
+        "Research-Papers inventory is 293 files: 176 txt, 86 pdf, 13 tex, 9 py, 3 extensionless, 2 png, 2 md, 1 latex, 1 bib. The ASTA specification's state table/diagram is internally inconsistent: the diagram includes REAUTHENTICATING while the declared state set omits it; SUBSTITUTED appears in the set and transition rule but is absent from the diagram. Treat as user-authored conceptual proposal, not externally validated security standard.",
+        "Research-Papers source/claim evaluation artifact makes a valuable distinction between source identity/reliability/integrity and individual claim accuracy, and explicitly rejects equating inaccuracy with intent to deceive. This is a conceptual design input, not a validated scoring method.",
+        "LLM memory/GitHub paper presents Git repositories, Gists and Issues as storage patterns. Its broad claims (for example, Gists bypassing merge conflicts and Issues eliminating data races) need qualification and concurrency/security tests before reuse.",
+        "No code changes were made in A-D during this cycle. Registry branch head is b3c2796; latest checks previously observed for that head were queued/in progress, so latest CI is not declared passed."
+      ],
+      "recommendations_created": [
+        "REC-RP-2026-12-20-001"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-20-001"
+      ],
+      "idea_entries": [
+        "IDEA-RP-2026-12-20-002"
+      ],
+      "blockers": [
+        "Exact canonical principles 1–100 source text unavailable.",
+        "Owner-wide pagination and affiliation scope incomplete; connected listing page 2 returned zero despite previous 191-public-search inventory.",
+        "Research-Papers PDF/PNG binary content not reviewed; one PDF fetch failed UTF-8 decoding.",
+        "No token-backed full repository enrichment sweep or Actions workflow status matrix completed.",
+        "Registry latest CI outcome not confirmed."
+      ],
+      "validation": [
+        "Repository trees and selected text files fetched successfully; blob SHAs recorded.",
+        "Research-Papers file counts reconciled to 293 tree blobs.",
+        "Registry append operations attempted on workspace branch only; no default-branch writes."
+      ],
+      "outcome": "partial",
+      "notes": "Review and durable ledger update completed to the extent connector access allowed. No production/default-branch changes, merges, releases, or deployments."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-001",
+      "scheduled_at": "2026-12-21T17:17:00-07:00",
+      "started_at": "2026-12-21T17:35:04-07:00",
+      "completed_at": "2026-12-21T17:35:04-07:00",
+      "trigger": "scheduled_automation",
+      "scope_attempted": [
+        "A Universal LLM Operating Principles Library",
+        "B Memory City v3.2",
+        "C State Machine and Heuristics Rules Engine including executable-core and universal-foundation draft PRs",
+        "D Research-Papers full tree inventory and targeted content review",
+        "E Repository Registry logs, schemas, validator, CI and draft PR",
+        "F owner-wide accessible repository inventory and affiliation-scope coverage"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/universal-llm-operating-principles",
+          "repository_id": "github:1480034543",
+          "branch": "main",
+          "commit": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "repository_id": "github:1485325778",
+          "branch": "main",
+          "commit": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "repository_id": "github:1485325778",
+          "branch": "memory-city-v3.2-core-interchange",
+          "commit": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "repository_id": "github:1500192889",
+          "branch": "main",
+          "commit": "c6a339e9c8ece64f26332d9be5962036d03dc421"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "repository_id": "github:1500192889",
+          "branch": "feature/executable-state-machine-core",
+          "commit": "1052b4c477bc1d0cc5c08701cd61edad9e838591"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "repository_id": "github:1500192889",
+          "branch": "feature/universal-state-machine-foundation-v1",
+          "commit": "c9281555f8ad51b0d2525347e937514ee7e25b0b"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Research-Papers",
+          "repository_id": "github:1253860515",
+          "branch": "main",
+          "commit": "e3d1bb12b8ce073693ce5058d906faffee7ad359"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "repository_id": "github:1501606606",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "86b9feeec60b6bce514e00a3958fdf5669304fa4"
+        }
+      ],
+      "artifacts_reviewed": [
+        "Research-Papers: ASTA-TP_Formal_Threat_Model_Matrix.txt @ blob 082e8eba70241a30b15ab0dad6faaa0f09e9f0f3",
+        "Research-Papers: ASTA-TP_Implementation_Guide.txt @ blob 5ac428ff1382c498d7e8d7311854b2681b27db92",
+        "Research-Papers: Informant_Handler_Game/main.tex @ blob 9478072bdc1869bb210ee09db1013b2e6b561983",
+        "Research-Papers: Informant_Handler_Game/sections/05_equilibrium.tex @ blob 79d0127bb48b7ba3832264bdd7001aaab366654c",
+        "Research-Papers: Research_Paper_-_The_Verification_Crisis_in_Algorithmic_Property_Security.txt @ blob a1bb4e7edc89167c89d83819eb5826ee9d96a2ee",
+        "Repository-Registry: scripts/validate_registry.py @ blob 04f695c4432da6f35084436cdbd6938ae0fde708",
+        "Repository-Registry: schemas/review-logs.schema.json @ blob 7da63d3d089cd132c877d646ce287f8cfd3800ed",
+        "Repository-Registry: tests/test_registry.py @ blob 2daa6f06bef2d6e7c93f064b10bffea112c76fa4"
+      ],
+      "artifacts_inventoried": [
+        "Research-Papers recursive tree: 296 entries, 293 file blobs at e3d1bb12b8ce073693ce5058d906faffee7ad359; no binary PDF/PNG extraction performed this cycle."
+      ],
+      "inventory_coverage": {
+        "observed_at": "2026-12-21T17:35:04-07:00",
+        "scope": "Five priority repositories plus accessible owner-filtered listing attempt",
+        "owner_filtered_listing": {
+          "page_1_returned": 100,
+          "page_2_returned": 0,
+          "page_3_not_attempted": true
+        },
+        "previous_public_search_snapshot": 191,
+        "priority_repositories_confirmed": 5,
+        "repository_ids_observed": 5,
+        "owner_scope_complete": false,
+        "private_scope": "unverified",
+        "collaborator_scope": "unverified",
+        "organization_member_scope": "unverified",
+        "deltas": "No additions, removals, renames, transfers or archival changes can be reliably inferred from the partial listing.",
+        "enrichment": "Detailed metadata, branch, commit, PR, issue and CI observations were gathered for the five priority repositories only."
+      },
+      "findings": [
+        "A: principles repository remains at 154a473f; only main exists and no PR is open. Exact canonical principles 1–100 remain unavailable in repository data; no reconstruction attempted.",
+        "B: Memory City main 578ae7d and v3.2 branch ce413f1 unchanged; draft PR #1 remains open. Latest recorded CI on v3.2 head succeeded. Existing Python>=3.10 metadata versus CI Python 3.11-only coverage remains a compatibility gap; cross-record integrity requires service-level tests.",
+        "C: main c6a339e; executable-core branch 1052b4c and universal-foundation branch c9281555; draft PRs #1 and #2 remain open. Latest observed CI for universal foundation succeeded. No new PR feedback retrieved. Production persistence/authentication/concurrency/replay boundaries remain unresolved.",
+        "D: tree contains 293 file blobs. Threat-model matrix and implementation guide contain broad normative security controls but are internally authored conceptual material, not independently verified standards. ASTA state vocabulary mismatch persists across formal spec and implementation guide. Informant-Handler Game LaTeX project has a coherent file structure and PBE definition but the inspected equilibrium section alone does not establish the model's derivation or proof validity. Verification Crisis paper proposes physical-versus-digital verification safeguards; legal/liability claims require jurisdiction-specific external verification.",
+        "E: Registry CI fails at validate_registry.py on head 86b9fee. Diagnosis: changelog has duplicate stable entry ID CHG-REG-2026-12-20-001 (two occurrences); other three ledgers have unique IDs. A non-destructive correction has been committed to the workspace branch: explicit disclosure and correction record plus schema/validator/test updates.",
+        "F: connected API could not enumerate /users/.../repos or /search/repositories endpoints; list API previously returned 100 then 0. The historical 191-public-search snapshot is the best existing reference but no current full pagination was established."
+      ],
+      "recommendations_created": [],
+      "recommendations_updated": [
+        "REC-ULOP-001 remains blocked; REC-MEM-001, REC-MEM-002, REC-SME-001, REC-SME-002, REC-REG-001 and REC-REG-003 remain open; REC-RP-2026-12-20-001 remains new."
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-21-001"
+      ],
+      "idea_entries": [],
+      "blockers": [
+        "Exact canonical principles 1–100 source text unavailable.",
+        "Owner-wide listing pagination and private/collaborator/organization-member scopes unavailable through current connector endpoints.",
+        "Research-Papers PDF/PNG binary content not reviewed.",
+        "No authenticated full 191-repository enrichment sweep; only five priority repositories have detailed current metadata/branch/PR/CI observations.",
+        "Registry CI currently fails on the pre-correction head 86b9fee; validation of correction commits is pending."
+      ],
+      "validation": [
+        "Five priority repository metadata, branches, open PRs, recent commits and recent Actions runs inspected.",
+        "Research-Papers recursive tree retrieved without truncation; 293 blobs verified by tree entries.",
+        "Duplicate-ID diagnosis confirmed: changelog has one duplicated ID; recommendation, scratchpad and run logs have no duplicate IDs.",
+        "Append-only correction committed on the Registry workspace branch; CI not yet rerun/confirmed."
+      ],
+      "outcome": "partial",
+      "notes": "No A-D implementation changes. Registry validation defect is being corrected additively. No default branch writes, merges, release, production deployment, or destructive actions."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "record_type": "user_requested_registry_evidence_system_build",
+      "scheduled_at": null,
+      "started_at": "2026-12-21T20:45:00-07:00",
+      "completed_at": null,
+      "trigger": "user_requested",
+      "scope_attempted": [
+        "Inspect existing Registry schemas, validator, tests, CI, four ledgers and workspace branch",
+        "Design and add evidence, finding, coverage, validation, run and recommendation schemas",
+        "Add machine-readable daily workflow, documentation, fixtures, semantic validator and tests",
+        "Integrate validation into CI and document usage"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "c63b25fbd6738824888572cebd89fc6fffd7721b"
+        }
+      ],
+      "artifacts_reviewed": [
+        "README.md",
+        "schemas/registry.schema.json",
+        "schemas/inventory-snapshot.schema.json",
+        "schemas/review-logs.schema.json",
+        "scripts/validate_registry.py",
+        "tests/test_registry.py",
+        ".github/workflows/ci.yml",
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json"
+      ],
+      "artifacts_inventoried": [
+        "Existing Registry review ledger structures and branch layout"
+      ],
+      "inventory_coverage": "not_applicable",
+      "findings": [
+        "Existing Registry has a broad registry schema and generic append-only log envelope, but no normalized evidence/finding/coverage/validation/run contract.",
+        "Existing validator checks several IDs and references but cannot require evidence-backed findings, precise validation targets, or consistency between declared run completion and coverage/persistence.",
+        "Daily workflow existed as prose in automation instructions but was not represented as a versioned machine-readable workflow."
+      ],
+      "recommendations_created": [
+        "REC-REG-004"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-22-001"
+      ],
+      "idea_entries": [
+        "IDEA-REG-2026-12-22-001"
+      ],
+      "blockers": [
+        "GitHub Actions validation result not yet confirmed."
+      ],
+      "validation": [
+        "Added JSON Schema Draft 2020-12 contracts and example fixtures.",
+        "Added semantic cross-reference validator and regression tests.",
+        "Integrated validator into CI; execution result pending."
+      ],
+      "outcome": "partial",
+      "notes": "Implementation is on the existing workspace branch only. No default-branch changes, merges, releases, deployments, destructive actions, or historical ledger rewrites."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001-CORR-001",
+      "record_type": "correction_addendum",
+      "correction_of": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "started_at": "2026-12-21T21:05:00-07:00",
+      "completed_at": null,
+      "reason": "The initial implementation run record was updated after remote read-back verification and after additional coverage cross-reference validation was added.",
+      "additional_changes": [
+        "Created the six-file run bundle under registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/",
+        "Added semantic checks for exact A-G lane cardinality and coverage-reference resolution.",
+        "Added regression tests for missing and duplicate coverage references."
+      ],
+      "ledger_readback": {
+        "changelog": "verified",
+        "recommendations": "verified",
+        "ideas_scratchpad": "verified",
+        "review_runs": "verified",
+        "commit_before_bundle_update": "dfb65e4c46d7e6e2acad32da290b2bbf54510703"
+      },
+      "validation": [
+        "All four ledger files fetched from workspace branch and parsed; target IDs confirmed present.",
+        "All six structured run-bundle files fetched and parsed.",
+        "GitHub Actions run lookup returned no workflow runs for the implementation head; CI and pytest results remain unverified."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive correction; original implementation run record remains unchanged."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001-CORR-002",
+      "record_type": "coverage_identity_addendum",
+      "correction_of": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+      "started_at": "2026-12-21T21:10:00-07:00",
+      "completed_at": null,
+      "reason": "Pin the focused Registry coverage records to exact branch-specific Git blob identities and correct the owner-scope coverage label.",
+      "additional_changes": [
+        "Added exact blob SHAs for all reviewed Registry files in coverage.json.",
+        "Changed the F lane scope label to owner-scope:bradgeigermanager-sketch; this task did not perform owner inventory."
+      ],
+      "validation": [
+        "Blob SHA values fetched from workspace/owner-wide-inventory for each listed path."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive coverage correction; original run and earlier addenda remain unchanged."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-INDEX-001",
+      "record_type": "user_requested_registry_improvement",
+      "scheduled_at": null,
+      "started_at": "2026-12-21T21:25:00-07:00",
+      "completed_at": null,
+      "trigger": "user_requested",
+      "scope_attempted": [
+        "Repository-Registry review index and reporting layer"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "31b09506590c487eedc84979210aa2005dea7319"
+        }
+      ],
+      "artifacts_reviewed": [
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json",
+        "tests/test_review_reporting.py",
+        "docs/REVIEW_INDEX_AND_REPORTING.md",
+        "README.md"
+      ],
+      "artifacts_inventoried": [],
+      "inventory_coverage": "not_applicable",
+      "findings": [
+        "Added deterministic index/report projection with explicit source-of-truth boundaries.",
+        "GitHub Actions run 50977161374 was in progress; no final CI or pytest result observed."
+      ],
+      "recommendations_created": [
+        "REC-REG-005"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-21-INDEX-001"
+      ],
+      "idea_entries": [
+        "IDEA-REG-2026-12-21-INDEX-001"
+      ],
+      "blockers": [
+        "CI result pending at last observation; tests not independently executed."
+      ],
+      "validation": [
+        "Six-file run bundle created.",
+        "A-G coverage recorded; only E inspected.",
+        "CI run 50977161374 in progress at observation."
+      ],
+      "outcome": "partial",
+      "notes": "Registry reporting-layer implementation only; not a full scheduled A-G review. Ledger readback to be verified."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-INDEX-001-CORR-001",
+      "record_type": "validation_correction_addendum",
+      "correction_of": "RUN-REG-2026-12-21-INDEX-001",
+      "started_at": "2026-12-21T21:28:00-07:00",
+      "completed_at": null,
+      "reason": "CI identified a mismatch between the required field and defined field in the review finding schema.",
+      "additional_changes": [
+        "Changed review-finding.schema.json required field from status to disposition.",
+        "Recorded failed CI run 50977161374 and its job log as evidence.",
+        "Added a follow-up PR validation run 50977336197 with pending status."
+      ],
+      "validation": [
+        "Legacy Registry validator passed in failed CI run 50977161374.",
+        "Review evidence validator failed because two existing finding records did not have the incorrectly required status field.",
+        "pytest was skipped after the validator failure.",
+        "New PR CI run 50977336197 was in progress at last observation."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive correction; failure remains in validation history and is not erased by the schema correction."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-INDEX-001-CORR-002",
+      "record_type": "successful_validation_addendum",
+      "correction_of": "RUN-REG-2026-12-21-INDEX-001",
+      "started_at": "2026-12-21T21:32:00-07:00",
+      "completed_at": null,
+      "reason": "A follow-up PR workflow completed successfully after the finding schema contract was corrected.",
+      "additional_changes": [
+        "Added evidence record EV-REG-INDEX-CI-PASS-001.",
+        "Changed VAL-REG-INDEX-CI-002 from pending to passed and linked the workflow evidence.",
+        "Preserved the first failed CI attempt and its cause in the validation history."
+      ],
+      "validation": [
+        "GitHub Actions run 50977371256 concluded success.",
+        "Legacy Registry validator passed.",
+        "Review evidence validator passed.",
+        "pytest passed."
+      ],
+      "tested_revision": "51050741c8719471566c8748441821ca2dc0a485",
+      "limitations": [
+        "Later append-only run and ledger commits were not part of the exact tested revision."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive successful-validation addendum; prior failed attempt remains in history."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-INDEX-001-CORR-003",
+      "record_type": "workflow_integration_addendum",
+      "correction_of": "RUN-REG-2026-12-21-INDEX-001",
+      "started_at": "2026-12-21T21:36:00-07:00",
+      "completed_at": null,
+      "reason": "The derived index and report generator are now invoked explicitly by CI and integrated into the daily procedure and automation prompt.",
+      "additional_changes": [
+        "Added CI steps to build the index into the runner temporary directory and render a sample Markdown report.",
+        "Updated workflows/daily-review.workflow.json to rebuild the index only after verified ledger persistence and render the current run report.",
+        "Updated the active daily automation prompt with source-of-truth, generation, reconciliation, and failure-recording instructions.",
+        "Recorded CI run 50977579734 as passed for validators and pytest, and CI run 50977636325 as pending for the new generation steps."
+      ],
+      "validation": [
+        "Daily automation update succeeded; existing schedule and enabled state preserved.",
+        "CI run 50977579734: legacy validator, review evidence validator, and pytest passed.",
+        "CI run 50977636325: pending at last observation."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive workflow integration record; latest generation-step CI result remains pending."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "record_type": "user_requested_registry_improvement",
+      "scheduled_at": null,
+      "started_at": "2026-12-21T22:05:00-07:00",
+      "completed_at": null,
+      "trigger": "user_requested",
+      "scope_attempted": [
+        "Repository-Registry review index summaries and read-only dashboard"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "294783f8e920dc6795d88fbc1d08481e82c00d11"
+        }
+      ],
+      "artifacts_reviewed": [
+        "dashboard/index.html",
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json",
+        "tests/test_review_reporting.py",
+        "docs/REVIEW_INDEX_AND_REPORTING.md",
+        "README.md",
+        "registry/indexes/review-index.json"
+      ],
+      "artifacts_inventoried": [],
+      "inventory_coverage": "not_applicable",
+      "findings": [
+        "Read-only dashboard added with run search, outcome/workstream/coverage filters, metrics, blockers, inventory completeness, ledger readback and record links.",
+        "Derived index currently contains two earlier run bundles; it should be rebuilt from the repository checkout after new bundles are added.",
+        "CI run 50980334132 passed on revision 89af960258f96e8f789e7686712254677a74d121; later docs/index commits await final CI."
+      ],
+      "recommendations_created": [
+        "REC-REG-006"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-21-DASH-001"
+      ],
+      "idea_entries": [
+        "IDEA-REG-2026-12-21-DASH-001"
+      ],
+      "blockers": [
+        "CI for later README/docs and generated-index commits has not yet been observed to finish."
+      ],
+      "validation": [
+        "CI run 50980334132 passed legacy validator, evidence validator, pytest, derived index generation and sample report rendering.",
+        "Run bundle and four ledger readback verification pending."
+      ],
+      "outcome": "partial",
+      "notes": "Focused Registry dashboard implementation only; not a full scheduled A-G review."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001-CORR-001",
+      "record_type": "validation_correction_addendum",
+      "correction_of": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "started_at": "2026-12-21T22:10:00-07:00",
+      "completed_at": null,
+      "reason": "CI rejected the new run bundle because its ledger_persistence statuses used unsupported value pending.",
+      "additional_changes": [
+        "Corrected ledger_persistence to persisted_verified after remote readback of all four ledgers.",
+        "Added evidence EV-REG-DASH-CI-FAIL-001 and finding FIND-REG-DASH-VALIDATION-001.",
+        "Recorded failed validation VAL-REG-DASH-CI-FAIL-001 and queued retry VAL-REG-DASH-CI-003."
+      ],
+      "validation": [
+        "CI run 50980491788 failed in review evidence validator before pytest.",
+        "The four ledgers were remotely read back and their new records confirmed present.",
+        "Follow-up CI run 50980559913 was queued; no result claimed."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive correction; failed CI attempts remain part of validation history."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001-CORR-002",
+      "record_type": "successful_validation_addendum",
+      "correction_of": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "started_at": "2026-12-21T22:13:00-07:00",
+      "completed_at": null,
+      "reason": "Follow-up CI completed successfully after the schema-invalid ledger persistence values were corrected.",
+      "additional_changes": [
+        "Added evidence EV-REG-DASH-CI-PASS-002.",
+        "Changed VAL-REG-DASH-CI-003 from pending to passed and linked the successful workflow run."
+      ],
+      "validation": [
+        "GitHub Actions run 50980559913 concluded success.",
+        "Legacy Registry validator passed.",
+        "Structured review evidence validator passed.",
+        "pytest passed.",
+        "Derived review index generation passed.",
+        "Sample report rendering passed."
+      ],
+      "tested_revision": "edf4a26cfb5d9d4935fa2c9c983617e4820aa7da",
+      "limitations": [
+        "Subsequent correction records and the manually generated index commit are not included in this exact tested revision."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive success record; prior failed CI attempts remain preserved."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001-CORR-003",
+      "record_type": "successful_validation_addendum",
+      "correction_of": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "started_at": "2026-12-21T22:20:00-07:00",
+      "completed_at": null,
+      "reason": "A second workflow run passed after the run bundle and ledger readback correction.",
+      "additional_changes": [
+        "Added evidence EV-REG-DASH-CI-PASS-004.",
+        "Added passed validation VAL-REG-DASH-CI-005."
+      ],
+      "validation": [
+        "GitHub Actions run 50980752715 concluded success.",
+        "Legacy Registry validator passed.",
+        "Structured review evidence validator passed.",
+        "pytest passed.",
+        "Derived index generation passed.",
+        "Sample report rendering passed."
+      ],
+      "tested_revision": "8120d7de363c6fa50fb228c2b902dde465bc9a36",
+      "limitations": [
+        "The refreshed three-run index commit was not included in this exact tested revision."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive validation success; prior failed CI attempts remain preserved."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001-CORR-004",
+      "record_type": "dashboard_relationship_browser_addendum",
+      "correction_of": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "started_at": "2026-12-21T22:30:00-07:00",
+      "completed_at": null,
+      "reason": "Expanded the dashboard to display the Registry's existing cross-project relationship and component catalog.",
+      "additional_changes": [
+        "Added a read-only relationship browser for source/target repository IDs, relationship types/statuses, rationales, and evidence references.",
+        "Added reusable component cards with maturity, validation caveats, potential targets, source artifact IDs, and reuse constraints.",
+        "Added contract tests and updated dashboard documentation."
+      ],
+      "validation": [
+        "GitHub Actions run 50981066713 passed legacy Registry validation, evidence validation, pytest, index generation, and sample report rendering.",
+        "Relationship records remain candidates unless their own catalog status is changed through evidence-backed review; dashboard display does not validate them."
+      ],
+      "tested_revision": "0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4",
+      "limitations": [
+        "Later documentation-only commits remained under CI at the time of this addendum."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive dashboard capability record; source relationship catalog remains authoritative."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-21-DASHBOARD-001-CORR-005",
+      "record_type": "latest_index_validation_pending_addendum",
+      "correction_of": "RUN-REG-2026-12-21-DASHBOARD-001",
+      "started_at": "2026-12-21T22:35:00-07:00",
+      "completed_at": null,
+      "reason": "The refreshed three-run review index was committed and triggered a new CI run.",
+      "additional_changes": [
+        "Added evidence EV-REG-DASH-CI-PENDING-003.",
+        "Added validation VAL-REG-DASH-CI-007 with pending status.",
+        "Updated the run blocker to identify the exact latest index commit's CI run."
+      ],
+      "validation": [
+        "Push workflow run 50981257264 was in progress at observation on revision 8f5321114d3ef7979e9feac73a7c3830bd7c5395.",
+        "Prior CI passed for dashboard relationship code and tests on earlier revisions; no pass is inferred for this latest index refresh."
+      ],
+      "outcome": "partial",
+      "supersedes_note": "Additive pending-state record; no earlier successful or failed validation is overwritten."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+      "scheduled_at": null,
+      "started_at": "2026-12-22T05:42:31.364Z",
+      "completed_at": "2026-12-22T05:42:31.364Z",
+      "trigger": "user_requested",
+      "scope_attempted": [
+        "Repository-Registry typed knowledge graph and explorer"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7"
+        }
+      ],
+      "artifacts_reviewed": [
+        "schemas/knowledge-graph.schema.json",
+        "scripts/build_knowledge_graph.py",
+        "scripts/validate_knowledge_graph.py",
+        "tests/test_knowledge_graph.py",
+        "registry/graph/graph.json",
+        "dashboard/graph.html",
+        ".github/workflows/ci.yml",
+        "docs/KNOWLEDGE_GRAPH.md"
+      ],
+      "artifacts_inventoried": [],
+      "inventory_coverage": "not_applicable",
+      "findings": [
+        "The Registry now has a typed, provenance-linked graph projection and read-only explorer connecting repository inventory, artifacts, components, relationship candidates, review runs, evidence, findings, recommendations, validations, changes, ideas, and coverage records."
+      ],
+      "recommendations_created": [
+        "REC-REG-007"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-22-GRAPH-001"
+      ],
+      "idea_entries": [
+        "IDEA-REG-2026-12-22-GRAPH-001"
+      ],
+      "blockers": [
+        "Workstream A–D, F, and G were not attempted; this is not a complete coordinated review.",
+        "Owner-wide inventory was not refreshed.",
+        "Latest push CI run was pending at observation."
+      ],
+      "validation": [
+        "PR workflow run 50983255680 passed on 2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+        "Push workflow run 50983248318 remained in progress at observation."
+      ],
+      "outcome": "partial",
+      "notes": "Focused Registry engineering task; not a full A–G coordinated review."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-22-001",
+      "scheduled_at": "2026-12-22T17:17:00-07:00",
+      "started_at": "2026-12-22T17:24:49-07:00",
+      "completed_at": null,
+      "trigger": "scheduled_automation",
+      "scope_attempted": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "legal-skills-open reference"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "c63b25fbd6738824888572cebd89fc6fffd7721b"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/universal-llm-operating-principles",
+          "branch": "main",
+          "commit": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "branch": "main",
+          "commit": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "branch": "main",
+          "commit": "c6a339e9c8ece64f26332d9be5962036d03dc421"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Research-Papers",
+          "branch": "main",
+          "commit": "not_retrieved_this_run"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/law-films-syllabus",
+          "branch": "main",
+          "commit": "865f6fa43491e8eaa0c196a684466f3c80e7c719"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/legal-skills-open",
+          "branch": "main",
+          "commit": "43e01b0ac42df84e550a3e54219fb33106bdc246"
+        }
+      ],
+      "artifacts_reviewed": [
+        "universal-llm-operating-principles/data/principles.json",
+        "law-films-syllabus/README.md",
+        "law-films-syllabus/cases.json",
+        "law-films-syllabus/films.json",
+        "law-films-syllabus/official_sources.md",
+        "law-films-syllabus/syllabus.csv",
+        "legal-skills-open/README.md",
+        "legal-skills-open/schemas/skill-frontmatter.schema.json"
+      ],
+      "artifacts_inventoried": [
+        "Research-Papers recursive tree",
+        "law-films-syllabus recursive tree",
+        "legal-skills-open recursive tree (truncated)"
+      ],
+      "inventory_coverage": "partial",
+      "findings": [
+        "A canonical principles source remains intentionally empty and exact-text import is still blocked.",
+        "The syllabus references sources.md but its tree contains official_sources.md instead; confirm and repair reference mismatch.",
+        "Legal Skills Open is a newly created fork of ThomasMoreAI/legal-skills-open; skill repository claims and skill instructions are not legal authority.",
+        "Owner affiliation listing returned 100 owner repositories on offset 0 and zero on offsets 100 and 200; collaborator and organization_member each returned zero."
+      ],
+      "recommendations_created": [
+        "REC-G-2026-12-22-001"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-22-003"
+      ],
+      "blockers": [
+        "Full content/reconnaissance and workflow inspection not completed for A-D.",
+        "Research-Papers content batch not completed this run.",
+        "Owner-wide pagination metadata/visibility coverage cannot be independently verified from offset-list API; private/collaborator/org-member scope uncertain.",
+        "Registry evidence bundle validators, pytest, review index, relationship validator, graph builder/validator and final CI not executed in this context."
+      ],
+      "validation": {
+        "status": "pending",
+        "details": "GitHub remote reads succeeded; no local execution environment for Registry Python scripts or pytest was available. GitHub Actions final-head status not checked."
+      },
+      "outcome": "partial"
+    },
+    {
+      "run_id": "RUN-REG-2026-12-23-001",
+      "scheduled_at": "2026-12-23T17:17:00-07:00",
+      "started_at": "2026-12-23T17:36:49-07:00",
+      "completed_at": "2026-12-23T17:36:49-07:00",
+      "trigger": "scheduled_automation",
+      "scope_attempted": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "legal-skills-open reference"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "workspace tree 98acced731b16fe4ef036cae58436b918ceae8d0"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/universal-llm-operating-principles",
+          "branch": "main",
+          "commit": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "branch": "main",
+          "commit": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "branch": "main",
+          "commit": "49c39da815438492c15c66e3c7e34426167b6805"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Research-Papers",
+          "branch": "main",
+          "commit": "e3d1bb12b8ce073693ce5058d906faffee7ad359"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/law-films-syllabus",
+          "branch": "main",
+          "commit": "865f6fa43491e8eaa0c196a684466f3c80e7c719"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/legal-skills-open",
+          "branch": "main",
+          "commit": "43e01b0ac42df84e550a3e54219fb33106bdc246"
+        }
+      ],
+      "artifacts_reviewed": [
+        "universal-llm-operating-principles/README.md",
+        "Repository-Registry/docs/REVIEW_EVIDENCE_SYSTEM.md",
+        "Repository-Registry/workflows/daily-review.workflow.json",
+        "Repository-Registry/schemas/review-run.schema.json",
+        "Repository-Registry/schemas/review-evidence.schema.json",
+        "Research-Papers/README.md",
+        "Research-Papers prior review REV-RP-2026-12-18-01",
+        "law-films-syllabus/films.json excerpt",
+        "legal-skills-open/README.md"
+      ],
+      "artifacts_inventoried": [
+        "Memory-City recursive tree",
+        "State-Machine recursive tree",
+        "Research-Papers recursive tree in prior Registry review",
+        "law-films-syllabus recursive tree",
+        "legal-skills-open recursive tree (truncated)",
+        "owner affiliation listing"
+      ],
+      "inventory_coverage": "partial",
+      "findings": [
+        "Exact principles 1–100 source text remains absent.",
+        "Memory City inventory reveals many numbered files; v3.2 content/runtime not inspected.",
+        "USMS PR #2 is draft (168 commits/49 files); separate executable-core branch head observed.",
+        "Prior Informant_Handler_Game review has major formal-specification gaps; no new paper reviewed.",
+        "Owner listing returned 100 owner entries and empty offsets 100/200, but pagination/scope not verifiable.",
+        "Film streaming metadata requires dated verification.",
+        "Legal Skills Open README is repository-authored discovery content, not primary legal authority."
+      ],
+      "recommendations_created": [
+        "REC-C-2026-12-23-001"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-23-001"
+      ],
+      "idea_entries": [
+        "IDEA-REG-2026-12-23-001"
+      ],
+      "blockers": [
+        "A canonical source text missing.",
+        "F pagination/visibility completeness unverified.",
+        "B/C/D/G deeper content review and independent validation incomplete.",
+        "Local validators, pytest, relationship and graph tools not executed; final CI not observed."
+      ],
+      "validation": {
+        "status": "pending",
+        "details": "Remote reads succeeded; no local execution environment. CI pending after ledger writes."
+      },
+      "outcome": "partial"
+    }
+  ]
+}

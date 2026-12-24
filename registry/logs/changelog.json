@@ -1,0 +1,655 @@
+{
+  "log_type": "changelog",
+  "schema_version": "1.0.0",
+  "entries": [
+    {
+      "entry_id": "CHG-REG-2026-12-17-001",
+      "occurred_at": "2026-12-17T23:08:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "logging_framework_added",
+      "status": "committed",
+      "summary": "Introduced persistent changelog, recommendation, scratchpad, and scheduled-run ledgers with schemas and operating documentation.",
+      "paths": [
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json",
+        "schemas/review-logs.schema.json",
+        "docs/REVIEW_LOGGING.md"
+      ],
+      "validation": "Pending CI after commit",
+      "commit_sha": "a2a72738d27573cc1a95e08d24552f4779121f3e",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-SME-2026-12-18-001",
+      "occurred_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "C",
+      "repository_id": "github:1500192889",
+      "branch": "feature/executable-state-machine-core",
+      "change_type": "idempotency_signature_hardened",
+      "status": "committed_not_merged",
+      "summary": "Expanded event idempotency signature to include correction target, reason, policy/rule/input/correlation metadata, and trusted transition context; added regression tests for altered correction targets, reasons, and reviewer context.",
+      "paths": [
+        "src/decision_engine/event_store.py",
+        "tests/test_state_machine.py"
+      ],
+      "validation": "Latest GitHub Actions checks for final branch head were queued at observation time; validation pending.",
+      "commit_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-001",
+      "occurred_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "D/F",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "inventory_snapshot_and_paper_review_record_added",
+      "status": "committed_not_merged",
+      "summary": "Added a partial 191-public-repository paginated inventory snapshot and a structured first deep-review record for two Research-Papers artifacts.",
+      "paths": [
+        "registry/inventory/snapshots/2026-12-18-public-search-1815.json",
+        "registry/artifacts/reviews/REV-RP-2026-12-18-01.json"
+      ],
+      "validation": "JSON serialization completed; repository CI not yet rerun after these additions.",
+      "commit_sha": "4337b679c98d2f05e214ea3499cf17e975c90942",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-002",
+      "occurred_at": "2026-12-18T18:15:33-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_ledgers_and_derived_index_updated",
+      "status": "committed_not_merged",
+      "summary": "Appended this cycle's run, recommendation, scratchpad, and changelog records; marked 14 Research-Papers index artifacts as reviewed and added six derived review summaries.",
+      "paths": [
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json",
+        "registry/artifacts/research-papers-index.json",
+        "registry/registry.json"
+      ],
+      "validation": "JSON parsing and entry-count verification passed; Registry CI remained queued at latest check.",
+      "commit_sha": "3c87fe89d9de9f773218d1d1e5635319d328b4b9",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-003",
+      "occurred_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_correction_addenda_appended",
+      "status": "committed_not_merged",
+      "summary": "Appended correction records for a withdrawn Memory City timestamp concern and corrected Research-Papers format counts, public inventory reconciliation, and CI state.",
+      "paths": [
+        "registry/logs/recommendations.json",
+        "registry/logs/runs.json",
+        "registry/logs/changelog.json"
+      ],
+      "validation": "Log JSON parsed successfully; Registry CI still queued at observation.",
+      "commit_sha": "c04a24485a165247a606c772758792a42295798c",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-004",
+      "occurred_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "snapshot_correction_validator_and_test_added",
+      "status": "committed_not_merged",
+      "summary": "Added a schema-valid replacement inventory snapshot, preserved the prior invalid snapshot as superseded, and updated validator/tests to recognize immutable corrections.",
+      "paths": [
+        "registry/inventory/snapshots/2026-12-18-public-search-correction-001.json",
+        "scripts/validate_registry.py",
+        "tests/test_registry.py"
+      ],
+      "validation": "Registry CI passed at later branch head 6f697e64fdcb41e6766d4247fc2396d198f60bb1.",
+      "commit_sha": "4c22501d477401d6cde3e8b893ee389e5b6009df",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-005",
+      "occurred_at": "2026-12-18T18:20:00-07:00",
+      "workstream": "E/F",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "repository_summary_observations_updated",
+      "status": "committed_not_merged",
+      "summary": "Updated derived registry records with latest inspected commits, observed branches, open draft PRs, CI status, and review summaries for five priority repositories.",
+      "paths": [
+        "registry/registry.json"
+      ],
+      "validation": "Two Registry CI runs passed at prior head 6f697e64fdcb41e6766d4247fc2396d198f60bb1; validation of this derived-summary commit is pending.",
+      "commit_sha": "3dc3c86040ab13ba70d8d72eaae24acbf922ebd3",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-006",
+      "occurred_at": "2026-12-18T18:24:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "final_run_ledger_and_summary_refresh",
+      "status": "committed_not_merged",
+      "summary": "Recorded final CI success and updated the review ledger/index summary for this scheduled cycle; no default branch or PR was merged.",
+      "paths": [
+        "registry/logs/runs.json",
+        "registry/logs/changelog.json",
+        "registry/registry.json"
+      ],
+      "validation": "Registry CI passed at pre-addendum head 7d4b164a1a40d25646bdc0b30188a3d07d52c782; a new run is expected for the final addendum commit.",
+      "commit_sha": "7d4b164a1a40d25646bdc0b30188a3d07d52c782",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-007",
+      "occurred_at": "2026-12-18T18:24:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "run_ledger_count_correction",
+      "status": "committed_not_merged",
+      "summary": "Appended a correction record to the run ledger to accurately state final append-only ledger counts.",
+      "paths": [
+        "registry/logs/runs.json"
+      ],
+      "validation": "Prior Registry head 1008a94630efa195d7ab2e65f511461b275c95b6 passed both CI checks; CI for the new correction commit is pending.",
+      "commit_sha": "744b9a2383afa3d6ae2e7b475866a3f4df984e55",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-008",
+      "occurred_at": "2026-12-18T18:24:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scratchpad_ideas_added",
+      "status": "committed_not_merged",
+      "summary": "Added two low-confidence cross-project/project-to-paper hypotheses to the scratchpad only; no integration was implemented.",
+      "paths": [
+        "registry/logs/ideas.json"
+      ],
+      "validation": "JSON parsed successfully; CI for this latest append is pending.",
+      "commit_sha": "964f1acbfe4f35c776baad01422f116181355316",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-18-009",
+      "occurred_at": "2026-12-18T18:24:00-07:00",
+      "workstream": "E/F",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "derived_registry_summary_refreshed",
+      "status": "committed_not_merged",
+      "summary": "Refreshed the derived Registry summary with final workspace branch/PR head, CI observation, and ledger counts.",
+      "paths": [
+        "registry/registry.json"
+      ],
+      "validation": "Prior head 1008a94630efa195d7ab2e65f511461b275c95b6 passed both CI checks; latest summary commit 3454330540c66d55b31640fd4f0155471904b6e5 awaits CI.",
+      "commit_sha": "3454330540c66d55b31640fd4f0155471904b6e5",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-19-002",
+      "occurred_at": "2026-12-19T19:16:00-07:00",
+      "workstream": "E/F",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "public_inventory_reconciliation_and_coverage_index",
+      "status": "committed_not_merged",
+      "summary": "Added a paginated 191-repository public-search snapshot, exact stable-ID reconciliation against the Registry, current public visibility/default-branch/archive observations, explicit per-repository enrichment coverage metrics, pagination methodology, schema support, and regression tests.",
+      "paths": [
+        "registry/inventory/snapshots/2026-12-19-public-search-reconciliation-001.json",
+        "registry/registry.json",
+        "schemas/registry.schema.json",
+        "docs/INVENTORY_METHOD.md",
+        "tests/test_registry.py"
+      ],
+      "validation": "CI validation requested after final append; public-search identity reconciliation passed locally in the orchestration step (191 unique IDs, 191 Registry matches, zero additions/removals/renames/default-branch/archive deltas).",
+      "commit_sha": "c032cbaab46f06dbe2413a4badcc24b7f2d50d67",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-20-001",
+      "occurred_at": "2026-12-19T19:36:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "reconciliation_review_workflow_and_enrichment_safeguards",
+      "status": "committed_not_merged",
+      "summary": "Added a human review decision workflow that records accepted/rejected proposals and emits a provenance-linked change set without mutating canonical Registry records; blocks stale evidence and changed preconditions; tightened enrichment checkpoint completeness and malformed workflow-run response handling; added schemas, tests, and documentation.",
+      "paths": [
+        "scripts/review_reconciliation.py",
+        "tests/test_review_reconciliation.py",
+        "schemas/reconciliation-review.schema.json",
+        "scripts/enrich_registry.py",
+        "tests/test_enrichment.py",
+        "docs/INVENTORY_METHOD.md",
+        "schemas/reconciliation-report.schema.json",
+        "registry/logs/changelog.json"
+      ],
+      "validation": "GitHub Actions identified a reconciliation-report schema mismatch for synthetic observations without source-batch metadata; the report schema was corrected to permit an explicitly unknown source_batch. Latest workflow checks for subsequent changes are pending.",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-20-001",
+      "occurred_at": "2026-12-20T18:13:10-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scheduled_review_ledger_append",
+      "status": "committed_pending_ci",
+      "summary": "Persisted this cycle's run, recommendation, and scratchpad records on the Registry workspace branch. No A-D implementation changes were made; this changelog entry records the Registry audit-ledger mutation only.",
+      "paths": [
+        "registry/logs/runs.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/changelog.json",
+        "registry/logs/runs/RUN-REG-2026-12-20-001.json"
+      ],
+      "validation": "JSON serialization and duplicate run-ID check performed in the automation process; repository CI result not confirmed.",
+      "commit_sha": null,
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-001",
+      "occurred_at": "2026-12-21T17:35:04-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "append_only_ledger_identity_correction",
+      "status": "committed_not_merged",
+      "summary": "Added an explicit, append-only disclosure and correction reference for the duplicate CHG-REG-2026-12-20-001 identifier; preserved both historical entries and updated validation to require a documented correction.",
+      "paths": [
+        "registry/logs/changelog.json",
+        "schemas/review-logs.schema.json",
+        "scripts/validate_registry.py",
+        "tests/test_registry.py"
+      ],
+      "validation": "Regression tests and Registry CI pending for this workspace commit.",
+      "commit_sha": null,
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1",
+      "supersedes": "CHG-REG-2026-12-20-001",
+      "supersedes_occurrence": 2,
+      "correction_reason": "The duplicate identifier was discovered during the 2026-12-21 scheduled audit. No historical log entry was overwritten or deleted."
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-002",
+      "occurred_at": "2026-12-21T17:35:04-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scheduled_review_ledger_append",
+      "status": "committed_not_merged",
+      "summary": "Persisted the 2026-12-21 scheduled run record and detailed run artifact; retained existing recommendations and scratchpad unchanged because no new distinct actionable recommendation or speculative idea was added.",
+      "paths": [
+        "registry/logs/runs.json",
+        "registry/logs/runs/RUN-REG-2026-12-21-001.json",
+        "registry/logs/changelog.json"
+      ],
+      "validation": "JSON serialization and duplicate run-ID check performed before commit; Registry CI pending.",
+      "commit_sha": "60aba78f9b41af5b9b156ec8f3ef1e1bf06244f8",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-001",
+      "occurred_at": "2026-12-21T21:00:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "structured_review_evidence_system_added",
+      "status": "committed_not_merged",
+      "summary": "Added versioned schemas for evidence, findings, review coverage, validation results, coordinated runs, and evidence-linked recommendations; added machine-readable daily workflow, documentation, fixtures, semantic validator, tests, and CI integration.",
+      "paths": [
+        "schemas/review-evidence.schema.json",
+        "schemas/review-finding.schema.json",
+        "schemas/review-coverage.schema.json",
+        "schemas/review-validation.schema.json",
+        "schemas/review-run.schema.json",
+        "schemas/recommendation-evidence.schema.json",
+        "workflows/daily-review.workflow.json",
+        "docs/REVIEW_EVIDENCE_SYSTEM.md",
+        "scripts/validate_review_evidence.py",
+        "tests/test_review_evidence.py",
+        "fixtures/review-system/",
+        "README.md",
+        ".github/workflows/ci.yml"
+      ],
+      "validation": "Schema fixtures and semantic checks added; GitHub Actions result pending verification at record creation.",
+      "commit_sha": "a004729fe46ff4e7922fedddddcd40a1eff772bf",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-002",
+      "occurred_at": "2026-12-21T21:05:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_bundle_and_semantic_cross_reference_validation_added",
+      "status": "committed_not_merged",
+      "summary": "Added an immutable implementation-run bundle with evidence, findings, seven lane coverage declarations, validations and recommendations; strengthened the validator to require exactly one A-G declaration and resolve coverage references; added regression tests.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/",
+        "scripts/validate_review_evidence.py",
+        "tests/test_review_evidence.py"
+      ],
+      "validation": "All four legacy ledgers and six run-bundle JSON files were remotely read back and parsed. GitHub Actions/test execution remains unverified.",
+      "commit_sha": "1ebe554d1e7f00726adbad5d513304f9d8f798b6",
+      "commit_shas": [
+        "07844a2c66276658c8a7d47053fae87331ff9000",
+        "15bc9b3a8732da9cd42817e5c6f2e8bd8caecf33",
+        "7333315dcd10576754b9b533d97addd925050a28",
+        "41d6bedd9a6c57d81971071b021dd8eecf7e7e12",
+        "0c18e5307238fdc6ae1191d3fa21fbc5282e8772",
+        "a635795dec7a8bd76bb94c508a3f0a79708db6ac",
+        "a49d2edab48bc58f9a63c51a53ecb873d40ee52a",
+        "1ebe554d1e7f00726adbad5d513304f9d8f798b6"
+      ],
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-003",
+      "occurred_at": "2026-12-21T21:10:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_coverage_blob_identity_pinned",
+      "status": "committed_not_merged",
+      "summary": "Pinned each inspected Registry artifact in the implementation run's coverage record to its exact Git blob SHA and corrected the owner-wide inventory lane label to an owner scope rather than a repository path.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/coverage.json"
+      ],
+      "validation": "All referenced blob SHAs were returned by branch-specific file fetches; workflow CI remains unverified.",
+      "commit_sha": "da1f725681c32fc6a42a35a4f4d2362f240bef0f",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-004",
+      "occurred_at": "2026-12-21T21:15:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_bundle_integrity_checks_hardened",
+      "status": "committed_not_merged",
+      "summary": "Extended semantic validation to reject duplicate record IDs, mismatched run IDs across bundle records, and recommendations with unresolved evidence references; added regression coverage and pinned the run bundle's verified four-ledger persistence commit.",
+      "paths": [
+        "scripts/validate_review_evidence.py",
+        "tests/test_review_evidence.py",
+        "registry/reviews/RUN-REG-2026-12-22-REVIEW-SCHEMA-001/run.json"
+      ],
+      "validation": "Code and tests committed; GitHub Actions result remains unobserved.",
+      "commit_sha": "312112a41829267fc494b86a82637fd2555f1e3e",
+      "commit_shas": [
+        "61cdc6225d5dfcf70afaafa959a20aea23ca7105",
+        "b8e2d9416c66f980eab14e032700c07ce78a7005",
+        "312112a41829267fc494b86a82637fd2555f1e3e"
+      ],
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-INDEX-001",
+      "occurred_at": "2026-12-21T21:25:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "derived_review_index_and_report_generator_added",
+      "status": "committed_not_merged",
+      "summary": "Added a schema-validated deterministic review index builder and Markdown report generator, accompanying tests and documentation, and README usage instructions. Added a partial run bundle recording exact source revisions and pending CI state.",
+      "paths": [
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json",
+        "tests/test_review_reporting.py",
+        "docs/REVIEW_INDEX_AND_REPORTING.md",
+        "README.md",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/"
+      ],
+      "validation": "GitHub Actions Registry validation run 50977161374 was observed in progress; no passing result or executed pytest result claimed.",
+      "commit_sha": "31b09506590c487eedc84979210aa2005dea7319",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-INDEX-CORR-001",
+      "occurred_at": "2026-12-21T21:28:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "finding_schema_required_field_corrected",
+      "status": "committed_not_merged",
+      "summary": "CI exposed a mismatch in the finding schema: it required status while defining disposition as the actual field. Corrected the required-field declaration and added failure evidence, a finding, and validation history to the reporting implementation run bundle.",
+      "paths": [
+        "schemas/review-finding.schema.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/findings.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/run.json"
+      ],
+      "validation": "First CI run 50977161374 failed before pytest; corrected schema committed at 51050741c8719471566c8748441821ca2dc0a485; PR CI run 50977336197 was in progress at last observation.",
+      "commit_sha": "51050741c8719471566c8748441821ca2dc0a485",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-INDEX-CI-001",
+      "occurred_at": "2026-12-21T21:32:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_index_ci_and_pytest_passed",
+      "status": "committed_not_merged",
+      "summary": "After correcting the finding schema required-field mismatch, the Registry validation workflow passed the legacy Registry validator, structured review-evidence validator, and pytest on PR head 51050741c8719471566c8748441821ca2dc0a485. Recorded the original failure and successful retry separately in the run bundle.",
+      "paths": [
+        "schemas/review-finding.schema.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/run.json"
+      ],
+      "validation": "GitHub Actions run 50977371256 concluded success; all validation and pytest steps succeeded.",
+      "commit_sha": "51050741c8719471566c8748441821ca2dc0a485",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-INDEX-WORKFLOW-001",
+      "occurred_at": "2026-12-21T21:36:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "daily_index_reporting_workflow_integrated",
+      "status": "committed_not_merged",
+      "summary": "Extended Registry CI to build the derived review index and render a sample run report. Updated the machine-readable daily workflow to rebuild the index after ledger readback and render/reconcile the current run report. Updated the existing daily automation instructions with the same ordering, source-of-truth, and failure-reporting rules.",
+      "paths": [
+        ".github/workflows/ci.yml",
+        "workflows/daily-review.workflow.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-21-INDEX-001/run.json"
+      ],
+      "validation": "CI run 50977579734 passed the validators and pytest before the new generation steps were added. New workflow run 50977636325 was in progress at last observation. Daily automation update returned success.",
+      "commit_sha": "391c4410c3f3578fd14f8c9057d0c3dcf026a4b9",
+      "commit_shas": [
+        "22c4b9277d871dbb66723195595e1a0e4921d035",
+        "391c4410c3f3578fd14f8c9057d0c3dcf026a4b9"
+      ],
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-DASH-001",
+      "occurred_at": "2026-12-21T22:05:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "read_only_review_dashboard_added",
+      "status": "committed_not_merged",
+      "summary": "Added a dependency-free read-only dashboard with search, outcome/workstream/coverage filters, aggregate run metrics, blocker and inventory display, ledger-readback status, and links to authoritative per-run records. Expanded index projections/schema/tests, documented local serving, and added an initial derived index from remote readback.",
+      "paths": [
+        "dashboard/index.html",
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json",
+        "tests/test_review_reporting.py",
+        "docs/REVIEW_INDEX_AND_REPORTING.md",
+        "README.md",
+        "registry/indexes/review-index.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/"
+      ],
+      "validation": "CI run 50980334132 passed on revision 89af960258f96e8f789e7686712254677a74d121 including pytest, index generation and sample report rendering. CI run 50980351169 was in progress at last observation for revision 8854a2a3b2472efe1040a516d422fa94e32cf3d5; the initial index and dashboard docs were added after the passing revision.",
+      "commit_sha": "294783f8e920dc6795d88fbc1d08481e82c00d11",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-DASH-CORR-001",
+      "occurred_at": "2026-12-21T22:10:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "dashboard_run_bundle_ledger_status_corrected",
+      "status": "committed_not_merged",
+      "summary": "CI exposed unsupported pending values in the new run bundle's ledger_persistence object. Corrected them to persisted_verified after remote readback, and appended failure evidence, a resolved finding, and follow-up validation records. Earlier failed CI attempts remain documented.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/run.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/findings.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/validations.json"
+      ],
+      "validation": "Workflow run 50980491788 failed before pytest due unsupported pending values; follow-up run 50980559913 was queued after correction.",
+      "commit_sha": "01887c7ebf610cc73158572c43b73a93224c08d5",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-DASH-CI-001",
+      "occurred_at": "2026-12-21T22:13:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "dashboard_run_validation_passed",
+      "status": "committed_not_merged",
+      "summary": "Follow-up CI run 50980559913 passed after correcting the run bundle ledger_persistence enum values. Legacy Registry validator, structured evidence validator, pytest, derived index generation, and sample report rendering all succeeded.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/run.json"
+      ],
+      "validation": "GitHub Actions run 50980559913 concluded success on tested revision edf4a26cfb5d9d4935fa2c9c983617e4820aa7da. Later appended correction records are not covered by that exact test.",
+      "commit_sha": "5528efb9547d9411513dbb221034e12dac7c9bb8",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-DASH-CI-002",
+      "occurred_at": "2026-12-21T22:20:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "dashboard_ci_validation_passed",
+      "status": "committed_not_merged",
+      "summary": "A second post-correction CI run passed the legacy Registry validator, structured evidence validator, pytest, index generation, and report rendering on revision 8120d7de363c6fa50fb228c2b902dde465bc9a36. The generated index refresh containing all three current run bundles was committed afterward and is awaiting its own CI result.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-21-DASHBOARD-001/run.json"
+      ],
+      "validation": "GitHub Actions run 50980752715 concluded success on 8120d7de363c6fa50fb228c2b902dde465bc9a36.",
+      "commit_sha": "1cd7ddce23964ee06a102da8c12cc80a3f149eb7",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-21-DASH-REL-001",
+      "occurred_at": "2026-12-21T22:30:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "cross_project_relationship_browser_added",
+      "status": "committed_not_merged",
+      "summary": "Extended the read-only dashboard to load registry/registry.json and display evidence-linked candidate relationships and reusable component records, including source/target repositories, type, status, rationale, evidence identifiers, maturity, validation caveats, and reuse constraints. Added dashboard contract tests and documentation.",
+      "paths": [
+        "dashboard/index.html",
+        "tests/test_review_reporting.py",
+        "docs/REVIEW_INDEX_AND_REPORTING.md",
+        "README.md"
+      ],
+      "validation": "GitHub Actions run 50981066713 passed all validators, pytest, index generation, and report rendering on revision 0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4.",
+      "commit_sha": "866b696bd39b2b5907a66287e6f4a40c217e11a1",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-GRAPH-001",
+      "occurred_at": "2026-12-22T05:42:31.364Z",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "typed_knowledge_graph_and_explorer_added",
+      "status": "committed_not_merged",
+      "summary": "Added a versioned knowledge-graph schema, deterministic graph builder, graph referential-integrity validator, tests, CI generation and validation, committed graph snapshot, read-only graph explorer, and documentation. Graph snapshot contains 375 nodes and 339 directed edges.",
+      "paths": [
+        "schemas/knowledge-graph.schema.json",
+        "scripts/build_knowledge_graph.py",
+        "scripts/validate_knowledge_graph.py",
+        "tests/test_knowledge_graph.py",
+        "registry/graph/graph.json",
+        "dashboard/graph.html",
+        ".github/workflows/ci.yml",
+        "README.md",
+        "docs/KNOWLEDGE_GRAPH.md"
+      ],
+      "validation": "PR CI run 50983255680 passed all steps on the recorded head; push CI run 50983248318 was pending at observation.",
+      "commit_sha": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-003",
+      "occurred_at": "2026-12-22T17:24:49-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scheduled_review_ledger_append",
+      "status": "committed_pending_validation",
+      "summary": "Persisted the December 22 A–G coordinated review records; no repository implementation changes were made.",
+      "paths": [
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json",
+        "registry/reviews/RUN-REG-2026-12-22-001/"
+      ],
+      "validation": "Remote append and bundle validation not yet completed; local scripts/pytest/index/relationship/graph validators unavailable in this execution context.",
+      "commit_sha": null,
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-23-001",
+      "occurred_at": "2026-12-23T17:36:49-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scheduled_review_bundle_and_ledgers",
+      "status": "committed_pending_validation",
+      "summary": "Added the structured A–G scheduled review bundle and appended the four run ledgers; no application repository implementation was made.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-23-001/run.json",
+        "registry/reviews/RUN-REG-2026-12-23-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-23-001/findings.json",
+        "registry/reviews/RUN-REG-2026-12-23-001/coverage.json",
+        "registry/reviews/RUN-REG-2026-12-23-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-23-001/recommendations.json",
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json"
+      ],
+      "validation": "Bundle and ledger commits are on the existing workspace branch; local validators and final CI remain pending/unavailable.",
+      "commit_sha": "efdb8e73f58538f7a8652ba503f34a568fc6ffdf",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    }
+  ],
+  "legacy_duplicate_id_disclosures": [
+    {
+      "entry_id": "CHG-REG-2026-12-20-001",
+      "occurrences": 2,
+      "correction_entry_id": "CHG-REG-2026-12-21-001",
+      "reason": "Two prior append operations reused the same stable ID. Historical entries are preserved; this correction uniquely identifies the second occurrence without rewriting either record."
+    }
+  ]
+}

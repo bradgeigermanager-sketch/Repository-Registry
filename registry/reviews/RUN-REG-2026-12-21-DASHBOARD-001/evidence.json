@@ -1,0 +1,360 @@
+[
+  {
+    "evidence_id": "EV-REG-DASH-HTML-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "dashboard/index.html",
+      "locator": "workspace/owner-wide-inventory@294783f8e920dc6795d88fbc1d08481e82c00d11:dashboard/index.html",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/dashboard/index.html",
+      "revision": "294783f8e920dc6795d88fbc1d08481e82c00d11",
+      "blob_sha": "80072e67a317dfd7a33e301be78650a1380800bf",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:05:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Static read-only dashboard with run search, outcome/workstream/coverage filters, aggregate counts, blocker display, and links to per-run records.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-REG-DASH-INDEX-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "registry/indexes/review-index.json",
+      "locator": "workspace/owner-wide-inventory@294783f8e920dc6795d88fbc1d08481e82c00d11:registry/indexes/review-index.json",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/registry/indexes/review-index.json",
+      "revision": "294783f8e920dc6795d88fbc1d08481e82c00d11",
+      "blob_sha": "c139886fc84021df6f9a12224de2e6c6ee05c27e",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:05:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Initial derived review index includes two persisted run bundles and summary fields used by the dashboard.",
+    "limitations": [
+      "Created from remote branch readback; regeneration via script is required after source changes."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-TEST-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "tests/test_review_reporting.py",
+      "locator": "workspace/owner-wide-inventory@294783f8e920dc6795d88fbc1d08481e82c00d11:tests/test_review_reporting.py",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/tests/test_review_reporting.py",
+      "revision": "294783f8e920dc6795d88fbc1d08481e82c00d11",
+      "blob_sha": "283edc8b7ac61c3f1146fe5b601b91ceb8c58a65",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:05:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Tests schema conformance of generated index and dashboard contract elements.",
+    "limitations": [
+      "CI run 50980334132 passed on earlier revision 89af960258f96e8f789e7686712254677a74d121."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-DOCS-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "docs/REVIEW_INDEX_AND_REPORTING.md",
+      "locator": "workspace/owner-wide-inventory@294783f8e920dc6795d88fbc1d08481e82c00d11:docs/REVIEW_INDEX_AND_REPORTING.md",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/docs/REVIEW_INDEX_AND_REPORTING.md",
+      "revision": "294783f8e920dc6795d88fbc1d08481e82c00d11",
+      "blob_sha": "42ba4fb1c8b0915cd69c61b997b2c79373e66f1a",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:05:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Documents dashboard features, local serving, index dependency, and non-deployment boundary.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-REG-DASH-CI-PASS-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions run 50980334132",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50980334132",
+      "revision": "89af960258f96e8f789e7686712254677a74d121",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:05:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "All CI steps passed, including legacy Registry validation, evidence validation, pytest, index generation, and sample report rendering.",
+    "limitations": [
+      "The run predates later docs/README and manually generated index commits."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-CI-PENDING-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions run 50980351169",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50980351169",
+      "revision": "8854a2a3b2472efe1040a516d422fa94e32cf3d5",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:05:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Workflow run for README/dashboard documentation changes was in progress at observation.",
+    "limitations": [
+      "No terminal conclusion observed."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-CI-FAIL-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions run 50980491788 job 157387152667",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50980491788",
+      "revision": "7b37ec5f3c7e4bb3e53b236a5033e21e872c0f90",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:10:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "The structured evidence validator rejected the new dashboard run because ledger_persistence used the unsupported value pending; the schema permits persisted_verified, persisted_unverified, failed, or not_attempted. pytest and later steps were skipped.",
+    "limitations": [
+      "The run bundle was corrected to persisted_verified after successful remote readback; subsequent CI must confirm the correction."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-CI-PASS-002",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions run 50980559913",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50980559913",
+      "revision": "edf4a26cfb5d9d4935fa2c9c983617e4820aa7da",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:13:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Follow-up CI passed the legacy Registry validator, review evidence validator, pytest, derived index generation, and sample report rendering after the ledger_persistence values were corrected to schema-allowed persisted_verified.",
+    "limitations": [
+      "This tested revision predates the subsequent appended CI-failure correction evidence and run-ledger addenda."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-CI-PASS-003",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions PR workflow run 50980664275",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50980664275",
+      "revision": "ebc86abba943790cc2030aa169b90470f0786670",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:17:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "CI passed all checks on revision ebc86abba943790cc2030aa169b90470f0786670, including both validators, pytest, index generation, and sample report rendering. This revision includes the corrected dashboard run ledger statuses and the appended validation-failure correction records.",
+    "limitations": [
+      "Later success-result addenda and the refreshed final index are not included in this exact tested revision."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-CI-PASS-004",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions PR run 50980752715",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50980752715",
+      "revision": "8120d7de363c6fa50fb228c2b902dde465bc9a36",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:20:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "CI passed all validators, pytest, derived index generation, and sample report rendering on the revision containing the corrected dashboard run bundle and final four-ledger readback verification.",
+    "limitations": [
+      "The subsequently refreshed three-run index commit was not included in this exact tested revision."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-REL-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "dashboard/index.html",
+      "locator": "workspace/owner-wide-inventory:dashboard/index.html",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/dashboard/index.html",
+      "revision": "0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4",
+      "blob_sha": "d93891fabc060d2987b6593ceccb83b7f0f5c81c",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:30:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Dashboard includes a read-only relationship browser for source/target repositories, relationship type/status/rationale/evidence references, and reusable component summaries with validation caveats and reuse constraints.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-REG-DASH-REL-CATALOG-001",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "registry/registry.json",
+      "locator": "workspace/owner-wide-inventory:registry/registry.json",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/registry/registry.json",
+      "revision": "13575d7616417c8dc78b7252c73156aeee694a22",
+      "blob_sha": "c8bbf68bfa3b4042ed4192f2ed7e6d7c85d27508",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:30:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Registry catalog contains seven candidate repository relationships and six reusable component records; the dashboard preserves their candidate/review/validation states and source references.",
+    "limitations": [
+      "Catalog relationships are proposals and do not prove implementation compatibility or successful reuse."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-CI-PASS-005",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions push run 50981066713",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50981066713",
+      "revision": "0fc492c92f46f0a61d16e7609f1ab4cb2859e2e4",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:30:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Workflow passed legacy Registry validation, structured evidence validation, pytest, derived index generation, and sample report rendering after adding the cross-project relationship browser and its contract test.",
+    "limitations": [
+      "Documentation/README-only commits after this revision were still undergoing CI at the last check."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-DASH-CI-PENDING-003",
+    "run_id": "RUN-REG-2026-12-21-DASHBOARD-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions push run 50981257264",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50981257264",
+      "revision": "8f5321114d3ef7979e9feac73a7c3830bd7c5395",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T22:35:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "The workflow run for the latest derived index refresh was in progress; no terminal conclusion was observed.",
+    "limitations": [
+      "Pending/running is not a pass."
+    ]
+  }
+]

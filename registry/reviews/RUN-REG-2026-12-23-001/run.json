@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "RUN-REG-2026-12-23-001",
+  "trigger": "scheduled_automation",
+  "scheduled_at": "2026-12-23T17:17:00-07:00",
+  "started_at": "2026-12-23T17:36:49-07:00",
+  "completed_at": "2026-12-23T17:36:49-07:00",
+  "timezone": "America/Denver",
+  "overall_outcome": "partial",
+  "lane_coverage": [
+    {
+      "workstream": "A",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-23-A"
+      ],
+      "summary": "Canonical principles 1–100 exact-text import remains blocked; data manifest and governance tree exist. No full principle content review."
+    },
+    {
+      "workstream": "B",
+      "coverage_state": "inventory_only",
+      "coverage_refs": [
+        "COV-REG-2026-12-23-B"
+      ],
+      "summary": "Numbered source files catalogued only; no code/schema/test review or v3.2 runtime validation."
+    },
+    {
+      "workstream": "C",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-23-C"
+      ],
+      "summary": "Draft PR #2 metadata and branch heads observed; executable-core draft PR and code semantics not inspected."
+    },
+    {
+      "workstream": "D",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-23-D"
+      ],
+      "summary": "Prior reviewed items remain as previously assessed; no new artifact content batch this run. Full tree inventory remains in prior review context."
+    },
+    {
+      "workstream": "E",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-23-E"
+      ],
+      "summary": "No local validator/test/index/relationship/graph execution; no new implementation."
+    },
+    {
+      "workstream": "F",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-23-F"
+      ],
+      "summary": "100 owner repositories returned; offsets 100 and 200 empty; collaborator/org_member zero; API exposes no total_count/Link metadata; scope completeness unknown."
+    },
+    {
+      "workstream": "G",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-23-G"
+      ],
+      "summary": "Observed film catalog structure and dynamic streaming fields; no primary-law or streaming corroboration; skill library only README reviewed."
+    }
+  ],
+  "inventory_coverage": {
+    "scope": "Authenticated GitHub connected-account affiliation listing (owner, collaborator, organization_member); account profile ID 280817347",
+    "completeness": "partial",
+    "pages_attempted": 3,
+    "pagination_exhausted": false,
+    "repository_count": 100,
+    "counts_by_affiliation": {
+      "owner": 100,
+      "collaborator": 0,
+      "organization_member": 0
+    },
+    "limitations": [
+      "Owner offset 0 returned 100; offsets 100 and 200 returned empty arrays, but API exposed no total_count or Link headers.",
+      "Visibility scope breakdown and collaborator/org-member completeness unverified.",
+      "Enrichment for the full inventory not run."
+    ],
+    "snapshot_ref": null
+  },
+  "evidence_refs": [
+    "EV-REG-2026-12-23-001",
+    "EV-REG-2026-12-23-002",
+    "EV-REG-2026-12-23-003",
+    "EV-REG-2026-12-23-004",
+    "EV-REG-2026-12-23-005",
+    "EV-REG-2026-12-23-006",
+    "EV-REG-2026-12-23-007",
+    "EV-REG-2026-12-23-008"
+  ],
+  "finding_refs": [
+    "FIND-REG-2026-12-23-001",
+    "FIND-REG-2026-12-23-002",
+    "FIND-REG-2026-12-23-003",
+    "FIND-REG-2026-12-23-004",
+    "FIND-REG-2026-12-23-005",
+    "FIND-REG-2026-12-23-006"
+  ],
+  "recommendation_refs": [
+    "REC-C-2026-12-23-001"
+  ],
+  "change_refs": [],
+  "validation_refs": [
+    "VAL-REG-2026-12-23-001",
+    "VAL-REG-2026-12-23-002",
+    "VAL-REG-2026-12-23-003",
+    "VAL-REG-2026-12-23-004"
+  ],
+  "ledger_persistence": {
+    "changelog": "persisted_verified",
+    "recommendations": "persisted_verified",
+    "ideas_scratchpad": "persisted_verified",
+    "review_runs": "persisted_verified",
+    "readback_verified": true,
+    "commit_sha": "5633c14312deb9d6663477d843786c0c45f29107",
+    "limitations": [
+      "Four ledger records read back from remote workspace branch; subsequent run.json update must be verified separately."
+    ]
+  },
+  "blockers": [
+    "Workstream A canonical text 1–100 unavailable.",
+    "Owner-wide pagination/visibility scope cannot be verified from current connector listing.",
+    "B v3.2 content/runtime not reviewed; C executable-core PR diff not fully reviewed; D no new research item reviewed; G no primary-law/streaming corroboration.",
+    "Local Registry validators, pytest, index/report, relationship validator, graph builder/validator unavailable in this execution context."
+  ],
+  "notes": "Partial scheduled review. Repository content coverage is bounded and explicit; no implementation changes made outside Registry review records."
+}

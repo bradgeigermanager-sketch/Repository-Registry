@@ -1,0 +1,200 @@
+[
+  {
+    "evidence_id": "EV-REG-2026-12-23-001",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "evidence_type": "connector_observation",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": null,
+      "repository_full_name": null,
+      "path": null,
+      "locator": "GitHub list_repositories_by_affiliation(owner, page_size=100, offsets 0,100,200)",
+      "url": null,
+      "revision": null,
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Owner affiliation listing returned 100 repositories at offset 0 and empty arrays at offsets 100 and 200; collaborator and organization_member returned zero.",
+    "limitations": [
+      "Connector response does not expose Link headers or total_count; cannot verify exhaustive scope."
+    ],
+    "retrieval": {
+      "method": "GitHub connector affiliation listing",
+      "http_status": null,
+      "pagination_complete": false,
+      "tool_operation": "list_repositories_by_affiliation"
+    }
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-23-002",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "1480034543",
+      "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+      "path": "README.md",
+      "locator": "main/README.md",
+      "url": "https://github.com/bradgeigermanager-sketch/universal-llm-operating-principles/blob/main/README.md",
+      "revision": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+      "blob_sha": "b12c24219c018ab5eaa4e8b235257bc43c1e9577"
+    },
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "README states exact text of principles 1–100 is not included and must be imported from originating collection; no principle text was invented.",
+    "limitations": [
+      "Canonical source text unavailable in repository."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-23-003",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "evidence_type": "repository_metadata",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "1485325778",
+      "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+      "path": null,
+      "locator": "GET /repos/bradgeigermanager-sketch/Memory-City and recursive main tree",
+      "url": "https://github.com/bradgeigermanager-sketch/Memory-City",
+      "revision": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843",
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Main tree contains numerous numbered code files; README is 13 bytes; one open draft PR was returned. No v3.2 semantic/runtime review was performed this cycle.",
+    "limitations": [
+      "Inventory only; numbered files not individually reviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-23-004",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "evidence_type": "pull_request",
+    "source": {
+      "source_type": "github_pull_request",
+      "repository_id": "1500192889",
+      "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "path": null,
+      "locator": "pull/2",
+      "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/pull/2",
+      "revision": "c9281555f8ad51b0d2525347e937514ee7e25b0b",
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "PR #2 is open and draft, 168 commits, 49 changed files, 5,867 additions and 1 deletion; executable-core branch head 1052b4c... exists separately.",
+    "limitations": [
+      "PR body/diff and executable-core branch were not fully reviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-23-005",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "1253860515",
+      "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+      "path": "registry artifact review",
+      "locator": "Repository Registry prior review record",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/registry/artifacts/reviews/REV-RP-2026-12-18-01.json",
+      "revision": "d57b156b91fbdd6f5ebbcb04e2d05ab98a5d4ec4",
+      "blob_sha": "d57b156b91fbdd6f5ebbcb04e2d05ab98a5d4ec4"
+    },
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Prior review covers Informant_Handler_Game LaTeX package and communication_theory_and_the_limits_of_intent_transmission.txt; wider repository only inventoried.",
+    "limitations": [
+      "No new Research-Papers item was content-reviewed this cycle."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-23-006",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "1506569821",
+      "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+      "path": "films.json",
+      "locator": "main/films.json",
+      "url": "https://github.com/bradgeigermanager-sketch/law-films-syllabus/blob/main/films.json",
+      "revision": "865f6fa43491e8eaa0c196a684466f3c80e7c719",
+      "blob_sha": "edb8d6da81dc35945305d5c624b444e1dcb8154b"
+    },
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Film entries include streaming_cheapest values and link to streaming.md; streaming availability is time-sensitive and should be rechecked rather than treated as stable metadata.",
+    "limitations": [
+      "Only a partial excerpt of films.json was examined; no external availability verification."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-23-007",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "1506583559",
+      "repository_full_name": "bradgeigermanager-sketch/legal-skills-open",
+      "path": "README.md",
+      "locator": "main/README.md",
+      "url": "https://github.com/bradgeigermanager-sketch/legal-skills-open/blob/main/README.md",
+      "revision": "43e01b0ac42df84e550a3e54219fb33106bdc246",
+      "blob_sha": "c447bfb4dd6c0ce89972299806f7bff8476d1bdb"
+    },
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "README describes YAML frontmatter plus Markdown algorithm, jurisdiction/practice taxonomy, and output contract; its headline counts and skill assertions remain repository claims.",
+    "limitations": [
+      "No individual US skill content or primary-law corroboration reviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-23-008",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "docs/REVIEW_EVIDENCE_SYSTEM.md",
+      "locator": "workspace/owner-wide-inventory/docs/REVIEW_EVIDENCE_SYSTEM.md",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/docs/REVIEW_EVIDENCE_SYSTEM.md",
+      "revision": "98acced731b16fe4ef036cae58436b918ceae8d0",
+      "blob_sha": "184dc929d03a73fa6716688122229287338e5da8"
+    },
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Evidence system requires immutable run bundles, exactly seven lane coverage records, evidence-linked findings, exact-revision validations, four ledgers, and read-back before derived reporting.",
+    "limitations": [
+      "The tree SHA identifies the current tree, not the commit object."
+    ]
+  }
+]

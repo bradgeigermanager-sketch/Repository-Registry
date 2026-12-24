@@ -1,0 +1,24 @@
+[
+  {
+    "recommendation_id": "REC-EXAMPLE-001",
+    "run_id": "RUN-EXAMPLE-001",
+    "workstream": "E",
+    "title": "Example recommendation fixture",
+    "rationale": "Illustrates evidence-linked recommendation structure.",
+    "evidence_refs": [
+      "EV-EXAMPLE-001"
+    ],
+    "target_repository_ids": [
+      "github:example"
+    ],
+    "priority": "P3",
+    "impact": "None; fixture only",
+    "effort": "XS",
+    "dependencies": [],
+    "risks": [],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": [],
+    "created_at": "2026-12-21T17:00:00-07:00"
+  }
+]

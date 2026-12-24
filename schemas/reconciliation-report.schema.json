@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bradgeigermanager-sketch.github.io/Repository-Registry/schemas/reconciliation-report.schema.json",
+  "title": "Registry Reconciliation Report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "report_type",
+    "generated_at",
+    "source_registry_id",
+    "source_batch_files",
+    "policy",
+    "coverage",
+    "summary",
+    "proposals",
+    "conflicts",
+    "unavailable",
+    "stale",
+    "unmatched_identities",
+    "invalid_observations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "report_type": {
+      "const": "registry_reconciliation"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_registry_id": {
+      "type": "string"
+    },
+    "source_batch_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "canonical_registry_mutated",
+        "matching_key",
+        "missing_or_error_observations_are_not_deletions",
+        "proposals_require_human_review",
+        "stale_after_days"
+      ],
+      "properties": {
+        "canonical_registry_mutated": {
+          "const": false
+        },
+        "matching_key": {
+          "const": "repository_id"
+        },
+        "missing_or_error_observations_are_not_deletions": {
+          "const": true
+        },
+        "proposals_require_human_review": {
+          "const": true
+        },
+        "stale_after_days": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "registry_repositories",
+        "repositories_with_any_observation",
+        "repositories_with_all_endpoint_families_successful",
+        "repositories_without_observations",
+        "endpoint_success_counts",
+        "endpoint_error_counts",
+        "endpoint_incomplete_counts",
+        "source_batch_count"
+      ],
+      "properties": {
+        "registry_repositories": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "repositories_with_any_observation": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "repositories_with_all_endpoint_families_successful": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "repositories_without_observations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "endpoint_success_counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "endpoint_error_counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "endpoint_incomplete_counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "source_batch_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "proposed_field_changes",
+        "conflicts",
+        "unavailable_endpoint_observations",
+        "stale_endpoint_observations",
+        "unmatched_repository_identities",
+        "invalid_observations"
+      ],
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "proposals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "proposal_id",
+          "repository_id",
+          "full_name",
+          "field",
+          "current_value",
+          "observed_value",
+          "observed_at",
+          "evidence_endpoint",
+          "source_batch",
+          "status"
+        ],
+        "properties": {
+          "proposal_id": {
+            "type": "string"
+          },
+          "repository_id": {
+            "type": "string"
+          },
+          "full_name": {
+            "type": "string"
+          },
+          "field": {
+            "type": "string"
+          },
+          "observed_at": {
+            "type": "string"
+          },
+          "evidence_endpoint": {
+            "type": "string"
+          },
+          "source_batch": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "const": "proposed_change_requires_review"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "unavailable": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "stale": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "unmatched_identities": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "invalid_observations": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

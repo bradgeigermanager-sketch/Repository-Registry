@@ -1,0 +1,148 @@
+[
+  {
+    "validation_id": "VAL-1222-REG-EVIDENCE",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "c63b25fbd6738824888572cebd89fc6fffd7721b"
+    },
+    "method": {
+      "kind": "script",
+      "name": "scripts/validate_review_evidence.py",
+      "command": "python scripts/validate_review_evidence.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "finished_at": null,
+    "result_summary": "Not executed; no local repository checkout/runtime was available in this scheduled execution.",
+    "evidence_refs": [
+      "EV-1222-E-001"
+    ],
+    "limitations": [
+      "Remote file reads do not substitute for running the validator."
+    ]
+  },
+  {
+    "validation_id": "VAL-1222-REG-PYTEST",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "c63b25fbd6738824888572cebd89fc6fffd7721b"
+    },
+    "method": {
+      "kind": "script",
+      "name": "pytest",
+      "command": "pytest"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "finished_at": null,
+    "result_summary": "Not executed in this execution context.",
+    "evidence_refs": [
+      "EV-1222-E-001"
+    ],
+    "limitations": [
+      "No local checkout/runtime."
+    ]
+  },
+  {
+    "validation_id": "VAL-1222-REG-RELATIONSHIPS",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "c63b25fbd6738824888572cebd89fc6fffd7721b"
+    },
+    "method": {
+      "kind": "script",
+      "name": "scripts/validate_relationships.py",
+      "command": "python scripts/validate_relationships.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "finished_at": null,
+    "result_summary": "Not executed.",
+    "evidence_refs": [
+      "EV-1222-E-001"
+    ],
+    "limitations": [
+      "No local checkout/runtime."
+    ]
+  },
+  {
+    "validation_id": "VAL-1222-REG-GRAPH",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "c63b25fbd6738824888572cebd89fc6fffd7721b"
+    },
+    "method": {
+      "kind": "script",
+      "name": "build_knowledge_graph.py + validate_knowledge_graph.py",
+      "command": "python scripts/build_knowledge_graph.py && python scripts/validate_knowledge_graph.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "finished_at": null,
+    "result_summary": "Graph build and validation not executed.",
+    "evidence_refs": [
+      "EV-1222-E-001"
+    ],
+    "limitations": [
+      "Do not assume existing projection is current for this run."
+    ]
+  },
+  {
+    "validation_id": "VAL-1222-REG-CI",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Repository Registry CI",
+      "revision": "c63b25fbd6738824888572cebd89fc6fffd7721b"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "GitHub Actions workflow status",
+      "command": null
+    },
+    "status": "pending",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "finished_at": null,
+    "result_summary": "Latest final-head workflow run not queried in this run.",
+    "evidence_refs": [
+      "EV-1222-E-001"
+    ],
+    "limitations": [
+      "Pending/unverified, not passed."
+    ]
+  },
+  {
+    "validation_id": "VAL-1222-G-LINKS",
+    "run_id": "RUN-REG-2026-12-22-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/law-films-syllabus",
+      "revision": "865f6fa43491e8eaa0c196a684466f3c80e7c719"
+    },
+    "method": {
+      "kind": "manual_review",
+      "name": "Compare internal references against recursive tree and file contents",
+      "command": null
+    },
+    "status": "passed",
+    "observed_at": "2026-12-22T17:24:49-07:00",
+    "finished_at": "2026-12-22T17:24:49-07:00",
+    "result_summary": "Confirmed README/cases.json references to sources.md while tree contains official_sources.md only.",
+    "evidence_refs": [
+      "EV-1222-G-001",
+      "EV-1222-G-002",
+      "EV-1222-G-003"
+    ],
+    "limitations": [
+      "This validates the observed mismatch, not all links or legal citations."
+    ]
+  }
+]

@@ -1,0 +1,89 @@
+[
+  {
+    "evidence_id": "EV-REG-SCHEMA-BASE-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "schemas/review-logs.schema.json",
+      "locator": "bradgeigermanager-sketch/Repository-Registry@c63b25fbd6738824888572cebd89fc6fffd7721b:schemas/review-logs.schema.json",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/schemas/review-logs.schema.json",
+      "revision": "c63b25fbd6738824888572cebd89fc6fffd7721b",
+      "blob_sha": "ef17f5f40666e0738db968f4178abf06e74bd7fe",
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision",
+      "sha256": null,
+      "etag": null,
+      "content_hash_algorithm": null
+    },
+    "excerpt": "Shared envelope leaves entry-specific fields open for semantic validation.",
+    "limitations": [
+      "Prior schema was generic and did not define linked evidence or coverage records."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-SCHEMA-NEW-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "evidence_type": "commit",
+    "source": {
+      "source_type": "github_commit",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "bradgeigermanager-sketch/Repository-Registry@d5bcbad769f415623a841b495fe59bec9a2c652e",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/commit/d5bcbad769f415623a841b495fe59bec9a2c652e",
+      "revision": "d5bcbad769f415623a841b495fe59bec9a2c652e",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision",
+      "sha256": null,
+      "etag": null,
+      "content_hash_algorithm": null
+    },
+    "excerpt": "Latest implementation commit updates the review evidence semantic validator and its regression tests.",
+    "limitations": [
+      "GitHub Actions result has not been retrieved."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-CI-OBS-001",
+    "run_id": "RUN-REG-2026-12-22-REVIEW-SCHEMA-001",
+    "evidence_type": "connector_observation",
+    "source": {
+      "source_type": "tool_result",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": ".github/workflows/ci.yml",
+      "locator": "fetch_commit_workflow_runs for commit d5bcbad769f415623a841b495fe59bec9a2c652e, event=push returned zero workflow_runs",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions",
+      "revision": "d5bcbad769f415623a841b495fe59bec9a2c652e",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-21T21:00:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation",
+      "sha256": null,
+      "etag": null,
+      "content_hash_algorithm": null
+    },
+    "excerpt": "The available workflow-run lookup returned an empty list; this does not prove that no workflow ran by other routes.",
+    "limitations": [
+      "CI execution and outcome remain unverified."
+    ]
+  }
+]

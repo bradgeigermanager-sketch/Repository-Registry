@@ -1,0 +1,150 @@
+[
+  {
+    "evidence_id": "EV-REG-GRAPH-SCHEMA-001",
+    "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "schemas/knowledge-graph.schema.json",
+      "locator": "workspace/owner-wide-inventory@2937fbd1f57c2bc3011e2223cd72f9199ae575c7:schemas/knowledge-graph.schema.json",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/schemas/knowledge-graph.schema.json",
+      "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-22T05:42:31.364Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Versioned graph envelope, typed node and edge contracts, namespaced identities, and provenance fields.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-REG-GRAPH-BUILDER-001",
+    "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "scripts/build_knowledge_graph.py",
+      "locator": "workspace/owner-wide-inventory@2937fbd1f57c2bc3011e2223cd72f9199ae575c7:scripts/build_knowledge_graph.py",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/scripts/build_knowledge_graph.py",
+      "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-22T05:42:31.364Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Builds a derived graph from repository catalog, artifacts, relationships, components, review bundles, and four append-only ledgers; links recommendations to implementation changes and runs to created records.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-REG-GRAPH-EXPLORER-001",
+    "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "dashboard/graph.html",
+      "locator": "workspace/owner-wide-inventory@2937fbd1f57c2bc3011e2223cd72f9199ae575c7:dashboard/graph.html",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/dashboard/graph.html",
+      "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-22T05:42:31.364Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Read-only graph explorer with node search/type filtering, direct-neighborhood visualization, node attributes, and edge provenance.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-REG-GRAPH-SNAPSHOT-001",
+    "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "registry/graph/graph.json",
+      "locator": "workspace/owner-wide-inventory@2937fbd1f57c2bc3011e2223cd72f9199ae575c7:registry/graph/graph.json",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/registry/graph/graph.json",
+      "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-22T05:42:31.364Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Committed derived snapshot: 375 nodes and 339 edges; includes 191 repositories, 17 artifacts, 6 components, 7 candidate relationships, review/evidence/finding/recommendation/validation/change/idea/coverage nodes.",
+    "limitations": []
+  },
+  {
+    "evidence_id": "EV-REG-GRAPH-CI-PASS-001",
+    "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_workflow",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions workflow run 50983255680",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50983255680",
+      "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-22T05:42:31.364Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Pull-request CI passed on commit 2937fbd1f57c2bc3011e2223cd72f9199ae575c7; Registry, relationship, generated graph, committed graph snapshot, review evidence, pytest, index generation, and report rendering all succeeded.",
+    "limitations": [
+      "PR workflow pass is verified; the matching push workflow may still be running."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-GRAPH-CI-PUSH-PENDING-001",
+    "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_workflow",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "GitHub Actions workflow run 50983248318",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/50983248318",
+      "revision": "2937fbd1f57c2bc3011e2223cd72f9199ae575c7",
+      "blob_sha": null,
+      "line_start": null,
+      "line_end": null
+    },
+    "observed_at": "2026-12-22T05:42:31.364Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Push CI for the same head commit was still in progress at observation; not represented as passed.",
+    "limitations": [
+      "PR workflow pass is verified; the matching push workflow may still be running."
+    ]
+  }
+]

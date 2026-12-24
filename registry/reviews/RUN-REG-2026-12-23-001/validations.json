@@ -1,0 +1,98 @@
+[
+  {
+    "validation_id": "VAL-REG-2026-12-23-001",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/owner-wide-inventory"
+    },
+    "method": {
+      "kind": "remote_read",
+      "name": "GitHub connector file/tree/API inspection",
+      "command": null
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "finished_at": "2026-12-23T17:36:49-07:00",
+    "result_summary": "Remote reads succeeded for selected Registry docs and artifacts; local scripts/pytest and remote CI terminal status were not run/observed.",
+    "evidence_refs": [
+      "EV-REG-2026-12-23-008"
+    ],
+    "limitations": [
+      "No local runtime in this execution."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-23-002",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/owner-wide-inventory"
+    },
+    "method": {
+      "kind": "semantic",
+      "name": "scripts/validate_review_evidence.py and legacy Registry validator",
+      "command": "python scripts/validate_review_evidence.py; python scripts/validate_registry.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "finished_at": "2026-12-23T17:36:49-07:00",
+    "result_summary": "Not executed; do not infer validation.",
+    "evidence_refs": [
+      "EV-REG-2026-12-23-008"
+    ],
+    "limitations": [
+      "No local execution environment."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-23-003",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/owner-wide-inventory"
+    },
+    "method": {
+      "kind": "test",
+      "name": "pytest",
+      "command": "pytest"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "finished_at": "2026-12-23T17:36:49-07:00",
+    "result_summary": "Not executed.",
+    "evidence_refs": [
+      "EV-REG-2026-12-23-008"
+    ],
+    "limitations": [
+      "No local execution environment."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-23-004",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/owner-wide-inventory"
+    },
+    "method": {
+      "kind": "ci",
+      "name": "GitHub Actions CI",
+      "command": null
+    },
+    "status": "pending",
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "finished_at": null,
+    "result_summary": "New commits will trigger CI after Registry persistence; no terminal result yet observed.",
+    "evidence_refs": [
+      "EV-REG-2026-12-23-008"
+    ],
+    "limitations": [
+      "Must re-check exact tested commit and terminal status."
+    ]
+  }
+]

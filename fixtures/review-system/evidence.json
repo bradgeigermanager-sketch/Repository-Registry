@@ -1,0 +1,29 @@
+[
+  {
+    "evidence_id": "EV-EXAMPLE-001",
+    "run_id": "RUN-EXAMPLE-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:example",
+      "repository_full_name": "example/project",
+      "path": "README.md",
+      "locator": "example/project@0123456789abcdef0123456789abcdef01234567:README.md",
+      "url": "https://github.com/example/project/blob/0123456789abcdef0123456789abcdef01234567/README.md",
+      "revision": "0123456789abcdef0123456789abcdef01234567",
+      "blob_sha": "abcdef0123456789abcdef0123456789abcdefab",
+      "line_start": 1,
+      "line_end": 4
+    },
+    "observed_at": "2026-12-21T17:00:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision",
+      "sha256": null,
+      "etag": null,
+      "content_hash_algorithm": null
+    },
+    "excerpt": "Example fixture only; not a real repository observation.",
+    "limitations": []
+  }
+]

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Read-only dashboard for the Repository Registry's coordinated review runs.">
+<title>Repository Review Dashboard</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f7fa;--panel:#fff;--ink:#182230;--muted:#5b6675;--line:#dce2e9;--accent:#2457a7;--good:#18794e;--warn:#9a6700;--bad:#b42318}
+@media(prefers-color-scheme:dark){:root{--bg:#111820;--panel:#19232e;--ink:#edf2f7;--muted:#a8b3c1;--line:#344252;--accent:#8db7ff;--good:#66d19e;--warn:#f3c969;--bad:#ff8c82}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1240px;margin:auto;padding:28px 20px 60px}header{display:flex;gap:20px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:0 0 8px}h2{font-size:1.2rem;margin:0 0 12px}p{margin:6px 0;color:var(--muted)}
+a{color:var(--accent)}.notice{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:12px 16px;margin:18px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.stat,.panel,.run{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px}
+.stat strong{display:block;font-size:1.65rem;font-variant-numeric:tabular-nums}.stat span{color:var(--muted);font-size:.9rem}
+.filters{display:grid;grid-template-columns:minmax(220px,2fr) repeat(3,minmax(150px,1fr));gap:10px;margin:18px 0}
+input,select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}
+.results-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:20px 0 10px;flex-wrap:wrap}
+.run-list{display:grid;gap:12px}.run-head{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;flex-wrap:wrap}
+.run h3{margin:0;font-size:1.05rem}.meta{font-size:.88rem;color:var(--muted)}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:2px 9px;font-size:.78rem;margin:3px 4px 3px 0}
+.pill.good{color:var(--good)}.pill.warn{color:var(--warn)}.pill.bad{color:var(--bad)}
+.run-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:12px 0}
+.small-label{font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+ul.compact{margin:5px 0;padding-left:19px}li{margin:3px 0}
+.links{display:flex;gap:12px;flex-wrap:wrap;font-size:.9rem;margin-top:10px}
+details{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}summary{cursor:pointer;font-weight:600}
+.empty{padding:30px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:12px}
+footer{margin-top:24px;color:var(--muted);font-size:.85rem}
+@media(max-width:720px){.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><h1>Repository Review Dashboard</h1><p>Read-only navigation across coordinated review runs and workstreams.</p></div>
+<div class="meta"><a href="./graph.html">Knowledge graph explorer</a> · <a href="../README.md">Registry README</a> · <a href="../docs/REVIEW_INDEX_AND_REPORTING.md">Reporting contract</a></div>
+</header>
+<div class="notice" role="note"><strong>Source-of-truth rule.</strong> This dashboard reads a generated index. Per-run JSON bundles and append-only ledgers remain authoritative. A partial or blocked run is never treated as complete merely because it appears here.</div>
+<section class="stats" aria-label="Review summary">
+<div class="stat"><strong id="totalRuns">—</strong><span>Indexed runs</span></div>
+<div class="stat"><strong id="completeRuns">—</strong><span>Complete runs</span></div>
+<div class="stat"><strong id="openFindings">—</strong><span>Open findings</span></div>
+<div class="stat"><strong id="openRecommendations">—</strong><span>Open recommendations</span></div>
+<div class="stat"><strong id="pendingValidations">—</strong><span>Pending validations</span></div>
+</section>
+<section class="panel">
+<div class="results-head"><div><h2>Cross-project relationships</h2><p>Evidence-linked relationship candidates from the Registry catalog. Candidate status is not proof of successful reuse or compatibility.</p></div><span id="relationshipCount" class="meta">Loading catalog…</span></div>
+<div class="filters">
+<input id="relationshipSearch" type="search" placeholder="Search repositories, relationship IDs, rationale…" aria-label="Search cross-project relationships">
+<select id="relationshipStatus" aria-label="Filter relationship status"><option value="">All relationship statuses</option><option>candidate</option><option>accepted</option><option>validated</option><option>rejected</option></select>
+</div>
+<div id="relationships" class="run-list"><div class="empty">Loading relationship catalog…</div></div>
+<details><summary>Reusable component catalog</summary><div id="components" class="run-list"><p>No component data loaded.</p></div></details>
+</section>
+<section class="panel">
+<h2>Filter review runs</h2>
+<div class="filters">
+<input id="search" type="search" placeholder="Search run IDs, findings, blockers, recommendations…" aria-label="Search review runs">
+<select id="outcome" aria-label="Filter by outcome"><option value="">All outcomes</option><option>complete</option><option>partial</option><option>blocked</option><option>failed</option><option>no_change</option></select>
+<select id="workstream" aria-label="Filter by workstream"><option value="">All workstreams</option><option value="A">A — Operating Principles</option><option value="B">B — Memory City</option><option value="C">C — State Machine</option><option value="D">D — Research Papers</option><option value="E">E — Repository Registry</option><option value="F">F — Owner-wide Inventory</option><option value="G">G — Law / Films Syllabus</option></select>
+<select id="coverage" aria-label="Filter by coverage state"><option value="">All coverage states</option><option>inspected</option><option>no_change_after_inspection</option><option>partially_inspected</option><option>inventory_only</option><option>blocked</option><option>inaccessible</option><option>not_attempted</option></select>
+</div>
+</section>
+<div class="results-head"><h2>Review runs</h2><span id="resultCount" class="meta" aria-live="polite">Loading…</span></div>
+<section id="runs" class="run-list" aria-live="polite"><div class="empty">Loading review index…</div></section>
+<footer>Dashboard build: static, dependency-free HTML. Index source: <code>registry/indexes/review-index.json</code>. To refresh, regenerate the index from the Registry repository root with <code>python scripts/review_reporting.py index</code>.</footer>
+</main>
+<script>
+(function(){
+"use strict";
+const INDEX_URL="../registry/indexes/review-index.json";
+const REGISTRY_URL="../registry/registry.json";
+let allRuns=[];
+const $=id=>document.getElementById(id);
+const esc=value=>String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+const arr=value=>Array.isArray(value)?value:[];
+const statusClass=value=>["complete","passed","accepted","resolved","no_change_after_inspection"].includes(String(value).toLowerCase())?"good":["failed","blocked","inaccessible"].includes(String(value).toLowerCase())?"bad":"warn";
+const runPath=id=>"../registry/reviews/"+encodeURIComponent(id)+"/";
+function links(run){
+ const p=runPath(run.run_id);
+ return '<nav class="links" aria-label="Run records">'+
+ '<a href="'+p+'run.json">Run record</a><a href="'+p+'coverage.json">Coverage</a><a href="'+p+'findings.json">Findings</a>'+
+ '<a href="'+p+'recommendations.json">Recommendations</a><a href="'+p+'validations.json">Validations</a><a href="'+p+'evidence.json">Evidence</a></nav>';
+}
+function safeRepoLink(repoId, repoMap){
+ const repo=repoMap.get(repoId);
+ if(!repo)return esc(repoId||"unknown repository");
+ const url=String(repo.canonical_url||"");
+ const name=esc(repo.full_name||repoId);
+ return url.startsWith("https://github.com/")?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+name+'</a>':name;
+}
+function renderRelationships(registry){
+ const repos=new Map(arr(registry.repositories).map(r=>[r.repository_id,r]));
+ const rels=arr(registry.relationships);
+ const comps=arr(registry.components);
+ const search=()=>{
+  const q=$("relationshipSearch").value.trim().toLowerCase();
+  const status=$("relationshipStatus").value;
+  const filtered=rels.filter(r=>(!status||r.status===status)&&(!q||[r.relationship_id,r.relationship_type,r.status,r.rationale,r.from_repository_id,r.to_repository_id].join(" ").toLowerCase().includes(q)));
+  $("relationshipCount").textContent=filtered.length+" of "+rels.length+" relationships · "+comps.length+" components";
+  $("relationships").innerHTML=filtered.length?filtered.map(r=>'<article class="run"><div class="run-head"><div><h3>'+esc(r.relationship_id)+'</h3><div class="meta">'+esc(r.relationship_type)+'</div></div><span class="pill '+statusClass(r.status)+'">'+esc(r.status||"unclassified")+'</span></div><p><strong>Source:</strong> '+safeRepoLink(r.from_repository_id,repos)+'</p><p><strong>Potential target:</strong> '+safeRepoLink(r.to_repository_id,repos)+'</p><p>'+esc(r.rationale||"No rationale recorded.")+'</p><div class="meta">Evidence references: '+arr(r.evidence_refs).length+'</div><details><summary>Evidence references</summary><ul class="compact">'+arr(r.evidence_refs).map(x=>'<li><code>'+esc(x)+'</code></li>').join("")+'</ul></details></article>').join(""):'<div class="empty">No relationship records match these filters.</div>';
+ };
+ $("relationshipSearch").addEventListener("input",search);
+ $("relationshipStatus").addEventListener("change",search);
+ const componentHtml=comps.map(x=>'<article class="run"><h3>'+esc(x.component_id)+' — '+esc(x.name)+'</h3><div class="meta">'+esc(x.component_type)+' · maturity: '+esc(x.maturity)+' · review: '+esc(x.review_status)+'</div><p>'+esc(x.summary||"")+'</p><p><strong>Validation status:</strong> '+esc(x.validation_status||"not recorded")+'</p><p><strong>Potential targets:</strong> '+arr(x.potential_target_repository_ids).map(id=>safeRepoLink(id,repos)).join(" · ")+'</p><details><summary>Source artifacts and reuse constraints</summary><p><strong>Source artifact IDs</strong></p><ul class="compact">'+arr(x.source_artifact_ids).map(id=>'<li><code>'+esc(id)+'</code></li>').join("")+'</ul><p><strong>Constraints</strong></p><ul class="compact">'+arr(x.reuse_constraints).map(item=>'<li>'+esc(item)+'</li>').join("")+'</ul></details></article>').join("");
+ $("components").innerHTML=componentHtml||'<p>No component records are present.</p>';
+ search();
+}
+function searchable(run){
+ return [run.run_id,run.overall_outcome,...arr(run.blockers),...arr(run.lane_coverage).map(x=>[x.workstream,x.coverage_state,x.summary].join(" ")),
+ ...arr(run.finding_summaries).map(x=>[x.finding_id,x.statement,x.disposition,x.severity].join(" ")),
+ ...arr(run.recommendation_summaries).map(x=>[x.recommendation_id,x.title,x.status,x.priority].join(" "))].join(" ").toLowerCase();
+}
+function renderRun(run){
+ const lanes=arr(run.lane_coverage).map(l=>'<span class="pill '+statusClass(l.coverage_state)+'">'+esc(l.workstream)+': '+esc(l.coverage_state)+'</span>').join("");
+ const blockers=arr(run.blockers);
+ const findings=arr(run.finding_summaries);
+ const recs=arr(run.recommendation_summaries);
+ const vals=arr(run.validation_summaries);
+ const findingHtml=findings.length?'<ul class="compact">'+findings.map(x=>'<li><strong>'+esc(x.finding_id)+'</strong> ['+esc(x.severity||"unrated")+' / '+esc(x.disposition||"unrecorded")+'] — '+esc(x.statement||"")+'</li>').join("")+'</ul>':'<p>No finding summaries in index.</p>';
+ const recHtml=recs.length?'<ul class="compact">'+recs.map(x=>'<li><strong>'+esc(x.recommendation_id)+'</strong> — '+esc(x.title||"Untitled")+' <span class="pill '+statusClass(x.status)+'">'+esc(x.status||"unrecorded")+'</span></li>').join("")+'</ul>':'<p>No recommendation summaries in index.</p>';
+ const valHtml=vals.length?'<ul class="compact">'+vals.map(x=>'<li><strong>'+esc(x.validation_id)+'</strong> <span class="pill '+statusClass(x.status)+'">'+esc(x.status)+'</span> — '+esc(x.result_summary||"")+'</li>').join("")+'</ul>':'<p>No validation summaries in index.</p>';
+ return '<article class="run"><div class="run-head"><div><h3>'+esc(run.run_id)+'</h3><div class="meta">Started: '+esc(run.started_at||"not recorded")+' · Completed: '+esc(run.completed_at||"not recorded")+'</div></div><span class="pill '+statusClass(run.overall_outcome)+'">'+esc(run.overall_outcome||"unknown")+'</span></div>'+
+ '<div class="run-grid"><div><div class="small-label">Workstream coverage</div><div>'+lanes+'</div></div>'+
+ '<div><div class="small-label">Records</div><div class="meta">Evidence '+esc(run.record_counts?.evidence??0)+' · Findings '+esc(run.record_counts?.findings??0)+' · Recommendations '+esc(run.record_counts?.recommendations??0)+' · Validations '+esc(run.record_counts?.validations??0)+'</div></div>'+
+ '<div><div class="small-label">Inventory completeness</div><div>'+esc(run.inventory_coverage?.completeness||"unknown")+' · '+esc(run.inventory_coverage?.repository_count??"unknown")+' repositories</div></div>'+
+ '<div><div class="small-label">Ledger readback</div><div>'+esc(run.ledger_persistence?.readback_verified===true?"verified":run.ledger_persistence?.readback_verified===false?"not verified":"not recorded")+'</div></div></div>'+
+ (blockers.length?'<div><div class="small-label">Blockers</div><ul class="compact">'+blockers.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>':'')+
+ links(run)+'<details><summary>Findings, recommendations and validations</summary><h4>Findings</h4>'+findingHtml+'<h4>Recommendations</h4>'+recHtml+'<h4>Validations</h4>'+valHtml+'</details></article>';
+}
+function update(){
+ const q=$("search").value.trim().toLowerCase(), outcome=$("outcome").value, lane=$("workstream").value, cov=$("coverage").value;
+ const filtered=allRuns.filter(r=>(!q||searchable(r).includes(q))&&(!outcome||r.overall_outcome===outcome)&&(!lane||arr(r.lane_coverage).some(x=>x.workstream===lane))&&(!cov||arr(r.lane_coverage).some(x=>x.coverage_state===cov)));
+ $("resultCount").textContent=filtered.length+" of "+allRuns.length+" runs";
+ $("runs").innerHTML=filtered.length?filtered.map(renderRun).join(""):'<div class="empty">No runs match these filters.</div>';
+}
+async function init(){
+ try{
+ const response=await fetch(INDEX_URL,{cache:"no-store"});
+ if(!response.ok)throw new Error("Index request returned HTTP "+response.status);
+ const index=await response.json();
+ if(index.projection_type!=="derived_review_index"||!Array.isArray(index.runs))throw new Error("The index format is not recognized.");
+ allRuns=index.runs.slice().sort((a,b)=>String(b.started_at||"").localeCompare(String(a.started_at||"")));
+ try{
+  const catalogResponse=await fetch(REGISTRY_URL,{cache:"no-store"});
+  if(!catalogResponse.ok)throw new Error("Registry catalog request returned HTTP "+catalogResponse.status);
+  renderRelationships(await catalogResponse.json());
+ }catch(catalogError){
+  $("relationshipCount").textContent="Catalog unavailable";
+  $("relationships").innerHTML='<div class="empty">'+esc(catalogError.message)+'</div>';
+  $("components").innerHTML='<p>Component catalog unavailable.</p>';
+ }
+ $("totalRuns").textContent=allRuns.length;
+ $("completeRuns").textContent=allRuns.filter(x=>x.overall_outcome==="complete").length;
+ $("openFindings").textContent=allRuns.reduce((n,r)=>n+arr(r.finding_summaries).filter(x=>!["resolved","accepted","closed"].includes(String(x.disposition).toLowerCase())).length,0);
+ $("openRecommendations").textContent=allRuns.reduce((n,r)=>n+arr(r.recommendation_summaries).filter(x=>!["implemented","rejected","deferred","closed"].includes(String(x.status).toLowerCase())).length,0);
+ $("pendingValidations").textContent=allRuns.reduce((n,r)=>n+arr(r.validation_summaries).filter(x=>["pending","unavailable","skipped"].includes(String(x.status).toLowerCase())).length,0);
+ ["search","outcome","workstream","coverage"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",update));
+ update();
+ }catch(error){
+ $("resultCount").textContent="Index unavailable";
+ $("runs").innerHTML='<div class="empty"><strong>Could not load the review index.</strong><p>'+esc(error.message)+'</p><p>Generate <code>registry/indexes/review-index.json</code> with <code>python scripts/review_reporting.py index</code>, then serve the repository over HTTP. Opening this page directly as a file may block data loading.</p></div>';
+ }
+}
+init();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bradgeigermanager-sketch.github.io/Repository-Registry/schemas/review-index.schema.json",
+  "title": "Derived Review Index",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["index_schema_version", "projection_type", "source_of_truth", "generated_from", "run_count", "runs"],
+  "properties": {
+    "index_schema_version": {"const": "1.0.0"},
+    "projection_type": {"const": "derived_review_index"},
+    "source_of_truth": {"type": "string"},
+    "generated_from": {"type": "string"},
+    "run_count": {"type": "integer", "minimum": 0},
+    "runs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["run_id", "run_path", "overall_outcome", "lane_coverage", "record_counts", "blockers", "refs"],
+        "properties": {
+          "run_id": {"type": "string"},
+          "run_path": {"type": "string"},
+          "trigger": {"type": ["string", "null"]},
+          "started_at": {"type": ["string", "null"]},
+          "completed_at": {"type": ["string", "null"]},
+          "overall_outcome": {"enum": ["complete", "partial", "blocked", "failed", "no_change"]},
+          "lane_coverage": {"type": "array"},
+          "inventory_coverage": {"type": "object"},
+          "record_counts": {"type": "object"},
+          "finding_summaries": {"type": "array", "items": {"type": "object"}},
+          "recommendation_summaries": {"type": "array", "items": {"type": "object"}},
+          "validation_summaries": {"type": "array", "items": {"type": "object"}},
+          "blockers": {"type": "array", "items": {"type": "string"}},
+          "ledger_persistence": {"type": "object"},
+          "refs": {"type": "object"}
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

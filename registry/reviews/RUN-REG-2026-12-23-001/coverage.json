@@ -1,0 +1,357 @@
+[
+  {
+    "coverage_id": "COV-REG-2026-12-23-A",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "A",
+    "repository_id": "github:1480034543",
+    "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+        "role": "default"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Canonical principles 1–100 exact-text import remains blocked; data manifest and governance tree exist. No full principle content review."
+        ]
+      },
+      {
+        "path": "principles/data structure tree",
+        "blob_sha": null,
+        "review_state": "inventoried",
+        "reviewed_sections": [],
+        "limitations": [
+          "Canonical principles 1–100 exact-text import remains blocked; data manifest and governance tree exist. No full principle content review."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "Canonical principles 1–100 exact-text import remains blocked; data manifest and governance tree exist. No full principle content review."
+    ],
+    "blockers": [
+      "Exact canonical source text for principles 1–100 unavailable."
+    ],
+    "next_action": "Import exact source text without reconstruction."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-23-B",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "B",
+    "repository_id": "github:1485325778",
+    "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+    "coverage_state": "inventory_only",
+    "review_depth": "metadata_only",
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843",
+        "role": "default"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "recursive tree metadata",
+        "blob_sha": null,
+        "review_state": "inventoried",
+        "reviewed_sections": [],
+        "limitations": [
+          "Numbered source files catalogued only; no code/schema/test review or v3.2 runtime validation."
+        ]
+      },
+      {
+        "path": "README.md metadata",
+        "blob_sha": null,
+        "review_state": "inventoried",
+        "reviewed_sections": [],
+        "limitations": [
+          "Numbered source files catalogued only; no code/schema/test review or v3.2 runtime validation."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "Numbered source files catalogued only; no code/schema/test review or v3.2 runtime validation."
+    ],
+    "blockers": [],
+    "next_action": "Inspect v3.2 modules, schemas, tests and migration invariants."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-23-C",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "C",
+    "repository_id": "github:1500192889",
+    "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "49c39da815438492c15c66e3c7e34426167b6805",
+        "role": "default"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "recursive tree",
+        "blob_sha": null,
+        "review_state": "inventoried",
+        "reviewed_sections": [],
+        "limitations": [
+          "Draft PR #2 metadata and branch heads observed; executable-core draft PR and code semantics not inspected."
+        ]
+      },
+      {
+        "path": "open PR #2 metadata",
+        "blob_sha": null,
+        "review_state": "inventoried",
+        "reviewed_sections": [],
+        "limitations": [
+          "Draft PR #2 metadata and branch heads observed; executable-core draft PR and code semantics not inspected."
+        ]
+      },
+      {
+        "path": "branch heads",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Draft PR #2 metadata and branch heads observed; executable-core draft PR and code semantics not inspected."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "Draft PR #2 metadata and branch heads observed; executable-core draft PR and code semantics not inspected."
+    ],
+    "blockers": [],
+    "next_action": "Inspect executable-core draft PR and add conformance review."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-23-D",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "D",
+    "repository_id": "github:1253860515",
+    "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "e3d1bb12b8ce073693ce5058d906faffee7ad359",
+        "role": "default"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Prior reviewed items remain as previously assessed; no new artifact content batch this run. Full tree inventory remains in prior review context."
+        ]
+      },
+      {
+        "path": "prior review REV-RP-2026-12-18-01",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Prior reviewed items remain as previously assessed; no new artifact content batch this run. Full tree inventory remains in prior review context."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "Prior reviewed items remain as previously assessed; no new artifact content batch this run. Full tree inventory remains in prior review context."
+    ],
+    "blockers": [],
+    "next_action": "Select next unreviewed varied-format artifact batch."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-23-E",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "workspace/owner-wide-inventory",
+        "commit_sha": "98acced731b16fe4ef036cae58436b918ceae8d0",
+        "role": "workspace"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "REVIEW_EVIDENCE_SYSTEM.md",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "No local validator/test/index/relationship/graph execution; no new implementation."
+        ]
+      },
+      {
+        "path": "daily-review.workflow.json",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "No local validator/test/index/relationship/graph execution; no new implementation."
+        ]
+      },
+      {
+        "path": "review-run/evidence schemas",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "No local validator/test/index/relationship/graph execution; no new implementation."
+        ]
+      },
+      {
+        "path": "prior logs",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "No local validator/test/index/relationship/graph execution; no new implementation."
+        ]
+      },
+      {
+        "path": "open PR #1 metadata",
+        "blob_sha": null,
+        "review_state": "inventoried",
+        "reviewed_sections": [],
+        "limitations": [
+          "No local validator/test/index/relationship/graph execution; no new implementation."
+        ]
+      },
+      {
+        "path": "recursive tree",
+        "blob_sha": null,
+        "review_state": "inventoried",
+        "reviewed_sections": [],
+        "limitations": [
+          "No local validator/test/index/relationship/graph execution; no new implementation."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "No local validator/test/index/relationship/graph execution; no new implementation."
+    ],
+    "blockers": [],
+    "next_action": "Run all Registry validators and rebuild projections after persistence."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-23-F",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "F",
+    "repository_id": "github:280817347",
+    "repository_full_name": "bradgeigermanager-sketch",
+    "coverage_state": "partially_inspected",
+    "review_depth": "metadata_only",
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "inspected_revisions": [],
+    "artifacts": [
+      {
+        "path": "owner affiliation listing offsets 0,100,200",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "100 owner repositories returned; offsets 100 and 200 empty; collaborator/org_member zero; API exposes no total_count/Link metadata; scope completeness unknown."
+        ]
+      },
+      {
+        "path": "collaborator listing",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "100 owner repositories returned; offsets 100 and 200 empty; collaborator/org_member zero; API exposes no total_count/Link metadata; scope completeness unknown."
+        ]
+      },
+      {
+        "path": "organization_member listing",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "100 owner repositories returned; offsets 100 and 200 empty; collaborator/org_member zero; API exposes no total_count/Link metadata; scope completeness unknown."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "100 owner repositories returned; offsets 100 and 200 empty; collaborator/org_member zero; API exposes no total_count/Link metadata; scope completeness unknown."
+    ],
+    "blockers": [
+      "Pagination metadata and visibility/affiliation completeness unavailable."
+    ],
+    "next_action": "Obtain verifiable authenticated pagination metadata and rotate enrichment."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-23-G",
+    "run_id": "RUN-REG-2026-12-23-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-23T17:36:49-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "865f6fa43491e8eaa0c196a684466f3c80e7c719",
+        "role": "default"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "films.json excerpt",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Observed film catalog structure and dynamic streaming fields; no primary-law or streaming corroboration; skill library only README reviewed."
+        ]
+      },
+      {
+        "path": "recursive tree",
+        "blob_sha": null,
+        "review_state": "inventoried",
+        "reviewed_sections": [],
+        "limitations": [
+          "Observed film catalog structure and dynamic streaming fields; no primary-law or streaming corroboration; skill library only README reviewed."
+        ]
+      },
+      {
+        "path": "Legal Skills Open README.md",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [],
+        "limitations": [
+          "Observed film catalog structure and dynamic streaming fields; no primary-law or streaming corroboration; skill library only README reviewed."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "Observed film catalog structure and dynamic streaming fields; no primary-law or streaming corroboration; skill library only README reviewed."
+    ],
+    "blockers": [],
+    "next_action": "Verify case citations against primary sources and audit streaming references."
+  }
+]

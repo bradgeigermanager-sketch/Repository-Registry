@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "RUN-REG-2026-12-22-GRAPH-001",
+  "trigger": "user_requested",
+  "scheduled_at": null,
+  "started_at": "2026-12-22T05:42:31.364Z",
+  "completed_at": "2026-12-22T05:43:09.846Z",
+  "timezone": "America/Denver",
+  "overall_outcome": "partial",
+  "lane_coverage": [
+    {
+      "workstream": "A",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [],
+      "summary": null
+    },
+    {
+      "workstream": "B",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [],
+      "summary": null
+    },
+    {
+      "workstream": "C",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [],
+      "summary": null
+    },
+    {
+      "workstream": "D",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [],
+      "summary": null
+    },
+    {
+      "workstream": "E",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-22-GRAPH-001-E"
+      ],
+      "summary": "Focused Registry graph development and validation."
+    },
+    {
+      "workstream": "F",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [],
+      "summary": null
+    },
+    {
+      "workstream": "G",
+      "coverage_state": "not_attempted",
+      "coverage_refs": [],
+      "summary": null
+    }
+  ],
+  "inventory_coverage": {
+    "scope": "Not performed; this was a focused Registry graph engineering task.",
+    "completeness": "unknown",
+    "pages_attempted": 0,
+    "pagination_exhausted": false,
+    "repository_count": 0,
+    "limitations": [
+      "No owner-wide inventory was attempted in this task."
+    ]
+  },
+  "evidence_refs": [
+    "EV-REG-GRAPH-SCHEMA-001",
+    "EV-REG-GRAPH-BUILDER-001",
+    "EV-REG-GRAPH-EXPLORER-001",
+    "EV-REG-GRAPH-SNAPSHOT-001",
+    "EV-REG-GRAPH-CI-PASS-001",
+    "EV-REG-GRAPH-CI-PUSH-PENDING-001"
+  ],
+  "finding_refs": [
+    "FIND-REG-GRAPH-001"
+  ],
+  "recommendation_refs": [
+    "REC-REG-007"
+  ],
+  "change_refs": [
+    "CHG-REG-2026-12-22-GRAPH-001"
+  ],
+  "validation_refs": [
+    "VAL-REG-GRAPH-CI-PR-001",
+    "VAL-REG-GRAPH-CI-PUSH-001"
+  ],
+  "ledger_persistence": {
+    "changelog": "persisted_verified",
+    "recommendations": "persisted_verified",
+    "ideas_scratchpad": "persisted_verified",
+    "review_runs": "persisted_verified",
+    "readback_verified": true,
+    "commit_sha": "9ec405d9ed37a95a1bf466b4502f4156cfafde36",
+    "limitations": [
+      "Latest Registry push CI for the ledger commits is still running; persistence readback is independently verified."
+    ]
+  },
+  "blockers": [
+    "Workstream A–D, F, and G were not attempted; this is not a complete coordinated review.",
+    "Owner-wide inventory was not refreshed.",
+    "Latest push CI run was pending at observation."
+  ],
+  "notes": "Focused, user-requested Registry graph implementation run. The graph is a derived read-only projection; source records remain authoritative."
+}

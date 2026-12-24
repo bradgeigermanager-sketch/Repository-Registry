@@ -1,0 +1,19 @@
+[
+  {
+    "finding_id": "FIND-EXAMPLE-001",
+    "run_id": "RUN-EXAMPLE-001",
+    "workstream": "E",
+    "repository_id": "github:example",
+    "category": "coverage",
+    "statement": "Example evidence-linked finding for validator tests.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-EXAMPLE-001"
+    ],
+    "severity": "informational",
+    "confidence": 1,
+    "impact": null,
+    "scope_limitations": [],
+    "disposition": "open"
+  }
+]

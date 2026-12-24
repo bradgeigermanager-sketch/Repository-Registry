@@ -1,0 +1,339 @@
+{
+  "log_type": "ideas_scratchpad",
+  "schema_version": "1.0.0",
+  "entries": [
+    {
+      "idea_id": "IDEA-REG-001",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "origin": "Cross-project review synthesis",
+      "source_refs": [
+        "CMP-RP-EPI-001",
+        "REV-MEMORY-CITY-2026-12-18-01"
+      ],
+      "affected_projects": [
+        "Memory-City",
+        "Nexus-Contextual-Knowledge-Graph-Engine",
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Explore a shared source-claim-evidence-actionability vocabulary while retaining project-specific schemas and avoiding a single aggregate trust score.",
+      "confidence": "medium",
+      "maturity": "concept",
+      "validation_needed": [
+        "Compare existing schemas and terminology",
+        "Define interoperability mappings",
+        "Test whether shared vocabulary reduces duplication"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-REG-002",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "origin": "Research Papers OCR/EXIF review",
+      "source_refs": [
+        "CMP-RP-OBS-001"
+      ],
+      "affected_projects": [
+        "Records-Search-Engine",
+        "Nexus-Contextual-Knowledge-Graph-Engine"
+      ],
+      "idea": "Represent raw OCR and EXIF observations as separate provenance-bearing records, with normalized coordinates and derived representations stored as explicit transformations.",
+      "confidence": "medium",
+      "maturity": "design_hypothesis",
+      "validation_needed": [
+        "Inspect target data models",
+        "Test datum handling and DMS validation",
+        "Define sensitive-metadata retention controls"
+      ],
+      "status": "scratchpad_only",
+      "speculative": false
+    },
+    {
+      "idea_id": "IDEA-REG-003",
+      "created_at": "2026-12-17T23:08:00-07:00",
+      "origin": "State-machine and ASTA-TP paper review",
+      "source_refs": [
+        "CMP-RP-ASTA-001",
+        "REV-STATE-MACHINE-2026-12-18-01"
+      ],
+      "affected_projects": [
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Consider a reusable state inventory and transition-threat review template, but only after resolving source state inconsistencies and mapping controls to verifiable tests.",
+      "confidence": "low",
+      "maturity": "unvalidated",
+      "validation_needed": [
+        "Resolve SUBSTITUTED and REAUTHENTICATING inconsistencies",
+        "Map mitigations to authoritative sources",
+        "Define executable verification tests"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-RP-001",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "origin": "Research-Papers deep review: Informant_Handler_Game",
+      "source_refs": [
+        "REV-RP-2026-12-18-01",
+        "Informant_Handler_Game/main.tex@9478072bdc1869bb210ee09db1013b2e6b561983"
+      ],
+      "affected_projects": [
+        "Research-Papers",
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Explore an optional probabilistic belief-state component for decision workflows, separate from deterministic transition and authorization policy.",
+      "confidence": "low",
+      "maturity": "conceptual_hypothesis",
+      "validation_needed": [
+        "Complete the source Bayesian model",
+        "Define calibrated likelihood and posterior contracts",
+        "Test policy separation and failure behavior",
+        "Demonstrate a use case that cannot be handled by deterministic evidence records"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-RP-002",
+      "created_at": "2026-12-18T18:15:33-07:00",
+      "origin": "Research-Papers review: communication_theory_and_the_limits_of_intent_transmission.txt",
+      "source_refs": [
+        "REV-RP-2026-12-18-01",
+        "communication_theory_and_the_limits_of_intent_transmission.txt@66a5b10cf546fad98a1342ae8e4a36b2a080e818"
+      ],
+      "affected_projects": [
+        "Universal-LLM-Operating-Principles-Library",
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Use the intent→expression→interpretation→action chain as a checklist for critical delegated workflows, while avoiding a universal impossibility claim.",
+      "confidence": "medium",
+      "maturity": "design_hypothesis",
+      "validation_needed": [
+        "Compare against canonical principles once imported",
+        "Add domain literature beyond Shannon's engineering model",
+        "Test whether checkpoints reduce observable communication errors"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-XPROJ-001",
+      "created_at": "2026-12-18T18:24:00-07:00",
+      "origin": "Cross-project review of Memory City v3.2 and State Machine executable core",
+      "source_refs": [
+        "Memory-City/src/memory_city/core/models.py@58ba7ac848632777c69793c2df8ec807ba152151",
+        "State-Machine-and-Heuristics-Rules-Engine/src/decision_engine/event_store.py@1052b4c477bc1d0cc5c08701cd61edad9e838591"
+      ],
+      "affected_projects": [
+        "Memory-City",
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Explore a narrow evidence-reference adapter: State Machine CaseEvent.input_version_ids could refer to immutable Memory City source/evidence versions through stable identifiers and provenance links, while the two systems retain separate aggregates, schemas, lifecycle rules, and storage.",
+      "confidence": "medium",
+      "maturity": "interface_hypothesis",
+      "validation_needed": [
+        "Define versioned cross-system reference envelope",
+        "Specify missing/stale/deleted-reference behavior",
+        "Test provenance lineage and authorization boundaries",
+        "Confirm that neither system assumes the other's truth or policy semantics"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-PAPER-003",
+      "created_at": "2026-12-18T18:24:00-07:00",
+      "origin": "Project-to-paper idea from State Machine system specification review",
+      "source_refs": [
+        "State-Machine-and-Heuristics-Rules-Engine/system_specification.md@1d7544a0263cd5d69a490d43af71b48365f94bce"
+      ],
+      "affected_projects": [
+        "State-Machine-and-Heuristics-Rules-Engine",
+        "Research-Papers"
+      ],
+      "idea": "Consider a formal methods paper defining policy authority, scope specificity, immutable prohibitions, emergency exceptions, and uncertainty-aware decision rules as separate precedence dimensions. The current specification contains unresolved contradictions, so this is a research question rather than an established model.",
+      "confidence": "low",
+      "maturity": "research_hypothesis",
+      "validation_needed": [
+        "Define a partial order and conflict-resolution semantics",
+        "Construct counterexamples and prove consistency properties",
+        "Separate legal authority from policy scope and heuristic preference",
+        "Use statistically valid uncertainty and dependence models",
+        "Seek domain/legal review before any operational claim"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-RP-2026-12-20-002",
+      "created_at": "2026-12-20T18:13:10-07:00",
+      "origin": "Research-Papers targeted review at e3d1bb12b8ce073693ce5058d906faffee7ad359",
+      "source_refs": [
+        "ASTA-TP_Formal_Specification_Standard.txt@6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a",
+        "Asset/Agent Information Evaluation, Provenance, Reliability, and Actionability System@817837630e501a2a666719fce70c3b5df2c52316",
+        "Research_Paper_-_Architectural_Paradigms_for_LLM_Long-Term_Memory_and_Operational_Automation_Using_GitHub_APIs.txt@9f00a637420abba61eb0c0f280dd277e1775b452"
+      ],
+      "affected_projects": [
+        "Repository-Registry",
+        "Memory-City",
+        "State-Machine-and-Heuristics-Rules-Engine",
+        "Records-Search-Engine"
+      ],
+      "idea": "Explore a shared claim/evidence/provenance/actionability vocabulary that separates source reliability, source integrity, claim accuracy, corroboration dependency, uncertainty, and decision consequence; retain domain-specific scoring and schemas.",
+      "confidence": "medium",
+      "maturity": "design_hypothesis",
+      "validation_needed": [
+        "Compare existing Memory City provenance/evidence models and Registry artifact/review schemas",
+        "Define dependency-aware corroboration without double-counting copied evidence",
+        "Specify calibration and evaluation datasets before any scoring",
+        "Map event lineage and versioning to state-machine journals",
+        "Review licensing and source provenance"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-REG-2026-12-22-001",
+      "created_at": "2026-12-21T21:00:00-07:00",
+      "origin": "Review Evidence System design",
+      "source_refs": [
+        "REC-REG-004",
+        "schemas/review-evidence.schema.json"
+      ],
+      "affected_projects": [
+        "Repository-Registry",
+        "Memory-City",
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "Explore a cross-repository provenance graph that links evidence observations, claims, derived findings, decisions, and implementation outcomes over time while preserving source-specific uncertainty and temporal validity.",
+      "confidence": "low",
+      "maturity": "hypothesis",
+      "validation_needed": [
+        "Compare with existing Memory City provenance and Nexus graph models",
+        "Define temporal and supersession semantics",
+        "Test whether graph edges add value beyond direct stable references",
+        "Avoid a single aggregate trust score"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-REG-2026-12-21-INDEX-001",
+      "created_at": "2026-12-21T21:25:00-07:00",
+      "origin": "Registry reporting-layer implementation run RUN-REG-2026-12-21-INDEX-001",
+      "source_refs": [
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json",
+        "docs/REVIEW_INDEX_AND_REPORTING.md"
+      ],
+      "affected_projects": [
+        "Repository-Registry"
+      ],
+      "idea": "No new speculative cross-project design idea was promoted during this implementation run; retain future repository/artifact relationship projections as a separately validated follow-on rather than folding them into the initial run index.",
+      "confidence": "high",
+      "maturity": "scope_boundary",
+      "validation_needed": [
+        "Validate index and report behavior in CI",
+        "Observe real multi-run navigation needs before extending the projection"
+      ],
+      "status": "recorded_scope_boundary",
+      "speculative": false
+    },
+    {
+      "idea_id": "IDEA-REG-2026-12-21-DASH-001",
+      "created_at": "2026-12-21T22:05:00-07:00",
+      "origin": "Registry dashboard implementation run RUN-REG-2026-12-21-DASHBOARD-001",
+      "source_refs": [
+        "dashboard/index.html",
+        "scripts/review_reporting.py",
+        "schemas/review-index.schema.json"
+      ],
+      "affected_projects": [
+        "Repository-Registry"
+      ],
+      "idea": "Keep the first dashboard intentionally read-only and focused on cross-run visibility. Defer graph visualizations and direct write actions until stable repository/artifact relationship records and explicit governance for edits exist.",
+      "confidence": "high",
+      "maturity": "scope_boundary",
+      "validation_needed": [
+        "Observe actual use of dashboard filters and run links",
+        "Define validated relationship-edge contracts before adding cross-project graph views"
+      ],
+      "status": "recorded_scope_boundary",
+      "speculative": false
+    },
+    {
+      "idea_id": "IDEA-REG-2026-12-22-GRAPH-001",
+      "created_at": "2026-12-22T05:42:31.364Z",
+      "origin": "Registry knowledge graph implementation RUN-REG-2026-12-22-GRAPH-001",
+      "source_refs": [
+        "schemas/knowledge-graph.schema.json",
+        "scripts/build_knowledge_graph.py",
+        "registry/graph/graph.json"
+      ],
+      "affected_projects": [
+        "Repository-Registry"
+      ],
+      "idea": "Extend the typed graph with explicit contribution-candidate, decision-disposition, and migration/supersession lineage nodes only after stable source schemas and validation rules exist; preserve candidate versus accepted versus implemented distinctions.",
+      "confidence": "medium",
+      "maturity": "design_proposal",
+      "validation_needed": [
+        "Inspect contribution-candidate and decision record shapes",
+        "Define lifecycle edge semantics and status transition invariants",
+        "Add referential-integrity and provenance tests before projecting new edge families"
+      ],
+      "status": "scratchpad_only",
+      "speculative": false
+    },
+    {
+      "idea_id": "IDEA-G-2026-12-22-001",
+      "created_at": "2026-12-22T17:24:49-07:00",
+      "origin": "Workstream G comparison with legal-skills-open fork",
+      "source_refs": [
+        "law-films-syllabus@865f6fa43491e8eaa0c196a684466f3c80e7c719",
+        "legal-skills-open@43e01b0ac42df84e550a3e54219fb33106bdc246"
+      ],
+      "affected_projects": [
+        "law-films-syllabus",
+        "legal-skills-open",
+        "Repository-Registry"
+      ],
+      "idea": "Explore a syllabus exercise metadata contract that maps a legal topic to jurisdiction, primary authority, factual record, skill workflow, required citations, output rubric, and a dramatization-versus-record warning.",
+      "confidence": "medium",
+      "maturity": "design_hypothesis",
+      "validation_needed": [
+        "Inspect actual U.S. skill frontmatter and body",
+        "Verify exact author/license/version/source for each candidate skill",
+        "Map selected syllabus cases to primary legal sources",
+        "Test rubric consistency and jurisdiction boundaries"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    },
+    {
+      "idea_id": "IDEA-REG-2026-12-23-001",
+      "created_at": "2026-12-23T17:36:49-07:00",
+      "origin": "RUN-REG-2026-12-23-001 coordinated review",
+      "source_refs": [
+        "EV-REG-2026-12-23-005",
+        "REV-RP-2026-12-18-01"
+      ],
+      "affected_projects": [
+        "Research-Papers",
+        "State-Machine-and-Heuristics-Rules-Engine",
+        "Repository-Registry"
+      ],
+      "idea": "Keep the Bayesian belief-state extension from Informant_Handler_Game as a speculative candidate only; do not allow it to override deterministic policy or authorization until priors, likelihoods, observation model and posterior updates are fully specified and independently validated.",
+      "confidence": "high",
+      "maturity": "scope_boundary",
+      "validation_needed": [
+        "Review full LaTeX source and equations in a future batch",
+        "Reproduce numerical examples",
+        "Specify belief-update model and test calibration/simulation",
+        "Check source licensing and attribution before reuse"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
+    }
+  ]
+}

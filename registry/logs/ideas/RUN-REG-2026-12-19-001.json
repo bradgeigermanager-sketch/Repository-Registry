@@ -1,0 +1,23 @@
+{
+  "idea_id": "IDEA-RP-2026-12-19-001",
+  "created_at": "2026-12-19T17:35:30-07:00",
+  "origin": "Research-Papers repository tree at main e3d1bb12b8ce073693ce5058d906faffee7ad359",
+  "source_refs": [
+    "Research-Papers/git/trees/main?recursive=1"
+  ],
+  "affected_projects": [
+    "Research-Papers",
+    "State-Machine-and-Heuristics-Rules-Engine",
+    "Repository-Registry"
+  ],
+  "idea": "Prioritize the ASTA-TP formal threat model, implementation guide, and reference architecture as a coherent paper/artifact group for next deep review; validate any security concepts independently before adoption.",
+  "confidence": "medium",
+  "maturity": "review_candidate",
+  "validation_needed": [
+    "Read full source files",
+    "Check source provenance and licensing",
+    "Test state/transition consistency and map mitigations to executable tests"
+  ],
+  "status": "scratchpad_only",
+  "speculative": false
+}

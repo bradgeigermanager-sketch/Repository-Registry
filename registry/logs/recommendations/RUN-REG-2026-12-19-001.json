@@ -1,0 +1,24 @@
+{
+  "recommendation_id": "REC-REG-2026-12-19-001",
+  "created_at": "2026-12-19T17:35:30-07:00",
+  "workstream": "E/F",
+  "source": "RUN-REG-2026-12-19-001",
+  "source_revision": "Repository-Registry main observed pushed_at 2026-12-19T01:27:38Z; Research-Papers main e3d1bb12b8ce073693ce5058d906faffee7ad359",
+  "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+  "title": "Repair inventory pagination and expand current owner inventory coverage",
+  "rationale": "The accessible list_repositories endpoint returned 100 owner records at offset 0 and zero at offsets 100 and 200; previous 191-record claim cannot be reproduced from this endpoint. Registry inventory and review metadata need current reconciliation.",
+  "priority": "critical",
+  "impact": "Prevents false completeness claims and enables accurate owner-wide repository coverage.",
+  "effort": "medium",
+  "dependencies": [
+    "Reliable paginated owner inventory endpoint",
+    "Registry workspace CI"
+  ],
+  "risks": [
+    "Rate limits",
+    "Private scope not visible to public listing"
+  ],
+  "status": "new",
+  "disposition_rationale": null,
+  "implementation_refs": []
+}
