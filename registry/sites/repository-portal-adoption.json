@@ -2530,11 +2530,11 @@
         {
           "type": "pull_request",
           "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/pull/3",
-          "head_commit": "e9f7114b62765baf9a3f8fc82870d2c3eb44e5ea"
+          "head_commit": "460082995a537893e85c0a134e64c7302fde4192"
         },
         {
           "type": "github_actions_preview",
-          "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/actions/runs/51492147151",
+          "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/actions/runs/51492498077",
           "status": "success",
           "included_files": 159,
           "excluded_files": 0,
@@ -2542,7 +2542,7 @@
         }
       ],
       "blocker": "Production deployment is not approved; pull request #3 remains open and unmerged.",
-      "notes": "Pilot portal configured on a draft branch. CI generated 159 source-linked pages, with 0 exclusions and 0 warnings. Categories are curated navigation aids, not content approval."
+      "notes": "Pilot portal configured on a draft branch and synced with the current owner-standard generator, including curated display-title support. Latest CI generated 159 source-linked pages, with 0 exclusions and 0 warnings. Categories are navigation aids, not content approval."
     },
     {
       "repository_id": "github:1488122264",
