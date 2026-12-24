@@ -14,7 +14,7 @@ from pathlib import Path, PurePosixPath
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "publication-manifest.json"
 OUTPUT = ROOT / "_site"
-LOCAL_ALLOWLIST = ["index.html", ".nojekyll", "registry", "schemas", "assets", "resources"]
+LOCAL_ALLOWLIST = ["index.html", ".nojekyll", "registry", "schemas", "assets", "resources", "operations"]
 
 
 def safe_relative(value: str) -> PurePosixPath:
