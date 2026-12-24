@@ -40,7 +40,7 @@ def test_portal_generator_builds_source_linked_browseable_site(tmp_path):
     assert procedure["category"] == "procedure"
     assert procedure["classification_basis"] == "explicit_override"
     rendered = (output / procedure["portal_path"]).read_text(encoding="utf-8")
-    assert "href=\"../../assets/portal.css\"" in rendered
+    assert "href=\"../../../assets/portal.css\"" in rendered
     assert "View original source at commit unknown" in rendered
     assert "Deployment" in rendered
     assert (output / "browse" / "catalogue.json").exists()
