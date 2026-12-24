@@ -17,8 +17,8 @@
   "counts": {
     "not_assessed": 183,
     "eligible": 0,
-    "configured": 5,
-    "preview_validated": 7,
+    "configured": 0,
+    "preview_validated": 12,
     "publication_review_required": 0,
     "published_verified": 0,
     "blocked": 0,
@@ -701,14 +701,23 @@
       "default_branch": "main",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T08:04:00Z",
+      "evidence": [
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/Data-Types-and-Templates-Library/actions/runs/51541603561",
+          "status": "success",
+          "included_files": 4,
+          "excluded_files": 0,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Public Pages deployment is not approved; this portal remains a draft pull-request preview.",
+      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment. Preview generated 4 source-linked pages, 0 exclusions and 0 generator warnings."
     },
     {
       "repository_id": "github:1436289113",
@@ -1091,14 +1100,23 @@
       "default_branch": "main",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T08:04:00Z",
+      "evidence": [
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/Forms-and-Templates-Library/actions/runs/51541618496",
+          "status": "success",
+          "included_files": 14,
+          "excluded_files": 1,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Public Pages deployment is not approved; this portal remains a draft pull-request preview.",
+      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment. Preview generated 14 source-linked pages, 1 exclusions and 0 generator warnings."
     },
     {
       "repository_id": "github:1501563398",
@@ -2230,14 +2248,23 @@
       "default_branch": "main",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T08:04:00Z",
+      "evidence": [
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/Procedures-Playbooks-Library/actions/runs/51541598981",
+          "status": "success",
+          "included_files": 8,
+          "excluded_files": 0,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Public Pages deployment is not approved; this portal remains a draft pull-request preview.",
+      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment. Preview generated 8 source-linked pages, 0 exclusions and 0 generator warnings."
     },
     {
       "repository_id": "github:1436313589",
@@ -2365,14 +2392,23 @@
       "default_branch": "main",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T08:04:00Z",
+      "evidence": [
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/records-search-engine/actions/runs/51541603903",
+          "status": "success",
+          "included_files": 15,
+          "excluded_files": 1,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Public Pages deployment is not approved; this portal remains a draft pull-request preview.",
+      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment. Preview generated 15 source-linked pages, 1 exclusions and 0 generator warnings."
     },
     {
       "repository_id": "github:1501606606",
@@ -2694,14 +2730,23 @@
       "default_branch": "main",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T08:04:00Z",
+      "evidence": [
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/Textbook-Library/actions/runs/51541607775",
+          "status": "success",
+          "included_files": 56,
+          "excluded_files": 1,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Public Pages deployment is not approved; this portal remains a draft pull-request preview.",
+      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment. Preview generated 56 source-linked pages, 1 exclusions and 0 generator warnings."
     },
     {
       "repository_id": "github:1252030437",
