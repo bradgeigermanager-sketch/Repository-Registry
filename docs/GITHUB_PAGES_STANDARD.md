@@ -130,3 +130,8 @@ The root page is the hub; individual features should have stable subpaths such a
 Adopt first in repositories with an existing or planned user-facing site. Each repository keeps its own site URL and project-specific navigation. The Repository Registry provides the owner-wide central hub and directory linking to those sites; it is a navigation layer, not a mandatory central hosting dependency. The hub should be the default starting point, while project portals remain independently deployable.
 
 Recommended initial candidates include Repository-Registry, State-Machine-and-Heuristics-Rules-Engine, canonical-process-library, Nexus-Contextual-Knowledge-Graph-Engine and Support-Opportunity-Atlas. Their actual Pages configuration and deployment status must be verified individually; this standard does not assert that each is currently deployed.
+
+
+## 12. Publication operations registry
+
+The Registry maintains a machine-readable operations record at `registry/sites/publication-operations.json`, validated against `schemas/publication-operations.schema.json`, and rendered at `/operations/`. For each project it separates intended destination and planned sections from observed workflow configuration, Pages source settings, deployment run evidence, HTTP checks and blockers. Unknown configuration must remain `unknown`; it must not be interpreted as absent or successful. The `live_verified` state requires a successful deployment run, a public HTTP availability check and a verification timestamp. The dashboard is a status ledger, not an automatic assertion that deployment is configured.
