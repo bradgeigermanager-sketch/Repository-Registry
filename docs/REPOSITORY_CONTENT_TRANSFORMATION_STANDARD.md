@@ -172,7 +172,7 @@ python scripts/plan_repository_portal_adoption.py \
   --output /tmp/portal-adoption-batch-001.json
 ```
 
-The plan is a work queue, not a bootstrap command: it does not modify repositories, create pull requests, merge changes or deploy sites. Each selected repository must be inspected individually—including existing Pages workflows, source structure and publication risks—before a repository-specific preview PR is prepared. Advance the offset only after recording outcomes for the preceding batch. Private, archived, blocked, already-assessed or incomplete records are not silently forced into the batch.
+The plan is a work queue, not a bootstrap command: it does not modify repositories, create pull requests, merge changes or deploy sites. Opaque or punctuation-only repository slugs are routed to manual triage rather than automatically queued. Each selected repository must be inspected individually—including existing Pages workflows, source structure and publication risks—before a repository-specific preview PR is prepared. Advance the offset only after recording outcomes for the preceding batch. Private, archived, blocked, already-assessed or incomplete records are not silently forced into the batch.
 
 ## 10. Rollout sequence
 
