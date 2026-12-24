@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "repository-pages-directory",
+  "title": "Repository Pages Directory",
+  "description": "Owner-wide directory of project-specific GitHub Pages sites and planned portal destinations.",
+  "policy": {
+    "status_values": [
+      "live_verified",
+      "configured_unverified",
+      "planned",
+      "not_applicable"
+    ],
+    "url_semantics": "A predictable GitHub Pages URL is a destination candidate until an actual successful deployment and HTTP availability are verified.",
+    "owner": "bradgeigermanager-sketch"
+  },
+  "sites": [
+    {
+      "site_id": "repository-registry",
+      "name": "Repository Registry",
+      "repository": "bradgeigermanager-sketch/Repository-Registry",
+      "url": "https://bradgeigermanager-sketch.github.io/Repository-Registry/",
+      "status": "configured_unverified",
+      "category": "central_hub",
+      "description": "Owner-wide directory, software resources, methods, capabilities, publication provenance and cross-project navigation.",
+      "features": [
+        "Repository directory",
+        "Software and computational resources",
+        "Methods and capabilities",
+        "Pages publication registry"
+      ]
+    },
+    {
+      "site_id": "state-machine-engine",
+      "name": "State Machine & Heuristics Engine",
+      "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "url": "https://bradgeigermanager-sketch.github.io/State-Machine-and-Heuristics-Rules-Engine/",
+      "status": "planned",
+      "category": "workflow_systems",
+      "description": "State-machine paradigms, workflow generator, orchestration procedures, adapters and execution governance.",
+      "features": [
+        "State machine explorer",
+        "Workflow generator",
+        "Procedure and template library"
+      ]
+    },
+    {
+      "site_id": "canonical-process-library",
+      "name": "Canonical Process Library",
+      "repository": "bradgeigermanager-sketch/canonical-process-library",
+      "url": "https://bradgeigermanager-sketch.github.io/canonical-process-library/",
+      "status": "planned",
+      "category": "knowledge_libraries",
+      "description": "Reusable canonical processes, subprocesses, templates, structured artifacts and provenance.",
+      "features": [
+        "Process catalogue",
+        "Workflow templates",
+        "Process relationships"
+      ]
+    },
+    {
+      "site_id": "nexus-knowledge-graph",
+      "name": "Nexus Contextual Knowledge Graph Engine",
+      "repository": "bradgeigermanager-sketch/Nexus-Contextual-Knowledge-Graph-Engine",
+      "url": "https://bradgeigermanager-sketch.github.io/Nexus-Contextual-Knowledge-Graph-Engine/",
+      "status": "planned",
+      "category": "explorers",
+      "description": "Interactive knowledge graph, entities, relationships, evidence and cross-project connections.",
+      "features": [
+        "Graph explorer",
+        "Entity and relationship browser",
+        "Evidence navigation"
+      ]
+    },
+    {
+      "site_id": "support-opportunity-atlas",
+      "name": "Support Opportunity Atlas",
+      "repository": "bradgeigermanager-sketch/Support-Opportunity-Atlas",
+      "url": "https://bradgeigermanager-sketch.github.io/Support-Opportunity-Atlas/",
+      "status": "planned",
+      "category": "discovery_portals",
+      "description": "Opportunity and support-program discovery, classification and navigation.",
+      "features": [
+        "Opportunity discovery",
+        "Program directory",
+        "Eligibility and source references"
+      ]
+    }
+  ]
+}
