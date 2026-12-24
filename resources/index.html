@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Searchable catalogue of software, computational tools, libraries, frameworks, methods and integrations in the Repository Registry.">
+<meta name="theme-color" content="#101827">
+<title>Software & Computational Resources | Repository Registry</title>
+<style>
+:root{color-scheme:light;--ink:#182230;--muted:#596779;--line:#dce3eb;--paper:#f5f7fa;--card:#fff;--accent:#176b87;--accent2:#dceff4;--warn:#805b17}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}a{color:var(--accent)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e2a93b;outline-offset:2px}
+header{background:#101827;color:#fff;padding:42px max(22px,calc((100vw - 1180px)/2)) 34px}header a{color:#a8dce9}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.76rem;color:#a8dce9;font-weight:700}h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.08;margin:.55rem 0 1rem;max-width:850px}header p{max-width:780px;color:#d4dde8;margin:0}.wrap{max-width:1180px;margin:auto;padding:26px 22px 64px}.toolbar{display:grid;grid-template-columns:minmax(220px,2fr) minmax(170px,1fr) minmax(170px,1fr);gap:12px;margin:4px 0 20px}.field{display:flex;flex-direction:column;gap:5px;font-size:.84rem;font-weight:650}.field input,.field select{width:100%;padding:12px;border:1px solid #c8d2de;border-radius:9px;background:white;color:var(--ink);font:inherit}.stats{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 22px}.stat{background:white;border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:130px}.stat strong{display:block;font-size:1.35rem}.stat span{font-size:.8rem;color:var(--muted)}.notice{background:#fff8e8;border:1px solid #ead7a8;color:#5f4a20;padding:13px 16px;border-radius:10px;margin:0 0 20px;font-size:.9rem}.sectionhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:22px 0 12px}.sectionhead h2{font-size:1.25rem;margin:0}.sectionhead p{margin:0;color:var(--muted);font-size:.88rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:17px;display:flex;flex-direction:column;gap:10px;min-width:0}.card h3{font-size:1.08rem;line-height:1.3;margin:0}.kicker{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:700}.card p{margin:0;color:#39485a;font-size:.92rem}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{background:#edf2f6;color:#34465a;border-radius:999px;padding:3px 9px;font-size:.75rem}.card .links{display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:4px;font-size:.88rem;font-weight:650}.meta{font-size:.82rem;color:var(--muted)}details{border-top:1px solid var(--line);padding-top:9px}summary{cursor:pointer;color:var(--accent);font-weight:650;font-size:.88rem}dl{display:grid;grid-template-columns:125px 1fr;gap:6px 12px;font-size:.83rem;margin:12px 0 0}dt{color:var(--muted);font-weight:650}dd{margin:0;overflow-wrap:anywhere}.empty{background:#fff;border:1px dashed #b8c5d2;border-radius:12px;padding:28px;text-align:center;color:var(--muted);grid-column:1/-1}.footer{border-top:1px solid var(--line);margin-top:34px;padding-top:18px;color:var(--muted);font-size:.85rem}.error{background:#fff0f0;border:1px solid #e6bcbc;color:#7b2929;padding:16px;border-radius:10px}
+@media(max-width:700px){.toolbar{grid-template-columns:1fr}.sectionhead{display:block}.sectionhead p{margin-top:4px}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:8px}}
+.hubnav{padding:10px max(22px,calc((100vw - 1180px)/2));background:#e9eef4;border-bottom:1px solid #dce3eb;font-size:.88rem}.hubnav a{font-weight:700;text-decoration:none}.hubnav span{padding:0 9px;color:#738196}
+</style>
+</head>
+<body>
+<nav class="hubnav"><a href="../">Repository Hub</a><span aria-hidden="true">›</span><strong>Software & Computational Resources</strong></nav>
+<header><div class="eyebrow"><a href="../">Repository Hub</a> · Public resource explorer</div><h1>Software & Computational Resources</h1><p>Discover software, statistical tools, libraries, frameworks and methods that can contribute to reusable workflows across the repository ecosystem. This portal starts with the U.S. Census Bureau software collection and will expand through the canonical resource registry.</p></header>
+<main class="wrap">
+<div class="stats" aria-live="polite"><div class="stat"><strong id="count">—</strong><span>resources in view</span></div><div class="stat"><strong id="domains">—</strong><span>distinct domains</span></div><div class="stat"><strong id="sources">—</strong><span>catalogue collections</span></div></div>
+<div class="notice"><strong>Evaluation status:</strong> Catalogue inclusion is not endorsement or validation. Verify licensing, source authenticity, current maintenance, platform compatibility, dependencies, security and methodology before adopting or executing any resource. Unknown information is intentionally shown as unknown.</div>
+<div class="toolbar" role="search">
+<label class="field">Search resources<input id="q" type="search" placeholder="Name, capability, domain, description…" autocomplete="off"></label>
+<label class="field">Domain<select id="domain"><option value="">All domains</option></select></label>
+<label class="field">Resource type<select id="type"><option value="">All resource types</option></select></label>
+</div>
+<div class="sectionhead"><h2>Resource catalogue</h2><p id="result-note">Loading canonical registry data…</p></div>
+<section id="cards" class="grid" aria-live="polite"><div class="empty">Loading resources from the canonical JSON catalogue…</div></section>
+<div class="sectionhead"><h2>Methods & analytical procedures</h2><p>Method summaries, assumptions to review and supporting resources</p></div>
+<div class="toolbar" style="grid-template-columns:minmax(220px,1fr)"><label class="field">Search methods<input id="method-q" type="search" placeholder="Method, assumption, capability…"></label></div>
+<div id="capability-list" class="chips" aria-label="Filter methods by capability"><span class="meta">Loading capability taxonomy…</span></div>
+<p id="method-note" class="meta" aria-live="polite">Loading method catalogue…</p>
+<section id="methods" class="grid" aria-live="polite"><div class="empty">Loading methods…</div></section>
+<div class="sectionhead"><h2>Capability taxonomy</h2><p>Stable task-oriented concepts that connect requirements to methods and resources</p></div>
+<section id="capabilities" class="grid" aria-live="polite"><div class="empty">Loading capabilities…</div></section>
+<div class="footer"><p><strong>Data and governance</strong></p><p>Records are maintained in the <a href="../registry/resources/census-bureau-software.json">machine-readable catalogue</a> and validated against the <a href="../schemas/software-resource.schema.json">resource schema</a>. Read the <a href="../docs/SOFTWARE_RESOURCE_CATALOG.md">catalogue documentation</a> for collection scope, adoption checks and update procedures.</p><p>Initial collection: <a href="https://www.census.gov/data/software.html" target="_blank" rel="noopener noreferrer">U.S. Census Bureau — Software to Download</a>. Source descriptions and release details should be checked against the publisher before use.</p><p>Repository: <a href="https://github.com/bradgeigermanager-sketch/Repository-Registry">bradgeigermanager-sketch/Repository-Registry</a>.</p></div>
+</main>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id);let records=[];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const human=s=>String(s??'').replace(/[_-]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+function options(id,values){const el=$(id),old=el.value;el.innerHTML='<option value="">All '+(id==='domain'?'domains':'resource types')+'</option>'+values.sort().map(v=>'<option value="'+esc(v)+'">'+esc(human(v))+'</option>').join('');el.value=old}
+function render(){
+ const q=$('q').value.trim().toLowerCase(),d=$('domain').value,t=$('type').value;
+ const filtered=records.filter(r=>{const hay=[r.name,r.acronym,r.summary,r.resource_id,...(r.domains||[]),...(r.capabilities||[]),...(r.platforms||[])].join(' ').toLowerCase();return(!q||hay.includes(q))&&(!d||(r.domains||[]).includes(d))&&(!t||r.resource_type===t)});
+ $('count').textContent=filtered.length;$('result-note').textContent='Showing '+filtered.length+' of '+records.length+' resources';
+ $('cards').innerHTML=filtered.length?filtered.map(r=>'<article class="card"><div class="kicker">'+esc(human(r.resource_type))+'</div><h3>'+esc(r.name)+'</h3><div class="meta">'+esc(r.acronym||r.resource_id)+' · '+esc(r.source_displayed_release||'Release information not recorded')+'</div><p>'+esc(r.summary)+'</p><div class="chips">'+(r.domains||[]).slice(0,5).map(x=>'<span class="chip">'+esc(human(x))+'</span>').join('')+'</div><details><summary>Capabilities, platforms & status</summary><dl><dt>Capabilities</dt><dd>'+esc((r.capabilities||[]).map(human).join(', ')||'Not recorded')+'</dd><dt>Platforms</dt><dd>'+esc((r.platforms||[]).join(', ')||'Not established')+'</dd><dt>Dependencies</dt><dd>'+esc((r.dependencies_or_companions||[]).join(', ')||'Not recorded')+'</dd><dt>License</dt><dd>'+esc(human(r.license_status||'unknown'))+'</dd><dt>Maintenance</dt><dd>'+esc(r.maintenance_status||'Not established')+'</dd><dt>Validation</dt><dd>'+esc(human(r.validation_status||'not evaluated'))+'</dd><dt>Resource ID</dt><dd>'+esc(r.resource_id)+'</dd></dl></details><div class="links"><a href="'+esc(r.source_url)+'" target="_blank" rel="noopener noreferrer">Publisher details ↗</a><a href="'+esc(r.source_index_url)+'" target="_blank" rel="noopener noreferrer">Source collection ↗</a></div></article>').join(''):'<div class="empty">No resources match these filters. Try a broader search or clear a filter.</div>';
+}
+async function init(){try{const response=await fetch('../registry/resources/census-bureau-software.json',{cache:'no-store'});if(!response.ok)throw new Error('Catalogue request returned HTTP '+response.status);const data=await response.json();if(!Array.isArray(data.records))throw new Error('Catalogue format is missing its records array');records=data.records;options('domain',[...new Set(records.flatMap(r=>r.domains||[]))]);options('type',[...new Set(records.map(r=>r.resource_type).filter(Boolean))]);$('domains').textContent=new Set(records.flatMap(r=>r.domains||[])).size;$('sources').textContent='1';render()}catch(e){$('result-note').textContent='Catalogue unavailable';$('cards').innerHTML='<div class="error"><strong>Could not load the resource catalogue.</strong><br>'+esc(e.message)+'<br>Open the <a href="../registry/resources/census-bureau-software.json">catalogue JSON</a> directly or try again after deployment.</div>';$('count').textContent='0'}}
+['q','domain','type'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',render));init();
+})();
+</script>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const human=s=>String(s??'').replace(/[._-]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+let methods=[],caps=[],resources=[],activeCapability='';
+async function json(path){const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw new Error(path+' returned HTTP '+r.status);return r.json()}
+function renderMethods(){
+ const q=$('method-q').value.trim().toLowerCase();
+ const rows=methods.filter(m=>(!activeCapability||m.capabilities.includes(activeCapability))&&(!q||[m.name,m.summary,m.method_id,...m.domains,...m.capabilities,...m.assumptions_to_review].join(' ').toLowerCase().includes(q)));
+ $('method-note').textContent='Showing '+rows.length+' of '+methods.length+' methods'+(activeCapability?' · filtered by '+human(activeCapability):'');
+ $('methods').innerHTML=rows.length?rows.map(m=>'<article class="card"><div class="kicker">Method · '+esc(m.evidence_status)+'</div><h3>'+esc(m.name)+'</h3><p>'+esc(m.summary)+'</p><div class="chips">'+m.capabilities.map(c=>'<button type="button" class="chip" data-method-cap="'+esc(c)+'">'+esc(human(c))+'</button>').join('')+'</div><details><summary>Assumptions and supporting resources</summary><dl><dt>Assumptions to review</dt><dd><ul>'+m.assumptions_to_review.map(a=>'<li>'+esc(a)+'</li>').join('')+'</ul></dd><dt>Supporting resources</dt><dd>'+m.resource_ids.map(id=>{const r=resources.find(x=>x.resource_id===id);return r?'<a href="'+esc(r.source_url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.name)+'</a>':'<span>'+esc(id)+' (resource record unresolved)</span>'}).join('<br>')+'</dd><dt>Method ID</dt><dd>'+esc(m.method_id)+'</dd></dl></details></article>').join(''):'<div class="empty">No methods match this search or capability.</div>';
+ $('methods').querySelectorAll('[data-method-cap]').forEach(b=>b.addEventListener('click',()=>{activeCapability=b.dataset.methodCap;renderCapabilityFilters();renderMethods()}));
+}
+function renderCapabilityFilters(){
+ $('capability-list').innerHTML='<button type="button" class="chip" data-cap-filter="">All capabilities</button>'+caps.map(c=>'<button type="button" class="chip" data-cap-filter="'+esc(c.capability_id)+'">'+esc(c.label)+'</button>').join('');
+ $('capability-list').querySelectorAll('[data-cap-filter]').forEach(b=>{if(b.dataset.capFilter===activeCapability)b.setAttribute('aria-pressed','true');b.addEventListener('click',()=>{activeCapability=b.dataset.capFilter;renderCapabilityFilters();renderMethods()})});
+}
+async function init(){
+ try{
+  const [tax,cat,res]=await Promise.all([json('../registry/taxonomy/capabilities.json'),json('../registry/methods/method-catalog.json'),json('../registry/resources/census-bureau-software.json')]);
+  caps=tax.capabilities;methods=cat.methods;resources=res.records;
+  renderCapabilityFilters();renderMethods();$('method-q').addEventListener('input',renderMethods);
+  $('capabilities').innerHTML=caps.map(c=>'<article class="card"><div class="kicker">Capability · '+esc(c.capability_id)+'</div><h3>'+esc(c.label)+'</h3><p>'+esc(c.definition)+'</p><div class="meta">'+methods.filter(m=>m.capabilities.includes(c.capability_id)).length+' linked method(s) in the current catalogue</div><div class="links"><a href="#" data-open-cap="'+esc(c.capability_id)+'">Explore linked methods</a></div></article>').join('');
+  $('capabilities').querySelectorAll('[data-open-cap]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();activeCapability=a.dataset.openCap;renderCapabilityFilters();renderMethods();$('methods').scrollIntoView({behavior:'smooth',block:'start'})}));
+ }catch(e){$('method-note').textContent='Method and capability data unavailable';$('methods').innerHTML='<div class="error">'+esc(e.message)+'</div>';$('capabilities').innerHTML='<div class="error">Check the taxonomy and method catalogue JSON files.</div>'}
+}
+init();
+})();
+</script>
+</body></html>
