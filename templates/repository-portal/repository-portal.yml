@@ -4,13 +4,7 @@ name: Build repository content portal
 
 on:
   push:
-    branches: [main]
-    paths:
-      - "**"
-      - ".repository-portal.yml"
-      - ".github/workflows/repository-portal.yml"
   pull_request:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -42,7 +36,7 @@ jobs:
           if-no-files-found: error
 
   deploy:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     permissions:
