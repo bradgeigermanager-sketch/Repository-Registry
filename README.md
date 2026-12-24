@@ -33,6 +33,19 @@ The Software & Computational Resources portal is designed for GitHub Pages:
 
 The site reads catalogue JSON directly; it does not maintain a duplicate hard-coded inventory. Deployment is configured through `.github/workflows/pages.yml`. Set repository Settings → Pages → Build and deployment → Source to **GitHub Actions** if this is not already configured.
 
+## Generated repository reading portal
+
+The Registry Pages build now includes a generated, searchable, source-linked reading portal for this repository at `repository/`. It renders Markdown safely, exposes text artifacts as escaped source, provides content-type navigation, and records source commit, file hashes, exclusions and warnings.
+
+- [Repository content transformation standard](docs/REPOSITORY_CONTENT_TRANSFORMATION_STANDARD.md)
+- Generator: `scripts/build_repository_portal.py`
+- Repository-specific curation: `.repository-portal.yml`
+- Reusable workflow and metadata templates: `templates/repository-portal/`
+- Owner-wide adoption ledger: [registry/sites/repository-portal-adoption.json](registry/sites/repository-portal-adoption.json)
+- Adoption ledger schema: [schemas/repository-portal-adoption.schema.json](schemas/repository-portal-adoption.schema.json)
+
+The owner-wide ledger currently tracks 195 inventoried repositories as `not_assessed`. This means every repository is in scope for assessment; it does not mean every repository is safe or approved for public publication. Public deployment requires a separate repository-specific review.
+
 ## Repository-owned GitHub Pages standard
 
 Each project should own and deploy its own public site from its `main` branch. A site may assemble selected content from other repositories or draft branches, but only through an explicit publication manifest that pins source commits, verifies file hashes, and records provenance. Pull requests validate builds without deploying production.
