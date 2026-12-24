@@ -1,0 +1,67 @@
+# Copy to .github/workflows/repository-portal.yml in a target repository.
+# This template builds a preview for pull requests and deploys only from main.
+name: Build repository content portal
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**"
+      - ".repository-portal.yml"
+      - ".github/workflows/repository-portal.yml"
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: repository-portal-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install renderer
+        run: python -m pip install "Markdown>=3.6,<4"
+      - name: Build portal
+        run: python scripts/build_repository_portal.py --source . --output _site
+      - name: Upload preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: repository-portal-preview
+          path: _site/
+          if-no-files-found: error
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Download built portal
+        uses: actions/download-artifact@v4
+        with:
+          name: repository-portal-preview
+          path: _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
