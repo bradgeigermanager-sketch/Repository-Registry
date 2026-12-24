@@ -15,10 +15,10 @@
     "inventory_snapshot": "registry/inventory/snapshots/2026-12-24-owner-inventory.json"
   },
   "counts": {
-    "not_assessed": 194,
+    "not_assessed": 193,
     "eligible": 0,
     "configured": 0,
-    "preview_validated": 1,
+    "preview_validated": 2,
     "publication_review_required": 0,
     "published_verified": 0,
     "blocked": 0,
@@ -1636,14 +1636,28 @@
       "default_branch": "main",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T02:35:15Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/Memory-City/pull/2",
+          "head_commit": "6839d3e2be51b12dc3b4d126a2a0baef6adf57db"
+        },
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/Memory-City/actions/runs/51492740179",
+          "status": "success",
+          "included_files": 104,
+          "excluded_files": 0,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Public Pages deployment is not approved; GitHub Pages is currently disabled for this repository.",
+      "notes": "Preview-only pilot for a flat source collection with numbered code filenames. Curated titles were assigned from inspected file headers; 104 source-linked pages generated, 0 exclusions and 0 warnings. No production deployment job is configured."
     },
     {
       "repository_id": "github:1251963555",
