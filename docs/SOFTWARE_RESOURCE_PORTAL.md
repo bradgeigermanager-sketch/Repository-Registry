@@ -2,15 +2,17 @@
 
 ## Preview
 
-The portal is the repository root site and is intended to publish at:
+The resource explorer is a dedicated subpage of the Repository Registry hub and is intended to publish at:
 
-https://bradgeigermanager-sketch.github.io/Repository-Registry/
+https://bradgeigermanager-sketch.github.io/Repository-Registry/resources/
 
 It reads canonical JSON at runtime; records are not duplicated in HTML:
 
 - `registry/resources/` — software and computational resource collections.
 - `registry/taxonomy/capabilities.json` — stable, task-oriented capability identifiers.
 - `registry/methods/method-catalog.json` — method summaries, capability links, assumptions and supporting resource IDs.
+
+Return to the [Repository Hub](../).
 
 ## Features in this first release
 
