@@ -1,0 +1,57 @@
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+GENERATOR = ROOT / "scripts" / "build_repository_portal.py"
+
+
+def test_portal_generator_builds_source_linked_browseable_site(tmp_path):
+    source = tmp_path / "sample-repo"
+    output = tmp_path / "generated-site"
+    (source / "docs" / "procedures").mkdir(parents=True)
+    (source / "README.md").write_text("# Sample\n\nWelcome **reader**.\n", encoding="utf-8")
+    (source / "docs" / "procedures" / "deploy.md").write_text(
+        "# Deployment\n\n1. Validate.\n2. Publish.\n", encoding="utf-8"
+    )
+    (source / "src").mkdir()
+    (source / "src" / "example.py").write_text("print('not executed')\n", encoding="utf-8")
+    (source / ".repository-portal.yml").write_text(
+        "version: 1\nrepository: owner/sample-repo\n"
+        "title: Sample Portal\nstart_here:\n  - README.md\n"
+        "overrides:\n  \"docs/procedures/**\":\n"
+        "    category: procedure\n    tags: [operations]\n"
+        "exclude:\n  - \"private/**\"\n", encoding="utf-8"
+    )
+    (source / "private").mkdir()
+    (source / "private" / "internal.md").write_text("not public", encoding="utf-8")
+
+    subprocess.run(
+        [sys.executable, str(GENERATOR), "--source", str(source), "--output", str(output)],
+        check=True,
+    )
+
+    manifest = json.loads((output / "repository-portal-manifest.json").read_text(encoding="utf-8"))
+    assert manifest["included_count"] == 3
+    assert manifest["commit"] is None
+    assert any(x["path"] == "private/internal.md" for x in manifest["exclusions"])
+    procedure = next(x for x in manifest["files"] if x["path"].endswith("deploy.md"))
+    assert procedure["category"] == "procedure"
+    assert procedure["classification_basis"] == "explicit_override"
+    rendered = (output / procedure["portal_path"]).read_text(encoding="utf-8")
+    assert "href=\"../../assets/portal.css\"" in rendered
+    assert "View original source at commit unknown" in rendered
+    assert "Deployment" in rendered
+    assert (output / "browse" / "catalogue.json").exists()
+    assert (output / "assets" / "portal.js").exists()
+
+
+def test_portal_markdown_sanitizes_active_html():
+    sys.path.insert(0, str(ROOT))
+    from scripts.build_repository_portal import markdown_html
+
+    rendered = markdown_html("# Safe\n\n<script>alert(1)</script>\n\n**bold**")
+    assert "<h1>Safe</h1>" in rendered
+    assert "<strong>bold</strong>" in rendered
+    assert "<script>" not in rendered
