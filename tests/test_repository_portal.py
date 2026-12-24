@@ -35,6 +35,8 @@ def test_portal_generator_builds_source_linked_browseable_site(tmp_path):
     manifest = json.loads((output / "repository-portal-manifest.json").read_text(encoding="utf-8"))
     assert manifest["included_count"] == 3
     assert manifest["commit"] is None
+    readme_record = next(x for x in manifest["files"] if x["path"] == "README.md")
+    assert readme_record["title"] == "Project Introduction"
     assert any(x["path"] == "private/internal.md" for x in manifest["exclusions"])
     procedure = next(x for x in manifest["files"] if x["path"].endswith("deploy.md"))
     assert procedure["category"] == "procedure"
