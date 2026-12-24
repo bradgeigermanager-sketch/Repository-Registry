@@ -86,6 +86,23 @@
         "Program directory",
         "Eligibility and source references"
       ]
+    },
+    {
+      "site_id": "research-papers-reading-room",
+      "name": "Research Papers — Digital Reading Room",
+      "repository": "bradgeigermanager-sketch/Research-Papers",
+      "url": "https://bradgeigermanager-sketch.github.io/Research-Papers/",
+      "status": "planned",
+      "category": "research_libraries",
+      "description": "Searchable, accessible reading room for research papers, PDFs, technical documents, LaTeX, code and supporting artifacts, with document-level provenance and original-file access.",
+      "features": [
+        "86 PDF documents indexed",
+        "202 readable text and source files",
+        "Embedded PDF reading",
+        "Search and file-type filters",
+        "Source revision and blob provenance",
+        "Original files preserved"
+      ]
     }
   ]
 }
