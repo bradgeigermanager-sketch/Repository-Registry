@@ -63,9 +63,12 @@ registry/
   registry.json
   inventory/
     snapshots/
+      2026-12-24-owner-inventory.json
       2026-12-18-initial.json
   artifacts/
     research-papers-index.json
+repositories/
+  index.html
 schemas/
   registry.schema.json
   inventory-snapshot.schema.json
