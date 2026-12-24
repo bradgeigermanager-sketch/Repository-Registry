@@ -157,8 +157,9 @@ def main() -> int:
     config = load_config(root)
     explicit_excludes = config.get("exclude", [])
     overrides = config.get("overrides", {})
-    if not isinstance(explicit_excludes, list) or not isinstance(overrides, dict):
-        raise ValueError("exclude must be a list and overrides must be a mapping")
+    titles = config.get("titles", {})
+    if not isinstance(explicit_excludes, list) or not isinstance(overrides, dict) or not isinstance(titles, dict):
+        raise ValueError("exclude must be a list; overrides and titles must be mappings")
 
     commit = run_git(root, "rev-parse", "HEAD")
     branch = run_git(root, "branch", "--show-current")
@@ -213,6 +214,9 @@ def main() -> int:
                 continue
             digest = hashlib.sha256(raw).hexdigest()
             category, tags, basis = classify(rel, overrides)
+            display_title = titles.get(rel, safe_title(rel))
+            if not isinstance(display_title, str) or not display_title.strip():
+                raise ValueError(f"Portal title for {rel} must be a non-empty string")
             source_link = source_url(remote, branch, commit, rel)
             target_rel = "content/" + quote(rel, safe="/") + ".html"
             target = output / target_rel
@@ -226,13 +230,13 @@ def main() -> int:
                 display = f'<pre class="source"><code class="language-{html.escape(language)}">{html.escape(text)}</code></pre>'
             source_anchor = f'<p class="source-link"><a href="{html.escape(source_link, quote=True)}">View original source at commit {html.escape(commit[:12] or "unknown")}</a></p>' if source_link else ""
             body = f"""<p class="eyebrow">{html.escape(category.replace("_", " ").title())}</p>
-<h1>{html.escape(safe_title(rel))}</h1><p class="path">{html.escape(rel)}</p>{source_anchor}{display}
+<h1>{html.escape(display_title)}</h1><p class="path">{html.escape(rel)}</p>{source_anchor}{display}
 <p class="provenance">SHA-256: <code>{digest}</code> · {size:,} bytes · classification: {html.escape(basis)}</p>"""
             base_depth = len(PurePosixPath(target_rel).parts) - 1
             base_path = "/".join([".."] * base_depth) or "."
-            target.write_text(page(safe_title(rel), body, base_path), encoding="utf-8")
+            target.write_text(page(display_title, body, base_path), encoding="utf-8")
             records.append({
-                "path": rel, "title": safe_title(rel), "category": category,
+                "path": rel, "title": display_title, "category": category,
                 "tags": tags, "classification_basis": basis, "size_bytes": size,
                 "sha256": digest, "rendered_as": "markdown" if is_markdown else "escaped_text",
                 "portal_path": target_rel, "source_url": source_link
