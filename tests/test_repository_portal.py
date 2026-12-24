@@ -55,3 +55,17 @@ def test_portal_markdown_sanitizes_active_html():
     assert "<h1>Safe</h1>" in rendered
     assert "<strong>bold</strong>" in rendered
     assert "<script>" not in rendered
+
+
+def test_owner_wide_portal_adoption_ledger_matches_inventory():
+    from jsonschema import Draft202012Validator
+
+    ledger = json.loads((ROOT / "registry/sites/repository-portal-adoption.json").read_text(encoding="utf-8"))
+    schema = json.loads((ROOT / "schemas/repository-portal-adoption.schema.json").read_text(encoding="utf-8"))
+    errors = list(Draft202012Validator(schema).iter_errors(ledger))
+    assert not errors
+    assert ledger["inventory_scope"]["repository_count"] == 195
+    assert len(ledger["repositories"]) == 195
+    assert ledger["counts"]["not_assessed"] == 195
+    assert all(item["status"] == "not_assessed" for item in ledger["repositories"])
+    assert all(item["public_deployment_approved"] is False for item in ledger["repositories"])
