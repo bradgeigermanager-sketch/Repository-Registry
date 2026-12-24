@@ -309,6 +309,31 @@
       ],
       "status": "scratchpad_only",
       "speculative": true
+    },
+    {
+      "idea_id": "IDEA-REG-2026-12-23-001",
+      "created_at": "2026-12-23T17:36:49-07:00",
+      "origin": "RUN-REG-2026-12-23-001 coordinated review",
+      "source_refs": [
+        "EV-REG-2026-12-23-005",
+        "REV-RP-2026-12-18-01"
+      ],
+      "affected_projects": [
+        "Research-Papers",
+        "State-Machine-and-Heuristics-Rules-Engine",
+        "Repository-Registry"
+      ],
+      "idea": "Keep the Bayesian belief-state extension from Informant_Handler_Game as a speculative candidate only; do not allow it to override deterministic policy or authorization until priors, likelihoods, observation model and posterior updates are fully specified and independently validated.",
+      "confidence": "high",
+      "maturity": "scope_boundary",
+      "validation_needed": [
+        "Review full LaTeX source and equations in a future batch",
+        "Reproduce numerical examples",
+        "Specify belief-update model and test calibration/simulation",
+        "Check source licensing and attribution before reuse"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
     }
   ]
 }
