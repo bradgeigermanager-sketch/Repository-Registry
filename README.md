@@ -10,7 +10,7 @@ The registry tracks repositories, components and artifacts, repository relations
 
 - The repository was initially empty.
 - The first inventory includes owner-filtered GitHub repository records plus individually confirmed records for known projects.
-- The connected repository-list operation returned 100 owner-filtered records at offset 0 and none at offset 100. A separate owner-scoped GitHub search returned 191 public repositories (100 on page 1, 91 on page 2, zero on page 3). The registry therefore has a 191-record public baseline, but private repository coverage and search-index completeness remain unverified; the inventory is explicitly **partial**.
+- The owner-filtered connected GitHub repository listing returned 195 repositories in one response (page size 250); an independent owner-scoped search cross-check returned the same 195 names (100 + 95 + 0). The canonical registry now contains 195 stable-ID records. The immutable snapshot is marked complete for the repositories visible to the connected account at observation time; all returned records reported public visibility. Semantic purpose/domain classification and repository review are still incomplete.
 - Research-Papers currently has 293 tracked files in its Git tree. The artifact index records paths, blob SHAs, formats, and sizes; this is an inventory, not a content review.
 
 ## Public portal
@@ -18,6 +18,7 @@ The registry tracks repositories, components and artifacts, repository relations
 The Repository Registry root site is the central navigation hub for the repository ecosystem. Its project directory links to independent project Pages sites and distinguishes verified, configured-but-unverified and planned destinations. The Software & Computational Resources explorer is a separate subpage:
 
 - Central hub: https://bradgeigermanager-sketch.github.io/Repository-Registry/
+- Owner-wide repository catalogue: `repositories/` (search, filter and inspect every inventory record)
 - Resource explorer: https://bradgeigermanager-sketch.github.io/Repository-Registry/resources/
 - Pages operations dashboard: `operations/` (configuration evidence, blockers and planned sections)
 - Structured Pages directory: [registry/sites/pages-directory.json](registry/sites/pages-directory.json)
@@ -31,6 +32,19 @@ The Software & Computational Resources portal is designed for GitHub Pages:
 - Canonical software catalogue: [registry/resources/census-bureau-software.json](registry/resources/census-bureau-software.json)
 
 The site reads catalogue JSON directly; it does not maintain a duplicate hard-coded inventory. Deployment is configured through `.github/workflows/pages.yml`. Set repository Settings → Pages → Build and deployment → Source to **GitHub Actions** if this is not already configured.
+
+## Generated repository reading portal
+
+The Registry Pages build now includes a generated, searchable, source-linked reading portal for this repository at `repository/`. It renders Markdown safely, exposes text artifacts as escaped source, provides content-type navigation, and records source commit, file hashes, exclusions and warnings.
+
+- [Repository content transformation standard](docs/REPOSITORY_CONTENT_TRANSFORMATION_STANDARD.md)
+- Generator: `scripts/build_repository_portal.py`
+- Repository-specific curation: `.repository-portal.yml`
+- Reusable workflow and metadata templates: `templates/repository-portal/`
+- Owner-wide adoption ledger: [registry/sites/repository-portal-adoption.json](registry/sites/repository-portal-adoption.json)
+- Adoption ledger schema: [schemas/repository-portal-adoption.schema.json](schemas/repository-portal-adoption.schema.json)
+
+The owner-wide ledger currently tracks 195 inventoried repositories as `not_assessed`. This means every repository is in scope for assessment; it does not mean every repository is safe or approved for public publication. Public deployment requires a separate repository-specific review.
 
 ## Repository-owned GitHub Pages standard
 
@@ -62,9 +76,12 @@ registry/
   registry.json
   inventory/
     snapshots/
+      2026-12-24-owner-inventory.json
       2026-12-18-initial.json
   artifacts/
     research-papers-index.json
+repositories/
+  index.html
 schemas/
   registry.schema.json
   inventory-snapshot.schema.json
@@ -92,12 +109,13 @@ pytest
 ## Design principles
 
 1. Stable IDs; repository names and URLs may change.
-2. Observed metadata is distinct from inferred classifications and user-confirmed intent.
-3. Inventory snapshots are additive and never silently overwritten.
-4. Missing metadata remains unknown; partial access is not completeness.
-5. Artifact records point to exact source paths and revisions; papers are not copied into the registry.
-6. Contribution candidates require source attribution, target fit, evidence/validation status, adaptation notes, and explicit disposition.
-7. Repository records, artifact records, relationships, reviews, and decisions have separate lifecycles.
+2. The owner-wide inventory is broader than the Pages directory; repositories without sites remain first-class records.
+3. Observed metadata is distinct from inferred classifications and user-confirmed intent.
+4. Inventory snapshots are additive and never silently overwritten.
+5. Missing metadata remains unknown; partial access is not completeness.
+6. Artifact records point to exact source paths and revisions; papers are not copied into the registry.
+7. Contribution candidates require source attribution, target fit, evidence/validation status, adaptation notes, and explicit disposition.
+8. Repository records, artifact records, relationships, reviews, and decisions have separate lifecycles.
 
 ## Review cadence
 

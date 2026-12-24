@@ -50,3 +50,18 @@ def test_component_ids_are_unique_and_references_resolve():
     for component in components:
         assert set(component["source_artifact_ids"]) <= artifact_ids
         assert set(component["potential_target_repository_ids"]) <= repo_ids
+
+
+def test_owner_inventory_snapshot_matches_canonical_repository_ids():
+    snapshot = read("registry/inventory/snapshots/2026-12-24-owner-inventory.json")
+    registry = read("registry/registry.json")
+    assert snapshot["completeness"] == "complete"
+    assert snapshot["returned_count"] == 195
+    assert len(snapshot["repositories"]) == 195
+    assert {r["repository_id"] for r in snapshot["repositories"]} == {
+        r["repository_id"] for r in registry["repositories"]
+    }
+
+def test_recently_reconciled_owner_repositories_are_present():
+    names = {r["name"] for r in read("registry/registry.json")["repositories"]}
+    assert {"legal-skills-open", "legal_eval", "ancestry-and-kinship-tools", "law-films-syllabus"} <= names

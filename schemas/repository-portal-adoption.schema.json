@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bradgeigermanager-sketch.github.io/Repository-Registry/schemas/repository-portal-adoption.schema.json",
+  "title": "Repository Portal Adoption Ledger",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "owner",
+    "policy",
+    "inventory_scope",
+    "counts",
+    "repositories"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "default_for_owner_repositories",
+        "assessment_required_for_every_repository",
+        "public_deployment_requires_separate_approval",
+        "private_content_must_not_be_published_publicly",
+        "rollout"
+      ],
+      "properties": {
+        "default_for_owner_repositories": {
+          "type": "boolean"
+        },
+        "assessment_required_for_every_repository": {
+          "type": "boolean"
+        },
+        "public_deployment_requires_separate_approval": {
+          "type": "boolean"
+        },
+        "private_content_must_not_be_published_publicly": {
+          "type": "boolean"
+        },
+        "rollout": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "inventory_scope": {
+      "type": "object",
+      "required": [
+        "source",
+        "repository_count"
+      ],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "repository_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "inventory_snapshot": {
+          "type": "string"
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "repositories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "repository_id",
+          "full_name",
+          "status",
+          "applicability",
+          "public_deployment_approved",
+          "evidence"
+        ],
+        "properties": {
+          "repository_id": {
+            "type": "string"
+          },
+          "full_name": {
+            "type": "string"
+          },
+          "default_branch": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "visibility": {
+            "type": "string"
+          },
+          "archived": {
+            "type": "boolean"
+          },
+          "status": {
+            "enum": [
+              "not_assessed",
+              "eligible",
+              "configured",
+              "preview_validated",
+              "publication_review_required",
+              "published_verified",
+              "blocked",
+              "not_applicable"
+            ]
+          },
+          "applicability": {
+            "enum": [
+              "pending_assessment",
+              "eligible",
+              "restricted",
+              "not_applicable"
+            ]
+          },
+          "public_deployment_approved": {
+            "type": "boolean"
+          },
+          "portal_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "assessed_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          },
+          "blocker": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false
+}
