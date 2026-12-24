@@ -86,6 +86,22 @@
         "Program directory",
         "Eligibility and source references"
       ]
+    },
+    {
+      "site_id": "friendly-world-history-knowledge-graph",
+      "name": "Friendly World History Knowledge Graph",
+      "repository": "bradgeigermanager-sketch/friendly-world-history-knowledge-graph",
+      "url": "https://bradgeigermanager-sketch.github.io/friendly-world-history-knowledge-graph/",
+      "status": "planned",
+      "category": "knowledge_graphs",
+      "description": "Evidence-aware, globally comparative historical knowledge graph connecting people, places, societies, events, revolutions, ideas, technologies, sources and processes.",
+      "features": [
+        "Interactive graph explorer",
+        "Historical timelines and geographic context",
+        "Claims, sources and provenance",
+        "Global coverage and research gaps",
+        "Comparative revolutions and social transformations"
+      ]
     }
   ]
 }
