@@ -19,7 +19,7 @@ def test_portal_generator_builds_source_linked_browseable_site(tmp_path):
     (source / "src" / "example.py").write_text("print('not executed')\n", encoding="utf-8")
     (source / ".repository-portal.yml").write_text(
         "version: 1\nrepository: owner/sample-repo\n"
-        "title: Sample Portal\nstart_here:\n  - README.md\n"
+        "title: Sample Portal\ntitles:\n  README.md: Project Introduction\nstart_here:\n  - README.md\n"
         "overrides:\n  \"docs/procedures/**\":\n"
         "    category: procedure\n    tags: [operations]\n"
         "exclude:\n  - \"private/**\"\n", encoding="utf-8"
