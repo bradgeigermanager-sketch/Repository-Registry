@@ -15,10 +15,10 @@
     "inventory_snapshot": "registry/inventory/snapshots/2026-12-24-owner-inventory.json"
   },
   "counts": {
-    "not_assessed": 193,
+    "not_assessed": 188,
     "eligible": 0,
     "configured": 0,
-    "preview_validated": 2,
+    "preview_validated": 7,
     "publication_review_required": 0,
     "published_verified": 0,
     "blocked": 0,
@@ -46,14 +46,28 @@
       "default_branch": "main",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T03:10:00Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/3-Personality-Archetypes/pull/1",
+          "head_commit": "b752056e4859b79f87f4cb21e7cbac92d52af2a5"
+        },
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/3-Personality-Archetypes/actions/runs/51498225950",
+          "status": "success",
+          "included_files": 7,
+          "excluded_files": 0,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Public Pages deployment is not approved; this portal remains a draft pull-request preview.",
+      "notes": "Repository-specific content assessment completed. Preview generated 7 source-linked pages, 0 exclusions and 0 warnings. Preview-only workflow; original source files preserved."
     },
     {
       "repository_id": "github:1239314898",
@@ -61,14 +75,28 @@
       "default_branch": "master",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T03:10:00Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/AAAI25-S5VH/pull/1",
+          "head_commit": "96fb700fb69be02ff1b3a14e34a8629483a4232d"
+        },
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/AAAI25-S5VH/actions/runs/51498338446",
+          "status": "success",
+          "included_files": 57,
+          "excluded_files": 31,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Public Pages deployment is not approved; this portal remains a draft pull-request preview.",
+      "notes": "Repository-specific content assessment completed. Preview generated 57 source-linked pages, 31 exclusions and 0 warnings. Preview-only workflow; original source files preserved."
     },
     {
       "repository_id": "github:1296983753",
@@ -76,14 +104,28 @@
       "default_branch": "main",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T03:10:00Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/Abductive-Intelligence-Analytical-Reasoning-Database/pull/1",
+          "head_commit": "bb6b9b1af9fee9d06e2bd2c874e86b272d7dece3"
+        },
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/Abductive-Intelligence-Analytical-Reasoning-Database/actions/runs/51498238275",
+          "status": "success",
+          "included_files": 10,
+          "excluded_files": 0,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Public Pages deployment is not approved; this portal remains a draft pull-request preview.",
+      "notes": "Repository-specific content assessment completed. Preview generated 10 source-linked pages, 0 exclusions and 0 warnings. Preview-only workflow; original source files preserved."
     },
     {
       "repository_id": "github:1436352158",
@@ -91,14 +133,28 @@
       "default_branch": "main",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T03:10:00Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/Access-Management-Procedures-and-Pseudocode/pull/1",
+          "head_commit": "4cd60e378e2f4d5f42cdfa791645d0ee9d28f17e"
+        },
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/Access-Management-Procedures-and-Pseudocode/actions/runs/51498243595",
+          "status": "success",
+          "included_files": 6,
+          "excluded_files": 0,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Public Pages deployment is not approved; this portal remains a draft pull-request preview.",
+      "notes": "Repository-specific content assessment completed. Preview generated 6 source-linked pages, 0 exclusions and 0 warnings. Preview-only workflow; original source files preserved."
     },
     {
       "repository_id": "github:1280935385",
@@ -106,14 +162,28 @@
       "default_branch": "main",
       "visibility": "public",
       "archived": false,
-      "status": "not_assessed",
-      "applicability": "pending_assessment",
+      "status": "preview_validated",
+      "applicability": "eligible",
       "public_deployment_approved": false,
       "portal_url": null,
-      "assessed_at": null,
-      "evidence": [],
-      "blocker": null,
-      "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+      "assessed_at": "2026-12-24T03:10:00Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/Agentic_SIEM/pull/1",
+          "head_commit": "a1bc1044e212f8a6b32d465a3be5850513e69678"
+        },
+        {
+          "type": "github_actions_preview",
+          "url": "https://github.com/bradgeigermanager-sketch/Agentic_SIEM/actions/runs/51498246362",
+          "status": "success",
+          "included_files": 18,
+          "excluded_files": 0,
+          "warnings": 0
+        }
+      ],
+      "blocker": "Public Pages deployment is not approved; this portal remains a draft pull-request preview.",
+      "notes": "Repository-specific content assessment completed. Preview generated 18 source-linked pages, 0 exclusions and 0 warnings. Preview-only workflow; original source files preserved."
     },
     {
       "repository_id": "github:1232417926",
