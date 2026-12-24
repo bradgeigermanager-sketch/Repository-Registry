@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "external-software:census-bureau",
+  "catalog_name": "U.S. Census Bureau Software Resources",
+  "source": {
+    "publisher": "U.S. Census Bureau",
+    "index_url": "https://www.census.gov/data/software.html",
+    "observed_at": "2026-12-23",
+    "scope_note": "All ten software entries listed on the source index at the time of inspection. Records describe the Census Bureau's published summaries; they do not imply independent testing, endorsement, current maintenance, or compatibility.",
+    "collection_method": "Manual structured extraction from the index and linked product pages."
+  },
+  "records": [
+    {
+      "resource_id": "census.cspro",
+      "name": "Census and Survey Processing System (CSPro)",
+      "acronym": "CSPro",
+      "resource_type": "software_application",
+      "domains": [
+        "census",
+        "survey_research",
+        "data_collection",
+        "data_processing",
+        "statistical_tabulation"
+      ],
+      "capabilities": [
+        "computer_assisted_data_collection",
+        "data_entry",
+        "data_editing",
+        "tabulation",
+        "dissemination",
+        "android_field_collection",
+        "data_synchronization"
+      ],
+      "summary": "Public-domain package for entering, editing, tabulating, and disseminating census and survey data. Supports Android collection and synchronization through CSWeb.",
+      "source_url": "https://www.census.gov/data/software/cspro.html",
+      "source_index_url": "https://www.census.gov/data/software.html",
+      "source_displayed_release": "CSPro 8.1.4 (August 2026)",
+      "license_status": "public_domain_as_described_by_source",
+      "platforms": [
+        "Windows desktop",
+        "Android field collection"
+      ],
+      "dependencies_or_companions": [
+        "CSEntry Android app",
+        "CSWeb"
+      ],
+      "maintenance_status": "source_describes_active development and support; verify current release before use",
+      "validation_status": "not_independently_evaluated"
+    },
+    {
+      "resource_id": "census.dapps",
+      "name": "Demographic Analysis & Population Projection System",
+      "acronym": "DAPPS",
+      "resource_type": "software_application",
+      "domains": [
+        "demography",
+        "population_analysis",
+        "population_projection"
+      ],
+      "capabilities": [
+        "age_sex_analysis",
+        "fertility_analysis",
+        "mortality_analysis",
+        "migration_analysis",
+        "cohort_component_projection",
+        "subnational_projection",
+        "visualization"
+      ],
+      "summary": "Freely available demographic analysis and population projection software; the source describes more than 25 methods and spreadsheet-template data import.",
+      "source_url": "https://www.census.gov/data/software/dapps.html",
+      "source_index_url": "https://www.census.gov/data/software.html",
+      "source_displayed_release": "DAPPS 4.1 (December 3, 2025)",
+      "license_status": "not_stated_in_reviewed_summary",
+      "platforms": [
+        "Graphical desktop application; exact supported operating systems to verify"
+      ],
+      "dependencies_or_companions": [
+        "Subnational Projections Toolkit methods"
+      ],
+      "maintenance_status": "release information observed; current maintenance cadence not established",
+      "validation_status": "not_independently_evaluated"
+    },
+    {
+      "resource_id": "census.pas",
+      "name": "Population Analysis System",
+      "acronym": "PAS",
+      "resource_type": "software_collection",
+      "domains": [
+        "demography",
+        "population_analysis"
+      ],
+      "capabilities": [
+        "age_structure_analysis",
+        "mortality_analysis",
+        "fertility_analysis",
+        "migration_analysis",
+        "population_distribution",
+        "urbanization_analysis",
+        "population_projection"
+      ],
+      "summary": "Microsoft Excel workbooks implementing frequently used demographic analysis procedures, accompanied by methods and usage manuals.",
+      "source_url": "https://www.census.gov/data/software/pas.html",
+      "source_index_url": "https://www.census.gov/data/software.html",
+      "source_displayed_release": "November 2014",
+      "license_status": "not_stated_in_reviewed_summary",
+      "platforms": [
+        "Microsoft Excel-compatible environment"
+      ],
+      "dependencies_or_companions": [
+        "RUP",
+        "SPToolkit",
+        "USCB_Tools installer"
+      ],
+      "maintenance_status": "older publication; assess compatibility and support before operational use",
+      "validation_status": "not_independently_evaluated"
+    },
+    {
+      "resource_id": "census.proxdet",
+      "name": "Proximate Determinants of Fertility Estimation Tool",
+      "acronym": "Proximate Determinants Tool",
+      "resource_type": "spreadsheet_tool",
+      "domains": [
+        "demography",
+        "fertility_analysis",
+        "statistical_modeling"
+      ],
+      "capabilities": [
+        "proximate_determinants_model_estimation",
+        "fertility_index_calculation",
+        "spreadsheet_based_data_entry"
+      ],
+      "summary": "Excel workbook calculating aggregate proximate-determinants fertility models associated with Bongaarts and Stover. Accepts suitable data from surveys, censuses, or administrative sources.",
+      "source_url": "https://www.census.gov/data/software/proxdet.html",
+      "source_index_url": "https://www.census.gov/data/software.html",
+      "source_displayed_release": "November 2022",
+      "license_status": "not_stated_in_reviewed_summary",
+      "platforms": [
+        "Microsoft Excel-compatible environment"
+      ],
+      "dependencies_or_companions": [
+        "Methodology documentation",
+        "Input Data Guide"
+      ],
+      "maintenance_status": "current maintenance status not established",
+      "validation_status": "not_independently_evaluated"
+    },
+    {
+      "resource_id": "census.rup",
+      "name": "Rural Urban Projection Software",
+      "acronym": "RUP",
+      "resource_type": "software_suite",
+      "domains": [
+        "demography",
+        "population_projection",
+        "geospatial_aggregation"
+      ],
+      "capabilities": [
+        "cohort_component_projection",
+        "age_sex_cohort_projection",
+        "multi_population_projection",
+        "geographic_level_aggregation",
+        "demographic_shock_allocation"
+      ],
+      "summary": "Cohort-component projection software for multiple populations or areas. Related RUPAGG aggregates projection outputs; RUPCombine handles allocation of demographic shocks; RUPEX provides an Excel-based interface and utilities.",
+      "source_url": "https://www.census.gov/data/software/rup.html",
+      "source_index_url": "https://www.census.gov/data/software.html",
+      "source_displayed_release": "November 2014",
+      "license_status": "not_stated_in_reviewed_summary",
+      "platforms": [
+        "Windows/Excel-based companion interface; verify component-specific requirements"
+      ],
+      "dependencies_or_companions": [
+        "RUPAGG",
+        "RUPCombine",
+        "RUPEX",
+        "PAS",
+        "SPToolkit"
+      ],
+      "maintenance_status": "older publication; compatibility and support require verification",
+      "validation_status": "not_independently_evaluated"
+    },
+    {
+      "resource_id": "census.sptoolkit",
+      "name": "Subnational Projections Toolkit",
+      "acronym": "SPToolkit",
+      "resource_type": "software_collection",
+      "domains": [
+        "demography",
+        "subnational_population_projection",
+        "statistical_modeling"
+      ],
+      "capabilities": [
+        "cohort_component_projection",
+        "mathematical_extrapolation",
+        "subnational_projection",
+        "projection_workbook_guidance"
+      ],
+      "summary": "Excel workbooks, step-by-step guides, methods documentation, and a user guide for subnational population projections using cohort-component and/or mathematical extrapolation methods.",
+      "source_url": "https://www.census.gov/data/software/sp-toolkit.html",
+      "source_index_url": "https://www.census.gov/data/software.html",
+      "source_displayed_release": "November 2014",
+      "license_status": "not_stated_in_reviewed_summary",
+      "platforms": [
+        "Microsoft Excel-compatible environment"
+      ],
+      "dependencies_or_companions": [
+        "RUP",
+        "RUPAGG",
+        "PAS",
+        "USCB_Tools installer"
+      ],
+      "maintenance_status": "older publication; compatibility and support require verification",
+      "validation_status": "not_independently_evaluated"
+    },
+    {
+      "resource_id": "census.tapec",
+      "name": "Tool for Assessing Pilot Electronic Censuses",
+      "acronym": "TAPEC",
+      "resource_type": "assessment_toolkit",
+      "domains": [
+        "census_operations",
+        "survey_operations",
+        "quality_assurance",
+        "program_evaluation"
+      ],
+      "capabilities": [
+        "pilot_census_assessment",
+        "field_observation",
+        "field_debriefing",
+        "multi_module_assessment",
+        "issue_reporting"
+      ],
+      "summary": "Structured toolkit for national statistical offices to assess electronic pilot population and housing censuses. Includes instructions, observation and debriefing forms, an assessment workbook, 11 modules, and issue reporting.",
+      "source_url": "https://www.census.gov/data/software/tapec.html",
+      "source_index_url": "https://www.census.gov/data/software.html",
+      "source_displayed_release": "May 2024",
+      "license_status": "not_stated_in_reviewed_summary",
+      "platforms": [
+        "Workbook/document-based toolkit"
+      ],
+      "dependencies_or_companions": [
+        "Instructions",
+        "Field observation form",
+        "Field debriefing forms",
+        "Assessment workbook"
+      ],
+      "maintenance_status": "current maintenance status not established",
+      "validation_status": "not_independently_evaluated"
+    },
+    {
+      "resource_id": "census.tasc",
+      "name": "Tool for Assessing Statistical Capacity",
+      "acronym": "TASC",
+      "resource_type": "assessment_toolkit",
+      "domains": [
+        "statistical_capacity",
+        "institutional_assessment",
+        "census_operations",
+        "survey_operations"
+      ],
+      "capabilities": [
+        "statistical_office_capacity_assessment",
+        "strength_weakness_analysis",
+        "capacity_building_baseline",
+        "pre_post_assessment"
+      ],
+      "summary": "Measures national statistical office capacity to conduct population and housing censuses or recurring household surveys. The source describes digital and paper-based versions.",
+      "source_url": "https://www.census.gov/data/software/tasc.html",
+      "source_index_url": "https://www.census.gov/data/software.html",
+      "source_displayed_release": "TASC 2.1 (January 31, 2023)",
+      "license_status": "not_stated_in_reviewed_summary",
+      "platforms": [
+        "Digital workbook/tooling",
+        "Paper-based"
+      ],
+      "dependencies_or_companions": [
+        "Digital manual",
+        "Digital instructions",
+        "Digital results calculator",
+        "Paper-based materials"
+      ],
+      "maintenance_status": "current maintenance status not established",
+      "validation_status": "not_independently_evaluated"
+    },
+    {
+      "resource_id": "census.vplx",
+      "name": "VPLX: Variance Estimation for Complex Samples",
+      "acronym": "VPLX",
+      "resource_type": "statistical_software",
+      "domains": [
+        "survey_statistics",
+        "sampling",
+        "variance_estimation"
+      ],
+      "capabilities": [
+        "replication_based_variance_estimation",
+        "complex_sample_design_analysis"
+      ],
+      "summary": "FORTRAN 77 program for variance estimation under complex sample designs using replication. Published as-is for historical purposes; development ceased after the 1998.09 release.",
+      "source_url": "https://www.census.gov/data/software/vplx.html",
+      "source_index_url": "https://www.census.gov/data/software.html",
+      "source_displayed_release": "1998.09; source page dated 2009",
+      "license_status": "public_domain_as_described_by_source",
+      "platforms": [
+        "Fortran compiler environment; source references f77, f90, or gfortran"
+      ],
+      "dependencies_or_companions": [
+        "Fortran compiler"
+      ],
+      "maintenance_status": "historical; development ceased; use only after independent technical review",
+      "validation_status": "not_independently_evaluated"
+    },
+    {
+      "resource_id": "census.x13arima",
+      "name": "X-13ARIMA-SEATS Seasonal Adjustment Program",
+      "acronym": "X-13ARIMA-SEATS",
+      "resource_type": "statistical_software_suite",
+      "domains": [
+        "time_series_analysis",
+        "seasonal_adjustment",
+        "economic_statistics"
+      ],
+      "capabilities": [
+        "regARIMA_modeling",
+        "arima_model_selection",
+        "x11_seasonal_adjustment",
+        "seats_seasonal_adjustment",
+        "adjustment_diagnostics",
+        "batch_multi_series_processing"
+      ],
+      "summary": "Seasonal adjustment software with regARIMA modeling, X-11 and SEATS adjustment methods, diagnostics, and batch processing. The source lists Windows and Linux/Unix distributions and companion utilities.",
+      "source_url": "https://www.census.gov/data/software/x13as.html",
+      "source_index_url": "https://www.census.gov/data/software.html",
+      "source_displayed_release": "July 10, 2025",
+      "license_status": "not_stated_in_reviewed_summary",
+      "platforms": [
+        "Windows",
+        "Linux/Unix"
+      ],
+      "dependencies_or_companions": [
+        "Win X-13",
+        "X-13-Data",
+        "X-13-Graph",
+        "X-13-SAM",
+        "Win Genhol"
+      ],
+      "maintenance_status": "Census Bureau-produced, distributed, and maintained according to source",
+      "validation_status": "not_independently_evaluated"
+    }
+  ],
+  "governance": {
+    "record_semantics": "A resource listing records an externally published software/tool reference. It is not a recommendation, compatibility guarantee, security review, license determination, or assertion that the software has been tested.",
+    "update_policy": "Append observations and revisions with observed_at and source revision; preserve historical snapshots. Do not overwrite prior source observations.",
+    "reuse_policy": "Before adoption, verify source documentation, download integrity, license/terms, supported platforms, dependencies, security posture, maintenance status, and fit for the target task.",
+    "execution_policy": "External tools must never be executed merely because they appear in the catalogue. Execution requires an explicit adapter, declared inputs/outputs, sandbox and permissions policy, provenance capture, and validation."
+  }
+}
