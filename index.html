@@ -25,6 +25,13 @@ header{background:#101827;color:#fff;padding:42px max(22px,calc((100vw - 1180px)
 </div>
 <div class="sectionhead"><h2>Resource catalogue</h2><p id="result-note">Loading canonical registry data…</p></div>
 <section id="cards" class="grid" aria-live="polite"><div class="empty">Loading resources from the canonical JSON catalogue…</div></section>
+<div class="sectionhead"><h2>Methods & analytical procedures</h2><p>Method summaries, assumptions to review and supporting resources</p></div>
+<div class="toolbar" style="grid-template-columns:minmax(220px,1fr)"><label class="field">Search methods<input id="method-q" type="search" placeholder="Method, assumption, capability…"></label></div>
+<div id="capability-list" class="chips" aria-label="Filter methods by capability"><span class="meta">Loading capability taxonomy…</span></div>
+<p id="method-note" class="meta" aria-live="polite">Loading method catalogue…</p>
+<section id="methods" class="grid" aria-live="polite"><div class="empty">Loading methods…</div></section>
+<div class="sectionhead"><h2>Capability taxonomy</h2><p>Stable task-oriented concepts that connect requirements to methods and resources</p></div>
+<section id="capabilities" class="grid" aria-live="polite"><div class="empty">Loading capabilities…</div></section>
 <div class="footer"><p><strong>Data and governance</strong></p><p>Records are maintained in the <a href="registry/resources/census-bureau-software.json">machine-readable catalogue</a> and validated against the <a href="schemas/software-resource.schema.json">resource schema</a>. Read the <a href="docs/SOFTWARE_RESOURCE_CATALOG.md">catalogue documentation</a> for collection scope, adoption checks and update procedures.</p><p>Initial collection: <a href="https://www.census.gov/data/software.html" target="_blank" rel="noopener noreferrer">U.S. Census Bureau — Software to Download</a>. Source descriptions and release details should be checked against the publisher before use.</p><p>Repository: <a href="https://github.com/bradgeigermanager-sketch/Repository-Registry">bradgeigermanager-sketch/Repository-Registry</a>.</p></div>
 </main>
 <script>
@@ -41,6 +48,36 @@ function render(){
 }
 async function init(){try{const response=await fetch('registry/resources/census-bureau-software.json',{cache:'no-store'});if(!response.ok)throw new Error('Catalogue request returned HTTP '+response.status);const data=await response.json();if(!Array.isArray(data.records))throw new Error('Catalogue format is missing its records array');records=data.records;options('domain',[...new Set(records.flatMap(r=>r.domains||[]))]);options('type',[...new Set(records.map(r=>r.resource_type).filter(Boolean))]);$('domains').textContent=new Set(records.flatMap(r=>r.domains||[])).size;$('sources').textContent='1';render()}catch(e){$('result-note').textContent='Catalogue unavailable';$('cards').innerHTML='<div class="error"><strong>Could not load the resource catalogue.</strong><br>'+esc(e.message)+'<br>Open the <a href="registry/resources/census-bureau-software.json">catalogue JSON</a> directly or try again after deployment.</div>';$('count').textContent='0'}}
 ['q','domain','type'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',render));init();
+})();
+</script>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const human=s=>String(s??'').replace(/[._-]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+let methods=[],caps=[],resources=[],activeCapability='';
+async function json(path){const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw new Error(path+' returned HTTP '+r.status);return r.json()}
+function renderMethods(){
+ const q=$('method-q').value.trim().toLowerCase();
+ const rows=methods.filter(m=>(!activeCapability||m.capabilities.includes(activeCapability))&&(!q||[m.name,m.summary,m.method_id,...m.domains,...m.capabilities,...m.assumptions_to_review].join(' ').toLowerCase().includes(q)));
+ $('method-note').textContent='Showing '+rows.length+' of '+methods.length+' methods'+(activeCapability?' · filtered by '+human(activeCapability):'');
+ $('methods').innerHTML=rows.length?rows.map(m=>'<article class="card"><div class="kicker">Method · '+esc(m.evidence_status)+'</div><h3>'+esc(m.name)+'</h3><p>'+esc(m.summary)+'</p><div class="chips">'+m.capabilities.map(c=>'<button type="button" class="chip" data-method-cap="'+esc(c)+'">'+esc(human(c))+'</button>').join('')+'</div><details><summary>Assumptions and supporting resources</summary><dl><dt>Assumptions to review</dt><dd><ul>'+m.assumptions_to_review.map(a=>'<li>'+esc(a)+'</li>').join('')+'</ul></dd><dt>Supporting resources</dt><dd>'+m.resource_ids.map(id=>{const r=resources.find(x=>x.resource_id===id);return r?'<a href="'+esc(r.source_url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.name)+'</a>':'<span>'+esc(id)+' (resource record unresolved)</span>'}).join('<br>')+'</dd><dt>Method ID</dt><dd>'+esc(m.method_id)+'</dd></dl></details></article>').join(''):'<div class="empty">No methods match this search or capability.</div>';
+ $('methods').querySelectorAll('[data-method-cap]').forEach(b=>b.addEventListener('click',()=>{activeCapability=b.dataset.methodCap;renderCapabilityFilters();renderMethods()}));
+}
+function renderCapabilityFilters(){
+ $('capability-list').innerHTML='<button type="button" class="chip" data-cap-filter="">All capabilities</button>'+caps.map(c=>'<button type="button" class="chip" data-cap-filter="'+esc(c.capability_id)+'">'+esc(c.label)+'</button>').join('');
+ $('capability-list').querySelectorAll('[data-cap-filter]').forEach(b=>{if(b.dataset.capFilter===activeCapability)b.setAttribute('aria-pressed','true');b.addEventListener('click',()=>{activeCapability=b.dataset.capFilter;renderCapabilityFilters();renderMethods()})});
+}
+async function init(){
+ try{
+  const [tax,cat,res]=await Promise.all([json('registry/taxonomy/capabilities.json'),json('registry/methods/method-catalog.json'),json('registry/resources/census-bureau-software.json')]);
+  caps=tax.capabilities;methods=cat.methods;resources=res.records;
+  renderCapabilityFilters();renderMethods();$('method-q').addEventListener('input',renderMethods);
+  $('capabilities').innerHTML=caps.map(c=>'<article class="card"><div class="kicker">Capability · '+esc(c.capability_id)+'</div><h3>'+esc(c.label)+'</h3><p>'+esc(c.definition)+'</p><div class="meta">'+methods.filter(m=>m.capabilities.includes(c.capability_id)).length+' linked method(s) in the current catalogue</div><div class="links"><a href="#" data-open-cap="'+esc(c.capability_id)+'">Explore linked methods</a></div></article>').join('');
+  $('capabilities').querySelectorAll('[data-open-cap]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();activeCapability=a.dataset.openCap;renderCapabilityFilters();renderMethods();$('methods').scrollIntoView({behavior:'smooth',block:'start'})}));
+ }catch(e){$('method-note').textContent='Method and capability data unavailable';$('methods').innerHTML='<div class="error">'+esc(e.message)+'</div>';$('capabilities').innerHTML='<div class="error">Check the taxonomy and method catalogue JSON files.</div>'}
+}
+init();
 })();
 </script>
 </body></html>
