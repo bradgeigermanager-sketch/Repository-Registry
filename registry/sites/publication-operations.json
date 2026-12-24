@@ -31,18 +31,18 @@
       "workflow_state": "present_on_main",
       "pages_source_setting": "unknown",
       "last_successful_deployment": {
-        "run_id": 51488360519,
+        "run_id": 51488722660,
         "name": "Build and deploy Repository Registry Pages",
         "branch": "main",
         "event": "push",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-24T02:06:09Z",
-        "run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/51488360519",
-        "head_sha": "8beae330b52caa121a9942b0c99079a86554e816",
+        "created_at": "2026-12-24T02:08:34Z",
+        "run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/51488722660",
+        "head_sha": "49cd282a7c8aee5f67edf15526cddf3068e24e82",
         "workflow_path": ".github/workflows/pages.yml",
         "job_conclusion": "success",
-        "note": "Post-merge main-branch build and deploy jobs both completed successfully. A separate legacy static.yml workflow also deployed on the same push; it is being removed to eliminate competing Pages publishers. Public HTTP availability and Pages source configuration remain unverified."
+        "note": "Post-PR-3 main-branch build and deployment both completed successfully. The build assembled and uploaded the Pages artifact; the deploy job and Deploy to GitHub Pages step succeeded. The repository API reports has_pages=true. Public HTTP availability remains unverified through the available inspection path, so status remains configured_unverified."
       },
       "last_http_check": null,
       "verified_at": null,
@@ -54,22 +54,21 @@
         "Publication provenance"
       ],
       "blockers": [
-        "A second Pages workflow (.github/workflows/static.yml) also deployed from main on the merge commit, uploading the entire repository root. Remove this competing publisher and retain pages.yml as the single canonical deployment workflow.",
-        "The public HTTP response and GitHub Pages source setting have not been independently verified; retain configured_unverified until both are confirmed."
+        "The public HTTP response could not be independently verified through the available inspection path; retain configured_unverified until a successful public HTTP check is recorded."
       ],
       "latest_workflow_run": {
-        "run_id": 51488360519,
+        "run_id": 51488722660,
         "name": "Build and deploy Repository Registry Pages",
         "branch": "main",
         "event": "push",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-24T02:06:09Z",
-        "run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/51488360519",
-        "head_sha": "8beae330b52caa121a9942b0c99079a86554e816",
+        "created_at": "2026-12-24T02:08:34Z",
+        "run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/51488722660",
+        "head_sha": "49cd282a7c8aee5f67edf15526cddf3068e24e82",
         "workflow_path": ".github/workflows/pages.yml",
         "job_conclusion": "success",
-        "note": "The canonical pages.yml workflow built and deployed successfully from main. The legacy static.yml workflow also deployed from the same commit; this duplicate publisher is being retired."
+        "note": "Post-PR-3 main-branch build and deployment both completed successfully. The build assembled and uploaded the Pages artifact; the deploy job and Deploy to GitHub Pages step succeeded. The repository API reports has_pages=true. Public HTTP availability remains unverified through the available inspection path, so status remains configured_unverified."
       }
     },
     {
