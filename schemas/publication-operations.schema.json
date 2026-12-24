@@ -68,7 +68,8 @@
           "last_http_check",
           "verified_at",
           "planned_sections",
-          "blockers"
+          "blockers",
+          "latest_workflow_run"
         ],
         "properties": {
           "site_id": {
@@ -151,6 +152,13 @@
             "items": {
               "type": "string"
             }
+          },
+          "latest_workflow_run": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "Most recently observed workflow run, including preview/build-only runs; not necessarily a deployment."
           }
         },
         "additionalProperties": false
