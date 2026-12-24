@@ -17,7 +17,7 @@
       "verified_at"
     ],
     "production_branch": "main",
-    "note": "This registry records observed evidence separately from plans. Unknown values must remain unknown; a predictable URL or workflow file alone is not proof of publication. A successful workflow run from a non-main branch is recorded as evidence but is not an approved production release. Any deployment from a draft/work branch is a publication-policy exception and must be surfaced as blocked."
+    "note": "This registry records observed evidence separately from plans. Unknown values must remain unknown; a predictable URL or workflow file alone is not proof of publication. A successful workflow run from a non-main branch is recorded as evidence but is not an approved production release. Any deployment from a draft/work branch is a publication-policy exception and must be surfaced as blocked. Each Pages site should have one canonical production publisher to avoid competing deployments."
   },
   "sites": [
     {
@@ -25,24 +25,24 @@
       "repository": "bradgeigermanager-sketch/Repository-Registry",
       "display_name": "Repository Registry",
       "target_url": "https://bradgeigermanager-sketch.github.io/Repository-Registry/",
-      "publication_status": "blocked",
+      "publication_status": "configured_unverified",
       "production_branch": "main",
       "workflow_path": ".github/workflows/pages.yml",
-      "workflow_state": "present_in_draft_branch_only",
+      "workflow_state": "present_on_main",
       "pages_source_setting": "unknown",
       "last_successful_deployment": {
-        "run_id": 51486347005,
-        "name": "Deploy Repository Registry portal",
-        "branch": "draft/software-resource-portal",
+        "run_id": 51488360519,
+        "name": "Build and deploy Repository Registry Pages",
+        "branch": "main",
         "event": "push",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-24T01:52:44Z",
-        "run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/51486347005",
-        "head_sha": "d9e0d6710120eee5ce058f688f1fbee43e4ddfce",
+        "created_at": "2026-12-24T02:06:09Z",
+        "run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/51488360519",
+        "head_sha": "8beae330b52caa121a9942b0c99079a86554e816",
         "workflow_path": ".github/workflows/pages.yml",
         "job_conclusion": "success",
-        "note": "The run's workflow revision explicitly included the draft branch in its push trigger and executed the deploy-pages step successfully. This is a successful draft-branch deployment, not an approved main-branch production release."
+        "note": "Post-merge main-branch build and deploy jobs both completed successfully. A separate legacy static.yml workflow also deployed on the same push; it is being removed to eliminate competing Pages publishers. Public HTTP availability and Pages source configuration remain unverified."
       },
       "last_http_check": null,
       "verified_at": null,
@@ -54,23 +54,22 @@
         "Publication provenance"
       ],
       "blockers": [
-        "Critical publication-policy exception: run 51486347005 deployed from draft/software-resource-portal because the workflow revision at that commit triggered on the draft branch and had no main-only deployment guard.",
-        "The current main branch has no .github/workflows/pages.yml; the corrected main-only workflow exists only on draft/software-resource-portal.",
-        "The public HTTP response and GitHub Pages source setting could not be verified through the available inspection endpoints. Do not classify the current hosted content as approved production."
+        "A second Pages workflow (.github/workflows/static.yml) also deployed from main on the merge commit, uploading the entire repository root. Remove this competing publisher and retain pages.yml as the single canonical deployment workflow.",
+        "The public HTTP response and GitHub Pages source setting have not been independently verified; retain configured_unverified until both are confirmed."
       ],
       "latest_workflow_run": {
-        "run_id": 51486347005,
-        "name": "Deploy Repository Registry portal",
-        "branch": "draft/software-resource-portal",
+        "run_id": 51488360519,
+        "name": "Build and deploy Repository Registry Pages",
+        "branch": "main",
         "event": "push",
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-24T01:52:44Z",
-        "run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/51486347005",
-        "head_sha": "d9e0d6710120eee5ce058f688f1fbee43e4ddfce",
+        "created_at": "2026-12-24T02:06:09Z",
+        "run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/51488360519",
+        "head_sha": "8beae330b52caa121a9942b0c99079a86554e816",
         "workflow_path": ".github/workflows/pages.yml",
         "job_conclusion": "success",
-        "note": "The run's workflow revision explicitly included the draft branch in its push trigger and executed the deploy-pages step successfully. This is a successful draft-branch deployment, not an approved main-branch production release."
+        "note": "The canonical pages.yml workflow built and deployed successfully from main. The legacy static.yml workflow also deployed from the same commit; this duplicate publisher is being retired."
       }
     },
     {
