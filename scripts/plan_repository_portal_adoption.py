@@ -26,6 +26,9 @@ def eligible(record: dict) -> tuple[bool, str]:
         return False, "archived_repository_requires_separate_handling"
     if not record.get("full_name") or not record.get("default_branch"):
         return False, "missing_repository_identity_or_default_branch"
+    slug = record["full_name"].rsplit("/", 1)[-1]
+    if not any(character.isalnum() for character in slug):
+        return False, "ambiguous_repository_name_requires_manual_triage"
     if record.get("blocker"):
         return False, "recorded_blocker"
     return True, "eligible_for_content_assessment_only"
