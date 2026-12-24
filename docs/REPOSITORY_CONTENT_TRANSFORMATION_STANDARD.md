@@ -158,6 +158,22 @@ The owner-wide registry should track adoption for every repository visible to th
 
 A repository should receive the standard workflow by default, but public deployment is not automatic merely because it is owned by the account. Private, archived, empty, security-sensitive or otherwise unsuitable repositories may be excluded or use a private preview. Do not mass-edit all repositories in one unreviewed operation: pilot, validate, then roll out in bounded batches through pull requests.
 
+
+### 9.1 Bounded adoption planner
+
+The Registry includes a deterministic, read-only batch planner at `scripts/plan_repository_portal_adoption.py`. It consumes the adoption ledger, selects only public, non-archived repositories still marked `not_assessed`, requires a repository identity and default branch, sorts by full name, and emits a bounded assessment queue.
+
+Example:
+
+```bash
+python scripts/plan_repository_portal_adoption.py \
+  --ledger registry/sites/repository-portal-adoption.json \
+  --batch-size 5 --offset 0 \
+  --output /tmp/portal-adoption-batch-001.json
+```
+
+The plan is a work queue, not a bootstrap command: it does not modify repositories, create pull requests, merge changes or deploy sites. Each selected repository must be inspected individually—including existing Pages workflows, source structure and publication risks—before a repository-specific preview PR is prepared. Advance the offset only after recording outcomes for the preceding batch. Private, archived, blocked, already-assessed or incomplete records are not silently forced into the batch.
+
 ## 10. Rollout sequence
 
 1. Implement and validate the generator in Repository Registry.
