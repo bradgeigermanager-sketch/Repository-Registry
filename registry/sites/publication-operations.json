@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "pages-publication-operations",
+  "title": "Pages Publication Operations Registry",
+  "policy": {
+    "status_values": [
+      "live_verified",
+      "configured_unverified",
+      "planned",
+      "blocked",
+      "not_applicable"
+    ],
+    "unknown_is_not_false": true,
+    "live_verification_requires": [
+      "successful_deployment_run",
+      "public_http_check",
+      "verified_at"
+    ],
+    "production_branch": "main",
+    "note": "This registry records observed evidence separately from plans. Unknown values must remain unknown; a predictable URL or workflow file alone is not proof of publication."
+  },
+  "sites": [
+    {
+      "site_id": "repository-registry",
+      "repository": "bradgeigermanager-sketch/Repository-Registry",
+      "display_name": "Repository Registry",
+      "target_url": "https://bradgeigermanager-sketch.github.io/Repository-Registry/",
+      "publication_status": "configured_unverified",
+      "production_branch": "main",
+      "workflow_path": ".github/workflows/pages.yml",
+      "workflow_state": "present_in_draft_branch_only",
+      "pages_source_setting": "unknown",
+      "last_successful_deployment": null,
+      "last_http_check": null,
+      "verified_at": null,
+      "planned_sections": [
+        "Central repository hub",
+        "Software and computational resources",
+        "Methods and capabilities",
+        "Pages operations dashboard",
+        "Publication provenance"
+      ],
+      "blockers": [
+        "Pages workflow and hub changes remain on draft/software-resource-portal; production main branch has not been updated by this work.",
+        "GitHub Pages source setting and public deployment have not been verified."
+      ]
+    },
+    {
+      "site_id": "state-machine-engine",
+      "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "display_name": "State Machine & Heuristics Engine",
+      "target_url": "https://bradgeigermanager-sketch.github.io/State-Machine-and-Heuristics-Rules-Engine/",
+      "publication_status": "planned",
+      "production_branch": "main",
+      "workflow_path": null,
+      "workflow_state": "unknown",
+      "pages_source_setting": "unknown",
+      "last_successful_deployment": null,
+      "last_http_check": null,
+      "verified_at": null,
+      "planned_sections": [
+        "State machine paradigm explorer",
+        "Workflow generator",
+        "Procedure and template library",
+        "Orchestration and execution governance"
+      ],
+      "blockers": [
+        "Repository Pages configuration and deployment state have not yet been inspected."
+      ]
+    },
+    {
+      "site_id": "canonical-process-library",
+      "repository": "bradgeigermanager-sketch/canonical-process-library",
+      "display_name": "Canonical Process Library",
+      "target_url": "https://bradgeigermanager-sketch.github.io/canonical-process-library/",
+      "publication_status": "planned",
+      "production_branch": "main",
+      "workflow_path": null,
+      "workflow_state": "unknown",
+      "pages_source_setting": "unknown",
+      "last_successful_deployment": null,
+      "last_http_check": null,
+      "verified_at": null,
+      "planned_sections": [
+        "Canonical process catalogue",
+        "Subprocess and workflow templates",
+        "Process relationships",
+        "Provenance and version history"
+      ],
+      "blockers": [
+        "Repository Pages configuration and deployment state have not yet been inspected."
+      ]
+    },
+    {
+      "site_id": "nexus-knowledge-graph",
+      "repository": "bradgeigermanager-sketch/Nexus-Contextual-Knowledge-Graph-Engine",
+      "display_name": "Nexus Contextual Knowledge Graph Engine",
+      "target_url": "https://bradgeigermanager-sketch.github.io/Nexus-Contextual-Knowledge-Graph-Engine/",
+      "publication_status": "planned",
+      "production_branch": "main",
+      "workflow_path": null,
+      "workflow_state": "unknown",
+      "pages_source_setting": "unknown",
+      "last_successful_deployment": null,
+      "last_http_check": null,
+      "verified_at": null,
+      "planned_sections": [
+        "Interactive graph explorer",
+        "Entity and relationship browser",
+        "Evidence and citation navigation",
+        "Cross-project relationship views"
+      ],
+      "blockers": [
+        "Repository Pages configuration and deployment state have not yet been inspected."
+      ]
+    },
+    {
+      "site_id": "support-opportunity-atlas",
+      "repository": "bradgeigermanager-sketch/Support-Opportunity-Atlas",
+      "display_name": "Support Opportunity Atlas",
+      "target_url": "https://bradgeigermanager-sketch.github.io/Support-Opportunity-Atlas/",
+      "publication_status": "planned",
+      "production_branch": "main",
+      "workflow_path": null,
+      "workflow_state": "unknown",
+      "pages_source_setting": "unknown",
+      "last_successful_deployment": null,
+      "last_http_check": null,
+      "verified_at": null,
+      "planned_sections": [
+        "Opportunity discovery",
+        "Program directory",
+        "Eligibility and qualification guidance",
+        "Source references"
+      ],
+      "blockers": [
+        "Repository Pages configuration and deployment state have not yet been inspected."
+      ]
+    }
+  ]
+}
