@@ -8,10 +8,12 @@
       "live_verified",
       "configured_unverified",
       "planned",
-      "not_applicable"
+      "not_applicable",
+      "blocked"
     ],
     "url_semantics": "A predictable GitHub Pages URL is a destination candidate until an actual successful deployment and HTTP availability are verified.",
-    "owner": "bradgeigermanager-sketch"
+    "owner": "bradgeigermanager-sketch",
+    "note": "The Repository Registry destination is blocked pending remediation of an observed draft-branch Pages deployment and verification of the main-branch production workflow."
   },
   "sites": [
     {
@@ -19,7 +21,7 @@
       "name": "Repository Registry",
       "repository": "bradgeigermanager-sketch/Repository-Registry",
       "url": "https://bradgeigermanager-sketch.github.io/Repository-Registry/",
-      "status": "configured_unverified",
+      "status": "blocked",
       "category": "central_hub",
       "description": "Owner-wide directory, software resources, methods, capabilities, publication provenance and cross-project navigation.",
       "features": [
@@ -76,7 +78,7 @@
       "name": "Support Opportunity Atlas",
       "repository": "bradgeigermanager-sketch/Support-Opportunity-Atlas",
       "url": "https://bradgeigermanager-sketch.github.io/Support-Opportunity-Atlas/",
-      "status": "planned",
+      "status": "configured_unverified",
       "category": "discovery_portals",
       "description": "Opportunity and support-program discovery, classification and navigation.",
       "features": [
