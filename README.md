@@ -23,6 +23,17 @@ The Software & Computational Resources portal is designed for GitHub Pages:
 
 The site reads catalogue JSON directly; it does not maintain a duplicate hard-coded inventory. Deployment is configured through `.github/workflows/pages.yml`. Set repository Settings → Pages → Build and deployment → Source to **GitHub Actions** if this is not already configured.
 
+## Repository-owned GitHub Pages standard
+
+Each project should own and deploy its own public site from its `main` branch. A site may assemble selected content from other repositories or draft branches, but only through an explicit publication manifest that pins source commits, verifies file hashes, and records provenance. Pull requests validate builds without deploying production.
+
+- [GitHub Pages standard](docs/GITHUB_PAGES_STANDARD.md)
+- [Publication manifest](publication-manifest.json)
+- [Publication manifest schema](schemas/publication-manifest.schema.json)
+- [Pinned-content assembler](scripts/assemble_pages.py)
+
+This standard is currently a draft in this branch. It does not assert that GitHub Pages is enabled or deployed for every repository.
+
 ## Capability and method discovery
 
 The portal now separates task-oriented capabilities, analytical methods, and software resources:
