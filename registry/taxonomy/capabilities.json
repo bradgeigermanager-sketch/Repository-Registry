@@ -10,6 +10,42 @@
   },
   "capabilities": [
     {
+      "capability_id": "domain.demography",
+      "label": "Demography",
+      "definition": "Population, fertility, mortality, migration and projection analysis.",
+      "parents": []
+    },
+    {
+      "capability_id": "domain.survey_statistics",
+      "label": "Survey statistics and operations",
+      "definition": "Survey and census collection, processing, design and quality.",
+      "parents": []
+    },
+    {
+      "capability_id": "domain.time_series",
+      "label": "Time-series analysis",
+      "definition": "Time-series modeling, decomposition and seasonal adjustment.",
+      "parents": []
+    },
+    {
+      "capability_id": "domain.statistics",
+      "label": "Statistical methods",
+      "definition": "Statistical estimation, uncertainty and inference.",
+      "parents": []
+    },
+    {
+      "capability_id": "domain.geospatial",
+      "label": "Geospatial analysis",
+      "definition": "Geographic aggregation, allocation and spatially referenced analysis.",
+      "parents": []
+    },
+    {
+      "capability_id": "domain.operations",
+      "label": "Operational assessment",
+      "definition": "Assessment of field operations, institutional capability and implementation quality.",
+      "parents": []
+    },
+    {
       "capability_id": "demography.population_analysis",
       "label": "Population analysis",
       "definition": "Analyze population size, composition, distribution and change.",
