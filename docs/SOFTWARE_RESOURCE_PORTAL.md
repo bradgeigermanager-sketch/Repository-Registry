@@ -25,7 +25,7 @@ It reads canonical JSON at runtime; records are not duplicated in HTML:
 
 ## Deployment
 
-The workflow `.github/workflows/pages.yml` deploys the repository root to GitHub Pages on pushes to `main` and `draft/software-resource-portal`, and on manual dispatch.
+The workflow `.github/workflows/pages.yml` builds pull requests for validation, and deploys production only from the publisher repository's `main` branch. Draft branches do not deploy to the production Pages environment. See [the repository-owned Pages standard](GITHUB_PAGES_STANDARD.md) and [publication manifest](../publication-manifest.json) for the rules governing approved content imports from other repositories or draft branches.
 
 Repository Settings must have Pages **Build and deployment → Source** set to **GitHub Actions**. The first deployment should be checked in the Actions tab. A successful workflow and Pages configuration are required before the public URL is live.
 
@@ -41,12 +41,12 @@ Then open http://localhost:8000/.
 
 ## Data contract
 
-The page consumes the canonical JSON catalogue and does not hard-code resource records. Extend the catalogue and its schema to add further collections; the portal will render their records if they conform to the current record shape.
+The page consumes canonical JSON catalogues and does not hard-code resource records. Extend the catalogue and its schema to add further collections. The Pages assembler copies only its local allowlist and individually approved external files pinned to immutable commits; it verifies their SHA-256 hashes and writes a publication provenance report.
 
 ## Current limitations
 
 - The initial resource collection is U.S. Census Bureau software; method and capability coverage is also an initial, non-exhaustive set.
-- There is no server-side search, authentication, resource execution, installation, or automated source verification.
+- There is no server-side search, authentication, resource execution or installation. External file imports are verified at build time only when explicitly listed in the publication manifest.
 - The browser reads the checked-in JSON file; the site is a static catalogue viewer.
 - License, maintenance, security, and compatibility fields are source-derived or explicitly unknown and need further verification.
 - Capability-to-method and method-to-resource links are discovery relationships, not proof of methodological validity, suitability or software correctness.
