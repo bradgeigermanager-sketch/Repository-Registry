@@ -228,7 +228,9 @@ def main() -> int:
             body = f"""<p class="eyebrow">{html.escape(category.replace("_", " ").title())}</p>
 <h1>{html.escape(safe_title(rel))}</h1><p class="path">{html.escape(rel)}</p>{source_anchor}{display}
 <p class="provenance">SHA-256: <code>{digest}</code> · {size:,} bytes · classification: {html.escape(basis)}</p>"""
-            target.write_text(page(safe_title(rel), body, ".."), encoding="utf-8")
+            base_depth = len(PurePosixPath(target_rel).parts) - 1
+            base_path = "/".join([".."] * base_depth) or "."
+            target.write_text(page(safe_title(rel), body, base_path), encoding="utf-8")
             records.append({
                 "path": rel, "title": safe_title(rel), "category": category,
                 "tags": tags, "classification_basis": basis, "size_bytes": size,
