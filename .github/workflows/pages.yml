@@ -2,7 +2,7 @@ name: Deploy Repository Registry portal
 
 on:
   push:
-    branches: [main]
+    branches: [main, draft/software-resource-portal]
   workflow_dispatch:
 
 permissions:
