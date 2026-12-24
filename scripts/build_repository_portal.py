@@ -256,6 +256,14 @@ def main() -> int:
     for item in records:
         counts[item["category"]] = counts.get(item["category"], 0) + 1
     section_html = "".join(f'<li><a href="browse/index.html?category={quote(k)}">{html.escape(k.replace("_", " ").title())}</a><span>{v}</span></li>' for k, v in sorted(counts.items()))
+    curated_html = []
+    for section in sections:
+        if not isinstance(section, dict):
+            continue
+        patterns = section.get("include", [])
+        matches = [r for r in records if matches_any(r["path"], patterns)] if patterns else []
+        links = "".join(f'<li><a href="{r["portal_path"]}">{html.escape(r["title"])}</a></li>' for r in matches)
+        curated_html.append(f'<section><h2>{html.escape(section.get("title", section.get("id", "Curated section")))}</h2><ul>{links or "<li>No matching files discovered.</li>"}</ul></section>')
     start_html = "".join(f'<li><a href="{next((r["portal_path"] for r in records if r["path"] == p), "browse/index.html")}">{html.escape(p)}</a></li>' for p in start_here)
     overview = f"""<p class="eyebrow">Repository overview</p><h1>{html.escape(title)}</h1>
 <p class="lead">{html.escape(description)}</p><p>{html.escape(config.get("welcome", "Explore the repository through its source-linked content catalogue."))}</p>
@@ -263,7 +271,7 @@ def main() -> int:
 <div class="actions"><a class="primary" href="browse/index.html">Browse repository content</a><a href="repository-portal-manifest.json">View generated manifest</a></div>
 <section><h2>Browse by content type</h2><ul class="category-list">{section_html}</ul></section>
 {('<section><h2>Start here</h2><ul>'+start_html+'</ul></section>') if start_html else ""}
-<section><h2>Curated sections</h2><p>{len(sections)} section definitions in repository metadata. Detailed curation is shown in the manifest; file classification remains source-linked.</p></section>
+{''.join(curated_html)}
 <p class="notice">This is a generated reading and discovery layer. The Git repository is authoritative; inclusion does not mean a file has been reviewed or approved.</p>"""
     (output / "index.html").write_text(page(title, overview), encoding="utf-8")
 
