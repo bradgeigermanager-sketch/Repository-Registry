@@ -110,8 +110,23 @@ If an imported source disappears, becomes inaccessible, changes license, or fail
 - [ ] Provenance and rollback information are retained.
 - [ ] Repository Settings → Pages → Build and deployment → Source is set to GitHub Actions.
 
-## 10. Adoption order across the repository ecosystem
+## 10. Central hub and independent project pages
 
-Adopt first in repositories with an existing or planned user-facing site. Each repository keeps its own site URL and project-specific navigation. The Repository Registry may additionally provide an owner-wide directory linking to those sites; it is not a mandatory central hosting dependency.
+The Repository Registry should host the central hub at the root Pages URL. It should link to a dedicated page for each project portal and may also link to useful sub-pages within the Registry itself. The hub's project directory is maintained as structured data under `registry/sites/pages-directory.json` and validated against `schemas/pages-directory.schema.json`.
+
+Each directory entry must include the repository, destination URL, project purpose, features and deployment status. Use these statuses consistently:
+
+- `live_verified`: a successful Pages deployment has been confirmed and the destination has been checked.
+- `configured_unverified`: deployment configuration exists, but a successful public deployment or availability has not been confirmed.
+- `planned`: the portal is an intended destination but deployment has not been established.
+- `not_applicable`: no public site is intended.
+
+Never label a site live based only on a predictable GitHub Pages URL or the existence of a workflow file. The hub should visibly distinguish status and should remain usable when an individual destination is unavailable.
+
+The root page is the hub; individual features should have stable subpaths such as `/resources/`, `/workflows/`, `/processes/` or `/graph/` where appropriate. Use relative links for pages within the same site and canonical Pages URLs for separate repositories. Each subpage should provide a clear route back to the hub.
+
+## 11. Adoption order across the repository ecosystem
+
+Adopt first in repositories with an existing or planned user-facing site. Each repository keeps its own site URL and project-specific navigation. The Repository Registry provides the owner-wide central hub and directory linking to those sites; it is a navigation layer, not a mandatory central hosting dependency. The hub should be the default starting point, while project portals remain independently deployable.
 
 Recommended initial candidates include Repository-Registry, State-Machine-and-Heuristics-Rules-Engine, canonical-process-library, Nexus-Contextual-Knowledge-Graph-Engine and Support-Opportunity-Atlas. Their actual Pages configuration and deployment status must be verified individually; this standard does not assert that each is currently deployed.
