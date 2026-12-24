@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Method Catalogue",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "catalog_id",
+    "catalog_name",
+    "methods",
+    "governance"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "catalog_id": {
+      "type": "string"
+    },
+    "catalog_name": {
+      "type": "string"
+    },
+    "scope_note": {
+      "type": "string"
+    },
+    "governance": {
+      "type": "object"
+    },
+    "methods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "method_id",
+          "name",
+          "domains",
+          "capabilities",
+          "summary",
+          "assumptions_to_review",
+          "resource_ids",
+          "evidence_status"
+        ],
+        "properties": {
+          "method_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "domains": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "capabilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "summary": {
+            "type": "string"
+          },
+          "assumptions_to_review": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "resource_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
