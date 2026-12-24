@@ -124,6 +124,8 @@ def test_adoption_planner_selects_bounded_reviewable_batch():
              "visibility": "private", "archived": False, "status": "not_assessed"},
             {"repository_id": "4", "full_name": "owner/d", "default_branch": "main",
              "visibility": "public", "archived": True, "status": "not_assessed"},
+            {"repository_id": "5", "full_name": "owner/-", "default_branch": "main",
+             "visibility": "public", "archived": False, "status": "not_assessed"},
         ],
     }
     plan = build_plan(ledger, batch_size=1, offset=1)
@@ -133,7 +135,9 @@ def test_adoption_planner_selects_bounded_reviewable_batch():
     assert plan["batch"][0]["publication_approved"] is False
     assert plan["guardrails"]["repository_mutations_performed"] is False
     assert plan["guardrails"]["merges_performed"] is False
-    assert len(plan["skipped_or_out_of_scope"]) == 2
+    assert len(plan["skipped_or_out_of_scope"]) == 3
+    assert any(item["reason"] == "ambiguous_repository_name_requires_manual_triage"
+               for item in plan["skipped_or_out_of_scope"])
 
 
 def test_adoption_planner_rejects_invalid_batch_parameters():
