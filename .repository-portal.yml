@@ -1,0 +1,36 @@
+version: 1
+repository: bradgeigermanager-sketch/Repository-Registry
+title: Repository Registry
+description: The canonical inventory, discovery and coordination layer for the bradgeigermanager-sketch repository ecosystem.
+welcome: Start with the owner-wide catalogue, then explore capabilities, methods, resources and publication operations.
+start_here:
+  - README.md
+  - docs/OWNER_WIDE_REPOSITORY_CATALOG.md
+  - docs/CAPABILITY_AND_METHOD_MODEL.md
+  - docs/REPOSITORY_CONTENT_TRANSFORMATION_STANDARD.md
+sections:
+  - id: governance
+    title: Governance and standards
+    include:
+      - "docs/**"
+  - id: registry-data
+    title: Registry data and schemas
+    include:
+      - "registry/**"
+      - "schemas/**"
+overrides:
+  "docs/**":
+    category: guide
+    tags: ["documentation"]
+  "registry/**":
+    category: data
+    tags: ["registry"]
+  "schemas/**":
+    category: schema
+    tags: ["data-model"]
+exclude:
+  - "**/.env"
+  - "**/*.pem"
+  - "**/*.key"
+  - "**/*credentials*"
+  - "**/*secret*"
