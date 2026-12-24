@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GitHub Pages Publication Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "publisher",
+    "policy",
+    "imports"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "publisher": {
+      "type": "object",
+      "required": [
+        "repository",
+        "production_branch",
+        "site_root"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string",
+          "pattern": "^[^/]+/[^/]+$"
+        },
+        "production_branch": {
+          "const": "main"
+        },
+        "site_root": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "production_requires_pinned_commit",
+        "require_sha256",
+        "allow_draft_origin_only_when_approved",
+        "execute_imported_content",
+        "fail_on_missing_or_hash_mismatch"
+      ],
+      "properties": {
+        "production_requires_pinned_commit": {
+          "const": true
+        },
+        "require_sha256": {
+          "const": true
+        },
+        "allow_draft_origin_only_when_approved": {
+          "type": "boolean"
+        },
+        "execute_imported_content": {
+          "const": false
+        },
+        "fail_on_missing_or_hash_mismatch": {
+          "const": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "imports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "repository",
+          "source_ref",
+          "source_path",
+          "destination",
+          "sha256",
+          "content_status",
+          "purpose",
+          "reviewed_at"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._-]*$"
+          },
+          "repository": {
+            "type": "string",
+            "pattern": "^[^/]+/[^/]+$"
+          },
+          "source_ref": {
+            "type": "string",
+            "pattern": "^[0-9a-fA-F]{40}$"
+          },
+          "source_branch": {
+            "type": "string"
+          },
+          "source_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "destination": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-fA-F]{64}$"
+          },
+          "content_status": {
+            "enum": [
+              "approved",
+              "draft-origin-approved",
+              "experimental-preview"
+            ]
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewed_at": {
+            "type": "string",
+            "format": "date"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

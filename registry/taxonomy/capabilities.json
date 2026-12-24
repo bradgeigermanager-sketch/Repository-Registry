@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy_id": "capability-taxonomy:computational-resources",
+  "title": "Computational Resource Capability Taxonomy",
+  "description": "Stable, task-oriented capability concepts used to connect user needs, methods, software resources and reusable workflows. IDs are identifiers; labels and definitions may be refined without changing IDs.",
+  "governance": {
+    "id_policy": "Use stable lowercase dotted identifiers. Do not reuse retired identifiers; supersede them with explicit mappings.",
+    "evidence_policy": "A resource-to-capability relationship must cite a source or record an explicit inference and confidence.",
+    "scope_policy": "Capabilities describe what a resource or method supports, not proof of quality, fitness, or successful execution."
+  },
+  "capabilities": [
+    {
+      "capability_id": "domain.demography",
+      "label": "Demography",
+      "definition": "Population, fertility, mortality, migration and projection analysis.",
+      "parents": []
+    },
+    {
+      "capability_id": "domain.survey_statistics",
+      "label": "Survey statistics and operations",
+      "definition": "Survey and census collection, processing, design and quality.",
+      "parents": []
+    },
+    {
+      "capability_id": "domain.time_series",
+      "label": "Time-series analysis",
+      "definition": "Time-series modeling, decomposition and seasonal adjustment.",
+      "parents": []
+    },
+    {
+      "capability_id": "domain.statistics",
+      "label": "Statistical methods",
+      "definition": "Statistical estimation, uncertainty and inference.",
+      "parents": []
+    },
+    {
+      "capability_id": "domain.geospatial",
+      "label": "Geospatial analysis",
+      "definition": "Geographic aggregation, allocation and spatially referenced analysis.",
+      "parents": []
+    },
+    {
+      "capability_id": "domain.operations",
+      "label": "Operational assessment",
+      "definition": "Assessment of field operations, institutional capability and implementation quality.",
+      "parents": []
+    },
+    {
+      "capability_id": "demography.population_analysis",
+      "label": "Population analysis",
+      "definition": "Analyze population size, composition, distribution and change.",
+      "parents": [
+        "domain.demography"
+      ]
+    },
+    {
+      "capability_id": "demography.population_projection",
+      "label": "Population projection",
+      "definition": "Estimate future population by age, sex, geography or other defined dimensions.",
+      "parents": [
+        "domain.demography"
+      ]
+    },
+    {
+      "capability_id": "demography.cohort_component_projection",
+      "label": "Cohort-component projection",
+      "definition": "Project population cohorts by applying fertility, mortality and migration components.",
+      "parents": [
+        "domain.demography"
+      ]
+    },
+    {
+      "capability_id": "demography.fertility_analysis",
+      "label": "Fertility analysis",
+      "definition": "Estimate fertility levels, patterns, determinants or related indices.",
+      "parents": [
+        "domain.demography"
+      ]
+    },
+    {
+      "capability_id": "demography.mortality_analysis",
+      "label": "Mortality analysis",
+      "definition": "Estimate mortality levels, patterns, life-table quantities or related measures.",
+      "parents": [
+        "domain.demography"
+      ]
+    },
+    {
+      "capability_id": "demography.migration_analysis",
+      "label": "Migration analysis",
+      "definition": "Estimate or model migration flows, rates or population redistribution.",
+      "parents": [
+        "domain.demography"
+      ]
+    },
+    {
+      "capability_id": "survey.data_collection",
+      "label": "Survey and census data collection",
+      "definition": "Capture observations through structured survey or census instruments.",
+      "parents": [
+        "domain.survey_statistics"
+      ]
+    },
+    {
+      "capability_id": "survey.data_processing",
+      "label": "Survey and census data processing",
+      "definition": "Enter, edit, clean, validate, tabulate or disseminate survey/census data.",
+      "parents": [
+        "domain.survey_statistics"
+      ]
+    },
+    {
+      "capability_id": "survey.complex_design_analysis",
+      "label": "Complex sample design analysis",
+      "definition": "Analyze data collected under stratified, clustered, multistage or otherwise complex designs.",
+      "parents": [
+        "domain.survey_statistics"
+      ]
+    },
+    {
+      "capability_id": "statistics.variance_estimation",
+      "label": "Variance estimation",
+      "definition": "Estimate sampling variance or uncertainty for statistical estimators.",
+      "parents": [
+        "domain.statistics"
+      ]
+    },
+    {
+      "capability_id": "timeseries.seasonal_adjustment",
+      "label": "Seasonal adjustment",
+      "definition": "Estimate and remove recurring seasonal effects from time series while retaining relevant trend and irregular components.",
+      "parents": [
+        "domain.time_series"
+      ]
+    },
+    {
+      "capability_id": "timeseries.arima_modeling",
+      "label": "ARIMA and regARIMA modeling",
+      "definition": "Specify, estimate and diagnose ARIMA-family models, including regression effects where supported.",
+      "parents": [
+        "domain.time_series"
+      ]
+    },
+    {
+      "capability_id": "operations.quality_assessment",
+      "label": "Operational quality assessment",
+      "definition": "Assess processes, field operations, institutional capacity or implementation quality using structured evidence.",
+      "parents": [
+        "domain.operations"
+      ]
+    },
+    {
+      "capability_id": "geospatial.subnational_aggregation",
+      "label": "Subnational aggregation",
+      "definition": "Aggregate or allocate data and projections across geographic units.",
+      "parents": [
+        "domain.geospatial"
+      ]
+    }
+  ]
+}

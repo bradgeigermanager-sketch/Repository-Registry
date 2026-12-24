@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "methods:demography-survey-timeseries",
+  "catalog_name": "Methods and Analytical Procedures",
+  "scope_note": "Initial methods represented are those explicitly described by the Census Bureau resource collection. Descriptions are concise discovery summaries, not full methodological specifications.",
+  "methods": [
+    {
+      "method_id": "method.cohort_component_projection",
+      "name": "Cohort-component projection",
+      "domains": [
+        "demography",
+        "population_projection"
+      ],
+      "capabilities": [
+        "demography.cohort_component_projection",
+        "demography.population_projection"
+      ],
+      "summary": "Projects population cohorts by advancing age groups and applying assumptions or estimates for fertility, mortality and migration.",
+      "assumptions_to_review": [
+        "Base population quality and age-sex structure",
+        "Fertility, mortality and migration assumptions",
+        "Geographic consistency and cohort accounting"
+      ],
+      "resource_ids": [
+        "census.dapps",
+        "census.rup",
+        "census.sptoolkit"
+      ],
+      "evidence_status": "source_described"
+    },
+    {
+      "method_id": "method.mathematical_extrapolation",
+      "name": "Mathematical extrapolation",
+      "domains": [
+        "demography",
+        "population_projection"
+      ],
+      "capabilities": [
+        "demography.population_projection"
+      ],
+      "summary": "Extends observed population trends using a selected mathematical form; suitability depends on the time series, geography and structural context.",
+      "assumptions_to_review": [
+        "Historical period selection",
+        "Functional form and fit diagnostics",
+        "Structural breaks and plausibility of extrapolated rates"
+      ],
+      "resource_ids": [
+        "census.sptoolkit"
+      ],
+      "evidence_status": "source_described"
+    },
+    {
+      "method_id": "method.proximate_determinants_fertility",
+      "name": "Proximate determinants of fertility estimation",
+      "domains": [
+        "demography",
+        "fertility_analysis"
+      ],
+      "capabilities": [
+        "demography.fertility_analysis"
+      ],
+      "summary": "Uses proximate-determinant relationships to estimate aggregate fertility effects from relevant survey, census or administrative inputs.",
+      "assumptions_to_review": [
+        "Input definitions and reference periods",
+        "Model specification and population applicability",
+        "Missingness and comparability of input measures"
+      ],
+      "resource_ids": [
+        "census.proxdet"
+      ],
+      "evidence_status": "source_described"
+    },
+    {
+      "method_id": "method.replication_variance_estimation",
+      "name": "Replication-based variance estimation",
+      "domains": [
+        "survey_statistics",
+        "sampling"
+      ],
+      "capabilities": [
+        "statistics.variance_estimation",
+        "survey.complex_design_analysis"
+      ],
+      "summary": "Estimates variance under complex sample designs by applying a replication scheme to the estimator.",
+      "assumptions_to_review": [
+        "Replication method and replicate construction",
+        "Design features represented in replicates",
+        "Estimator compatibility and degrees-of-freedom treatment"
+      ],
+      "resource_ids": [
+        "census.vplx"
+      ],
+      "evidence_status": "source_described_historical"
+    },
+    {
+      "method_id": "method.regarima",
+      "name": "regARIMA modeling",
+      "domains": [
+        "time_series_analysis",
+        "economic_statistics"
+      ],
+      "capabilities": [
+        "timeseries.arima_modeling",
+        "timeseries.seasonal_adjustment"
+      ],
+      "summary": "Combines regression effects with ARIMA error structures to model calendar, trading-day, outlier and other effects before seasonal adjustment.",
+      "assumptions_to_review": [
+        "Model identification and diagnostics",
+        "Calendar and intervention regressors",
+        "Outlier treatment and revision policy"
+      ],
+      "resource_ids": [
+        "census.x13arima"
+      ],
+      "evidence_status": "source_described"
+    },
+    {
+      "method_id": "method.x11_seasonal_adjustment",
+      "name": "X-11 seasonal adjustment",
+      "domains": [
+        "time_series_analysis",
+        "seasonal_adjustment"
+      ],
+      "capabilities": [
+        "timeseries.seasonal_adjustment"
+      ],
+      "summary": "Applies the X-11 family of filtering procedures to estimate seasonal, trend-cycle and irregular components.",
+      "assumptions_to_review": [
+        "Series length and stability",
+        "Filter selection and diagnostics",
+        "Calendar effects and revisions"
+      ],
+      "resource_ids": [
+        "census.x13arima"
+      ],
+      "evidence_status": "source_described"
+    },
+    {
+      "method_id": "method.seats_seasonal_adjustment",
+      "name": "SEATS seasonal adjustment",
+      "domains": [
+        "time_series_analysis",
+        "seasonal_adjustment"
+      ],
+      "capabilities": [
+        "timeseries.seasonal_adjustment",
+        "timeseries.arima_modeling"
+      ],
+      "summary": "Uses ARIMA-based signal extraction to decompose a time series into unobserved components, including seasonal and trend components.",
+      "assumptions_to_review": [
+        "ARIMA model adequacy",
+        "Decomposition and component constraints",
+        "Endpoint estimates and revisions"
+      ],
+      "resource_ids": [
+        "census.x13arima"
+      ],
+      "evidence_status": "source_described"
+    },
+    {
+      "method_id": "method.computer_assisted_collection",
+      "name": "Computer-assisted census and survey collection",
+      "domains": [
+        "survey_operations",
+        "data_collection"
+      ],
+      "capabilities": [
+        "survey.data_collection",
+        "survey.data_processing"
+      ],
+      "summary": "Uses digital instruments and collection workflows to capture, edit, synchronize and prepare census or survey data.",
+      "assumptions_to_review": [
+        "Instrument logic and validation rules",
+        "Offline operation and synchronization",
+        "Data protection and operational controls"
+      ],
+      "resource_ids": [
+        "census.cspro"
+      ],
+      "evidence_status": "source_described"
+    },
+    {
+      "method_id": "method.structured_field_assessment",
+      "name": "Structured field and institutional assessment",
+      "domains": [
+        "census_operations",
+        "quality_assurance"
+      ],
+      "capabilities": [
+        "operations.quality_assessment"
+      ],
+      "summary": "Uses standardized modules, observations, debriefings and scoring materials to assess field operations or statistical capacity.",
+      "assumptions_to_review": [
+        "Assessment scope and sampling of evidence",
+        "Inter-rater consistency",
+        "Contextual interpretation of scores"
+      ],
+      "resource_ids": [
+        "census.tapec",
+        "census.tasc"
+      ],
+      "evidence_status": "source_described"
+    }
+  ],
+  "governance": {
+    "relationship_policy": "Resource links indicate documented support or association, not independent method validation.",
+    "review_policy": "Before operational use, review the original methodological documentation, assumptions, data requirements and diagnostics.",
+    "version_policy": "Add new versions or observations without silently overwriting historical method definitions."
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bradgeigermanager-sketch.github.io/Repository-Registry/schemas/software-resource.schema.json",
+  "title": "External Software Resource Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "catalog_id",
+    "catalog_name",
+    "source",
+    "records",
+    "governance"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "catalog_id": {
+      "type": "string"
+    },
+    "catalog_name": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "publisher",
+        "index_url",
+        "observed_at",
+        "scope_note",
+        "collection_method"
+      ],
+      "properties": {
+        "publisher": {
+          "type": "string"
+        },
+        "index_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "scope_note": {
+          "type": "string"
+        },
+        "collection_method": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/resource"
+      },
+      "minItems": 1
+    },
+    "governance": {
+      "type": "object",
+      "required": [
+        "record_semantics",
+        "update_policy",
+        "reuse_policy",
+        "execution_policy"
+      ],
+      "properties": {
+        "record_semantics": {
+          "type": "string"
+        },
+        "update_policy": {
+          "type": "string"
+        },
+        "reuse_policy": {
+          "type": "string"
+        },
+        "execution_policy": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "resource": {
+      "type": "object",
+      "required": [
+        "resource_id",
+        "name",
+        "resource_type",
+        "domains",
+        "capabilities",
+        "summary",
+        "source_url",
+        "source_index_url",
+        "license_status",
+        "maintenance_status",
+        "validation_status"
+      ],
+      "properties": {
+        "resource_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]+$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "acronym": {
+          "type": "string"
+        },
+        "resource_type": {
+          "type": "string"
+        },
+        "domains": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "summary": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "source_index_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "source_displayed_release": {
+          "type": "string"
+        },
+        "license_status": {
+          "type": "string"
+        },
+        "platforms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dependencies_or_companions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "maintenance_status": {
+          "type": "string"
+        },
+        "validation_status": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

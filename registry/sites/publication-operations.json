@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "pages-publication-operations",
+  "title": "Pages Publication Operations Registry",
+  "policy": {
+    "status_values": [
+      "live_verified",
+      "configured_unverified",
+      "planned",
+      "blocked",
+      "not_applicable"
+    ],
+    "unknown_is_not_false": true,
+    "live_verification_requires": [
+      "successful_deployment_run",
+      "public_http_check",
+      "verified_at"
+    ],
+    "production_branch": "main",
+    "note": "This registry records observed evidence separately from plans. Unknown values must remain unknown; a predictable URL or workflow file alone is not proof of publication. A successful workflow run from a non-main branch is recorded as evidence but is not an approved production release. Any deployment from a draft/work branch is a publication-policy exception and must be surfaced as blocked."
+  },
+  "sites": [
+    {
+      "site_id": "repository-registry",
+      "repository": "bradgeigermanager-sketch/Repository-Registry",
+      "display_name": "Repository Registry",
+      "target_url": "https://bradgeigermanager-sketch.github.io/Repository-Registry/",
+      "publication_status": "blocked",
+      "production_branch": "main",
+      "workflow_path": ".github/workflows/pages.yml",
+      "workflow_state": "present_in_draft_branch_only",
+      "pages_source_setting": "unknown",
+      "last_successful_deployment": {
+        "run_id": 51486347005,
+        "name": "Deploy Repository Registry portal",
+        "branch": "draft/software-resource-portal",
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-24T01:52:44Z",
+        "run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/51486347005",
+        "head_sha": "d9e0d6710120eee5ce058f688f1fbee43e4ddfce",
+        "workflow_path": ".github/workflows/pages.yml",
+        "job_conclusion": "success",
+        "note": "The run's workflow revision explicitly included the draft branch in its push trigger and executed the deploy-pages step successfully. This is a successful draft-branch deployment, not an approved main-branch production release."
+      },
+      "last_http_check": null,
+      "verified_at": null,
+      "planned_sections": [
+        "Central repository hub",
+        "Software and computational resources",
+        "Methods and capabilities",
+        "Pages operations dashboard",
+        "Publication provenance"
+      ],
+      "blockers": [
+        "Critical publication-policy exception: run 51486347005 deployed from draft/software-resource-portal because the workflow revision at that commit triggered on the draft branch and had no main-only deployment guard.",
+        "The current main branch has no .github/workflows/pages.yml; the corrected main-only workflow exists only on draft/software-resource-portal.",
+        "The public HTTP response and GitHub Pages source setting could not be verified through the available inspection endpoints. Do not classify the current hosted content as approved production."
+      ],
+      "latest_workflow_run": {
+        "run_id": 51486347005,
+        "name": "Deploy Repository Registry portal",
+        "branch": "draft/software-resource-portal",
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-24T01:52:44Z",
+        "run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/51486347005",
+        "head_sha": "d9e0d6710120eee5ce058f688f1fbee43e4ddfce",
+        "workflow_path": ".github/workflows/pages.yml",
+        "job_conclusion": "success",
+        "note": "The run's workflow revision explicitly included the draft branch in its push trigger and executed the deploy-pages step successfully. This is a successful draft-branch deployment, not an approved main-branch production release."
+      }
+    },
+    {
+      "site_id": "state-machine-engine",
+      "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "display_name": "State Machine & Heuristics Engine",
+      "target_url": "https://bradgeigermanager-sketch.github.io/State-Machine-and-Heuristics-Rules-Engine/",
+      "publication_status": "planned",
+      "production_branch": "main",
+      "workflow_path": null,
+      "workflow_state": "absent",
+      "pages_source_setting": "unknown",
+      "last_successful_deployment": null,
+      "last_http_check": null,
+      "verified_at": null,
+      "planned_sections": [
+        "State machine paradigm explorer",
+        "Workflow generator",
+        "Procedure and template library",
+        "Orchestration and execution governance"
+      ],
+      "blockers": [
+        "The observed workflow builds and uploads a preview artifact but does not deploy to GitHub Pages.",
+        "No .github/workflows/pages.yml was found on main; Pages configuration and public HTTP availability remain unverified."
+      ],
+      "latest_workflow_run": {
+        "run_id": 51474026008,
+        "name": "Validate Workflow Portal Preview",
+        "branch": "work/recent-paradigm-integration-2026-12-23",
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-12-24T00:33:08Z",
+        "run_url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/actions/runs/51474026008",
+        "head_sha": "7cd1041deb696507422c04c1860c02218b9581dc",
+        "workflow_path": ".github/workflows/portal-preview.yml",
+        "job_conclusion": "success",
+        "note": "Preview catalogue tests and static artifact build succeeded; artifact upload only, no Pages deploy job."
+      }
+    },
+    {
+      "site_id": "canonical-process-library",
+      "repository": "bradgeigermanager-sketch/canonical-process-library",
+      "display_name": "Canonical Process Library",
+      "target_url": "https://bradgeigermanager-sketch.github.io/canonical-process-library/",
+      "publication_status": "planned",
+      "production_branch": "main",
+      "workflow_path": null,
+      "workflow_state": "absent",
+      "pages_source_setting": "unknown",
+      "last_successful_deployment": null,
+      "last_http_check": null,
+      "verified_at": null,
+      "planned_sections": [
+        "Canonical process catalogue",
+        "Subprocess and workflow templates",
+        "Process relationships",
+        "Provenance and version history"
+      ],
+      "blockers": [
+        "No .github/workflows/pages.yml was found on main.",
+        "The Actions workflow-runs endpoint returned 404; this does not establish whether Actions is disabled or whether other workflow files exist.",
+        "Pages source setting and public HTTP availability remain unverified."
+      ],
+      "latest_workflow_run": null
+    },
+    {
+      "site_id": "nexus-knowledge-graph",
+      "repository": "bradgeigermanager-sketch/Nexus-Contextual-Knowledge-Graph-Engine",
+      "display_name": "Nexus Contextual Knowledge Graph Engine",
+      "target_url": "https://bradgeigermanager-sketch.github.io/Nexus-Contextual-Knowledge-Graph-Engine/",
+      "publication_status": "planned",
+      "production_branch": "main",
+      "workflow_path": ".github/workflows/pages.yml",
+      "workflow_state": "present_in_draft_branch_only",
+      "pages_source_setting": "unknown",
+      "last_successful_deployment": null,
+      "last_http_check": null,
+      "verified_at": null,
+      "planned_sections": [
+        "Interactive graph explorer",
+        "Entity and relationship browser",
+        "Evidence and citation navigation",
+        "Cross-project relationship views"
+      ],
+      "blockers": [
+        "Pages workflow was inspected on hardening/graph-data-validation, not main; the deployment job is correctly restricted to main and was skipped on the hardening branch.",
+        "No Pages workflow was found on main at the expected path; do not treat the successful build artifact as a deployment.",
+        "Pages source setting and public HTTP availability remain unverified."
+      ],
+      "latest_workflow_run": {
+        "run_id": 40815242198,
+        "name": "Build and deploy GitHub Pages",
+        "branch": "hardening/graph-data-validation",
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-10-29T04:00:03Z",
+        "run_url": "https://github.com/bradgeigermanager-sketch/Nexus-Contextual-Knowledge-Graph-Engine/actions/runs/40815242198",
+        "head_sha": "40803d02430c48902959c22186ef2136a696ef36",
+        "workflow_path": ".github/workflows/pages.yml",
+        "job_conclusion": "skipped",
+        "note": "Tests and build succeeded; deploy job was skipped because deployment is guarded to refs/heads/main."
+      }
+    },
+    {
+      "site_id": "support-opportunity-atlas",
+      "repository": "bradgeigermanager-sketch/Support-Opportunity-Atlas",
+      "display_name": "Support Opportunity Atlas",
+      "target_url": "https://bradgeigermanager-sketch.github.io/Support-Opportunity-Atlas/",
+      "publication_status": "configured_unverified",
+      "production_branch": "main",
+      "workflow_path": ".github/workflows/pages.yml",
+      "workflow_state": "present_on_main",
+      "pages_source_setting": "unknown",
+      "last_successful_deployment": {
+        "run_id": 41005381718,
+        "name": "Deploy Opportunity Atlas to GitHub Pages",
+        "branch": "main",
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-10-30T04:53:32Z",
+        "run_url": "https://github.com/bradgeigermanager-sketch/Support-Opportunity-Atlas/actions/runs/41005381718",
+        "head_sha": "ca48b9b8b491009568f00239f6b216c4bee2c83f",
+        "workflow_path": ".github/workflows/pages.yml",
+        "job_conclusion": "success",
+        "note": "The main-branch Pages deployment job and deploy-pages step completed successfully."
+      },
+      "last_http_check": null,
+      "verified_at": null,
+      "planned_sections": [
+        "Opportunity discovery",
+        "Program directory",
+        "Eligibility and qualification guidance",
+        "Source references"
+      ],
+      "blockers": [
+        "A successful main-branch Pages deployment is confirmed, but public HTTP availability and the Pages source setting were not independently verified; retain configured_unverified until those checks pass."
+      ],
+      "latest_workflow_run": {
+        "run_id": 41005381718,
+        "name": "Deploy Opportunity Atlas to GitHub Pages",
+        "branch": "main",
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "created_at": "2026-10-30T04:53:32Z",
+        "run_url": "https://github.com/bradgeigermanager-sketch/Support-Opportunity-Atlas/actions/runs/41005381718",
+        "head_sha": "ca48b9b8b491009568f00239f6b216c4bee2c83f",
+        "workflow_path": ".github/workflows/pages.yml",
+        "job_conclusion": "success",
+        "note": "The main-branch Pages deployment job and deploy-pages step completed successfully."
+      }
+    }
+  ]
+}

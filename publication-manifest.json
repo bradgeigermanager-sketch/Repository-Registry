@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "publisher": {
+    "repository": "bradgeigermanager-sketch/Repository-Registry",
+    "production_branch": "main",
+    "site_root": "_site"
+  },
+  "policy": {
+    "production_requires_pinned_commit": true,
+    "require_sha256": true,
+    "allow_draft_origin_only_when_approved": true,
+    "execute_imported_content": false,
+    "fail_on_missing_or_hash_mismatch": true
+  },
+  "imports": [],
+  "notes": "No external files are currently imported by this manifest. Add each approved file explicitly. Draft branch content must be pinned to the exact commit SHA and marked draft-origin-approved before production publication."
+}

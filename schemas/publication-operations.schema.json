@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pages Publication Operations Registry",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "registry_id",
+    "title",
+    "policy",
+    "sites"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "registry_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "status_values",
+        "unknown_is_not_false",
+        "live_verification_requires",
+        "production_branch"
+      ],
+      "properties": {
+        "status_values": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unknown_is_not_false": {
+          "const": true
+        },
+        "live_verification_requires": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "production_branch": {
+          "const": "main"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "sites": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "site_id",
+          "repository",
+          "display_name",
+          "target_url",
+          "publication_status",
+          "production_branch",
+          "workflow_state",
+          "pages_source_setting",
+          "last_successful_deployment",
+          "last_http_check",
+          "verified_at",
+          "planned_sections",
+          "blockers",
+          "latest_workflow_run"
+        ],
+        "properties": {
+          "site_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "repository": {
+            "type": "string",
+            "pattern": "^[^/]+/[^/]+$"
+          },
+          "display_name": {
+            "type": "string"
+          },
+          "target_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "publication_status": {
+            "enum": [
+              "live_verified",
+              "configured_unverified",
+              "planned",
+              "blocked",
+              "not_applicable"
+            ]
+          },
+          "production_branch": {
+            "type": "string"
+          },
+          "workflow_path": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "workflow_state": {
+            "enum": [
+              "present_on_main",
+              "present_in_draft_branch_only",
+              "absent",
+              "unknown",
+              "not_applicable"
+            ]
+          },
+          "pages_source_setting": {
+            "enum": [
+              "github_actions",
+              "branch",
+              "unknown",
+              "not_applicable"
+            ]
+          },
+          "last_successful_deployment": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "last_http_check": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "verified_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "planned_sections": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "blockers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "latest_workflow_run": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "Most recently observed workflow run, including preview/build-only runs; not necessarily a deployment."
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

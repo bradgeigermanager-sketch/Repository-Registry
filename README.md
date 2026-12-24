@@ -13,6 +13,48 @@ The registry tracks repositories, components and artifacts, repository relations
 - The connected repository-list operation returned 100 owner-filtered records at offset 0 and none at offset 100. A separate owner-scoped GitHub search returned 191 public repositories (100 on page 1, 91 on page 2, zero on page 3). The registry therefore has a 191-record public baseline, but private repository coverage and search-index completeness remain unverified; the inventory is explicitly **partial**.
 - Research-Papers currently has 293 tracked files in its Git tree. The artifact index records paths, blob SHAs, formats, and sizes; this is an inventory, not a content review.
 
+## Public portal
+
+The Repository Registry root site is the central navigation hub for the repository ecosystem. Its project directory links to independent project Pages sites and distinguishes verified, configured-but-unverified and planned destinations. The Software & Computational Resources explorer is a separate subpage:
+
+- Central hub: https://bradgeigermanager-sketch.github.io/Repository-Registry/
+- Resource explorer: https://bradgeigermanager-sketch.github.io/Repository-Registry/resources/
+- Pages operations dashboard: `operations/` (configuration evidence, blockers and planned sections)
+- Structured Pages directory: [registry/sites/pages-directory.json](registry/sites/pages-directory.json)
+- Publication operations data: [registry/sites/publication-operations.json](registry/sites/publication-operations.json)
+- Publication operations schema: [schemas/publication-operations.schema.json](schemas/publication-operations.schema.json)
+
+The Software & Computational Resources portal is designed for GitHub Pages:
+
+- Portal: https://bradgeigermanager-sketch.github.io/Repository-Registry/resources/
+- Portal documentation: [docs/SOFTWARE_RESOURCE_PORTAL.md](docs/SOFTWARE_RESOURCE_PORTAL.md)
+- Canonical software catalogue: [registry/resources/census-bureau-software.json](registry/resources/census-bureau-software.json)
+
+The site reads catalogue JSON directly; it does not maintain a duplicate hard-coded inventory. Deployment is configured through `.github/workflows/pages.yml`. Set repository Settings → Pages → Build and deployment → Source to **GitHub Actions** if this is not already configured.
+
+## Repository-owned GitHub Pages standard
+
+Each project should own and deploy its own public site from its `main` branch. A site may assemble selected content from other repositories or draft branches, but only through an explicit publication manifest that pins source commits, verifies file hashes, and records provenance. Pull requests validate builds without deploying production.
+
+- [GitHub Pages standard](docs/GITHUB_PAGES_STANDARD.md)
+- [Publication manifest](publication-manifest.json)
+- [Publication manifest schema](schemas/publication-manifest.schema.json)
+- [Pinned-content assembler](scripts/assemble_pages.py)
+
+This standard is currently a draft in this branch. It does not assert that GitHub Pages is enabled or deployed for every repository.
+
+## Capability and method discovery
+
+The portal now separates task-oriented capabilities, analytical methods, and software resources:
+
+- [Capability taxonomy](registry/taxonomy/capabilities.json)
+- [Method catalogue](registry/methods/method-catalog.json)
+- [Capability/method model and workflow-resolution rules](docs/CAPABILITY_AND_METHOD_MODEL.md)
+- [Capability taxonomy schema](schemas/capability-taxonomy.schema.json)
+- [Method catalogue schema](schemas/method-catalog.schema.json)
+
+The portal can filter methods by capability and resolve each method to supporting resource records. These are discovery relationships, not method validation or authorization to execute external software.
+
 ## Structure
 
 ```text
