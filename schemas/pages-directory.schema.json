@@ -60,7 +60,8 @@
               "live_verified",
               "configured_unverified",
               "planned",
-              "not_applicable"
+              "not_applicable",
+              "blocked"
             ]
           },
           "category": {
