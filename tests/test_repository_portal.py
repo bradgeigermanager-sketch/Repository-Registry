@@ -81,3 +81,30 @@ def test_owner_wide_portal_adoption_ledger_matches_inventory():
     memory_city = next(item for item in ledger["repositories"] if item["full_name"] == "bradgeigermanager-sketch/Memory-City")
     assert memory_city["status"] == "preview_validated"
     assert memory_city["evidence"][1]["included_files"] == 104
+
+
+def test_local_markdown_links_and_images_are_pinned_to_source_commit(tmp_path):
+    from scripts.build_repository_portal import rewrite_local_references
+
+    (tmp_path / "docs").mkdir()
+    (tmp_path / "assets").mkdir()
+    (tmp_path / "docs" / "guide.md").write_text("# Guide", encoding="utf-8")
+    (tmp_path / "assets" / "diagram.svg").write_text("<svg></svg>", encoding="utf-8")
+    source_html = (
+        '<p><a href="../docs/guide.md#install">Guide</a></p>'
+        '<img src="../assets/diagram.svg?raw=1" alt="Diagram">'
+        '<a href="https://example.com/docs">External</a>'
+        '<a href="#local">Local anchor</a>'
+        '<a href="../../outside.md">Traversal</a>'
+        '<a href="../missing.md">Missing</a>'
+    )
+    rendered = rewrite_local_references(
+        source_html, tmp_path, "docs/start/README.md",
+        "https://github.com/owner/repository", "abc123def456"
+    )
+    assert 'href="https://github.com/owner/repository/blob/abc123def456/docs/guide.md#install"' in rendered
+    assert 'src="https://raw.githubusercontent.com/owner/repository/abc123def456/assets/diagram.svg?raw=1"' in rendered
+    assert 'href="https://example.com/docs"' in rendered
+    assert 'href="#local"' in rendered
+    assert 'href="../../outside.md"' in rendered
+    assert 'href="../missing.md"' in rendered
