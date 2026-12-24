@@ -24,7 +24,7 @@ The initial connected listing returned 100 owner-filtered records at offset 0 an
 
 ## Public search cross-check (2026-12-18)
 
-Owner-scoped GitHub repository search returned 100 results on page 1, 91 on page 2, and zero on page 3: 191 public repository records. This improves discovery coverage over the connected list action's 100-record cap. It does not establish private-repository coverage, and search indexing may not be exhaustive. The current registry therefore retains `partial` completeness. The next authenticated inventory run should use `/user/repos?visibility=all&affiliation=owner` with a token authorized to read repository metadata, follow every `Link` header, and record any permission or rate-limit errors.
+Owner-scoped GitHub repository search returned 100 results on page 1, 91 on page 2, and zero on page 3: 191 public repository records. At that time, the connected list action returned only 100 records. This historical discrepancy left the registry partial; it was superseded by the 2026-12-24 owner-wide reconciliation below. Search indexing alone is not treated as an authoritative inventory source.
 
 
 ## Owner-wide reconciliation (2026-12-24)
