@@ -99,7 +99,7 @@ def test_local_markdown_links_and_images_are_pinned_to_source_commit(tmp_path):
         '<a href="../missing.md">Missing</a>'
     )
     rendered = rewrite_local_references(
-        source_html, tmp_path, "docs/start/README.md",
+        source_html, tmp_path, "docs/README.md",
         "https://github.com/owner/repository", "abc123def456"
     )
     assert 'href="https://github.com/owner/repository/blob/abc123def456/docs/guide.md#install"' in rendered
