@@ -617,6 +617,31 @@
       "validation": "Remote append and bundle validation not yet completed; local scripts/pytest/index/relationship/graph validators unavailable in this execution context.",
       "commit_sha": null,
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-23-001",
+      "occurred_at": "2026-12-23T17:36:49-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scheduled_review_bundle_and_ledgers",
+      "status": "committed_pending_validation",
+      "summary": "Added the structured A–G scheduled review bundle and appended the four run ledgers; no application repository implementation was made.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-23-001/run.json",
+        "registry/reviews/RUN-REG-2026-12-23-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-23-001/findings.json",
+        "registry/reviews/RUN-REG-2026-12-23-001/coverage.json",
+        "registry/reviews/RUN-REG-2026-12-23-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-23-001/recommendations.json",
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json"
+      ],
+      "validation": "Bundle and ledger commits are on the existing workspace branch; local validators and final CI remain pending/unavailable.",
+      "commit_sha": "efdb8e73f58538f7a8652ba503f34a568fc6ffdf",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
