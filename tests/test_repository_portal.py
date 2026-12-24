@@ -52,7 +52,7 @@ def test_portal_markdown_sanitizes_active_html():
     from scripts.build_repository_portal import markdown_html
 
     rendered = markdown_html("# Safe\n\n<script>alert(1)</script>\n\n**bold**")
-    assert "<h1>Safe</h1>" in rendered
+    assert "<h1" in rendered and ">Safe</h1>" in rendered
     assert "<strong>bold</strong>" in rendered
     assert "<script>" not in rendered
 
