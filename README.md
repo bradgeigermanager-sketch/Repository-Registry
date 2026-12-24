@@ -23,6 +23,18 @@ The Software & Computational Resources portal is designed for GitHub Pages:
 
 The site reads catalogue JSON directly; it does not maintain a duplicate hard-coded inventory. Deployment is configured through `.github/workflows/pages.yml`. Set repository Settings → Pages → Build and deployment → Source to **GitHub Actions** if this is not already configured.
 
+## Capability and method discovery
+
+The portal now separates task-oriented capabilities, analytical methods, and software resources:
+
+- [Capability taxonomy](registry/taxonomy/capabilities.json)
+- [Method catalogue](registry/methods/method-catalog.json)
+- [Capability/method model and workflow-resolution rules](docs/CAPABILITY_AND_METHOD_MODEL.md)
+- [Capability taxonomy schema](schemas/capability-taxonomy.schema.json)
+- [Method catalogue schema](schemas/method-catalog.schema.json)
+
+The portal can filter methods by capability and resolve each method to supporting resource records. These are discovery relationships, not method validation or authorization to execute external software.
+
 ## Structure
 
 ```text
