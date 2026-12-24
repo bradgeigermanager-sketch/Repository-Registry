@@ -15,9 +15,9 @@
     "inventory_snapshot": "registry/inventory/snapshots/2026-12-24-owner-inventory.json"
   },
   "counts": {
-    "not_assessed": 188,
+    "not_assessed": 183,
     "eligible": 0,
-    "configured": 0,
+    "configured": 5,
     "preview_validated": 7,
     "publication_review_required": 0,
     "published_verified": 0,
@@ -3047,6 +3047,111 @@
       "evidence": [],
       "blocker": null,
       "notes": "Awaiting repository-specific content, sensitivity, archive-state and publication-scope assessment."
+    },
+    {
+      "repository_id": "github:1247883433",
+      "full_name": "bradgeigermanager-sketch/Procedures-Playbooks-Library",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "status": "configured",
+      "applicability": "eligible",
+      "public_deployment_approved": false,
+      "portal_url": null,
+      "assessed_at": "2026-12-24T08:01:00Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/Procedures-Playbooks-Library/pull/1",
+          "head_commit": "65fa0bf6e01ffd0cd7232f981ee498c2de586fdb"
+        }
+      ],
+      "blocker": "Preview validation is pending; public GitHub Pages deployment is not approved.",
+      "notes": "Preview build queued/running; repository-specific content review required. Preview-only draft PR; source repository remains authoritative."
+    },
+    {
+      "repository_id": "github:1247941606",
+      "full_name": "bradgeigermanager-sketch/Data-Types-and-Templates-Library",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "status": "configured",
+      "applicability": "eligible",
+      "public_deployment_approved": false,
+      "portal_url": null,
+      "assessed_at": "2026-12-24T08:01:00Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/Data-Types-and-Templates-Library/pull/1",
+          "head_commit": "24e1f444bcc182bfaf9f2194f08109bf1f327e8c"
+        }
+      ],
+      "blocker": "Preview validation is pending; public GitHub Pages deployment is not approved.",
+      "notes": "Preview build queued/running; current interface and persistence limitations remain explicit. Preview-only draft PR; source repository remains authoritative."
+    },
+    {
+      "repository_id": "github:1435185920",
+      "full_name": "bradgeigermanager-sketch/records-search-engine",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "status": "configured",
+      "applicability": "eligible",
+      "public_deployment_approved": false,
+      "portal_url": null,
+      "assessed_at": "2026-12-24T08:01:00Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/records-search-engine/pull/1",
+          "head_commit": "5ec29cd70f67de30b73a78c869f2193a81d00dda"
+        }
+      ],
+      "blocker": "Preview validation is pending; public GitHub Pages deployment is not approved.",
+      "notes": "Preview build queued/running; runtime databases, uploads, logs and credential-like paths are excluded. Preview-only draft PR; source repository remains authoritative."
+    },
+    {
+      "repository_id": "github:1439221593",
+      "full_name": "bradgeigermanager-sketch/Textbook-Library",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "status": "configured",
+      "applicability": "eligible",
+      "public_deployment_approved": false,
+      "portal_url": null,
+      "assessed_at": "2026-12-24T08:01:00Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/Textbook-Library/pull/1",
+          "head_commit": "f37f92593f527b0e812f811d885a88acb6be40bc"
+        }
+      ],
+      "blocker": "Preview validation is pending; public GitHub Pages deployment is not approved.",
+      "notes": "Preview build queued/running; no third-party textbook content is mirrored or relicensed. Preview-only draft PR; source repository remains authoritative."
+    },
+    {
+      "repository_id": "github:1258958937",
+      "full_name": "bradgeigermanager-sketch/Forms-and-Templates-Library",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "status": "configured",
+      "applicability": "eligible",
+      "public_deployment_approved": false,
+      "portal_url": null,
+      "assessed_at": "2026-12-24T08:01:00Z",
+      "evidence": [
+        {
+          "type": "pull_request",
+          "url": "https://github.com/bradgeigermanager-sketch/Forms-and-Templates-Library/pull/1",
+          "head_commit": "498d324308e5d00cae448fd66a2bae92f77ef1e4"
+        }
+      ],
+      "blocker": "Preview validation is pending; public GitHub Pages deployment is not approved.",
+      "notes": "Preview build queued; inclusion does not imply template approval or currency. Preview-only draft PR; source repository remains authoritative."
     }
   ]
 }
