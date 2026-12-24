@@ -108,3 +108,39 @@ def test_local_markdown_links_and_images_are_pinned_to_source_commit(tmp_path):
     assert 'href="#local"' in rendered
     assert 'href="../../outside.md"' in rendered
     assert 'href="../missing.md"' in rendered
+
+
+def test_adoption_planner_selects_bounded_reviewable_batch():
+    from scripts.plan_repository_portal_adoption import build_plan
+
+    ledger = {
+        "inventory_scope": {"repository_count": 4},
+        "repositories": [
+            {"repository_id": "3", "full_name": "owner/c", "default_branch": "main",
+             "visibility": "public", "archived": False, "status": "not_assessed"},
+            {"repository_id": "1", "full_name": "owner/a", "default_branch": "main",
+             "visibility": "public", "archived": False, "status": "not_assessed"},
+            {"repository_id": "2", "full_name": "owner/b", "default_branch": "main",
+             "visibility": "private", "archived": False, "status": "not_assessed"},
+            {"repository_id": "4", "full_name": "owner/d", "default_branch": "main",
+             "visibility": "public", "archived": True, "status": "not_assessed"},
+        ],
+    }
+    plan = build_plan(ledger, batch_size=1, offset=1)
+    assert plan["selection"]["eligible_total"] == 2
+    assert plan["selection"]["selected_count"] == 1
+    assert plan["batch"][0]["full_name"] == "owner/c"
+    assert plan["batch"][0]["publication_approved"] is False
+    assert plan["guardrails"]["repository_mutations_performed"] is False
+    assert plan["guardrails"]["merges_performed"] is False
+    assert len(plan["skipped_or_out_of_scope"]) == 2
+
+
+def test_adoption_planner_rejects_invalid_batch_parameters():
+    from scripts.plan_repository_portal_adoption import build_plan
+    import pytest
+
+    with pytest.raises(ValueError):
+        build_plan({"repositories": []}, batch_size=0, offset=0)
+    with pytest.raises(ValueError):
+        build_plan({"repositories": []}, batch_size=5, offset=-1)
