@@ -17,7 +17,7 @@ from pathlib import Path, PurePosixPath
 from urllib.parse import quote
 
 GENERATOR_VERSION = "1.0.0"
-SKIP_DIRS = {".git", ".github", ".venv", "venv", "__pycache__", "node_modules",
+SKIP_DIRS = {".git", ".venv", "venv", "__pycache__", "node_modules",
              ".pytest_cache", ".mypy_cache", ".ruff_cache", "dist", "build", "_site"}
 SENSITIVE_NAME = re.compile(r"(^|/)(\.env(\..*)?|id_rsa|id_ed25519|credentials?(\..*)?|secrets?(\..*)?|.*\.pem|.*\.key)$", re.I)
 TEXT_SUFFIXES = {
