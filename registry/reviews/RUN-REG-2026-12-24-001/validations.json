@@ -1,0 +1,134 @@
+[
+  {
+    "validation_id": "VAL-REG-2026-12-24-001",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "783bfd7c5fedef242430976b796f01501533808b"
+    },
+    "method": {
+      "kind": "schema",
+      "name": "scripts/validate_review_evidence.py",
+      "command": "python scripts/validate_review_evidence.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "finished_at": null,
+    "result_summary": "Not run: no local repository checkout/runtime was available through the GitHub connector session.",
+    "evidence_refs": [],
+    "limitations": [
+      "Must be run locally or in matching CI against exact target revision."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-24-002",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "783bfd7c5fedef242430976b796f01501533808b"
+    },
+    "method": {
+      "kind": "test",
+      "name": "pytest",
+      "command": "pytest"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "finished_at": null,
+    "result_summary": "Not run; connector provides GitHub read/write operations but no execution environment for repository tests.",
+    "evidence_refs": [],
+    "limitations": [
+      "No local test execution."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-24-003",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "783bfd7c5fedef242430976b796f01501533808b"
+    },
+    "method": {
+      "kind": "schema",
+      "name": "scripts/validate_registry.py",
+      "command": "python scripts/validate_registry.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "finished_at": null,
+    "result_summary": "Not run locally.",
+    "evidence_refs": [],
+    "limitations": [
+      "Registry semantic validation unverified for this run bundle and new ledger entries."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-24-004",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "783bfd7c5fedef242430976b796f01501533808b"
+    },
+    "method": {
+      "kind": "schema",
+      "name": "scripts/validate_relationships.py",
+      "command": "python scripts/validate_relationships.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "finished_at": null,
+    "result_summary": "Not run locally.",
+    "evidence_refs": [],
+    "limitations": [
+      "Relationship validator result not established."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-24-005",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "783bfd7c5fedef242430976b796f01501533808b"
+    },
+    "method": {
+      "kind": "build",
+      "name": "knowledge graph build and validation",
+      "command": "python scripts/build_knowledge_graph.py && python scripts/validate_knowledge_graph.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "finished_at": null,
+    "result_summary": "Graph builder and validator not run; derived graph freshness not established.",
+    "evidence_refs": [],
+    "limitations": [
+      "Do not treat graph/dashboard as current."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-24-006",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "783bfd7c5fedef242430976b796f01501533808b"
+    },
+    "method": {
+      "kind": "build",
+      "name": "review index and report generation",
+      "command": "python scripts/review_reporting.py index && python scripts/review_reporting.py report RUN-REG-2026-12-24-001"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "finished_at": null,
+    "result_summary": "Index and Markdown report not regenerated.",
+    "evidence_refs": [],
+    "limitations": [
+      "Derived index/report remain at prior state until executed after source persistence."
+    ]
+  }
+]
