@@ -617,6 +617,86 @@
       "status": "new",
       "disposition_rationale": null,
       "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-REG-2026-12-24-001",
+      "created_at": "2026-12-24T17:55:02-07:00",
+      "workstream": "F",
+      "source": "RUN-REG-2026-12-24-001",
+      "source_revision": "783bfd7c5fedef242430976b796f01501533808b",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Resolve authenticated repository enumeration with verifiable pagination",
+      "rationale": "Owner affiliation listing returned 100 then zero at offset 100 without pagination metadata; collaborator and organization-member zero results do not prove absence.",
+      "priority": "critical",
+      "impact": "Improves auditability and review correctness.",
+      "effort": "medium",
+      "dependencies": [],
+      "risks": [
+        "Incomplete evidence or connector scope may delay validation."
+      ],
+      "status": "blocked",
+      "disposition_rationale": "Required access or execution capability unavailable.",
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-REG-2026-12-24-002",
+      "created_at": "2026-12-24T17:55:02-07:00",
+      "workstream": "D",
+      "source": "RUN-REG-2026-12-24-001",
+      "source_revision": "783bfd7c5fedef242430976b796f01501533808b",
+      "target_repository": "bradgeigermanager-sketch/Research-Papers",
+      "title": "Resume balanced Research-Papers deep-review rotation",
+      "rationale": "This cycle did not deeply review a new artifact; next batch should include PDF/figure, TeX/BibTeX and executable code.",
+      "priority": "high",
+      "impact": "Improves auditability and review correctness.",
+      "effort": "medium",
+      "dependencies": [],
+      "risks": [
+        "Incomplete evidence or connector scope may delay validation."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-REG-2026-12-24-003",
+      "created_at": "2026-12-24T17:55:02-07:00",
+      "workstream": "G",
+      "source": "RUN-REG-2026-12-24-001",
+      "source_revision": "783bfd7c5fedef242430976b796f01501533808b",
+      "target_repository": "bradgeigermanager-sketch/law-films-syllabus",
+      "title": "Add source-backed legal citation and syllabus consistency audit",
+      "rationale": "Cases dataset includes empty citation arrays and combined jurisdiction labels; mutable streaming/currentness claims need live checks.",
+      "priority": "high",
+      "impact": "Improves auditability and review correctness.",
+      "effort": "medium",
+      "dependencies": [],
+      "risks": [
+        "Incomplete evidence or connector scope may delay validation."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-REG-2026-12-24-004",
+      "created_at": "2026-12-24T17:55:02-07:00",
+      "workstream": "E",
+      "source": "RUN-REG-2026-12-24-001",
+      "source_revision": "783bfd7c5fedef242430976b796f01501533808b",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Execute and reconcile structured evidence, ledger, index and graph pipeline",
+      "rationale": "Local validators, remote readback, index generation and typed graph validation were not executed on this branch head.",
+      "priority": "critical",
+      "impact": "Improves auditability and review correctness.",
+      "effort": "medium",
+      "dependencies": [],
+      "risks": [
+        "Incomplete evidence or connector scope may delay validation."
+      ],
+      "status": "blocked",
+      "disposition_rationale": "Required access or execution capability unavailable.",
+      "implementation_refs": []
     }
   ]
 }
