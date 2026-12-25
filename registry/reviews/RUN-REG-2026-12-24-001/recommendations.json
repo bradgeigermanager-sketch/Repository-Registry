@@ -1,0 +1,109 @@
+[
+  {
+    "recommendation_id": "REC-REG-2026-12-24-001",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "F",
+    "title": "Resolve authenticated repository enumeration with verifiable pagination",
+    "rationale": "Owner affiliation listing returned 100 records then zero on offset 100 without pagination metadata; collaborator and organization-member zero results are not proof of absence.",
+    "evidence_refs": [
+      "EV-REG-2026-12-24-008"
+    ],
+    "target_repository_ids": [
+      "github:1501606606"
+    ],
+    "priority": "P0",
+    "impact": "Establishes reliable account-scope coverage and stable-ID reconciliation.",
+    "effort": "M",
+    "dependencies": [
+      "GitHub endpoint exposing authenticated pagination metadata"
+    ],
+    "risks": [
+      "Rate limits; affiliation overlap; permissions may restrict visibility"
+    ],
+    "status": "blocked",
+    "disposition_rationale": "Current connector listing does not expose verifiable pagination completion.",
+    "implementation_refs": [],
+    "created_at": "2026-12-24T17:55:02-07:00"
+  },
+  {
+    "recommendation_id": "REC-REG-2026-12-24-002",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "D",
+    "title": "Resume balanced Research-Papers deep-review rotation",
+    "rationale": "This cycle did not deeply review any new artifact; next batch should include PDF/figure, TeX/BibTeX and executable code, recording blob identities and limitations.",
+    "evidence_refs": [
+      "EV-REG-2026-12-24-004"
+    ],
+    "target_repository_ids": [
+      "github:1253860515"
+    ],
+    "priority": "P1",
+    "impact": "Builds a trustworthy artifact-level coverage matrix and contribution candidates.",
+    "effort": "L",
+    "dependencies": [
+      "Full recursive tree and artifact index"
+    ],
+    "risks": [
+      "OCR/extraction gaps; paper claims may be speculative or unsupported"
+    ],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": [],
+    "created_at": "2026-12-24T17:55:02-07:00"
+  },
+  {
+    "recommendation_id": "REC-REG-2026-12-24-003",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "G",
+    "title": "Add source-backed legal citation and syllabus consistency audit",
+    "rationale": "Cases dataset contains empty citation arrays and bundled jurisdiction labels; README makes mutable streaming/currentness claims. Cross-check primary authority and synchronize cases.json, films.json, syllabus.csv and Markdown.",
+    "evidence_refs": [
+      "EV-REG-2026-12-24-005",
+      "EV-REG-2026-12-24-006"
+    ],
+    "target_repository_ids": [
+      "github:1506569821"
+    ],
+    "priority": "P1",
+    "impact": "Improves legal accuracy, teaching clarity and dataset consistency without treating films as authority.",
+    "effort": "M",
+    "dependencies": [
+      "Primary court/statute sources",
+      "Structured cross-file validation"
+    ],
+    "risks": [
+      "Legal doctrine changes; dramatization may be confused with fact"
+    ],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": [],
+    "created_at": "2026-12-24T17:55:02-07:00"
+  },
+  {
+    "recommendation_id": "REC-REG-2026-12-24-004",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "E",
+    "title": "Execute and reconcile the structured evidence, ledger, index and graph pipeline",
+    "rationale": "The review system requires local validators, remote ledger readback, index generation and typed graph validation; none was executed on this branch head during this cycle.",
+    "evidence_refs": [
+      "EV-REG-2026-12-24-008"
+    ],
+    "target_repository_ids": [
+      "github:1501606606"
+    ],
+    "priority": "P0",
+    "impact": "Prevents an apparently complete run from lacking machine-validated evidence and durable persistence.",
+    "effort": "M",
+    "dependencies": [
+      "Local checkout or CI workflow access",
+      "Append-only branch writes"
+    ],
+    "risks": [
+      "Partial ledger write and stale derived projections"
+    ],
+    "status": "blocked",
+    "disposition_rationale": "Execution environment did not expose local test/build commands during this run.",
+    "implementation_refs": [],
+    "created_at": "2026-12-24T17:55:02-07:00"
+  }
+]
