@@ -1,0 +1,194 @@
+[
+  {
+    "evidence_id": "EV-REG-2026-12-24-001",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1480034543",
+      "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+      "path": "data/principles.json",
+      "locator": "data/principles.json@781b4c9ed62b5602b54e099cbc8adf84bb80921a",
+      "url": "https://github.com/bradgeigermanager-sketch/universal-llm-operating-principles/blob/main/data/principles.json",
+      "revision": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+      "blob_sha": "781b4c9ed62b5602b54e099cbc8adf84bb80921a"
+    },
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "canonical_baseline declares 1–100 established but principles array is empty; exact source text is explicitly awaited.",
+    "limitations": [
+      "Does not provide canonical principle wording."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-24-002",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1485325778",
+      "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+      "path": "src/memory_city/core/models.py",
+      "locator": "src/memory_city/core/models.py@58ba7ac848632777c69793c2df8ec807ba152151",
+      "url": "https://github.com/bradgeigermanager-sketch/Memory-City/blob/memory-city-v3.2-core-interchange/src/memory_city/core/models.py",
+      "revision": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "blob_sha": "58ba7ac848632777c69793c2df8ec807ba152151"
+    },
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Frozen dataclasses model EngramVersion, SourceRecord, SourceVersion, ProvenanceRecord, EvidenceRecord and AccuracyAssessment; runtime referential integrity is not established by these models alone.",
+    "limitations": [
+      "Selected model file only; service/persistence behavior not inspected this cycle."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-24-003",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "evidence_type": "pull_request",
+    "source": {
+      "source_type": "github_pull_request",
+      "repository_id": "github:1500192889",
+      "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "path": null,
+      "locator": "pull/1",
+      "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/pull/1",
+      "revision": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Executable state-machine core PR #1 remains open and draft; additional draft PRs #2 and #3 also exist.",
+    "limitations": [
+      "PR review threads and full current branch source were not exhaustively inspected."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-24-004",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "evidence_type": "repository_metadata",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1253860515",
+      "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+      "path": null,
+      "locator": "GET /repos/bradgeigermanager-sketch/Research-Papers and recursive git tree",
+      "url": "https://github.com/bradgeigermanager-sketch/Research-Papers",
+      "revision": null,
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Repository tree was retrieved; current main tree contains a large mixed-format corpus. Only a bounded portion of the returned tree was examined in this run.",
+    "limitations": [
+      "No full tree count or file-level deep review completed in this run; no claim of complete artifact coverage."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-24-005",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506569821",
+      "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+      "path": "cases.json",
+      "locator": "cases.json@c78b35a27d3610efdfe662bf57f457bd88074534",
+      "url": "https://github.com/bradgeigermanager-sketch/law-films-syllabus/blob/main/cases.json",
+      "revision": "93ce820db6fc74e99833953f72a1551d0d5b6122",
+      "blob_sha": "c78b35a27d3610efdfe662bf57f457bd88074534"
+    },
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Structured case entries include citation, year, court, rule, cited/cited_by, films, documentary references and syllabus week; some citation arrays are empty and some labels bundle distinct jurisdictions.",
+    "limitations": [
+      "No primary-authority verification was performed for the legal propositions in this cycle."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-24-006",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506569821",
+      "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+      "path": "README.md",
+      "locator": "README.md@94927861829cce294a412d09e36f7336b5707bdb",
+      "url": "https://github.com/bradgeigermanager-sketch/law-films-syllabus/blob/main/README.md",
+      "revision": "93ce820db6fc74e99833953f72a1551d0d5b6122",
+      "blob_sha": "94927861829cce294a412d09e36f7336b5707bdb"
+    },
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "README says streaming availability/prices and case links are free/current, while also documenting an update checklist; these are mutable claims requiring live checks.",
+    "limitations": [
+      "Availability, prices and link health not externally checked."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-24-007",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506583559",
+      "repository_full_name": "bradgeigermanager-sketch/legal-skills-open",
+      "path": "us/README.md",
+      "locator": "us/README.md@8840a4af58670e5f6f91277d8e9ec3fd0d5b8c95",
+      "url": "https://github.com/bradgeigermanager-sketch/legal-skills-open/blob/main/us/README.md",
+      "revision": "43e01b0ac42df84e550a3e54219fb33106bdc246",
+      "blob_sha": "8840a4af58670e5f6f91277d8e9ec3fd0d5b8c95"
+    },
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "US skill library is organized by practice-area plugins and describes imported source provenance and Apache-2.0 licensing; individual skills require per-file source/license review.",
+    "limitations": [
+      "Only US index reviewed, not individual skill definitions."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-24-008",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "evidence_type": "connector_observation",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "list_repositories_by_affiliation(owner/collaborator/organization_member), page_size=100, page_offset=0 then 100",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry",
+      "revision": "783bfd7c5fedef242430976b796f01501533808b",
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Owner affiliation call returned 100 at offset 0 and 0 at offset 100; collaborator and organization_member calls returned 0. Offset pagination did not expose verifiable Link/next-page metadata.",
+    "limitations": [
+      "Cannot certify owner-wide authenticated enumeration complete or infer zero private/collaborator/org-member repositories."
+    ]
+  }
+]
