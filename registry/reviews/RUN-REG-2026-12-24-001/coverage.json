@@ -1,0 +1,285 @@
+[
+  {
+    "coverage_id": "COV-REG-2026-12-24-A",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "A",
+    "repository_id": "github:1480034543",
+    "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+        "role": "default"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "data/principles.json",
+        "blob_sha": "781b4c9ed62b5602b54e099cbc8adf84bb80921a",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "data/change-register.json",
+        "blob_sha": "6e87e99ff42bfe47a4a527b46635b95dae138620",
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "README and governance policy not fully inspected; exact canonical/proposal text absent."
+    ],
+    "blockers": [
+      "Exact-text import of principles 1–100 and proposal/revision wording."
+    ],
+    "next_action": "Import authoritative source text verbatim, preserving IDs and proposal status."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-24-B",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "B",
+    "repository_id": "github:1485325778",
+    "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843",
+        "role": "default"
+      },
+      {
+        "ref": "memory-city-v3.2-core-interchange",
+        "commit_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+        "role": "v3.2 draft"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "c25690b781a3ba3891173e85e99f0decac9cbc7d",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "src/memory_city/core/models.py",
+        "blob_sha": "58ba7ac848632777c69793c2df8ec807ba152151",
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "Other schemas, FSRS, traces, adapters, serialization, tests, CI, PR feedback and persistence implementation not inspected this cycle."
+    ],
+    "blockers": [],
+    "next_action": "Inspect service/persistence layer and test schema-model parity, referential integrity, transaction behavior and migration compatibility."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-24-C",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "C",
+    "repository_id": "github:1500192889",
+    "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+    "coverage_state": "partially_inspected",
+    "review_depth": "metadata_only",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "32b5b87abf3b5d53dcf4433b6c6b1ed21ab9b37a",
+        "role": "default baseline"
+      },
+      {
+        "ref": "feature/executable-state-machine-core",
+        "commit_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+        "role": "executable core draft PR #1"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "architecture.md",
+        "blob_sha": "2271494dc892279a856f74f2dacc6fb3f2f1cefa",
+        "review_state": "inventoried"
+      },
+      {
+        "path": "src/decision_engine/event_store.py",
+        "blob_sha": null,
+        "review_state": "not_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "Current executable source, PR comments/review threads, CI checks, replay/concurrency/authorization/cycle tests not inspected."
+    ],
+    "blockers": [],
+    "next_action": "Inspect PR #1/#2/#3 diffs and run conformance tests on exact heads."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-24-D",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "D",
+    "repository_id": "github:1253860515",
+    "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+    "coverage_state": "inventory_only",
+    "review_depth": "tree_inventory",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "a4e1c5a700477efe60a1cf1742c874eaf58ccabf",
+        "role": "default"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "repository recursive tree",
+        "blob_sha": null,
+        "review_state": "inventoried"
+      }
+    ],
+    "excluded_scope": [
+      "No PDFs, TeX, BibTeX, text, Markdown, Python, diagrams or supporting artifacts deeply reviewed."
+    ],
+    "blockers": [],
+    "next_action": "Complete full tree inventory and rotate into PDF/TeX/code batch; record exact blob SHA and content review depth."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-24-E",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "workspace/owner-wide-inventory",
+        "commit_sha": "783bfd7c5fedef242430976b796f01501533808b",
+        "role": "open draft PR #1 head"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "docs/REVIEW_EVIDENCE_SYSTEM.md",
+        "blob_sha": "184dc929d03a73fa6716688122229287338e5da8",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "workflows/daily-review.workflow.json",
+        "blob_sha": "2eb1f6ba8dde6372f26761336091bbc75986e48a",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "registry/registry.json",
+        "blob_sha": "c8bbf68bfa3b4042ed4192f2ed7e6d7c85d27508",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "scripts/validate_review_evidence.py",
+        "blob_sha": "649d9f6a9ea332b5951adbc68f377adae995b035",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "scripts/validate_relationships.py",
+        "blob_sha": "5eeb5f31e9b0990202aef9259ba98afeca5d2b72",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "scripts/build_knowledge_graph.py",
+        "blob_sha": "479835b8172015066ec8a065c1b8899c3966936a",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "scripts/validate_knowledge_graph.py",
+        "blob_sha": "9a5f74b897e7320d513ffd07dacf8da5cc337c84",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "scripts/review_reporting.py",
+        "blob_sha": "d0d46175ceb2824614be5a54a4108b43a3f918cf",
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "Four ledgers and latest run inspected for baseline; local execution and all historical bundles not exhaustively validated. Graph/index builders not run."
+    ],
+    "blockers": [
+      "Local checkout/test execution not available via connected GitHub operations; write and remote readback not yet performed."
+    ],
+    "next_action": "Complete ledger appends, remote readback, local validators, derived index/graph build and CI."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-24-F",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "F",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "partially_inspected",
+    "review_depth": "metadata_only",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "inspected_revisions": [],
+    "artifacts": [
+      {
+        "path": "GitHub owner affiliation listing page offset 0",
+        "blob_sha": null,
+        "review_state": "metadata_reviewed"
+      },
+      {
+        "path": "GitHub owner affiliation listing page offset 100",
+        "blob_sha": null,
+        "review_state": "metadata_reviewed"
+      },
+      {
+        "path": "GitHub collaborator and organization_member affiliation listings",
+        "blob_sha": null,
+        "review_state": "metadata_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "Private/all-accessible scope and page exhaustion not verified; per-repository branches, commits, PRs, issues, CI not enriched owner-wide."
+    ],
+    "blockers": [
+      "Connector listing pagination returns no verifiable next-page metadata and offset 100 returned zero."
+    ],
+    "next_action": "Use an authorized endpoint that exposes pagination headers/total and enumerate owner, collaborator and organization-member scopes."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-24-G",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-24T17:55:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "93ce820db6fc74e99833953f72a1551d0d5b6122",
+        "role": "default"
+      },
+      {
+        "ref": "development/foundational-legal-framework",
+        "commit_sha": "e1bcd84c45c0068d65159657f875b478e805b556",
+        "role": "development branch metadata"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "94927861829cce294a412d09e36f7336b5707bdb",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "cases.json",
+        "blob_sha": "c78b35a27d3610efdfe662bf57f457bd88074534",
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "films.json, syllabus.csv, books, streaming, official_sources, tests, and primary legal authorities not checked; Legal Skills Open us/README.md only."
+    ],
+    "blockers": [],
+    "next_action": "Cross-validate CSV/JSON/README and primary citations; inspect individual skills and per-skill licensing before mapping."
+  }
+]
