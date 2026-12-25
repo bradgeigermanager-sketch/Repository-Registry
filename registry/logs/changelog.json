@@ -642,6 +642,27 @@
       "validation": "Bundle and ledger commits are on the existing workspace branch; local validators and final CI remain pending/unavailable.",
       "commit_sha": "efdb8e73f58538f7a8652ba503f34a568fc6ffdf",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-24-001",
+      "occurred_at": "2026-12-24T17:55:02-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "review_bundle_and_ledgers_appended",
+      "status": "committed_not_merged",
+      "summary": "Persisted this cycle's structured review bundle and append-only ledgers; no project implementation changes.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-24-001/run.json",
+        "registry/reviews/RUN-REG-2026-12-24-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-24-001/findings.json",
+        "registry/reviews/RUN-REG-2026-12-24-001/coverage.json",
+        "registry/reviews/RUN-REG-2026-12-24-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-24-001/recommendations.json"
+      ],
+      "validation": "Local validators and pytest unavailable; remote readback pending.",
+      "commit_sha": "7816cabbf8cd032f0e4837bde3fcd40b1d83e3f2",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
