@@ -1,0 +1,137 @@
+[
+  {
+    "finding_id": "FND-REG-2026-12-24-A1",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "A",
+    "repository_id": "github:1480034543",
+    "category": "blocker",
+    "statement": "Canonical principles 1–100 remain absent from data/principles.json; exact-text review is blocked. The change register contains proposals but does not provide their exact wording.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-24-001"
+    ],
+    "severity": "critical",
+    "confidence": 1,
+    "impact": "No valid gap/duplication/contradiction review of canonical statements is possible until source text is imported.",
+    "scope_limitations": [
+      "Proposal wording also remains unavailable in the inspected register."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-24-B1",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "B",
+    "repository_id": "github:1485325778",
+    "category": "strength",
+    "statement": "v3.2 models immutable version identities and separates source identity, source snapshot, provenance, evidence, and accuracy assessment; the README explicitly states service-level referential integrity remains outside JSON Schema.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-24-002"
+    ],
+    "severity": "informational",
+    "confidence": 0.99,
+    "impact": "Good domain separation, but runtime persistence invariants remain a separate validation requirement.",
+    "scope_limitations": [
+      "One model file and README excerpt only."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-24-C1",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "C",
+    "repository_id": "github:1500192889",
+    "category": "coverage",
+    "statement": "Executable-core PR #1 remains draft and is not production-ready by status; two additional draft PRs are open. Full current semantic conformance and review feedback were not checked in this cycle.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-24-003"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "Avoids treating conceptual scope or a draft PR as proof of deterministic replay, authorization, concurrency or termination guarantees.",
+    "scope_limitations": [
+      "Only PR metadata observed."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-24-D1",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "D",
+    "repository_id": "github:1253860515",
+    "category": "coverage",
+    "statement": "Research-Papers remains a mixed-format, first-class corpus, but this cycle only inventoried a bounded tree slice; no new artifact received a defensible deep content review.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-24-004"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "A deliberate PDF/TeX/code rotation batch remains necessary; filenames and tree metadata are not evidence for paper claims.",
+    "scope_limitations": [
+      "Full inventory counts and item-by-item review matrix were not completed."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-24-E1",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "gap",
+    "statement": "Registry contains the structured review workflow, schemas, validator and derived reporting/graph builders; current branch PR #1 is still draft. This cycle has not executed the required local validators or rebuilt index/graph from persisted source bundles.",
+    "epistemic_status": "inference",
+    "evidence_refs": [
+      "EV-REG-2026-12-24-008"
+    ],
+    "severity": "high",
+    "confidence": 0.96,
+    "impact": "The new run cannot be called complete until the structured artifacts, ledgers, validators, index and graph are reconciled on one verified revision.",
+    "scope_limitations": [
+      "The full source tree and schemas were read selectively; local execution unavailable in this connector-only session."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-24-F1",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "F",
+    "repository_id": "github:1501606606",
+    "category": "coverage",
+    "statement": "Authenticated affiliation enumeration is partial: owner list yielded 100 records on offset 0 and 0 on offset 100; collaborator and organization-member endpoints yielded 0. Pagination exhaustion and private scope cannot be verified from the connector response.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-24-008"
+    ],
+    "severity": "critical",
+    "confidence": 1,
+    "impact": "Do not call 100 a complete inventory or infer absence of private/collaborator/org-member repositories.",
+    "scope_limitations": [
+      "No REST Link header or total count surfaced. Public search is not a substitute."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-24-G1",
+    "run_id": "RUN-REG-2026-12-24-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "category": "risk",
+    "statement": "Syllabus README and machine-readable cases are present, but streaming-price/currentness claims and legal rule/citation claims require separate live and primary-source verification. Structured case records include empty citation links and combined jurisdiction labels that warrant targeted audit.",
+    "epistemic_status": "inference",
+    "evidence_refs": [
+      "EV-REG-2026-12-24-005",
+      "EV-REG-2026-12-24-006",
+      "EV-REG-2026-12-24-007"
+    ],
+    "severity": "high",
+    "confidence": 0.94,
+    "impact": "Prioritize primary-authority citation validation and distinguish dramatization from underlying case record.",
+    "scope_limitations": [
+      "No primary case opinions or current streaming endpoints checked this cycle; Legal Skills Open only indexed by practice area."
+    ],
+    "disposition": "open"
+  }
+]
