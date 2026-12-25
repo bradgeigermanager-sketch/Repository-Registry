@@ -334,6 +334,32 @@
       ],
       "status": "scratchpad_only",
       "speculative": true
+    },
+    {
+      "idea_id": "IDEA-REG-2026-12-24-001",
+      "created_at": "2026-12-24T17:55:02-07:00",
+      "origin": "RUN-REG-2026-12-24-001",
+      "source_refs": [
+        "EV-REG-2026-12-24-002",
+        "EV-REG-2026-12-24-005",
+        "EV-REG-2026-12-24-007"
+      ],
+      "affected_projects": [
+        "Memory-City",
+        "law-films-syllabus",
+        "legal-skills-open",
+        "Repository-Registry"
+      ],
+      "idea": "Potential syllabus exercise contract linking topic, jurisdiction, primary authority, factual record, skill workflow, citations and rubric remains a hypothesis pending review of individual skills and primary law.",
+      "confidence": "medium",
+      "maturity": "hypothesis",
+      "validation_needed": [
+        "Inspect individual skill files and license/provenance",
+        "Map cases to primary authorities",
+        "Test separation of film dramatization and legal record"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
     }
   ]
 }
