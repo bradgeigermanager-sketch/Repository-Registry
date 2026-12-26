@@ -1555,6 +1555,43 @@
         "readback_verified": true
       },
       "notes": "All four ledger files were remotely fetched after append and contained the new run/recommendation/idea/changelog entries. Six bundle files were then created and remotely listed. The run remains partial because inventory, content review and required local validators/index/graph generation are incomplete."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-25-002-CI-ADDENDUM",
+      "record_type": "validation_addendum",
+      "supersedes_run_id": "RUN-REG-2026-12-25-002",
+      "started_at": "2026-12-25T17:51:45-07:00",
+      "completed_at": null,
+      "trigger": "scheduled_automation",
+      "outcome": "partial",
+      "registry_branch": "workspace/daily-review-2026-12-25",
+      "registry_bundle_commit_sha": "d312401151a4436d2dd4f6bac71e33d360698293",
+      "ci_observations": [
+        {
+          "run_id": 51873878930,
+          "commit": "ed5cdef4693d97831db8b947ea2ffae7b831bb36",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_step": "python scripts/validate_registry.py"
+        },
+        {
+          "run_id": 51873919547,
+          "commit": "9a077da26407d950c97b08bf263259bbdbaa84d5",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "skipped_steps": [
+        "validate_relationships.py",
+        "build_knowledge_graph.py",
+        "validate_knowledge_graph.py",
+        "committed graph snapshot validation",
+        "validate_review_evidence.py",
+        "pytest",
+        "review_reporting.py index",
+        "review_reporting.py report"
+      ],
+      "notes": "Failure preserved; no downstream check is represented as passed. Final-head run remains pending at observation."
     }
   ]
 }
