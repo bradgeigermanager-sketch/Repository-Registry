@@ -711,6 +711,22 @@
       "pr_url": null,
       "supersedes_entry_id": "CHG-REG-2026-12-25-001",
       "reason": "Corrects the initially unknown bundle commit SHA without rewriting the earlier append-only changelog entry."
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-25-003",
+      "occurred_at": "2026-12-25T17:56:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/daily-review-2026-12-25",
+      "status": "committed_not_merged",
+      "change_type": "ci_validation_addendum_added",
+      "summary": "Recorded the Registry validation failure and downstream skipped/pending CI steps for the current review bundle.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-25-002/validation-addendum.json"
+      ],
+      "validation": "Remote file creation succeeded; final-head CI run 51873919547 queued.",
+      "commit_sha": "d312401151a4436d2dd4f6bac71e33d360698293",
+      "pr_url": null
     }
   ],
   "legacy_duplicate_id_disclosures": [
