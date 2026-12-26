@@ -688,6 +688,29 @@
       "validation": "Remote readback and CI pending at time of append; no local validators executed.",
       "commit_sha": null,
       "pr_url": null
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-25-002",
+      "occurred_at": "2026-12-25T17:55:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/daily-review-2026-12-25",
+      "status": "committed_not_merged",
+      "change_type": "bundle_commit_sha_correction_addendum",
+      "summary": "Add an append-only correction identifying the exact commit that contains the six-file RUN-REG-2026-12-25-002 review bundle; the preceding entry recorded the bundle commit as unknown at append time.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-25-002/run.json",
+        "registry/reviews/RUN-REG-2026-12-25-002/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-25-002/findings.json",
+        "registry/reviews/RUN-REG-2026-12-25-002/coverage.json",
+        "registry/reviews/RUN-REG-2026-12-25-002/validations.json",
+        "registry/reviews/RUN-REG-2026-12-25-002/recommendations.json"
+      ],
+      "validation": "Remote readback confirmed all six files; local validators unavailable; CI status pending.",
+      "commit_sha": "ed5cdef4693d97831db8b947ea2ffae7b831bb36",
+      "pr_url": null,
+      "supersedes_entry_id": "CHG-REG-2026-12-25-001",
+      "reason": "Corrects the initially unknown bundle commit SHA without rewriting the earlier append-only changelog entry."
     }
   ],
   "legacy_duplicate_id_disclosures": [
