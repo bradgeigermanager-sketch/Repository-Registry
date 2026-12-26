@@ -1,0 +1,25 @@
+[
+  {
+    "correction_id": "EVCOR-REG-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "supersedes_evidence_id": "EV-REG-2026-12-25-002",
+    "reason": "The original evidence record copied the blob SHA of scripts/validate_review_evidence.py rather than the documented source file. The exact documentation file was fetched independently to correct the immutable locator.",
+    "corrected_source": {
+      "repository_id": "1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "docs/REVIEW_EVIDENCE_SYSTEM.md",
+      "ref": "workspace/owner-wide-inventory",
+      "commit_sha": "85a65e82bf0696407efc947978926437f857a06f",
+      "blob_sha": "184dc929d03a73fa6716688122229287338e5da8",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/docs/REVIEW_EVIDENCE_SYSTEM.md"
+    },
+    "observed_at": "2026-12-25T17:58:00-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "limitations": [
+      "Original evidence record remains preserved; consumers should prefer this correction for the document locator."
+    ]
+  }
+]
