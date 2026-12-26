@@ -1,0 +1,136 @@
+[
+  {
+    "finding_id": "FND-A-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "A",
+    "repository_id": "1480034543",
+    "category": "blocker",
+    "statement": "The canonical baseline is represented only by an empty principles array and an explicit awaiting_exact_source_import status; individual principles 1–100 cannot be semantically reviewed without exact source text.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-ULOP-2026-12-25-001"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "Blocks accurate overlap, contradiction, ambiguity and organization review.",
+    "scope_limitations": [
+      "Subsequent proposal wording also remains incomplete."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-B-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "B",
+    "repository_id": "1485325778",
+    "category": "strength",
+    "statement": "The sampled v3.2 model separates stable source identity, source snapshots, provenance and engram versions, and uses frozen dataclasses plus frozen JSON mappings; this supports immutability at the domain-object layer but does not establish persistence or referential integrity.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-MEM-2026-12-25-001"
+    ],
+    "severity": "informational",
+    "confidence": 0.99,
+    "impact": "Good foundation; service-layer enforcement remains a separate gate.",
+    "scope_limitations": [
+      "Only README and one model module sampled."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-C-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "C",
+    "repository_id": "1500192889",
+    "category": "coverage",
+    "statement": "Executable-core PR #1 and its branch remain open/draft, but the executable source, tests, review comments and CI were not substantively inspected in this cycle.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-SME-2026-12-25-001"
+    ],
+    "severity": "medium",
+    "confidence": 1,
+    "impact": "Do not treat the draft as production-ready or as conformance evidence.",
+    "scope_limitations": [
+      "Inventory/PR metadata only."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-D-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "D",
+    "repository_id": "1253860515",
+    "category": "gap",
+    "statement": "The sampled Informant–Handler Game defines player type tuples, actions and symbolic utility functions, but the reviewed model/payoff/equilibrium excerpts do not fully specify type domains, priors, signal likelihoods, payoff primitives or derivations needed to reproduce a PBE. Bibliography metadata also warrants correction/verification (for example the Gambetta entry is typed as an article while listing a book publisher).",
+    "epistemic_status": "inference",
+    "evidence_refs": [
+      "EV-RP-2026-12-25-001"
+    ],
+    "severity": "high",
+    "confidence": 0.93,
+    "impact": "Model claims remain preliminary and not independently reproducible from the sampled source.",
+    "scope_limitations": [
+      "Only selected TeX sections and bibliography were read; no complete paper build or external citation verification."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-E-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "E",
+    "repository_id": "1501606606",
+    "category": "risk",
+    "statement": "The existing owner-wide workspace branch triggers a GitHub Pages deployment on every push; the latest observed Registry validation run failed. A separate non-Pages-triggered workspace branch was created to avoid repeating publication while persisting this run.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-25-002"
+    ],
+    "severity": "critical",
+    "confidence": 1,
+    "impact": "Registry review writes on the existing branch could unintentionally publish a dashboard.",
+    "scope_limitations": [
+      "No workflow modification was attempted; the previous Pages deployment is not undone."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-F-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "F",
+    "repository_id": null,
+    "category": "coverage",
+    "statement": "Connected owner-filtered listing returned 100 records at offset 0 and zero at offset 100, without pagination or affiliation evidence; authenticated owner/collaborator/organization-member coverage is not verified.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-25-001"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "Inventory deltas and missing repositories cannot be reliably inferred.",
+    "scope_limitations": [
+      "Only connector list operation available in this run."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-G-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "G",
+    "repository_id": "1506569821",
+    "category": "risk",
+    "statement": "The syllabus case catalog stores rule summaries and citation-graph edges, but they remain repository source claims until checked against primary opinions; the related skills schema provides useful jurisdiction/practice/author/version/license fields, not legal authority.",
+    "epistemic_status": "source_claim",
+    "evidence_refs": [
+      "EV-LAW-2026-12-25-001",
+      "EV-LSO-2026-12-25-001"
+    ],
+    "severity": "high",
+    "confidence": 0.99,
+    "impact": "Teaching materials need explicit primary-authority provenance and separate film/documentary framing.",
+    "scope_limitations": [
+      "No primary cases, film sources, streaming links, CSV parity or individual skills were checked."
+    ],
+    "disposition": "open"
+  }
+]
