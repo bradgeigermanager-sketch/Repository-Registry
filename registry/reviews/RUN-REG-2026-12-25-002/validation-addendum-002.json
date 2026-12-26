@@ -1,0 +1,46 @@
+[
+  {
+    "validation_id": "VAL-CI-2026-12-25-011",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "9a077da26407d950c97b08bf263259bbdbaa84d5"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation",
+      "command": "GitHub Actions run 51873919547"
+    },
+    "status": "failed",
+    "observed_at": "2026-12-25T17:57:00-07:00",
+    "finished_at": "2026-12-25T17:57:00-07:00",
+    "result_summary": "Run completed with failure at python scripts/validate_registry.py; relationship, graph, review evidence, pytest, index and report steps were skipped.",
+    "evidence_refs": [],
+    "limitations": [
+      "Detailed failing assertion/log output was not exposed by the available fetch response."
+    ]
+  },
+  {
+    "validation_id": "VAL-CI-2026-12-25-012",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "5655f726e8278847b841da7ec21ff3fb676647d3"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation",
+      "command": "GitHub Actions run 51873964760"
+    },
+    "status": "pending",
+    "observed_at": "2026-12-25T17:57:00-07:00",
+    "finished_at": null,
+    "result_summary": "Run is in progress against current branch head 5655f726e8278847b841da7ec21ff3fb676647d3; no terminal result yet.",
+    "evidence_refs": [],
+    "limitations": [
+      "Pending is not a pass."
+    ]
+  }
+]
