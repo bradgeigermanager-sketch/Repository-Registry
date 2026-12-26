@@ -1,0 +1,195 @@
+[
+  {
+    "evidence_id": "EV-REG-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "evidence_type": "inventory_page",
+    "source": {
+      "source_type": "tool_result",
+      "repository_id": null,
+      "repository_full_name": null,
+      "path": null,
+      "locator": "GitHub connected list_repositories(owner=bradgeigermanager-sketch,page_size=100,page_offset=0) and page_offset=100",
+      "url": null,
+      "revision": null,
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "100 repositories returned at offset 0; 0 returned at offset 100. Connector output did not include Link headers, total_count, affiliation or visibility breakdown.",
+    "limitations": [
+      "This is not authenticated REST /user/repos pagination evidence.",
+      "Private/collaborator/organization-member completeness is unknown."
+    ]
+  },
+  {
+    "evidence_id": "EV-ULOP-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "1480034543",
+      "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+      "path": "data/principles.json",
+      "locator": "GitHub file data/principles.json",
+      "url": "https://github.com/bradgeigermanager-sketch/universal-llm-operating-principles/blob/main/data/principles.json",
+      "revision": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+      "blob_sha": "781b4c9ed62b5602b54e099cbc8adf84bb80921a"
+    },
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "canonical_baseline declares identifier_range [1,100] and count 100; source_text_status is awaiting_exact_source_import; principles array is empty.",
+    "limitations": [
+      "Proposal text and exact source wording not present in this file."
+    ]
+  },
+  {
+    "evidence_id": "EV-MEM-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "1485325778",
+      "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+      "path": "src/memory_city/core/models.py",
+      "locator": "v3.2 branch file src/memory_city/core/models.py",
+      "url": "https://github.com/bradgeigermanager-sketch/Memory-City/blob/memory-city-v3.2-core-interchange/src/memory_city/core/models.py",
+      "revision": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+      "blob_sha": "58ba7ac848632777c69793c2df8ec807ba152151"
+    },
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Engram and EngramVersion are frozen dataclasses; JSON-like mappings are passed through freeze_json_object; source/source-version and provenance are distinct records.",
+    "limitations": [
+      "Only a selected model file was reviewed; no service/persistence runtime guarantee inferred."
+    ]
+  },
+  {
+    "evidence_id": "EV-SME-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "evidence_type": "pull_request",
+    "source": {
+      "source_type": "github_pull_request",
+      "repository_id": "1500192889",
+      "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "path": null,
+      "locator": "Pull request #1 executable-core draft and branch feature/executable-state-machine-core",
+      "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/pull/1",
+      "revision": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "PR #1 is open and draft; executable-core branch exists. This cycle did not substantively inspect its source implementation or review feedback.",
+    "limitations": [
+      "Metadata/branch observation only; no production-readiness claim."
+    ]
+  },
+  {
+    "evidence_id": "EV-RP-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "1253860515",
+      "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+      "path": "Informant_Handler_Game/sections/04_payoffs.tex",
+      "locator": "LaTeX payoff section in Research-Papers main",
+      "url": "https://github.com/bradgeigermanager-sketch/Research-Papers/blob/main/Informant_Handler_Game/sections/04_payoffs.tex",
+      "revision": "a4e1c5a700477efe60a1cf1742c874eaf58ccabf",
+      "blob_sha": "2c39a688aff4b770ad1b4d66e181cd5508a7aeb1"
+    },
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "The section defines source utility with alpha(D), beta(D), gamma and handler utility with delta(P), lambda and kappa; sampled text does not define the parameters' functional forms or underlying payoff variables.",
+    "limitations": [
+      "Only selected sections reviewed; no independent proof or empirical validation."
+    ]
+  },
+  {
+    "evidence_id": "EV-LAW-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "1506569821",
+      "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+      "path": "cases.json",
+      "locator": "Structured case catalog on main",
+      "url": "https://github.com/bradgeigermanager-sketch/law-films-syllabus/blob/main/cases.json",
+      "revision": "93ce820db6fc74e99833953f72a1551d0d5b6122",
+      "blob_sha": "c78b35a27d3610efdfe662bf57f457bd88074534"
+    },
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Case records contain citation, year, court, rule, cites/cited_by, film/documentary/book and week fields; the dataset itself is not primary legal authority.",
+    "limitations": [
+      "No opinion-level or currentness verification performed."
+    ]
+  },
+  {
+    "evidence_id": "EV-LSO-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "1506583559",
+      "repository_full_name": "bradgeigermanager-sketch/legal-skills-open",
+      "path": "schemas/skill-frontmatter.schema.json",
+      "locator": "Legal Skills Open skill frontmatter schema on main",
+      "url": "https://github.com/bradgeigermanager-sketch/legal-skills-open/blob/main/schemas/skill-frontmatter.schema.json",
+      "revision": "43e01b0ac42df84e550a3e54219fb33106bdc246",
+      "blob_sha": "3e9dd8381d1da0331894ccd924f395de81a31067"
+    },
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Schema requires name, description, author, license, version, execution_mode, jurisdiction, practice and language; license is constrained to a whitelist.",
+    "limitations": [
+      "Individual skills, authorship claims, licenses and legal citations not audited."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2026-12-25-002",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "docs/REVIEW_EVIDENCE_SYSTEM.md",
+      "locator": "Review evidence system documentation on workspace/owner-wide-inventory",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/workspace/owner-wide-inventory/docs/REVIEW_EVIDENCE_SYSTEM.md",
+      "revision": "85a65e82bf0696407efc947978926437f857a06f",
+      "blob_sha": "649d9f6a9ea332b5951adbc68f377adae995b035"
+    },
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "The system requires six-file immutable review bundles, evidence-linked findings, exactly seven lane declarations and complete-run gates tied to inventory and four-ledger readback.",
+    "limitations": [
+      "Local validators and reporting/graph scripts were not executed."
+    ]
+  }
+]
