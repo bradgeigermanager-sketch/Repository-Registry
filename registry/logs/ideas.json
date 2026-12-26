@@ -360,6 +360,29 @@
       ],
       "status": "scratchpad_only",
       "speculative": true
+    },
+    {
+      "idea_id": "IDEA-RP-2026-12-25-001",
+      "created_at": "2026-12-25T17:51:45-07:00",
+      "origin": "Targeted review of Research-Papers/Informant_Handler_Game at main a4e1c5a700477efe60a1cf1742c874eaf58ccabf",
+      "source_refs": [
+        "EV-RP-2026-12-25-001"
+      ],
+      "affected_projects": [
+        "Research-Papers",
+        "State-Machine-and-Heuristics-Rules-Engine",
+        "Repository-Registry"
+      ],
+      "idea": "Speculative: develop a reusable formal-model completeness checklist that distinguishes model primitives, assumptions, likelihoods, objective functions, equilibrium definition, derivation, numerical reproduction and empirical corroboration. Do not treat the checklist as a paper's validation.",
+      "confidence": "medium",
+      "maturity": "concept",
+      "validation_needed": [
+        "Compare against accepted game-theory and formal-methods reporting standards",
+        "Test on multiple papers with different model classes",
+        "Keep mathematical correctness review distinct from bibliographic and empirical validation"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
     }
   ]
 }
