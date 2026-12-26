@@ -1525,6 +1525,36 @@
       ],
       "outcome": "partial",
       "notes": "Comparison baseline is RUN-REG-2026-12-24-001. Seven lanes attempted. New review work is isolated on workspace/daily-review-2026-12-25 because pushing to workspace/owner-wide-inventory automatically deploys Pages. No other repository code changed. Bundle will be written after ledger append/readback."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-25-002-PERSISTENCE-ADDENDUM",
+      "record_type": "persistence_addendum",
+      "supersedes_run_id": "RUN-REG-2026-12-25-002",
+      "scheduled_at": "2026-12-25T17:17:00-07:00",
+      "started_at": "2026-12-25T17:51:45-07:00",
+      "completed_at": null,
+      "trigger": "scheduled_automation",
+      "outcome": "partial",
+      "registry_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "registry_branch": "workspace/daily-review-2026-12-25",
+      "registry_bundle_commit_sha": "ed5cdef4693d97831db8b947ea2ffae7b831bb36",
+      "bundle_path": "registry/reviews/RUN-REG-2026-12-25-002/",
+      "bundle_files": [
+        "run.json",
+        "evidence.json",
+        "findings.json",
+        "coverage.json",
+        "validations.json",
+        "recommendations.json"
+      ],
+      "ledger_persistence": {
+        "changelog": "persisted_verified",
+        "recommendations": "persisted_verified",
+        "ideas_scratchpad": "persisted_verified",
+        "review_runs": "persisted_verified",
+        "readback_verified": true
+      },
+      "notes": "All four ledger files were remotely fetched after append and contained the new run/recommendation/idea/changelog entries. Six bundle files were then created and remotely listed. The run remains partial because inventory, content review and required local validators/index/graph generation are incomplete."
     }
   ]
 }
