@@ -1619,6 +1619,21 @@
         }
       ],
       "notes": "Append-only status correction; no previous validation result was overwritten."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-25-002-EVIDENCE-CORRECTION-001",
+      "record_type": "evidence_correction",
+      "supersedes_run_id": "RUN-REG-2026-12-25-002",
+      "started_at": "2026-12-25T17:51:45-07:00",
+      "completed_at": null,
+      "trigger": "scheduled_automation",
+      "outcome": "partial",
+      "registry_branch": "workspace/daily-review-2026-12-25",
+      "registry_bundle_commit_sha": "4dcd0ceb5dd77ea99450aa79eee46e334da9e6e5",
+      "correction_refs": [
+        "EVCOR-REG-2026-12-25-001"
+      ],
+      "notes": "Corrected the source blob locator for EV-REG-2026-12-25-002 without rewriting the original immutable evidence record."
     }
   ]
 }
