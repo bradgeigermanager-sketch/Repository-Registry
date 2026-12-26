@@ -1,0 +1,458 @@
+[
+  {
+    "coverage_id": "COV-A-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "A",
+    "repository_id": "1480034543",
+    "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+        "role": "default branch head"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "data/principles.json",
+        "blob_sha": "781b4c9ed62b5602b54e099cbc8adf84bb80921a",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "canonical_baseline",
+          "principles",
+          "integrity"
+        ],
+        "limitations": [
+          "principles array empty"
+        ]
+      },
+      {
+        "path": "data/change-register.json",
+        "blob_sha": "6e87e99ff42bfe47a4a527b46635b95dae138620",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "proposal records and status fields"
+        ],
+        "limitations": [
+          "Exact proposal wording not included"
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "Semantic analysis of canonical 1–100",
+      "Exact text of subsequent proposals/revisions"
+    ],
+    "blockers": [
+      "Await exact source import"
+    ],
+    "next_action": "Import exact source text and review proposals without changing canonical status."
+  },
+  {
+    "coverage_id": "COV-B-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "B",
+    "repository_id": "1485325778",
+    "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "memory-city-v3.2-core-interchange",
+        "commit_sha": "ce413f118c9ed6f07cdb44e8c01e9e6c59809be9",
+        "role": "v3.2 draft branch"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "c25690b781a3ba3891173e85e99f0decac9cbc7d",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "v3.2 design principles",
+          "repository organization",
+          "status"
+        ],
+        "limitations": []
+      },
+      {
+        "path": "src/memory_city/core/models.py",
+        "blob_sha": "58ba7ac848632777c69793c2df8ec807ba152151",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "Engram",
+          "EngramVersion",
+          "SourceRecord",
+          "SourceVersion",
+          "SourceRelationship",
+          "ProvenanceRecord declarations"
+        ],
+        "limitations": [
+          "Only selected declarations read"
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "Schemas/tests/CI",
+      "Serialization, FSRS, traces and adapters",
+      "Persistence/service layer and migrations"
+    ],
+    "blockers": [],
+    "next_action": "Inspect cross-record validation and service-layer transaction tests before proposing further implementation."
+  },
+  {
+    "coverage_id": "COV-C-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "C",
+    "repository_id": "1500192889",
+    "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+    "coverage_state": "inventory_only",
+    "review_depth": "metadata_only",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "feature/executable-state-machine-core",
+        "commit_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+        "role": "executable-core draft PR head"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "75daeeee2fed3b2c3341daf9fdc6251a2d43f948",
+        "review_state": "metadata_reviewed",
+        "reviewed_sections": [
+          "title only"
+        ],
+        "limitations": [
+          "README content is a title only; executable implementation not read"
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "engine, event store, transitions, schemas, tests, PR comments and CI"
+    ],
+    "blockers": [
+      "Substantive executable-core content retrieval not completed"
+    ],
+    "next_action": "Inspect PR #1 files/comments and CI; then test replay, authorization, idempotency, event ordering, cycles and termination."
+  },
+  {
+    "coverage_id": "COV-D-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "D",
+    "repository_id": "1253860515",
+    "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "a4e1c5a700477efe60a1cf1742c874eaf58ccabf",
+        "role": "default branch head"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "ac6a81c9e77b0f12ac1643bc986c31c4f2674678",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "OCR/EXIF provenance model",
+          "reading room status"
+        ],
+        "limitations": [
+          "README not a substitute for artifact audit"
+        ]
+      },
+      {
+        "path": "Informant_Handler_Game/main.tex",
+        "blob_sha": "9478072bdc1869bb210ee09db1013b2e6b561983",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "document structure and includes"
+        ],
+        "limitations": []
+      },
+      {
+        "path": "Informant_Handler_Game/sections/02_model_definition.tex",
+        "blob_sha": "556d2f14779186e11ca178658417541bb5d1b112",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "player type tuples and belief update claim"
+        ],
+        "limitations": [
+          "No full definitions or domains"
+        ]
+      },
+      {
+        "path": "Informant_Handler_Game/sections/03_stage_game.tex",
+        "blob_sha": "dcdb0b9ffd3f649914b3810128c640b93dbe0ec5",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "six-step stage sequence"
+        ],
+        "limitations": []
+      },
+      {
+        "path": "Informant_Handler_Game/sections/04_payoffs.tex",
+        "blob_sha": "2c39a688aff4b770ad1b4d66e181cd5508a7aeb1",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "symbolic utility functions and discounting"
+        ],
+        "limitations": [
+          "Parameters/variables not fully specified in sampled section"
+        ]
+      },
+      {
+        "path": "Informant_Handler_Game/sections/05_equilibrium.tex",
+        "blob_sha": "79d0127bb48b7ba3832264bdd7001aaab366654c",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "strategy mappings and PBE definition"
+        ],
+        "limitations": [
+          "No derivation inspected"
+        ]
+      },
+      {
+        "path": "Informant_Handler_Game/sections/07_numerical_examples.tex",
+        "blob_sha": "c74f75d434e63421834e220387cebd648aac8e1f",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "reported utility comparisons"
+        ],
+        "limitations": [
+          "Inputs/calculations not reproducible from excerpt"
+        ]
+      },
+      {
+        "path": "Informant_Handler_Game/references.bib",
+        "blob_sha": "589192cdf30a253f672c891eec17b8bae69f312a",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "bibliography entries"
+        ],
+        "limitations": [
+          "No external bibliographic verification"
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "PDF text/page images",
+      "Python artifacts and dependencies",
+      "Full tree content audit",
+      "Full LaTeX build and all sections",
+      "External corroboration"
+    ],
+    "blockers": [
+      "Binary PDF extraction not available in connector path"
+    ],
+    "next_action": "Continue balanced batch with a PDF, Python artifact and a separate TeX/BibTeX item; verify references and numerical derivations."
+  },
+  {
+    "coverage_id": "COV-E-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "E",
+    "repository_id": "1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "workspace/owner-wide-inventory",
+        "commit_sha": "85a65e82bf0696407efc947978926437f857a06f",
+        "role": "baseline existing workspace head"
+      },
+      {
+        "ref": "workspace/daily-review-2026-12-25",
+        "commit_sha": "85a65e82bf0696407efc947978926437f857a06f",
+        "role": "new isolated branch base"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "docs/REVIEW_EVIDENCE_SYSTEM.md",
+        "blob_sha": "649d9f6a9ea332b5951adbc68f377adae995b035",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "record model",
+          "epistemic discipline",
+          "coverage semantics",
+          "validation semantics",
+          "completion gates"
+        ],
+        "limitations": []
+      },
+      {
+        "path": "workflows/daily-review.workflow.json",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "ten-stage execution sequence"
+        ],
+        "limitations": [
+          "Blob SHA not captured in output"
+        ]
+      },
+      {
+        "path": "scripts/validate_review_evidence.py",
+        "blob_sha": "649d9f6a9ea332b5951adbc68f377adae995b035",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "bundle schemas and reference checks"
+        ],
+        "limitations": [
+          "No execution"
+        ]
+      },
+      {
+        "path": ".github/workflows/pages.yml",
+        "blob_sha": "7777538debfbc8287479d0d88a59d5ad0ec5559a",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "push trigger and deployment job"
+        ],
+        "limitations": []
+      }
+    ],
+    "excluded_scope": [
+      "Full schema set and all validators",
+      "Relationship/graph builder execution",
+      "Derived index/report regeneration"
+    ],
+    "blockers": [
+      "Registry CI failure not diagnosed; local execution unavailable"
+    ],
+    "next_action": "Diagnose failure and remove automatic Pages publication from review-only branch workflow through a safe reviewed change."
+  },
+  {
+    "coverage_id": "COV-F-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "F",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch (authenticated connected listing scope unverified)",
+    "coverage_state": "inventory_only",
+    "review_depth": "metadata_only",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "inspected_revisions": [],
+    "artifacts": [
+      {
+        "path": "GET connected list_repositories owner=bradgeigermanager-sketch offset=0",
+        "blob_sha": null,
+        "review_state": "metadata_reviewed",
+        "reviewed_sections": [
+          "returned repository records"
+        ],
+        "limitations": [
+          "100 records; no pagination headers or scope breakdown"
+        ]
+      },
+      {
+        "path": "GET connected list_repositories owner=bradgeigermanager-sketch offset=100",
+        "blob_sha": null,
+        "review_state": "metadata_reviewed",
+        "reviewed_sections": [
+          "empty returned page"
+        ],
+        "limitations": [
+          "Empty result does not prove pagination exhausted"
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "Authenticated REST /user/repos",
+      "private/collaborator/organization_member scope",
+      "per-repository enrichment across full inventory"
+    ],
+    "blockers": [
+      "No verifiable pagination metadata"
+    ],
+    "next_action": "Use authenticated /user/repos and follow every Link header; reconcile stable numeric IDs."
+  },
+  {
+    "coverage_id": "COV-G-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "workstream": "G",
+    "repository_id": "1506569821",
+    "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "93ce820db6fc74e99833953f72a1551d0d5b6122",
+        "role": "default branch head"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "20-week master table",
+          "reconciliation notes",
+          "citation graph overview"
+        ],
+        "limitations": [
+          "Blob SHA not captured in response"
+        ]
+      },
+      {
+        "path": "cases.json",
+        "blob_sha": "c78b35a27d3610efdfe662bf57f457bd88074534",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "metadata",
+          "case records and citation fields"
+        ],
+        "limitations": [
+          "No primary authority checks"
+        ]
+      },
+      {
+        "path": "legal-skills-open/README.md",
+        "blob_sha": "c447bfb4dd6c0ce89972299806f7bff8476d1bdb",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "skill format",
+          "jurisdiction/practice organization",
+          "license claims"
+        ],
+        "limitations": [
+          "Repository-authored claims only"
+        ]
+      },
+      {
+        "path": "legal-skills-open/schemas/skill-frontmatter.schema.json",
+        "blob_sha": "3e9dd8381d1da0331894ccd924f395de81a31067",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "required metadata and license/jurisdiction constraints"
+        ],
+        "limitations": [
+          "No individual skill reviewed"
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "Primary case opinions/statutes",
+      "CSV/JSON parity",
+      "films/documentaries/books source verification",
+      "streaming/current price/link checks",
+      "individual legal skills and license validation"
+    ],
+    "blockers": [
+      "No primary authority retrieval in this pass"
+    ],
+    "next_action": "Select representative syllabus cases and individual US skills; verify against official opinions and inspect film/data consistency."
+  }
+]
