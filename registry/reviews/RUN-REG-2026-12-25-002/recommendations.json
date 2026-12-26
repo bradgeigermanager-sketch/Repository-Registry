@@ -1,0 +1,111 @@
+[
+  {
+    "recommendation_id": "REC-RP-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "created_at": "2026-12-25T17:51:45-07:00",
+    "workstream": "D",
+    "source": "Research-Papers/Informant_Handler_Game",
+    "source_revision": "a4e1c5a700477efe60a1cf1742c874eaf58ccabf",
+    "target_repository": "bradgeigermanager-sketch/Research-Papers",
+    "title": "Complete and verify the Informant–Handler Game's formal model before treating its equilibrium claims as established",
+    "rationale": "The inspected LaTeX defines player types, action sets, payoff symbols and a PBE criterion, but the sampled sections do not specify type domains, signal likelihoods, priors, posterior update equations, complete payoff primitives or worked equilibrium calculations. Bibliography metadata also contains apparent field/year inconsistencies that require source verification.",
+    "priority": "high",
+    "impact": "Prevents a conceptual Bayesian game from being presented as a reproducible or solved model before its primitives and derivations are complete.",
+    "effort": "medium",
+    "dependencies": [
+      "Full paper review",
+      "Primary-source bibliography verification",
+      "Reproducible numerical examples"
+    ],
+    "risks": [
+      "Overstating a preliminary author model as an empirically supported account"
+    ],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": [],
+    "evidence_refs": [
+      "EV-RP-2026-12-25-001"
+    ]
+  },
+  {
+    "recommendation_id": "REC-LAW-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "created_at": "2026-12-25T17:51:45-07:00",
+    "workstream": "G",
+    "source": "law-films-syllabus/cases.json",
+    "source_revision": "main@93ce820db6fc74e99833953f72a1551d0d5b6122",
+    "target_repository": "bradgeigermanager-sketch/law-films-syllabus",
+    "title": "Add a primary-authority verification layer to the case citation graph",
+    "rationale": "The structured case catalog carries citation strings, court labels, rule summaries and cites/cited_by arrays. This run did not independently validate those claims against opinions or official sources; a traceable authority layer with jurisdiction, court, date, procedural posture and pinpoint citations would make the graph auditable.",
+    "priority": "high",
+    "impact": "Improves legal accuracy, currency and separation of repository summaries from primary legal authority.",
+    "effort": "medium",
+    "dependencies": [
+      "Primary court opinions and official legal sources",
+      "Stable case/source identifiers"
+    ],
+    "risks": [
+      "Citation drift and false edges if secondary sources are treated as authority"
+    ],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": [],
+    "evidence_refs": [
+      "EV-LAW-2026-12-25-001"
+    ]
+  },
+  {
+    "recommendation_id": "REC-INV-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "created_at": "2026-12-25T17:51:45-07:00",
+    "workstream": "F",
+    "source": "GitHub connected repository listing observation",
+    "source_revision": "2026-12-25T17:51:45-07:00",
+    "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+    "title": "Replace offset-only owner listing with verifiable authenticated /user/repos pagination",
+    "rationale": "The connected list_repositories operation returned 100 owner-filtered records at offset 0 and zero at offset 100, without Link-header, affiliation, visibility or total-count evidence. This does not establish a complete owner/collaborator/organization-member inventory.",
+    "priority": "critical",
+    "impact": "Establishes defensible coverage and stable-ID reconciliation across accessible account scopes.",
+    "effort": "medium",
+    "dependencies": [
+      "Authenticated GitHub REST /user/repos metadata access",
+      "Link-header pagination or an equivalent verified cursor"
+    ],
+    "risks": [
+      "Rate limits and token permission scope may constrain enumeration"
+    ],
+    "status": "blocked",
+    "disposition_rationale": "The current connector operation does not expose verifiable pagination or affiliation scope; do not substitute public search.",
+    "implementation_refs": [],
+    "evidence_refs": [
+      "EV-REG-2026-12-25-001"
+    ]
+  },
+  {
+    "recommendation_id": "REC-REG-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "created_at": "2026-12-25T17:51:45-07:00",
+    "workstream": "E",
+    "source": "Repository-Registry workspace branch workflow and CI observations",
+    "source_revision": "85a65e82bf0696407efc947978926437f857a06f",
+    "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+    "title": "Repair Registry validation failure and isolate Pages deployment from review workspace commits",
+    "rationale": "Registry validation workflow run 51697912549 failed at branch head 85a65e8, while pages.yml deploys on every push to workspace/owner-wide-inventory. Further commits on that branch would repeat an unintended deployment side effect. This run therefore uses a separate branch that is not included in the Pages push trigger.",
+    "priority": "critical",
+    "impact": "Restores trustworthy review validation while preventing routine evidence logging from publishing the dashboard.",
+    "effort": "medium",
+    "dependencies": [
+      "Inspect failed validator output",
+      "Review Pages publication policy"
+    ],
+    "risks": [
+      "A broad workflow change could affect intended release behavior"
+    ],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": [],
+    "evidence_refs": [
+      "EV-REG-2026-12-25-002"
+    ]
+  }
+]
