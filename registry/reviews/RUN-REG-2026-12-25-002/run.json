@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "RUN-REG-2026-12-25-002",
+  "trigger": "scheduled_automation",
+  "scheduled_at": "2026-12-25T17:17:00-07:00",
+  "started_at": "2026-12-25T17:51:45-07:00",
+  "completed_at": null,
+  "timezone": "America/Denver",
+  "overall_outcome": "partial",
+  "lane_coverage": [
+    {
+      "workstream": "A",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-A-2026-12-25-001"
+      ],
+      "summary": "Exact canonical text missing; manifest and change register inspected."
+    },
+    {
+      "workstream": "B",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-B-2026-12-25-001"
+      ],
+      "summary": "v3.2 README and core models inspected; deeper validation excluded."
+    },
+    {
+      "workstream": "C",
+      "coverage_state": "inventory_only",
+      "coverage_refs": [
+        "COV-C-2026-12-25-001"
+      ],
+      "summary": "Branches and draft PR metadata only; executable core not inspected."
+    },
+    {
+      "workstream": "D",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-D-2026-12-25-001"
+      ],
+      "summary": "Selected TeX/BibTeX artifacts content-reviewed; corpus remains largely unreviewed."
+    },
+    {
+      "workstream": "E",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-E-2026-12-25-001"
+      ],
+      "summary": "Evidence workflow, validators and Pages trigger inspected; required execution incomplete."
+    },
+    {
+      "workstream": "F",
+      "coverage_state": "inventory_only",
+      "coverage_refs": [
+        "COV-F-2026-12-25-001"
+      ],
+      "summary": "100 owner-filtered records and empty second offset observed; pagination not verified."
+    },
+    {
+      "workstream": "G",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-G-2026-12-25-001"
+      ],
+      "summary": "Syllabus README/cases and Legal Skills schema inspected; primary law not checked."
+    }
+  ],
+  "inventory_coverage": {
+    "scope": "Connected GitHub list_repositories filtered to owner bradgeigermanager-sketch; affiliations and visibility not exposed",
+    "completeness": "partial",
+    "pages_attempted": 2,
+    "pagination_exhausted": false,
+    "repository_count": 100,
+    "counts_by_affiliation": {
+      "owner_filtered_connector": 100,
+      "offset_100_empty": 0
+    },
+    "limitations": [
+      "No Link header, cursor, total_count, visibility or affiliation evidence.",
+      "Private/collaborator/organization-member scope unknown."
+    ],
+    "snapshot_ref": null
+  },
+  "evidence_refs": [
+    "EV-REG-2026-12-25-001",
+    "EV-ULOP-2026-12-25-001",
+    "EV-MEM-2026-12-25-001",
+    "EV-SME-2026-12-25-001",
+    "EV-RP-2026-12-25-001",
+    "EV-LAW-2026-12-25-001",
+    "EV-LSO-2026-12-25-001",
+    "EV-REG-2026-12-25-002"
+  ],
+  "finding_refs": [
+    "FND-A-2026-12-25-001",
+    "FND-B-2026-12-25-001",
+    "FND-C-2026-12-25-001",
+    "FND-D-2026-12-25-001",
+    "FND-E-2026-12-25-001",
+    "FND-F-2026-12-25-001",
+    "FND-G-2026-12-25-001"
+  ],
+  "recommendation_refs": [
+    "REC-RP-2026-12-25-001",
+    "REC-LAW-2026-12-25-001",
+    "REC-INV-2026-12-25-001",
+    "REC-REG-2026-12-25-001"
+  ],
+  "change_refs": [
+    "CHG-REG-2026-12-25-001"
+  ],
+  "validation_refs": [
+    "VAL-REG-2026-12-25-001",
+    "VAL-REG-2026-12-25-002",
+    "VAL-REG-2026-12-25-003",
+    "VAL-REG-2026-12-25-004",
+    "VAL-REG-2026-12-25-005",
+    "VAL-REG-2026-12-25-006"
+  ],
+  "ledger_persistence": {
+    "changelog": "persisted_verified",
+    "recommendations": "persisted_verified",
+    "ideas_scratchpad": "persisted_verified",
+    "review_runs": "persisted_verified",
+    "readback_verified": true,
+    "commit_sha": "a0ba2655f62a04cbb7418c721fabacb35e5eb8a0",
+    "limitations": []
+  },
+  "blockers": [
+    "Exact canonical principles 1–100 and proposal/revision wording unavailable.",
+    "Authenticated /user/repos pagination and affiliation/visibility coverage unavailable through current list connector.",
+    "State Machine executable-core source content, PR review feedback and branch CI not fully inspected.",
+    "Research-Papers PDF binary extraction/page-image review, complete artifact sampling, Python dependency/test inspection and external corroboration not performed.",
+    "Memory City tests, schemas, service layer, FSRS, adapters, persistence and migration not reviewed this cycle.",
+    "Legal syllabus primary authorities, film identity/framing, sources links, CSV parity, streaming/currentness, licensing and individual Legal Skills Open skills not verified.",
+    "Local execution of Registry validators, pytest, index builder, report renderer, relationship validator and graph builder unavailable in this tool pass."
+  ],
+  "notes": "Prior comparison baseline: RUN-REG-2026-12-24-001. This run is partial; no lane is claimed complete. Pages-triggered branch was not pushed."
+}
