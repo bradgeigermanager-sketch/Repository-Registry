@@ -1,0 +1,222 @@
+[
+  {
+    "validation_id": "VAL-CI-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "ed5cdef4693d97831db8b947ea2ffae7b831bb36"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation",
+      "command": "python scripts/validate_registry.py"
+    },
+    "status": "failed",
+    "observed_at": "2026-12-25T17:56:00-07:00",
+    "finished_at": "2026-12-25T17:56:00-07:00",
+    "result_summary": "Run 51873878930 completed failure at validate_registry.py; downstream relationship, graph, evidence, pytest, index and report steps skipped.",
+    "evidence_refs": [],
+    "limitations": [
+      "Workflow run 51873878930 is on the review branch; it is not a successful validation."
+    ]
+  },
+  {
+    "validation_id": "VAL-CI-2026-12-25-002",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "ed5cdef4693d97831db8b947ea2ffae7b831bb36"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Relationship validation",
+      "command": "python scripts/validate_relationships.py"
+    },
+    "status": "skipped",
+    "observed_at": "2026-12-25T17:56:00-07:00",
+    "finished_at": "2026-12-25T17:56:00-07:00",
+    "result_summary": "Skipped by workflow after Registry validator failed.",
+    "evidence_refs": [],
+    "limitations": [
+      "Workflow run 51873878930 is on the review branch; it is not a successful validation."
+    ]
+  },
+  {
+    "validation_id": "VAL-CI-2026-12-25-003",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "ed5cdef4693d97831db8b947ea2ffae7b831bb36"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Knowledge graph build",
+      "command": "python scripts/build_knowledge_graph.py"
+    },
+    "status": "skipped",
+    "observed_at": "2026-12-25T17:56:00-07:00",
+    "finished_at": "2026-12-25T17:56:00-07:00",
+    "result_summary": "Skipped by workflow after Registry validator failed.",
+    "evidence_refs": [],
+    "limitations": [
+      "Workflow run 51873878930 is on the review branch; it is not a successful validation."
+    ]
+  },
+  {
+    "validation_id": "VAL-CI-2026-12-25-004",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "ed5cdef4693d97831db8b947ea2ffae7b831bb36"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Knowledge graph validation",
+      "command": "python scripts/validate_knowledge_graph.py"
+    },
+    "status": "skipped",
+    "observed_at": "2026-12-25T17:56:00-07:00",
+    "finished_at": "2026-12-25T17:56:00-07:00",
+    "result_summary": "Skipped by workflow after Registry validator failed.",
+    "evidence_refs": [],
+    "limitations": [
+      "Workflow run 51873878930 is on the review branch; it is not a successful validation."
+    ]
+  },
+  {
+    "validation_id": "VAL-CI-2026-12-25-005",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "ed5cdef4693d97831db8b947ea2ffae7b831bb36"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Committed graph snapshot validation",
+      "command": "workflow step: Validate committed knowledge graph snapshot"
+    },
+    "status": "skipped",
+    "observed_at": "2026-12-25T17:56:00-07:00",
+    "finished_at": "2026-12-25T17:56:00-07:00",
+    "result_summary": "Skipped by workflow after Registry validator failed.",
+    "evidence_refs": [],
+    "limitations": [
+      "Workflow run 51873878930 is on the review branch; it is not a successful validation."
+    ]
+  },
+  {
+    "validation_id": "VAL-CI-2026-12-25-006",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "ed5cdef4693d97831db8b947ea2ffae7b831bb36"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Review evidence validation",
+      "command": "python scripts/validate_review_evidence.py"
+    },
+    "status": "skipped",
+    "observed_at": "2026-12-25T17:56:00-07:00",
+    "finished_at": "2026-12-25T17:56:00-07:00",
+    "result_summary": "Skipped by workflow after Registry validator failed.",
+    "evidence_refs": [],
+    "limitations": [
+      "Workflow run 51873878930 is on the review branch; it is not a successful validation."
+    ]
+  },
+  {
+    "validation_id": "VAL-CI-2026-12-25-007",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "ed5cdef4693d97831db8b947ea2ffae7b831bb36"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Pytest",
+      "command": "pytest"
+    },
+    "status": "skipped",
+    "observed_at": "2026-12-25T17:56:00-07:00",
+    "finished_at": "2026-12-25T17:56:00-07:00",
+    "result_summary": "Skipped by workflow after Registry validator failed.",
+    "evidence_refs": [],
+    "limitations": [
+      "Workflow run 51873878930 is on the review branch; it is not a successful validation."
+    ]
+  },
+  {
+    "validation_id": "VAL-CI-2026-12-25-008",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "ed5cdef4693d97831db8b947ea2ffae7b831bb36"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Review index generation",
+      "command": "python scripts/review_reporting.py index"
+    },
+    "status": "skipped",
+    "observed_at": "2026-12-25T17:56:00-07:00",
+    "finished_at": "2026-12-25T17:56:00-07:00",
+    "result_summary": "Skipped by workflow after Registry validator failed.",
+    "evidence_refs": [],
+    "limitations": [
+      "Workflow run 51873878930 is on the review branch; it is not a successful validation."
+    ]
+  },
+  {
+    "validation_id": "VAL-CI-2026-12-25-009",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "ed5cdef4693d97831db8b947ea2ffae7b831bb36"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Sample report rendering",
+      "command": "python scripts/review_reporting.py report <run_id>"
+    },
+    "status": "skipped",
+    "observed_at": "2026-12-25T17:56:00-07:00",
+    "finished_at": "2026-12-25T17:56:00-07:00",
+    "result_summary": "Skipped by workflow after Registry validator failed.",
+    "evidence_refs": [],
+    "limitations": [
+      "Workflow run 51873878930 is on the review branch; it is not a successful validation."
+    ]
+  },
+  {
+    "validation_id": "VAL-CI-2026-12-25-010",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "9a077da26407d950c97b08bf263259bbdbaa84d5"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation latest head",
+      "command": "GitHub Actions run 51873919547"
+    },
+    "status": "pending",
+    "observed_at": "2026-12-25T17:56:00-07:00",
+    "finished_at": null,
+    "result_summary": "Queued for final branch head 9a077da26407d950c97b08bf263259bbdbaa84d5; pending is not a pass.",
+    "evidence_refs": [],
+    "limitations": [
+      "Workflow run 51873878930 is on the review branch; it is not a successful validation."
+    ]
+  }
+]
