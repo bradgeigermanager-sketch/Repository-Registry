@@ -1,0 +1,140 @@
+[
+  {
+    "validation_id": "VAL-REG-2026-12-25-001",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "85a65e82bf0696407efc947978926437f857a06f"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation",
+      "command": "GitHub Actions workflow run 51697912549"
+    },
+    "status": "failed",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "finished_at": "2026-12-25T17:51:45-07:00",
+    "result_summary": "Workflow completed with conclusion failure at prior workspace head; exact failing step output not retrieved in this run.",
+    "evidence_refs": [
+      "EV-REG-2026-12-25-002"
+    ],
+    "limitations": [
+      "The failed run is not a validation of the new branch."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-25-002",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/daily-review-2026-12-25"
+    },
+    "method": {
+      "kind": "schema",
+      "name": "validate_review_evidence.py",
+      "command": "python scripts/validate_review_evidence.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "finished_at": null,
+    "result_summary": "Local runtime execution was not available through the connected GitHub read/write operations.",
+    "evidence_refs": [
+      "EV-REG-2026-12-25-002"
+    ],
+    "limitations": [
+      "No pass is claimed; CI on the new branch remains pending."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-25-003",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/daily-review-2026-12-25"
+    },
+    "method": {
+      "kind": "test",
+      "name": "pytest",
+      "command": "pytest"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "finished_at": null,
+    "result_summary": "Local test execution unavailable.",
+    "evidence_refs": [],
+    "limitations": [
+      "CI workflow may run after branch commit; not yet observed."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-25-004",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/daily-review-2026-12-25"
+    },
+    "method": {
+      "kind": "schema",
+      "name": "relationship and knowledge graph validators",
+      "command": "python scripts/validate_relationships.py && python scripts/build_knowledge_graph.py && python scripts/validate_knowledge_graph.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "finished_at": null,
+    "result_summary": "Relationship validator, graph builder and graph validator not executed.",
+    "evidence_refs": [],
+    "limitations": [
+      "Graph counts, orphan references and unresolved edges not assessed."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-25-005",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/daily-review-2026-12-25"
+    },
+    "method": {
+      "kind": "build",
+      "name": "review index and report generation",
+      "command": "python scripts/review_reporting.py index && python scripts/review_reporting.py report RUN-REG-2026-12-25-002"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "finished_at": null,
+    "result_summary": "Derived index and report not generated in this tool pass.",
+    "evidence_refs": [],
+    "limitations": [
+      "Do not describe index or graph projection as current."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-25-006",
+    "run_id": "RUN-REG-2026-12-25-002",
+    "target": {
+      "kind": "inventory_snapshot",
+      "identifier": "connected owner-filtered listing",
+      "revision": "2026-12-25T17:51:45-07:00"
+    },
+    "method": {
+      "kind": "api_check",
+      "name": "list_repositories offset pagination",
+      "command": "page_size=100; offsets 0 and 100"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-25T17:51:45-07:00",
+    "finished_at": null,
+    "result_summary": "Connector returned 100 and then 0 records but no pagination metadata or affiliation scope; inventory completeness cannot be validated.",
+    "evidence_refs": [
+      "EV-REG-2026-12-25-001"
+    ],
+    "limitations": [
+      "Not a complete authenticated /user/repos enumeration."
+    ]
+  }
+]
