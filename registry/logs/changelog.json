@@ -663,6 +663,31 @@
       "validation": "Local validators and pytest unavailable; remote readback pending.",
       "commit_sha": "7816cabbf8cd032f0e4837bde3fcd40b1d83e3f2",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-25-001",
+      "occurred_at": "2026-12-25T17:51:45-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/daily-review-2026-12-25",
+      "status": "committed_not_merged",
+      "change_type": "scheduled_review_bundle_and_ledgers_appended",
+      "summary": "Persisted the December 25 coordinated review's four append-only ledger entries and six-file structured evidence bundle on an isolated Registry workspace branch. No project implementation was made outside Registry review records.",
+      "paths": [
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json",
+        "registry/reviews/RUN-REG-2026-12-25-002/run.json",
+        "registry/reviews/RUN-REG-2026-12-25-002/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-25-002/findings.json",
+        "registry/reviews/RUN-REG-2026-12-25-002/coverage.json",
+        "registry/reviews/RUN-REG-2026-12-25-002/validations.json",
+        "registry/reviews/RUN-REG-2026-12-25-002/recommendations.json"
+      ],
+      "validation": "Remote readback and CI pending at time of append; no local validators executed.",
+      "commit_sha": null,
+      "pr_url": null
     }
   ],
   "legacy_duplicate_id_disclosures": [
