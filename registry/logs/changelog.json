@@ -745,6 +745,22 @@
       "pr_url": null,
       "supersedes_entry_id": "CHG-REG-2026-12-25-003",
       "reason": "The earlier addendum correctly recorded the queued state at that time; this entry records the later terminal failure and new pending run."
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-25-005",
+      "occurred_at": "2026-12-25T17:58:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/daily-review-2026-12-25",
+      "status": "committed_not_merged",
+      "change_type": "evidence_locator_correction_appended",
+      "summary": "Added an append-only correction for the Review Evidence System documentation blob SHA; the original evidence record is preserved.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-25-002/evidence-correction.json"
+      ],
+      "validation": "Exact documentation path fetched and blob SHA verified; CI pending.",
+      "commit_sha": "4dcd0ceb5dd77ea99450aa79eee46e334da9e6e5",
+      "pr_url": null
     }
   ],
   "legacy_duplicate_id_disclosures": [
