@@ -1592,6 +1592,33 @@
         "review_reporting.py report"
       ],
       "notes": "Failure preserved; no downstream check is represented as passed. Final-head run remains pending at observation."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-25-002-CI-STATUS-CORRECTION-001",
+      "record_type": "validation_status_correction",
+      "supersedes_run_id": "RUN-REG-2026-12-25-002-CI-ADDENDUM",
+      "started_at": "2026-12-25T17:51:45-07:00",
+      "completed_at": null,
+      "trigger": "scheduled_automation",
+      "outcome": "partial",
+      "registry_branch": "workspace/daily-review-2026-12-25",
+      "registry_bundle_commit_sha": "46bf5b49e526e80ef9951b3d41d59c5e98537e04",
+      "ci_observations": [
+        {
+          "run_id": 51873919547,
+          "commit": "9a077da26407d950c97b08bf263259bbdbaa84d5",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_step": "python scripts/validate_registry.py"
+        },
+        {
+          "run_id": 51873964760,
+          "commit": "5655f726e8278847b841da7ec21ff3fb676647d3",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "notes": "Append-only status correction; no previous validation result was overwritten."
     }
   ]
 }
