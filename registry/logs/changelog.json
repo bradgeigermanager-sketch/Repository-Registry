@@ -741,6 +741,25 @@
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1",
       "deployment_run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/52034227828",
       "deployment_commit_sha": "2ae03d200939d38386238a5db1518764a277be60"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-26-DEPLOY-CORR-001",
+      "occurred_at": "2026-12-26T17:56:30-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "append_only_deployment_record_correction",
+      "status": "deployed_unintended_then_guarded",
+      "summary": "Corrects CHG-REG-2026-12-26-DEPLOY-001: two successful Pages deployment runs occurred from the workspace branch before the guard commit, not one. Runs 52034227828 (commit 2ae03d200939d38386238a5db1518764a277be60) and 52034271539 (commit ef882a086111ae39ade9c44e19e9b8d74d53f5e7) both executed Deploy to GitHub Pages. The branch workflow guard was committed afterward at 962d89371befad4fa0bb90dfc5cbd1df03791c41.",
+      "paths": [
+        ".github/workflows/pages.yml",
+        "registry/logs/changelog.json"
+      ],
+      "validation": "Both deployment runs and job steps independently read from GitHub Actions API. Branch guard read back at blob 1a05408f491b9d232e91a79c1a014b49a2487f7d. No Pages deployment run observed after the guard commit.",
+      "commit_sha": "2da14c43ecbbb2785145ea0d6ae847d0fd513880",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1",
+      "supersedes": "CHG-REG-2026-12-26-DEPLOY-001",
+      "correction_reason": "A subsequent Actions query identified a second successful deployment run at commit ef882a; the original entry listed only the first run."
     }
   ],
   "legacy_duplicate_id_disclosures": [
