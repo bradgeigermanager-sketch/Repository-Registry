@@ -1,0 +1,209 @@
+[
+  {
+    "coverage_id": "COV-REG-2026-12-26-A",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "A",
+    "repository_id": "github:1480034543",
+    "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-26T17:49:34-07:00",
+    "inspected_revisions": [],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": null,
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "data/principles.json",
+        "blob_sha": null,
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "Exact principle text 1–100 and exact proposal texts not present."
+    ],
+    "blockers": [
+      "Exact principle text 1–100 and exact proposal texts not present."
+    ],
+    "next_action": "Import exact source principles verbatim before canonical analysis."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-26-B",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "B",
+    "repository_id": "github:1485325778",
+    "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+    "coverage_state": "partially_inspected",
+    "review_depth": "metadata_only",
+    "observed_at": "2026-12-26T17:49:34-07:00",
+    "inspected_revisions": [],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": null,
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "Requested model path returned 404 on default branch; v3.2 branch not resolved."
+    ],
+    "blockers": [
+      "Requested model path returned 404 on default branch; v3.2 branch not resolved."
+    ],
+    "next_action": "Resolve v3.2 branch and inspect models, schemas, services, tests and migration."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-26-C",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "C",
+    "repository_id": "github:1500192889",
+    "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+    "coverage_state": "partially_inspected",
+    "review_depth": "metadata_only",
+    "observed_at": "2026-12-26T17:49:34-07:00",
+    "inspected_revisions": [],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": null,
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "Engine path returned 404; executable-core PR and tests not inspected."
+    ],
+    "blockers": [
+      "Engine path returned 404; executable-core PR and tests not inspected."
+    ],
+    "next_action": "Resolve executable-core PR and inspect runtime semantics/conformance tests."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-26-D",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "D",
+    "repository_id": "github:1253860515",
+    "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+    "coverage_state": "partially_inspected",
+    "review_depth": "deep_content",
+    "observed_at": "2026-12-26T17:49:34-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "a4e1c5a700477efe60a1cf1742c874eaf58ccabf",
+        "role": "default"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "communication_theory_and_the_limits_of_intent_transmission.txt",
+        "blob_sha": "66a5b10cf546fad98a1342ae8e4a36b2a080e818",
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "Only one TXT artifact deeply read; tree inventory available but PDF/figures/TEX/BIB/Python artifacts not reviewed."
+    ],
+    "blockers": [
+      "Only one TXT artifact deeply read; tree inventory available but PDF/figures/TEX/BIB/Python artifacts not reviewed."
+    ],
+    "next_action": "Continue balanced PDF/figure, TEX/BIB and Python batch with claim corroboration."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-26-E",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-26T17:49:34-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "workspace/owner-wide-inventory",
+        "commit_sha": "85a65e82bf0696407efc947978926437f857a06f",
+        "role": "workspace"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "docs/REVIEW_EVIDENCE_SYSTEM.md",
+        "blob_sha": null,
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "workflows/daily-review.workflow.json",
+        "blob_sha": "2eb1f6ba8dde6372f26761336091bbc75986e48a",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "schemas/knowledge-graph.schema.json",
+        "blob_sha": "03625bf1f2098683aae7ccde43ef1cfb2d0cb129",
+        "review_state": "content_reviewed"
+      },
+      {
+        "path": "registry/logs/runs.json",
+        "blob_sha": "e6f0bb9a5dc094fd80e8e8fac230d2ecbc423b01",
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "Local validators, tests, relationship validator, graph build/validation, index and report generation unavailable."
+    ],
+    "blockers": [
+      "Local validators, tests, relationship validator, graph build/validation, index and report generation unavailable."
+    ],
+    "next_action": "Inspect CI failure details and run required validators/index/graph/report pipeline."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-26-F",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "F",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "partially_inspected",
+    "review_depth": "metadata_only",
+    "observed_at": "2026-12-26T17:49:34-07:00",
+    "inspected_revisions": [],
+    "artifacts": [],
+    "excluded_scope": [
+      "Affiliation API has no pagination/total metadata; no stable-ID reconciliation against full registry snapshot performed."
+    ],
+    "blockers": [
+      "Affiliation API has no pagination/total metadata; no stable-ID reconciliation against full registry snapshot performed."
+    ],
+    "next_action": "Obtain verifiable authenticated pagination and reconcile stable repository IDs."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-26-G",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-26T17:49:34-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "93ce820db6fc74e99833953f72a1551d0d5b6122",
+        "role": "default"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "cases.json",
+        "blob_sha": "c78b35a27d3610efdfe662bf57f457bd88074534",
+        "review_state": "content_reviewed"
+      }
+    ],
+    "excluded_scope": [
+      "Films, books, streaming, CSV parity, legal primary sources and Legal Skills Open skill files not content-reviewed."
+    ],
+    "blockers": [
+      "Films, books, streaming, CSV parity, legal primary sources and Legal Skills Open skill files not content-reviewed."
+    ],
+    "next_action": "Resolve sources.md naming discrepancy and inspect primary authorities, films, CSV/JSON and Legal Skills Open."
+  }
+]
