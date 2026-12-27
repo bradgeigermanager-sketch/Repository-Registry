@@ -360,6 +360,29 @@
       ],
       "status": "scratchpad_only",
       "speculative": true
+    },
+    {
+      "idea_id": "IDEA-XPROJ-2026-12-26-001",
+      "created_at": "2026-12-26T17:49:34-07:00",
+      "origin": "Scheduled review of Research-Papers communication theory artifact",
+      "source_refs": [
+        "Research-Papers/communication_theory_and_the_limits_of_intent_transmission.txt@66a5b10cf546fad98a1342ae8e4a36b2a080e818"
+      ],
+      "affected_projects": [
+        "Research-Papers",
+        "universal-llm-operating-principles",
+        "State-Machine-and-Heuristics-Rules-Engine"
+      ],
+      "idea": "SPECULATIVE: test a bounded intent→expression→interpretation→action checkpoint pattern for high-impact delegated workflows, keeping it separate from the claim that perfect alignment is theoretically impossible.",
+      "confidence": "medium",
+      "maturity": "design_hypothesis",
+      "validation_needed": [
+        "Compare against canonical principles after exact-text import",
+        "Review Shannon's original scope plus pragmatics and organizational communication evidence",
+        "Define measurable failure modes and test whether checkpoints reduce them"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
     }
   ]
 }
