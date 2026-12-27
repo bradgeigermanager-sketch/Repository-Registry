@@ -1,0 +1,121 @@
+[
+  {
+    "finding_id": "FND-REG-2026-12-26-A1",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "A",
+    "repository_id": "github:1480034543",
+    "category": "blocker",
+    "statement": "Exact canonical principle text 1–100 remains absent; manifest declares awaiting_exact_source_import and an empty principles array. Canonical gap/duplication/contradiction analysis cannot proceed.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-26-001"
+    ],
+    "severity": "critical",
+    "confidence": 1,
+    "impact": null,
+    "scope_limitations": [],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-26-B2",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "B",
+    "repository_id": "github:1485325778",
+    "category": "coverage",
+    "statement": "Memory City README is accessible, but the expected model path on default branch returned 404; v3.2 branch and runtime/schema/test parity were not inspected.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-26-002"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": null,
+    "scope_limitations": [],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-26-C3",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "C",
+    "repository_id": "github:1500192889",
+    "category": "coverage",
+    "statement": "State Machine README is accessible, but expected engine source path on default branch returned 404; the executable-core draft PR could not be positively identified from the open-PR listing.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-26-003"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": null,
+    "scope_limitations": [],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-26-D4",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "D",
+    "repository_id": "github:1253860515",
+    "category": "risk",
+    "statement": "The paper's universal impossibility and legal-attribution conclusions are unsupported by evidence inspected here. Treat the four-stage model as a source-authored conceptual framework pending literature review, not a theorem.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-26-004"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": null,
+    "scope_limitations": [],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-26-E5",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "defect",
+    "statement": "Registry CI run 51873870429 failed in validate_registry.py and skipped all downstream required validators/tests/index/report; current workspace branch still has open draft PR #1.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-26-007"
+    ],
+    "severity": "critical",
+    "confidence": 1,
+    "impact": null,
+    "scope_limitations": [],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-26-F6",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "F",
+    "repository_id": "github:1501606606",
+    "category": "coverage",
+    "statement": "Owner affiliation listing returned 100 then 0 for offsets 0/100, but connector omitted pagination metadata and total count; completeness and visibility scope remain unverified.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-26-006"
+    ],
+    "severity": "critical",
+    "confidence": 1,
+    "impact": null,
+    "scope_limitations": [],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-26-G7",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "category": "inconsistency",
+    "statement": "cases.json references sources.md as source of truth, but observed tree contains official_sources.md and no sources.md; legal propositions and citations were not independently checked.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2026-12-26-005"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": null,
+    "scope_limitations": [],
+    "disposition": "open"
+  }
+]
