@@ -701,6 +701,27 @@
       "supersedes": "CHG-REG-2026-12-22-003",
       "supersedes_occurrence": 2,
       "correction_reason": "Registry CI run 52034158651 failed because the duplicate CHG-REG-2026-12-22-003 identifier was not represented in legacy_duplicate_id_disclosures. The two original records are preserved."
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-26-META-001",
+      "occurred_at": "2026-12-26T17:53:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "append_only_changelog_metadata_correction",
+      "status": "committed_not_merged",
+      "summary": "Supplies the previously unavailable commit SHA for CHG-REG-2026-12-26-001. The four-ledger append was committed in eaad58603ae739f7f9cb47de2260408030ab9420; later review bundle commits are descendants on the same workspace branch.",
+      "paths": [
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json"
+      ],
+      "validation": "Remote read-back confirmed all four run IDs and structured bundle file IDs. Current head CI is pending.",
+      "commit_sha": "eaad58603ae739f7f9cb47de2260408030ab9420",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1",
+      "supersedes": "CHG-REG-2026-12-26-001",
+      "correction_reason": "The original changelog entry was appended before the contents API returned the resulting commit SHA; this additive correction records the exact commit without editing the historical entry."
     }
   ],
   "legacy_duplicate_id_disclosures": [
