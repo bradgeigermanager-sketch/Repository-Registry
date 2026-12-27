@@ -697,6 +697,31 @@
       "status": "blocked",
       "disposition_rationale": "Required access or execution capability unavailable.",
       "implementation_refs": []
+    },
+    {
+      "recommendation_id": "REC-D-2026-12-26-001",
+      "created_at": "2026-12-26T17:49:34-07:00",
+      "workstream": "D",
+      "source": "RUN-REG-2026-12-26-001",
+      "source_revision": "Research-Papers tree a4e1c5a700477efe60a1cf1742c874eaf58ccabf; communication_theory_and_the_limits_of_intent_transmission.txt blob 66a5b10cf546fad98a1342ae8e4a36b2a080e818",
+      "target_repository": "bradgeigermanager-sketch/Research-Papers",
+      "title": "Resume balanced Research-Papers artifact review with source-claim verification",
+      "rationale": "The current tree confirms a large mixed-format corpus; the selected text paper makes broad claims from Shannon information theory to legal attribution without primary citations or a method section. Its conceptual four-stage delegation model is reusable only as a hypothesis/checklist, not as an established theorem.",
+      "priority": "high",
+      "impact": "Prevents unsupported claims from propagating into principles and decision-engine requirements while enabling traceable reuse of a useful conceptual model.",
+      "effort": "medium",
+      "dependencies": [
+        "Batch PDF/OCR and figure inspection",
+        "Review supporting papers and bibliography",
+        "Check relevant communication/pragmatics literature"
+      ],
+      "risks": [
+        "Overstating impossibility or legal attribution",
+        "Unclear provenance/license of individual artifacts"
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": []
     }
   ]
 }
