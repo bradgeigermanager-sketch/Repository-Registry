@@ -682,6 +682,25 @@
       "validation": "Remote writes will be verified by read-back; Registry CI run 51873870429 failed at validate_registry.py on separate branch workspace/daily-review-2026-12-25, commit 65f2300e9d1f8cb9b1594a4985a052262327d6fb. No validation pass is claimed.",
       "commit_sha": null,
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-26-CORR-001",
+      "occurred_at": "2026-12-26T17:52:00-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "append_only_ledger_identity_correction",
+      "status": "committed_not_merged",
+      "summary": "Added the missing exact disclosure for the two retained occurrences of CHG-REG-2026-12-22-003 after Registry CI identified the undisclosed duplicate. Both historical entries remain unchanged.",
+      "paths": [
+        "registry/logs/changelog.json"
+      ],
+      "validation": "Correction is additive; CI rerun required.",
+      "commit_sha": null,
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1",
+      "supersedes": "CHG-REG-2026-12-22-003",
+      "supersedes_occurrence": 2,
+      "correction_reason": "Registry CI run 52034158651 failed because the duplicate CHG-REG-2026-12-22-003 identifier was not represented in legacy_duplicate_id_disclosures. The two original records are preserved."
     }
   ],
   "legacy_duplicate_id_disclosures": [
@@ -690,6 +709,12 @@
       "occurrences": 2,
       "correction_entry_id": "CHG-REG-2026-12-21-001",
       "reason": "Two prior append operations reused the same stable ID. Historical entries are preserved; this correction uniquely identifies the second occurrence without rewriting either record."
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-003",
+      "occurrences": 2,
+      "correction_entry_id": "CHG-REG-2026-12-26-CORR-001",
+      "reason": "Two historical entries reused this identifier. A new append-only correction record now identifies the second occurrence; neither historical entry was changed or removed."
     }
   ]
 }
