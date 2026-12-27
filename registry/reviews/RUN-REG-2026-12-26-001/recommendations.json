@@ -1,0 +1,31 @@
+[
+  {
+    "recommendation_id": "REC-D-2026-12-26-001",
+    "run_id": "RUN-REG-2026-12-26-001",
+    "workstream": "D",
+    "title": "Resume balanced Research-Papers artifact review with source-claim verification",
+    "rationale": "A full text paper was read; its universal impossibility and legal attribution claims lack corroboration in the reviewed artifact.",
+    "evidence_refs": [
+      "EV-REG-2026-12-26-004"
+    ],
+    "target_repository_ids": [
+      "github:1253860515"
+    ],
+    "priority": "P1",
+    "impact": "Prevents unsupported paper claims from being promoted into operational principles.",
+    "effort": "M",
+    "dependencies": [
+      "Inspect supporting papers and bibliography",
+      "Review PDF/figure and TEX/BIB batches",
+      "Check external communication theory and legal sources"
+    ],
+    "risks": [
+      "Overstatement of theory or law",
+      "Unknown provenance/license for individual artifacts"
+    ],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": [],
+    "created_at": "2026-12-26T17:49:34-07:00"
+  }
+]
