@@ -663,6 +663,25 @@
       "validation": "Local validators and pytest unavailable; remote readback pending.",
       "commit_sha": "7816cabbf8cd032f0e4837bde3fcd40b1d83e3f2",
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-26-001",
+      "occurred_at": "2026-12-26T17:49:34-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scheduled_review_ledger_append",
+      "status": "committed_not_merged",
+      "summary": "Appended the December 26 scheduled review outcome and supporting recommendation/idea records. No application repository implementation changes were made.",
+      "paths": [
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json"
+      ],
+      "validation": "Remote writes will be verified by read-back; Registry CI run 51873870429 failed at validate_registry.py on separate branch workspace/daily-review-2026-12-25, commit 65f2300e9d1f8cb9b1594a4985a052262327d6fb. No validation pass is claimed.",
+      "commit_sha": null,
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
