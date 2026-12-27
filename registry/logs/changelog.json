@@ -722,6 +722,25 @@
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1",
       "supersedes": "CHG-REG-2026-12-26-001",
       "correction_reason": "The original changelog entry was appended before the contents API returned the resulting commit SHA; this additive correction records the exact commit without editing the historical entry."
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-26-DEPLOY-001",
+      "occurred_at": "2026-12-26T17:54:30-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "unintended_pages_deployment_and_guard",
+      "status": "deployed_unintended_then_guarded",
+      "summary": "A pre-existing branch-specific Pages workflow deployed the graph explorer from workspace/owner-wide-inventory when earlier ledger commits triggered its push event (workflow run 52034227828, commit 2ae03d200939d38386238a5db1518764a277be60). To prevent recurrence, .github/workflows/pages.yml was changed on this workspace branch to trigger only on main and to deploy only for a main push. The guard change is committed but not merged or deployed.",
+      "paths": [
+        ".github/workflows/pages.yml",
+        "registry/logs/changelog.json"
+      ],
+      "validation": "Workflow run 52034227828 confirms deployment succeeded; mitigation commit 962d89371befad4fa0bb90dfc5cbd1df03791c41 is on the workspace branch. No follow-up deployment was triggered by the mitigation commit. CI for the final branch head remains pending.",
+      "commit_sha": "962d89371befad4fa0bb90dfc5cbd1df03791c41",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1",
+      "deployment_run_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/52034227828",
+      "deployment_commit_sha": "2ae03d200939d38386238a5db1518764a277be60"
     }
   ],
   "legacy_duplicate_id_disclosures": [
