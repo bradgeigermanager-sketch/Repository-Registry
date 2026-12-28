@@ -1633,6 +1633,35 @@
       ],
       "outcome": "partial",
       "notes": "No A/B/C/D/G repository code changes; only Registry bundle and four logs are being appended. Readback and commit SHA correction follows."
+    },
+    {
+      "record_type": "append_only_run_correction",
+      "supersedes": "RUN-REG-2026-12-27-001",
+      "created_at": "2026-12-28T00:43:07.668Z",
+      "correction_reason": "Remote read-back was performed after the initial bundle/ledger commit. This correction records the exact commit containing the bundle and all four ledgers, and the outcome of parsing each remote file, without editing the original immutable run bundle.",
+      "corrected_persistence": {
+        "changelog": "persisted_verified",
+        "recommendations": "persisted_verified",
+        "ideas_scratchpad": "persisted_verified",
+        "review_runs": "persisted_verified",
+        "readback_verified": true,
+        "bundle_commit_sha": "ad1f0294dcbcb48d92e0650999ff6c7fe46a9460",
+        "ledger_commit_sha": "ad1f0294dcbcb48d92e0650999ff6c7fe46a9460",
+        "remote_branch": "workspace/owner-wide-inventory",
+        "readback_paths": [
+          "registry/reviews/RUN-REG-2026-12-27-001/run.json",
+          "registry/reviews/RUN-REG-2026-12-27-001/evidence.json",
+          "registry/reviews/RUN-REG-2026-12-27-001/findings.json",
+          "registry/reviews/RUN-REG-2026-12-27-001/coverage.json",
+          "registry/reviews/RUN-REG-2026-12-27-001/validations.json",
+          "registry/reviews/RUN-REG-2026-12-27-001/recommendations.json",
+          "registry/logs/changelog.json",
+          "registry/logs/recommendations.json",
+          "registry/logs/ideas.json",
+          "registry/logs/runs.json"
+        ],
+        "failures": []
+      }
     }
   ]
 }
