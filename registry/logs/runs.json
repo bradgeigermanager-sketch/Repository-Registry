@@ -1662,6 +1662,55 @@
         ],
         "failures": []
       }
+    },
+    {
+      "record_type": "append_only_run_correction",
+      "supersedes": "RUN-REG-2026-12-27-001",
+      "created_at": "2026-12-28T00:43:26.161Z",
+      "correction_reason": "A later CI observation on the persisted bundle commit completed after the initial read-back correction; a subsequent run on the correction commit is still in progress. Preserve both statuses separately.",
+      "post_persistence_ci": {
+        "bundle_commit_run": {
+          "workflow_run_id": 52196901025,
+          "commit_sha": "ad1f0294dcbcb48d92e0650999ff6c7fe46a9460",
+          "status": "completed",
+          "conclusion": "failure",
+          "jobs": [
+            {
+              "name": "validate",
+              "conclusion": "failure",
+              "steps": [
+                {
+                  "name": "Run python scripts/validate_review_evidence.py",
+                  "conclusion": "failure"
+                },
+                {
+                  "name": "Run pytest",
+                  "conclusion": "skipped"
+                },
+                {
+                  "name": "Build derived review index",
+                  "conclusion": "skipped"
+                },
+                {
+                  "name": "Render sample review report",
+                  "conclusion": "skipped"
+                },
+                {
+                  "name": "Post Run actions/setup-python@v5",
+                  "conclusion": "skipped"
+                }
+              ]
+            }
+          ]
+        },
+        "latest_correction_commit_run": {
+          "workflow_run_id": 52196933561,
+          "commit_sha": "f11c502d126f891e01318dbdbf260d6600a8d171",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        "notes": "New CI run is pending; not a pass. Earlier validation step failure remains."
+      }
     }
   ]
 }
