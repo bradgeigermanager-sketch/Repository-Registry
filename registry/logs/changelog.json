@@ -785,6 +785,28 @@
       "validation": "Registry CI currently fails at validate_review_evidence.py; downstream pytest/index/report skipped. Exact commit SHA to be recorded in run correction.",
       "commit_sha": null,
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-27-001-CORR-001",
+      "occurred_at": "2026-12-28T00:43:40.832Z",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "append_only_commit_reference_correction",
+      "status": "committed_not_merged",
+      "summary": "Supplies the verified commit reference omitted from CHG-REG-2026-12-27-001 because a commit cannot embed its own SHA before creation. The review bundle and four initial ledger appends are present at this commit.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-27-001/",
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json"
+      ],
+      "validation": "All six bundle files and four ledgers were fetched from the remote branch and parsed successfully after commit ad1f0294dcbcb48d92e0650999ff6c7fe46a9460.",
+      "commit_sha": "ad1f0294dcbcb48d92e0650999ff6c7fe46a9460",
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1",
+      "supersedes": "CHG-REG-2026-12-27-001",
+      "correction_reason": "Original entry's commit_sha was null because self-referential commit identity is unavailable before the Git commit is created."
     }
   ],
   "legacy_duplicate_id_disclosures": [
