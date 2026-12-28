@@ -1533,6 +1533,106 @@
       },
       "overall_outcome": "partial",
       "note": "The original run bundle remains immutable. This correction record is the append-only source for subsequent read-back and CI observations."
+    },
+    {
+      "run_id": "RUN-REG-2026-12-27-001",
+      "scheduled_at": "2026-12-27T17:17:00-07:00",
+      "started_at": "2026-12-28T00:42:35.732Z",
+      "completed_at": null,
+      "trigger": "scheduled_automation",
+      "scope_attempted": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "Legal Skills Open comparative reference"
+      ],
+      "repositories_inspected": [
+        {
+          "repository": "bradgeigermanager-sketch/universal-llm-operating-principles",
+          "branch": "main",
+          "commit": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Memory-City",
+          "branch": "main",
+          "commit": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+          "branch": "feature/executable-state-machine-core",
+          "commit": "1052b4c477bc1d0cc5c08701cd61edad9e838591"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Research-Papers",
+          "branch": "main",
+          "commit": "a4e1c5a700477efe60a1cf1742c874eaf58ccabf"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/Repository-Registry",
+          "branch": "workspace/owner-wide-inventory",
+          "commit": "e7ad16aed7c77fcfc789f806409f7a02e96ef93e"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/law-films-syllabus",
+          "branch": "main",
+          "commit": "93ce820db6fc74e99833953f72a1551d0d5b6122"
+        },
+        {
+          "repository": "bradgeigermanager-sketch/legal-skills-open",
+          "branch": "main",
+          "commit": "43e01b0ac42df84e550a3e54219fb33106bdc246"
+        }
+      ],
+      "artifacts_reviewed": [
+        "ULOP README.md b12c24219c018ab5eaa4e8b235257bc43c1e9577",
+        "Memory-City README.md 19922aeb4ebbb3fae0096c6be6ccf0233be7c52e",
+        "State Machine event_store.py 3d9115fa0dc1599ab7f89b305ed26ff6ceb376b0; PRs #1–#6 metadata",
+        "Research-Papers Informant_Handler_Game/main.tex 9478072bdc1869bb210ee09db1013b2e6b561983; sections/02 and /05; references.bib 589192cdf30a253f672c891eec17b8bae69f312a",
+        "Registry evidence docs, daily workflow, schemas and review/relationship/graph scripts; CI run 52034475936",
+        "law-films-syllabus README.md 94927861829cce294a412d09e36f7336b5707bdb and cases.md 939d05a61768499633ee06af6a1e0ad099b0b017",
+        "legal-skills-open README.md c447bfb4dd6c0ce89972299806f7bff8476d1bdb and frontmatter schema 3e9dd8381d1da0331894ccd924f395de81a31067"
+      ],
+      "artifacts_inventoried": [
+        "Research-Papers recursive tree: 314 entries, truncated=false; full tree not reviewed item-by-item."
+      ],
+      "inventory_coverage": "partial",
+      "findings": [
+        "Exact canonical principles 1–100 are not present in the ULOP repository README and cannot be reviewed without verbatim source import.",
+        "Only the Memory City README was inspected; v3.2 models, schemas, services, tests and migrations remain unreviewed.",
+        "The executable-core event store is an in-memory, non-durable MVP; six open PRs are draft and do not establish production readiness.",
+        "Informant_Handler_Game references.bib has apparent journal/publisher and citation-key/year inconsistencies requiring source verification.",
+        "Registry validation run 52034475936 failed at validate_review_evidence.py; pytest and index/report steps were skipped.",
+        "Owner listing returned 100 at offset 0 and zero at offset 100 without pagination metadata; completeness and affiliation/visibility scope remain unverified.",
+        "Syllabus case notes and Legal Skills Open schema were sampled, but primary law, currentness, full datasets and individual skills were not reviewed."
+      ],
+      "recommendations_created": [
+        "REC-REG-2026-12-27-001",
+        "REC-F-2026-12-27-001"
+      ],
+      "changelog_entries": [
+        "CHG-REG-2026-12-27-001"
+      ],
+      "idea_entries": [
+        "IDEA-G-2026-12-27-001"
+      ],
+      "blockers": [
+        "A exact principles 1–100 missing.",
+        "B v3.2 code/schemas/tests/migration not inspected.",
+        "C complete executable-core PR, review comments, replay/auth/conformance tests not inspected.",
+        "D only selected TeX/BibTeX files reviewed; PDFs, figures, Python and remaining sections unreviewed; claims not corroborated.",
+        "E Registry CI failed at evidence validator; pytest/index/report skipped; relationship and graph validators not run.",
+        "F pagination/visibility/affiliation coverage unverified.",
+        "G primary law/currentness, film/streaming, data parity and individual skills not reviewed."
+      ],
+      "validation": [
+        "Registry CI run 52034475936 failed; local validators unavailable; pytest/index/report skipped."
+      ],
+      "outcome": "partial",
+      "notes": "No A/B/C/D/G repository code changes; only Registry bundle and four logs are being appended. Readback and commit SHA correction follows."
     }
   ]
 }

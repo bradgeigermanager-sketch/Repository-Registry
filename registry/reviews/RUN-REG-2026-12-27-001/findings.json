@@ -1,0 +1,131 @@
+[
+  {
+    "finding_id": "FND-REG-2026-12-27-A1",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "A",
+    "repository_id": "github:1480034543",
+    "category": "blocker",
+    "statement": "Exact canonical principles 1–100 are not present in the ULOP repository README and cannot be reviewed without verbatim source import.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-27-01"
+    ],
+    "severity": "critical",
+    "confidence": 1,
+    "scope_limitations": [
+      "Bounded review only; see lane coverage for exclusions."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-27-B1",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "B",
+    "repository_id": "github:1485325778",
+    "category": "coverage",
+    "statement": "Only the Memory City README was inspected; v3.2 models, schemas, services, tests and migrations remain unreviewed.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-27-02"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "scope_limitations": [
+      "Bounded review only; see lane coverage for exclusions."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-27-C1",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "C",
+    "repository_id": "github:1500192889",
+    "category": "risk",
+    "statement": "The executable-core event store is an in-memory, non-durable MVP; six open PRs are draft and do not establish production readiness.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-27-03",
+      "EV-27-04"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "scope_limitations": [
+      "Bounded review only; see lane coverage for exclusions."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-27-D1",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "D",
+    "repository_id": "github:1253860515",
+    "category": "inconsistency",
+    "statement": "Informant_Handler_Game references.bib has apparent journal/publisher and citation-key/year inconsistencies requiring source verification.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-27-06",
+      "EV-27-07"
+    ],
+    "severity": "medium",
+    "confidence": 1,
+    "scope_limitations": [
+      "Bounded review only; see lane coverage for exclusions."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-27-E1",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "risk",
+    "statement": "Registry validation run 52034475936 failed at validate_review_evidence.py; pytest and index/report steps were skipped.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-27-08"
+    ],
+    "severity": "critical",
+    "confidence": 1,
+    "scope_limitations": [
+      "Bounded review only; see lane coverage for exclusions."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-27-F1",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "F",
+    "repository_id": null,
+    "category": "coverage",
+    "statement": "Owner listing returned 100 at offset 0 and zero at offset 100 without pagination metadata; completeness and affiliation/visibility scope remain unverified.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-27-09"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "scope_limitations": [
+      "Bounded review only; see lane coverage for exclusions."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-REG-2026-12-27-G1",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "category": "coverage",
+    "statement": "Syllabus case notes and Legal Skills Open schema were sampled, but primary law, currentness, full datasets and individual skills were not reviewed.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-27-10",
+      "EV-27-11"
+    ],
+    "severity": "medium",
+    "confidence": 1,
+    "scope_limitations": [
+      "Bounded review only; see lane coverage for exclusions."
+    ],
+    "disposition": "open"
+  }
+]

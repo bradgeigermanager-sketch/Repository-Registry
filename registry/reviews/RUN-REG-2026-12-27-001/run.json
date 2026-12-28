@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "RUN-REG-2026-12-27-001",
+  "trigger": "scheduled_automation",
+  "scheduled_at": "2026-12-27T17:17:00-07:00",
+  "started_at": "2026-12-28T00:42:35.732Z",
+  "completed_at": null,
+  "timezone": "America/Denver",
+  "overall_outcome": "partial",
+  "lane_coverage": [
+    {
+      "workstream": "A",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-27-A"
+      ],
+      "summary": "Import exact source text before canonical review."
+    },
+    {
+      "workstream": "B",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-27-B"
+      ],
+      "summary": "Resolve v3.2 and inspect integrity and migration contracts."
+    },
+    {
+      "workstream": "C",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-27-C"
+      ],
+      "summary": "Review complete executable-core PR and conformance tests."
+    },
+    {
+      "workstream": "D",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-27-D"
+      ],
+      "summary": "Verify references, finish model/numerical review, then rotate to PDF and Python."
+    },
+    {
+      "workstream": "E",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-27-E"
+      ],
+      "summary": "Retrieve CI stderr and repair schema-version compatibility without relaxing new-record validation."
+    },
+    {
+      "workstream": "F",
+      "coverage_state": "inventory_only",
+      "coverage_refs": [
+        "COV-REG-2026-12-27-F"
+      ],
+      "summary": "Obtain authenticated paginated listing with affiliation and visibility metadata."
+    },
+    {
+      "workstream": "G",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-REG-2026-12-27-G"
+      ],
+      "summary": "Inspect official sources and primary opinions; map skills only as attributed learning candidates."
+    }
+  ],
+  "inventory_coverage": {
+    "scope": "Connected GitHub account owner-filtered listing; page_size=100 offsets 0 and 100. Collaborator/org-member/private visibility scope not separately observable.",
+    "completeness": "partial",
+    "pages_attempted": 2,
+    "pagination_exhausted": false,
+    "repository_count": 100,
+    "counts_by_affiliation": {
+      "owner_offset_0": 100,
+      "owner_offset_100": 0,
+      "prior_public_search_snapshot": 191
+    },
+    "limitations": [
+      "No Link/next cursor or total_count exposed.",
+      "Zero at offset 100 is not proof of exhaustion.",
+      "Prior 191 public-search count is a different partial mechanism."
+    ],
+    "snapshot_ref": null
+  },
+  "evidence_refs": [
+    "EV-27-01",
+    "EV-27-02",
+    "EV-27-03",
+    "EV-27-04",
+    "EV-27-05",
+    "EV-27-06",
+    "EV-27-07",
+    "EV-27-08",
+    "EV-27-09",
+    "EV-27-10",
+    "EV-27-11"
+  ],
+  "finding_refs": [
+    "FND-REG-2026-12-27-A1",
+    "FND-REG-2026-12-27-B1",
+    "FND-REG-2026-12-27-C1",
+    "FND-REG-2026-12-27-D1",
+    "FND-REG-2026-12-27-E1",
+    "FND-REG-2026-12-27-F1",
+    "FND-REG-2026-12-27-G1"
+  ],
+  "recommendation_refs": [
+    "REC-REG-2026-12-27-001",
+    "REC-F-2026-12-27-001"
+  ],
+  "change_refs": [
+    "CHG-REG-2026-12-27-001"
+  ],
+  "validation_refs": [
+    "VAL-REG-2026-12-27-001",
+    "VAL-REG-2026-12-27-002",
+    "VAL-REG-2026-12-27-003",
+    "VAL-REG-2026-12-27-004",
+    "VAL-REG-2026-12-27-005"
+  ],
+  "ledger_persistence": {
+    "changelog": "persisted_unverified",
+    "recommendations": "persisted_unverified",
+    "ideas_scratchpad": "persisted_unverified",
+    "review_runs": "persisted_unverified",
+    "readback_verified": false,
+    "commit_sha": null,
+    "limitations": [
+      "Read-back state and exact commit SHA are appended as a correction after remote readback.",
+      "Derived review index/report and graph not rebuilt; CI failed and local execution unavailable."
+    ]
+  },
+  "blockers": [
+    "A exact principles 1–100 missing.",
+    "B v3.2 code/schemas/tests/migration not inspected.",
+    "C complete executable-core PR, review comments, replay/auth/conformance tests not inspected.",
+    "D only selected TeX/BibTeX files reviewed; PDFs, figures, Python and remaining sections unreviewed; claims not corroborated.",
+    "E Registry CI failed at evidence validator; pytest/index/report skipped; relationship and graph validators not run.",
+    "F pagination/visibility/affiliation coverage unverified.",
+    "G primary law/currentness, film/streaming, data parity and individual skills not reviewed."
+  ],
+  "notes": "Baseline: RUN-REG-2026-12-26-001 plus CORR-RUN-REG-2026-12-26-001-001. Workspace head at start e7ad16aed7c77fcfc789f806409f7a02e96ef93e; existing PR #1 remains draft. No application repository edits, no dashboard deployment, no production publication. Research-Papers and Legal Skills Open mappings remain unaccepted candidates."
+}

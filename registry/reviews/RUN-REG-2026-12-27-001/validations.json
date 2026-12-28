@@ -1,0 +1,118 @@
+[
+  {
+    "validation_id": "VAL-REG-2026-12-27-001",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "target": {
+      "kind": "workflow",
+      "identifier": "Registry validation run 52034475936",
+      "revision": "e7ad16aed7c77fcfc789f806409f7a02e96ef93e"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation",
+      "command": "GitHub Actions run 52034475936"
+    },
+    "status": "failed",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "finished_at": "2026-12-28T00:42:35.732Z",
+    "result_summary": "Failed at scripts/validate_review_evidence.py; downstream pytest and reporting steps skipped.",
+    "evidence_refs": [
+      "EV-27-08"
+    ],
+    "limitations": [
+      "Detailed stderr not retrieved."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-27-002",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "target": {
+      "kind": "commit",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "e7ad16aed7c77fcfc789f806409f7a02e96ef93e"
+    },
+    "method": {
+      "kind": "test",
+      "name": "pytest",
+      "command": "pytest (Registry CI step)"
+    },
+    "status": "skipped",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "result_summary": "Skipped after evidence validator failure.",
+    "evidence_refs": [
+      "EV-27-08"
+    ],
+    "limitations": [
+      "No local test runner available."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-27-003",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "target": {
+      "kind": "commit",
+      "identifier": "scripts/validate_relationships.py and knowledge graph pipeline",
+      "revision": "e7ad16aed7c77fcfc789f806409f7a02e96ef93e"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "relationship/knowledge-graph validation",
+      "command": "validate_relationships.py; build_knowledge_graph.py; validate_knowledge_graph.py"
+    },
+    "status": "skipped",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "result_summary": "Not reached after earlier CI failure; no local execution.",
+    "evidence_refs": [
+      "EV-27-08"
+    ],
+    "limitations": [
+      "No validation pass claimed."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-27-004",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "target": {
+      "kind": "commit",
+      "identifier": "review index/report",
+      "revision": "e7ad16aed7c77fcfc789f806409f7a02e96ef93e"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "review_reporting.py",
+      "command": "python scripts/review_reporting.py index; python scripts/review_reporting.py report RUN-REG-2026-12-27-001"
+    },
+    "status": "skipped",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "result_summary": "Index generation and report rendering skipped by CI.",
+    "evidence_refs": [
+      "EV-27-08"
+    ],
+    "limitations": [
+      "Derived index not current."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2026-12-27-005",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "target": {
+      "kind": "inventory_snapshot",
+      "identifier": "connected-account owner listing",
+      "revision": null
+    },
+    "method": {
+      "kind": "api_check",
+      "name": "list_repositories",
+      "command": "page_size=100 offsets 0 and 100"
+    },
+    "status": "unavailable",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "result_summary": "100 and 0 results; no pagination exhaustion metadata.",
+    "evidence_refs": [
+      "EV-27-09"
+    ],
+    "limitations": [
+      "Cannot verify completeness."
+    ]
+  }
+]

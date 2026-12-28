@@ -1,0 +1,266 @@
+[
+  {
+    "evidence_id": "EV-27-01",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1480034543",
+      "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+      "path": "README.md",
+      "locator": "bradgeigermanager-sketch/universal-llm-operating-principles/README.md@main",
+      "url": "https://github.com/bradgeigermanager-sketch/universal-llm-operating-principles/blob/main/README.md",
+      "revision": "main",
+      "blob_sha": "b12c24219c018ab5eaa4e8b235257bc43c1e9577"
+    },
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Canonical principles 1–100 are absent and require exact verbatim import.",
+    "limitations": [
+      "Only the stated artifact/operation was inspected; excluded scope remains unreviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-27-02",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1485325778",
+      "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+      "path": "README.md",
+      "locator": "bradgeigermanager-sketch/Memory-City/README.md@main",
+      "url": "https://github.com/bradgeigermanager-sketch/Memory-City/blob/main/README.md",
+      "revision": "main",
+      "blob_sha": "19922aeb4ebbb3fae0096c6be6ccf0233be7c52e"
+    },
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Only a repository heading was returned; v3.2 source content was not inspected.",
+    "limitations": [
+      "Only the stated artifact/operation was inspected; excluded scope remains unreviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-27-03",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1500192889",
+      "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "path": "src/decision_engine/event_store.py",
+      "locator": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/src/decision_engine/event_store.py@feature/executable-state-machine-core",
+      "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/blob/feature/executable-state-machine-core/src/decision_engine/event_store.py",
+      "revision": "feature/executable-state-machine-core",
+      "blob_sha": "3d9115fa0dc1599ab7f89b305ed26ff6ceb376b0"
+    },
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "InMemoryEventStore is thread-safe in memory but explicitly non-durable; production persistence requires transactional append and aggregate-version compare-and-swap.",
+    "limitations": [
+      "Only the stated artifact/operation was inspected; excluded scope remains unreviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-27-04",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "evidence_type": "pull_request",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1500192889",
+      "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "path": null,
+      "locator": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/API observation@open PR listing",
+      "url": null,
+      "revision": "open PR listing",
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Six open draft PRs, including executable-core PR #1.",
+    "limitations": [
+      "Only the stated artifact/operation was inspected; excluded scope remains unreviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-27-05",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "evidence_type": "inventory_page",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": "github:1253860515",
+      "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+      "path": null,
+      "locator": "bradgeigermanager-sketch/Research-Papers/API observation@main",
+      "url": null,
+      "revision": "main",
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Recursive tree returned 314 entries, truncated=false; mixed formats include PDF/TXT/TeX/BibTeX/Python/Markdown/images.",
+    "limitations": [
+      "Only the stated artifact/operation was inspected; excluded scope remains unreviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-27-06",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1253860515",
+      "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+      "path": "Informant_Handler_Game/main.tex",
+      "locator": "bradgeigermanager-sketch/Research-Papers/Informant_Handler_Game/main.tex@main",
+      "url": "https://github.com/bradgeigermanager-sketch/Research-Papers/blob/main/Informant_Handler_Game/main.tex",
+      "revision": "main",
+      "blob_sha": "9478072bdc1869bb210ee09db1013b2e6b561983"
+    },
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Author-authored Bayesian game paper; only main file, model definition, equilibrium section and bibliography sampled.",
+    "limitations": [
+      "Only the stated artifact/operation was inspected; excluded scope remains unreviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-27-07",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1253860515",
+      "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+      "path": "Informant_Handler_Game/references.bib",
+      "locator": "bradgeigermanager-sketch/Research-Papers/Informant_Handler_Game/references.bib@main",
+      "url": "https://github.com/bradgeigermanager-sketch/Research-Papers/blob/main/Informant_Handler_Game/references.bib",
+      "revision": "main",
+      "blob_sha": "589192cdf30a253f672c891eec17b8bae69f312a"
+    },
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Bibliography contains apparent anomalies: publisher used as journal; citation keys and listed years mismatch for two entries.",
+    "limitations": [
+      "Only the stated artifact/operation was inspected; excluded scope remains unreviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-27-08",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_workflow",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": null,
+      "locator": "bradgeigermanager-sketch/Repository-Registry/API observation@e7ad16aed7c77fcfc789f806409f7a02e96ef93e",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/52034475936",
+      "revision": "e7ad16aed7c77fcfc789f806409f7a02e96ef93e",
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Registry validation run 52034475936 failed at validate_review_evidence.py; pytest and reporting steps skipped.",
+    "limitations": [
+      "Only the stated artifact/operation was inspected; excluded scope remains unreviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-27-09",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "evidence_type": "inventory_page",
+    "source": {
+      "source_type": "github_api",
+      "repository_id": null,
+      "repository_full_name": null,
+      "path": null,
+      "locator": "connected account listing",
+      "url": null,
+      "revision": "connected account listing",
+      "blob_sha": null
+    },
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Owner-filtered listing returned 100 at offset 0 and zero at offset 100; no pagination metadata/total/cursor.",
+    "limitations": [
+      "Only the stated artifact/operation was inspected; excluded scope remains unreviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-27-10",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506569821",
+      "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+      "path": "cases.md",
+      "locator": "bradgeigermanager-sketch/law-films-syllabus/cases.md@main",
+      "url": "https://github.com/bradgeigermanager-sketch/law-films-syllabus/blob/main/cases.md",
+      "revision": "main",
+      "blob_sha": "939d05a61768499633ee06af6a1e0ad099b0b017"
+    },
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Case notes state link/cited-by checks dated Dec 21, 2026; primary opinions not independently checked.",
+    "limitations": [
+      "Only the stated artifact/operation was inspected; excluded scope remains unreviewed."
+    ]
+  },
+  {
+    "evidence_id": "EV-27-11",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506583559",
+      "repository_full_name": "bradgeigermanager-sketch/legal-skills-open",
+      "path": "schemas/skill-frontmatter.schema.json",
+      "locator": "bradgeigermanager-sketch/legal-skills-open/schemas/skill-frontmatter.schema.json@main",
+      "url": "https://github.com/bradgeigermanager-sketch/legal-skills-open/blob/main/schemas/skill-frontmatter.schema.json",
+      "revision": "main",
+      "blob_sha": "3e9dd8381d1da0331894ccd924f395de81a31067"
+    },
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Skill frontmatter schema requires author/license/version/jurisdiction/practice and output-related metadata; no individual skill was inspected.",
+    "limitations": [
+      "Only the stated artifact/operation was inspected; excluded scope remains unreviewed."
+    ]
+  }
+]

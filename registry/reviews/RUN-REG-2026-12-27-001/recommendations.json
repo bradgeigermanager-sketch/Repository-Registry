@@ -1,0 +1,55 @@
+[
+  {
+    "recommendation_id": "REC-REG-2026-12-27-001",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "E",
+    "title": "Diagnose Registry evidence-validation CI failure with version-aware historical handling",
+    "rationale": "The current workflow fails at validate_review_evidence.py and skips pytest/index/report. Retrieve the exact failure before selecting a version-aware historical compatibility repair; do not weaken validation of new bundles.",
+    "evidence_refs": [
+      "EV-27-08"
+    ],
+    "target_repository_ids": [
+      "github:1501606606"
+    ],
+    "priority": "P1",
+    "impact": "Restore trustworthy evidence validation and reporting.",
+    "effort": "M",
+    "dependencies": [
+      "Retrieve full failing step log",
+      "Compare historical bundle schema versions"
+    ],
+    "risks": [
+      "Over-broad exceptions may mask invalid current records."
+    ],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": [],
+    "created_at": "2026-12-28T00:42:35.732Z"
+  },
+  {
+    "recommendation_id": "REC-F-2026-12-27-001",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "F",
+    "title": "Establish verifiable authenticated owner-wide repository pagination",
+    "rationale": "Current listing returns 100 at offset 0 and zero at offset 100 without pagination metadata; complete owner/collaborator/org-member and private scope cannot be established.",
+    "evidence_refs": [
+      "EV-27-09"
+    ],
+    "target_repository_ids": [
+      "github:1501606606"
+    ],
+    "priority": "P0",
+    "impact": "Prevents false completeness and false deletion/transfer inferences.",
+    "effort": "M",
+    "dependencies": [
+      "Authorized listing operation with Link headers or cursor/total metadata"
+    ],
+    "risks": [
+      "Do not substitute public search or evade permissions."
+    ],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": [],
+    "created_at": "2026-12-28T00:42:35.732Z"
+  }
+]

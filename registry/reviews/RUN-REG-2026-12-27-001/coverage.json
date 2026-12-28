@@ -1,0 +1,300 @@
+[
+  {
+    "coverage_id": "COV-REG-2026-12-27-A",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "A",
+    "repository_id": "github:1480034543",
+    "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+        "role": "baseline"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "b12c24219c018ab5eaa4e8b235257bc43c1e9577",
+        "review_state": "content_reviewed",
+        "limitations": []
+      }
+    ],
+    "excluded_scope": [
+      "canonical principles 1–100",
+      "proposals and change register"
+    ],
+    "blockers": [
+      "Exact-text import blocker."
+    ],
+    "next_action": "Import exact source text before canonical review."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-27-B",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "B",
+    "repository_id": "github:1485325778",
+    "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843",
+        "role": "baseline"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "19922aeb4ebbb3fae0096c6be6ccf0233be7c52e",
+        "review_state": "content_reviewed",
+        "limitations": []
+      }
+    ],
+    "excluded_scope": [
+      "v3.2 branch",
+      "models, schemas, services, tests, migrations"
+    ],
+    "blockers": [
+      "v3.2 branch not inspected."
+    ],
+    "next_action": "Resolve v3.2 and inspect integrity and migration contracts."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-27-C",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "C",
+    "repository_id": "github:1500192889",
+    "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "inspected_revisions": [
+      {
+        "ref": "feature/executable-state-machine-core",
+        "commit_sha": "1052b4c477bc1d0cc5c08701cd61edad9e838591",
+        "role": "PR #1 head"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "src/decision_engine/event_store.py",
+        "blob_sha": "3d9115fa0dc1599ab7f89b305ed26ff6ceb376b0",
+        "review_state": "content_reviewed",
+        "limitations": []
+      }
+    ],
+    "excluded_scope": [
+      "full PR diff/comments/CI",
+      "replay/auth/concurrency/conformance tests",
+      "PRs #2–#6 contents"
+    ],
+    "blockers": [
+      "Full core review incomplete."
+    ],
+    "next_action": "Review complete executable-core PR and conformance tests."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-27-D",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "D",
+    "repository_id": "github:1253860515",
+    "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "a4e1c5a700477efe60a1cf1742c874eaf58ccabf",
+        "role": "tree baseline"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "Informant_Handler_Game/main.tex",
+        "blob_sha": "9478072bdc1869bb210ee09db1013b2e6b561983",
+        "review_state": "content_reviewed",
+        "limitations": []
+      },
+      {
+        "path": "Informant_Handler_Game/sections/02_model_definition.tex",
+        "blob_sha": "556d2f14779186e11ca178658417541bb5d1b112",
+        "review_state": "content_reviewed",
+        "limitations": []
+      },
+      {
+        "path": "Informant_Handler_Game/sections/05_equilibrium.tex",
+        "blob_sha": "79d0127bb48b7ba3832264bdd7001aaab366654c",
+        "review_state": "content_reviewed",
+        "limitations": []
+      },
+      {
+        "path": "Informant_Handler_Game/references.bib",
+        "blob_sha": "589192cdf30a253f672c891eec17b8bae69f312a",
+        "review_state": "content_reviewed",
+        "limitations": []
+      }
+    ],
+    "excluded_scope": [
+      "remaining paper sections",
+      "PDFs/figures",
+      "Python artifacts",
+      "external corroboration and reproducibility"
+    ],
+    "blockers": [
+      "No local TeX build or external bibliography checks."
+    ],
+    "next_action": "Verify references, finish model/numerical review, then rotate to PDF and Python."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-27-E",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "inspected_revisions": [
+      {
+        "ref": "workspace/owner-wide-inventory",
+        "commit_sha": "e7ad16aed7c77fcfc789f806409f7a02e96ef93e",
+        "role": "workspace head"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "docs/REVIEW_EVIDENCE_SYSTEM.md",
+        "blob_sha": "184dc929d03a73fa6716688122229287338e5da8",
+        "review_state": "content_reviewed",
+        "limitations": []
+      },
+      {
+        "path": "workflows/daily-review.workflow.json",
+        "blob_sha": "2eb1f6ba8dde6372f26761336091bbc75986e48a",
+        "review_state": "content_reviewed",
+        "limitations": []
+      },
+      {
+        "path": "scripts/validate_review_evidence.py",
+        "blob_sha": "649d9f6a9ea332b5951adbc68f377adae995b035",
+        "review_state": "content_reviewed",
+        "limitations": []
+      },
+      {
+        "path": "scripts/review_reporting.py",
+        "blob_sha": "d0d46175ceb2824614be5a54a4108b43a3f918cf",
+        "review_state": "content_reviewed",
+        "limitations": []
+      },
+      {
+        "path": "scripts/validate_relationships.py",
+        "blob_sha": "5eeb5f31e9b0990202aef9259ba98afeca5d2b72",
+        "review_state": "content_reviewed",
+        "limitations": []
+      },
+      {
+        "path": "scripts/build_knowledge_graph.py",
+        "blob_sha": "479835b8172015066ec8a065c1b8899c3966936a",
+        "review_state": "content_reviewed",
+        "limitations": []
+      },
+      {
+        "path": "scripts/validate_knowledge_graph.py",
+        "blob_sha": "9a5f74b897e7320d513ffd07dacf8da5cc337c84",
+        "review_state": "content_reviewed",
+        "limitations": []
+      }
+    ],
+    "excluded_scope": [
+      "local execution",
+      "all remaining schemas/scripts",
+      "full dashboard review"
+    ],
+    "blockers": [
+      "CI failed before pytest/index/report; no local execution."
+    ],
+    "next_action": "Retrieve CI stderr and repair schema-version compatibility without relaxing new-record validation."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-27-F",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "F",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch/GitHub connected-account repository inventory",
+    "coverage_state": "inventory_only",
+    "review_depth": "tree_inventory",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "inspected_revisions": [],
+    "artifacts": [
+      {
+        "path": "list_repositories offset 0 (100 returned)",
+        "blob_sha": null,
+        "review_state": "inventoried",
+        "limitations": []
+      },
+      {
+        "path": "list_repositories offset 100 (0 returned)",
+        "blob_sha": null,
+        "review_state": "inventoried",
+        "limitations": []
+      }
+    ],
+    "excluded_scope": [
+      "pagination proof",
+      "private/collaborator/org-member scope",
+      "enrichment across all repositories"
+    ],
+    "blockers": [
+      "No next cursor/total count exposed."
+    ],
+    "next_action": "Obtain authenticated paginated listing with affiliation and visibility metadata."
+  },
+  {
+    "coverage_id": "COV-REG-2026-12-27-G",
+    "run_id": "RUN-REG-2026-12-27-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2026-12-28T00:42:35.732Z",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "93ce820db6fc74e99833953f72a1551d0d5b6122",
+        "role": "baseline"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "94927861829cce294a412d09e36f7336b5707bdb",
+        "review_state": "content_reviewed",
+        "limitations": []
+      },
+      {
+        "path": "cases.md",
+        "blob_sha": "939d05a61768499633ee06af6a1e0ad099b0b017",
+        "review_state": "content_reviewed",
+        "limitations": []
+      }
+    ],
+    "excluded_scope": [
+      "primary opinions/currentness",
+      "films/streaming",
+      "CSV/JSON parity",
+      "individual Legal Skills Open skill files/tests"
+    ],
+    "blockers": [
+      "Primary authority audit not performed."
+    ],
+    "next_action": "Inspect official sources and primary opinions; map skills only as attributed learning candidates."
+  }
+]

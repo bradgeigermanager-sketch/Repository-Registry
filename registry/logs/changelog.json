@@ -760,6 +760,31 @@
       "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1",
       "supersedes": "CHG-REG-2026-12-26-DEPLOY-001",
       "correction_reason": "A subsequent Actions query identified a second successful deployment run at commit ef882a; the original entry listed only the first run."
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-27-001",
+      "occurred_at": "2026-12-28T00:42:35.732Z",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/owner-wide-inventory",
+      "change_type": "scheduled_review_bundle_and_ledger_append",
+      "status": "committed_not_merged",
+      "summary": "Persisted scheduled review bundle and append-only run/recommendation/idea/changelog records; no application repository code changed.",
+      "paths": [
+        "registry/reviews/RUN-REG-2026-12-27-001/run.json",
+        "registry/reviews/RUN-REG-2026-12-27-001/evidence.json",
+        "registry/reviews/RUN-REG-2026-12-27-001/findings.json",
+        "registry/reviews/RUN-REG-2026-12-27-001/coverage.json",
+        "registry/reviews/RUN-REG-2026-12-27-001/validations.json",
+        "registry/reviews/RUN-REG-2026-12-27-001/recommendations.json",
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json"
+      ],
+      "validation": "Registry CI currently fails at validate_review_evidence.py; downstream pytest/index/report skipped. Exact commit SHA to be recorded in run correction.",
+      "commit_sha": null,
+      "pr_url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/pull/1"
     }
   ],
   "legacy_duplicate_id_disclosures": [
