@@ -22,3 +22,37 @@ jobs:
       - run: python -m pip install -e '.[test]'
       - run: python scripts/validate_registry.py
       - run: pytest
+
+  inventory-smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Generate a live tree manifest for this repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/inventory_repository_tree.py \
+            --owner "${{ github.repository_owner }}" \
+            --repo "${GITHUB_REPOSITORY#*/}" \
+            --ref main \
+            --output inventory-smoke-test.json
+      - name: Check manifest consistency
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          m = json.loads(Path("inventory-smoke-test.json").read_text(encoding="utf-8"))
+          assert m["tree_completeness"] == "complete", m["limitations"]
+          assert m["entry_count"] == len(m["entries"])
+          assert len({e["path"] for e in m["entries"]}) == m["entry_count"]
+          assert all(e["path"] and len(e["sha"]) == 40 for e in m["entries"])
+          print("tree manifest validated:", m["entry_count"], "entries at", m["source_commit_sha"])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: repository-tree-inventory-smoke-test
+          path: inventory-smoke-test.json
+          retention-days: 14
