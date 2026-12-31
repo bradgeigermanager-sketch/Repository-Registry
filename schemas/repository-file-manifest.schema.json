@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Repository File Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "repository_id",
+    "repository_full_name",
+    "source_ref",
+    "source_commit_sha",
+    "observed_at",
+    "tree_completeness",
+    "entry_count",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "repository_id": {
+      "type": "string"
+    },
+    "repository_full_name": {
+      "type": "string"
+    },
+    "source_ref": {
+      "type": "string"
+    },
+    "source_commit_sha": {
+      "type": "string",
+      "minLength": 40
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "tree_completeness": {
+      "enum": [
+        "complete",
+        "partial",
+        "unknown"
+      ]
+    },
+    "tree_truncated": {
+      "type": "boolean"
+    },
+    "enumeration_method": {
+      "type": "string"
+    },
+    "entry_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "file_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "directory_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "symlink_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "submodule_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "validation_status": {
+      "enum": [
+        "passed",
+        "failed",
+        "partial",
+        "not_run"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "type",
+          "mode",
+          "sha"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "enum": [
+              "blob",
+              "tree",
+              "commit",
+              "unknown"
+            ]
+          },
+          "mode": {
+            "type": "string"
+          },
+          "sha": {
+            "type": "string",
+            "minLength": 40
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "extension": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "format_classification": {
+            "type": "string"
+          },
+          "format_confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "unknown"
+            ]
+          },
+          "role": {
+            "type": "string"
+          },
+          "role_confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "unknown"
+            ]
+          },
+          "last_changed_commit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status_vs_previous": {
+            "enum": [
+              "added",
+              "modified",
+              "removed",
+              "unchanged",
+              "rename_candidate",
+              "unknown"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "additionalProperties": true
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "tree_completeness": {
+            "const": "complete"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tree_truncated": {
+            "const": false
+          }
+        }
+      }
+    }
+  ]
+}
