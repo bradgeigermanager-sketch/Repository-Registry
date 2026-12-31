@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "repository_id": "github:000000000",
+  "repository_full_name": "OWNER/REPOSITORY",
+  "source_ref": "main",
+  "source_commit_sha": "0000000000000000000000000000000000000000",
+  "observed_at": "2026-12-31T00:00:00Z",
+  "tree_completeness": "unknown",
+  "tree_truncated": true,
+  "enumeration_method": "GitHub recursive Git Trees API; verify truncation and retrieve subtrees if needed",
+  "entry_count": 0,
+  "file_count": 0,
+  "directory_count": 0,
+  "symlink_count": 0,
+  "submodule_count": 0,
+  "validation_status": "not_run",
+  "limitations": [
+    "Example only; replace placeholders with verified data."
+  ],
+  "entries": []
+}

@@ -43,6 +43,19 @@ Each project should own and deploy its own public site from its `main` branch. A
 
 This standard is currently a draft in this branch. It does not assert that GitHub Pages is enabled or deployed for every repository.
 
+## Owner-wide repository inventory standard
+
+Every repository should have a revision-specific machine-readable file manifest, a human-readable `INVENTORY.md`, and an anomaly register. The standard, schemas, and starter templates are:
+
+- [Repository-level inventory standard](docs/REPOSITORY_LEVEL_INVENTORY_STANDARD.md)
+- [File manifest schema](schemas/repository-file-manifest.schema.json)
+- [Anomaly register schema](schemas/repository-anomaly-register.schema.json)
+- [Human inventory template](templates/INVENTORY.md)
+- [Anomaly register template](templates/ANOMALIES.md)
+- [Example machine-readable manifest](templates/repository-manifest.example.json)
+
+The rollout must preserve exact paths and source commit SHAs, distinguish tree completeness from content review, record deltas, and treat unexplained or undefined states as reviewable anomalies. Changes are proposed on per-repository draft branches; no automatic merge or destructive cleanup is authorized.
+
 ## Capability and method discovery
 
 The portal now separates task-oriented capabilities, analytical methods, and software resources:
@@ -122,3 +135,8 @@ Validate all snapshots and artifact indexes:
 python scripts/validate_registry.py
 pytest
 ```
+
+
+## Owner-wide inventory rollout tracking
+
+See [owner-wide inventory rollout status](registry/rollout/owner-wide-inventory-rollout.json) for the current coverage scope, first batch of repository draft PRs, completeness limitations, and next actions. The current connected listing is partial; the tracker deliberately distinguishes entry-point adoption from verified recursive manifests and content review.
