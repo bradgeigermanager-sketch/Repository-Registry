@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Repository Anomaly Register",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "repository_full_name",
+    "observed_at",
+    "anomalies"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "repository_full_name": {
+      "type": "string"
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_commit_sha": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "anomalies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "anomaly_id",
+          "category",
+          "title",
+          "status",
+          "severity",
+          "confidence",
+          "observed_evidence",
+          "first_observed_at"
+        ],
+        "properties": {
+          "anomaly_id": {
+            "type": "string"
+          },
+          "category": {
+            "enum": [
+              "missing_artifact",
+              "unexpected_artifact",
+              "unexplained_artifact",
+              "duplicate",
+              "naming_or_case",
+              "broken_reference",
+              "scope_mismatch",
+              "metadata_inconsistency",
+              "tree_completeness",
+              "security_or_privacy",
+              "staleness",
+              "other"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "open",
+              "investigating",
+              "confirmed",
+              "accepted_exception",
+              "resolved",
+              "not_an_issue",
+              "blocked"
+            ]
+          },
+          "severity": {
+            "enum": [
+              "critical",
+              "high",
+              "medium",
+              "low",
+              "informational",
+              "unassessed"
+            ]
+          },
+          "confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "unknown"
+            ]
+          },
+          "path": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "related_paths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source_commit_sha": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "observed_evidence": {
+            "type": "string"
+          },
+          "interpretation": {
+            "type": "string"
+          },
+          "first_observed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "last_observed_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "next_action": {
+            "type": "string"
+          },
+          "resolution_evidence": {
+            "type": "string"
+          },
+          "history": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "at",
+                "event"
+              ],
+              "properties": {
+                "at": {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                "event": {
+                  "type": "string"
+                },
+                "actor": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "additionalProperties": true
+  }
+}
