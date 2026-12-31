@@ -135,3 +135,8 @@ Validate all snapshots and artifact indexes:
 python scripts/validate_registry.py
 pytest
 ```
+
+
+## Owner-wide inventory rollout tracking
+
+See [owner-wide inventory rollout status](registry/rollout/owner-wide-inventory-rollout.json) for the current coverage scope, first batch of repository draft PRs, completeness limitations, and next actions. The current connected listing is partial; the tracker deliberately distinguishes entry-point adoption from verified recursive manifests and content review.
