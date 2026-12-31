@@ -26,10 +26,11 @@ class GitHub:
         with urllib.request.urlopen(req, timeout=45) as response:
             return json.loads(response.read().decode("utf-8"))
 
-def resolve_commit(client: GitHub, owner: str, repo: str, ref: str) -> str:
+def resolve_commit(client: GitHub, owner: str, repo: str, ref: str) -> tuple[str, str, str]:
     q = urllib.parse.quote(ref, safe="")
     data = client.get(f"/repos/{owner}/{repo}/commits/{q}")
-    return data["sha"]
+    metadata = client.get(f"/repos/{owner}/{repo}")
+    return data["sha"], data["commit"]["tree"]["sha"], str(metadata["id"])
 
 def tree_entries(client: GitHub, owner: str, repo: str, tree_sha: str) -> list[dict[str, Any]]:
     """Fetch a subtree without recursive expansion."""
@@ -39,15 +40,15 @@ def tree_entries(client: GitHub, owner: str, repo: str, tree_sha: str) -> list[d
         raise RuntimeError(f"Non-recursive tree unexpectedly truncated: {tree_sha}")
     return data.get("tree", [])
 
-def enumerate_tree(client: GitHub, owner: str, repo: str, commit_sha: str) -> tuple[list[dict[str, Any]], list[str]]:
-    q = urllib.parse.quote(commit_sha, safe="")
+def enumerate_tree(client: GitHub, owner: str, repo: str, root_tree_sha: str) -> tuple[list[dict[str, Any]], list[str]]:
+    q = urllib.parse.quote(root_tree_sha, safe="")
     data = client.get(f"/repos/{owner}/{repo}/git/trees/{q}?recursive=1")
     if not data.get("truncated"):
         return data.get("tree", []), []
     # Fallback: traverse each subtree individually, retaining root-relative paths.
     errors: list[str] = []
     collected: list[dict[str, Any]] = []
-    stack: list[tuple[str, str]] = [("", commit_sha)]
+    stack: list[tuple[str, str]] = [("", root_tree_sha)]
     while stack:
         prefix, sha = stack.pop()
         try:
@@ -77,8 +78,8 @@ def main() -> int:
     client = GitHub(token, args.api_url)
     observed = datetime.now(timezone.utc).isoformat()
     try:
-        commit = resolve_commit(client, args.owner, args.repo, args.ref)
-        entries, errors = enumerate_tree(client, args.owner, args.repo, commit)
+        commit, root_tree, repository_id = resolve_commit(client, args.owner, args.repo, args.ref)
+        entries, errors = enumerate_tree(client, args.owner, args.repo, root_tree)
     except Exception as exc:
         print(f"inventory failed: {type(exc).__name__}: {exc}", file=sys.stderr)
         return 2
@@ -106,7 +107,7 @@ def main() -> int:
     submodules = sum(x["mode"] == "160000" or x["type"] == "commit" for x in normalized)
     manifest = {
         "schema_version": "1.0.0",
-        "repository_id": f"github:{args.owner}/{args.repo}",
+        "repository_id": f"github:{repository_id}",
         "repository_full_name": f"{args.owner}/{args.repo}",
         "source_ref": args.ref,
         "source_commit_sha": commit,
