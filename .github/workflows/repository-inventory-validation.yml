@@ -1,0 +1,57 @@
+name: Repository inventory generator validation
+
+on:
+  pull_request:
+    paths:
+      - "scripts/inventory_repository_tree.py"
+      - "tests/test_inventory_repository_tree.py"
+      - ".github/workflows/repository-inventory-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run mocked Git tree tests
+        run: python -m unittest discover -s tests -p 'test_inventory_repository_tree.py' -v
+
+  live-tree-smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Generate manifest for this repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/inventory_repository_tree.py \
+            --owner "${{ github.repository_owner }}" \
+            --repo "${{ github.event.repository.name || github.event.repository.name }}" \
+            --ref "${{ github.event.repository.default_branch || 'main' }}" \
+            --output inventory-smoke-test.json
+      - name: Validate manifest basics
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("inventory-smoke-test.json").read_text())
+          assert data["tree_completeness"] == "complete", data["limitations"]
+          assert data["entry_count"] == len(data["entries"])
+          assert len({x["path"] for x in data["entries"]}) == data["entry_count"]
+          assert all(x["path"] and len(x["sha"]) == 40 for x in data["entries"])
+          print(f"Validated {data['entry_count']} entries at {data['source_commit_sha']}")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: repository-tree-inventory-smoke-test
+          path: inventory-smoke-test.json
+          retention-days: 14
