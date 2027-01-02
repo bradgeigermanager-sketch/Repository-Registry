@@ -806,6 +806,119 @@
       "evidence_refs": [
         "EV-REG-2026-12-25-002"
       ]
+    },
+    {
+      "recommendation_id": "REC-REG-2027-01-01-001",
+      "run_id": "RUN-REG-2027-01-01-001",
+      "created_at": "2027-01-01T17:44:02-07:00",
+      "workstream": "E",
+      "source": "Repository-Registry workspace daily-review workflow and run/coverage schemas",
+      "source_revision": "workspace/daily-review-2026-12-25; workflow blob 2eb1f6ba8dde6372f26761336091bbc75986e48a",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Version the review evidence contract to represent Workstream H explicitly",
+      "rationale": "The run and workflow schemas enumerate A–G only. H is currently representable only as cross_project in coverage and cannot be recorded as a named lane in run.json; this creates an accountability and reporting mismatch.",
+      "priority": "P1",
+      "impact": "Ensures SENTINEL receives a distinct lane declaration and is included in complete-run gating and derived reporting.",
+      "effort": "M",
+      "dependencies": [
+        "Update run and coverage schemas with H in a new compatible schema version",
+        "Update workflow and validator tests",
+        "Update review reporting and graph mappings"
+      ],
+      "risks": [
+        "Existing historical records must remain valid and unchanged; schema migration must be additive."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [],
+      "evidence_refs": [
+        "EV-REG-2027-01-01-002"
+      ]
+    },
+    {
+      "recommendation_id": "REC-INV-2027-01-01-001",
+      "run_id": "RUN-REG-2027-01-01-001",
+      "created_at": "2027-01-01T17:44:02-07:00",
+      "workstream": "F",
+      "source": "GitHub connected owner listing and Registry main registry.json",
+      "source_revision": "Registry blob 0edac7ed61f2bb167251c71755ccb44617d893f0; live observation 2027-01-01",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Reconcile 15 newly observed owner repositories and repair pagination evidence",
+      "rationale": "A 206-ID public owner listing contains 15 IDs not present in Registry main's 191-record catalog. The affiliation endpoint's 100/0 offset behavior and lack of pagination metadata prevent completeness claims.",
+      "priority": "P1",
+      "impact": "Improves owner-wide stable-ID coverage and avoids treating an incomplete listing as complete.",
+      "effort": "M",
+      "dependencies": [
+        "Authenticated /user/repos read access",
+        "Pagination link/cursor capture",
+        "Owner/collaborator/org-member visibility classification"
+      ],
+      "risks": [
+        "Do not infer deletion from missing results or overwrite existing metadata without evidence."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [],
+      "evidence_refs": [
+        "EV-INV-2027-01-01-001"
+      ]
+    },
+    {
+      "recommendation_id": "REC-LAW-2027-01-01-001",
+      "run_id": "RUN-REG-2027-01-01-001",
+      "created_at": "2027-01-01T17:44:02-07:00",
+      "workstream": "G",
+      "source": "law-films-syllabus README.md and cases.md at main 93ce820db6fc74e99833953f72a1551d0d5b6122",
+      "source_revision": "93ce820db6fc74e99833953f72a1551d0d5b6122",
+      "target_repository": "bradgeigermanager-sketch/law-films-syllabus",
+      "title": "Resolve the sources.md reference and validate syllabus citation links",
+      "rationale": "README and cases.md direct users to sources.md, but the exact path fetch returned 404. Confirm case-sensitive path through a complete tree, then correct references or restore a traceable sources file on a workspace branch.",
+      "priority": "P1",
+      "impact": "Restores access to primary legal sources and reduces risk of untraceable case claims.",
+      "effort": "S",
+      "dependencies": [
+        "Complete case-sensitive tree enumeration",
+        "Primary authority source verification"
+      ],
+      "risks": [
+        "404 may be due to casing or renamed file; do not create duplicate source catalogs before checking."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [],
+      "evidence_refs": [
+        "EV-LAW-2027-01-01-001"
+      ]
+    },
+    {
+      "recommendation_id": "REC-SENT-2027-01-01-001",
+      "run_id": "RUN-REG-2027-01-01-001",
+      "created_at": "2027-01-01T17:44:02-07:00",
+      "workstream": "cross_project",
+      "source": "SENTINEL PR #1 and reviewed bias gate/value-state source files",
+      "source_revision": "3edba94b65cb9dd22bbc4401927b4523a7f40ace",
+      "target_repository": "bradgeigermanager-sketch/SENTINEL",
+      "title": "Verify fairness/value-state safeguards and complete downstream propagation before deployment",
+      "rationale": "The draft branch contains correct local zero-denominator and count-consistency safeguards, but its PR body explicitly leaves tests, CI and end-to-end ingestion/scoring/report propagation unverified.",
+      "priority": "P1",
+      "impact": "Prevents undefined fairness metrics or missing signals from becoming favorable outcomes downstream.",
+      "effort": "L",
+      "dependencies": [
+        "Run focused and full test suites",
+        "Trace every downstream consumer",
+        "Independent fairness methodology review"
+      ],
+      "risks": [
+        "Do not infer fairness or regulatory compliance from local unit tests or README claims."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [],
+      "evidence_refs": [
+        "EV-SENT-2027-01-01-001",
+        "EV-SENT-2027-01-01-002",
+        "EV-SENT-2027-01-01-003"
+      ]
     }
   ]
 }
