@@ -919,6 +919,36 @@
         "EV-SENT-2027-01-01-002",
         "EV-SENT-2027-01-01-003"
       ]
+    },
+    {
+      "recommendation_id": "REC-REG-2027-01-01-002",
+      "run_id": "RUN-REG-2027-01-01-001",
+      "created_at": "2027-01-01T17:44:02-07:00",
+      "workstream": "E",
+      "source": "Registry validation workflow 53225061275 and validator output",
+      "source_revision": "ec20db6085b67aec22221b0943e55e756d172348",
+      "target_repository": "bradgeigermanager-sketch/Repository-Registry",
+      "title": "Re-run Registry validation after the append-only legacy duplicate disclosure and resolve any remaining failures",
+      "rationale": "The validator failed before downstream checks because CHG-REG-2026-12-22-003 occurs twice and had no matching disclosure. A correction record and disclosure were appended at 35bb5e8, but a post-correction CI run has not been observed.",
+      "priority": "P1",
+      "impact": "Restores the Registry validation gate so evidence, relationships, graph, pytest and derived report checks can execute.",
+      "effort": "S",
+      "dependencies": [
+        "Trigger or await CI on corrected workspace commit",
+        "Inspect exact output if further validation errors remain",
+        "Preserve additional historical corrections as append-only records"
+      ],
+      "risks": [
+        "Do not rewrite historical duplicate entries or weaken validator checks."
+      ],
+      "status": "new",
+      "disposition_rationale": null,
+      "implementation_refs": [
+        "CHG-REG-2027-01-01-003"
+      ],
+      "evidence_refs": [
+        "EV-REG-CI-2027-01-01-002"
+      ]
     }
   ]
 }
