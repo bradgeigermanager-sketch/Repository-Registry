@@ -155,5 +155,24 @@
       "No test suite or CI run executed; no production deployment/merge."
     ],
     "disposition": "open"
+  },
+  {
+    "finding_id": "FND-E-2027-01-01-002",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "defect",
+    "statement": "Registry validation run 53225061275 failed because two historical changelog entries share CHG-REG-2026-12-22-003 without an exact legacy duplicate disclosure. An additive correction record CHG-REG-2027-01-01-003 and matching disclosure were appended; no historical entry was rewritten.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-CI-2027-01-01-002"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "The legacy Registry validator blocks downstream CI checks, so evidence/graph/report validation cannot run until the duplicate contract is satisfied and CI is rerun.",
+    "scope_limitations": [
+      "Correction pushed to workspace branch; post-correction CI run not yet observed."
+    ],
+    "disposition": "open"
   }
 ]
