@@ -187,5 +187,53 @@
     "limitations": [
       "Pagination exhaustion and private/collaborator/org-member scope not verified; this validates the returned result only, not completeness."
     ]
+  },
+  {
+    "validation_id": "VAL-REG-2027-01-01-009",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "target": {
+      "kind": "commit",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "ec20db6085b67aec22221b0943e55e756d172348"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation",
+      "command": "GitHub Actions workflow run 53225061275"
+    },
+    "status": "pending",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "finished_at": null,
+    "result_summary": "Workflow in_progress at observation; no terminal conclusion.",
+    "evidence_refs": [
+      "EV-REG-CI-2027-01-01-001"
+    ],
+    "limitations": [
+      "Do not treat as passed until terminal success is observed."
+    ]
+  },
+  {
+    "validation_id": "VAL-SM-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "target": {
+      "kind": "commit",
+      "identifier": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "revision": "5a44134d7c273be4cdf366f78ba4feda0ecabcb2"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Knowledge graph build and validation",
+      "command": "GitHub Actions workflow run 53026098727"
+    },
+    "status": "passed",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "finished_at": "2027-01-01T17:44:02-07:00",
+    "result_summary": "The repository's knowledge-graph build and validation workflow completed successfully on PR #36 head.",
+    "evidence_refs": [
+      "EV-SM-CI-2027-01-01-001"
+    ],
+    "limitations": [
+      "Narrow workflow result only; not executable-core conformance or full tests."
+    ]
   }
 ]
