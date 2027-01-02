@@ -1751,6 +1751,35 @@
       "registry_branch": "workspace/daily-review-2026-12-25",
       "registry_bundle_commit_sha": "26170606c7a35068499d41380dcd91bf4d516ef2",
       "notes": "Baseline RUN-REG-2026-12-25-002 and its append-only addenda. No non-Registry implementation changes."
+    },
+    {
+      "run_id": "RUN-REG-2027-01-01-001-CI-ADDENDUM",
+      "record_type": "validation_addendum",
+      "supersedes_run_id": "RUN-REG-2027-01-01-001",
+      "started_at": "2027-01-01T17:44:02-07:00",
+      "completed_at": null,
+      "trigger": "scheduled_automation",
+      "outcome": "partial",
+      "registry_branch": "workspace/daily-review-2026-12-25",
+      "registry_bundle_commit_sha": "03513de5700221b0d2ae4d23cb048791b8f6c8be",
+      "ci_observations": [
+        {
+          "run_id": 53225061275,
+          "repository": "Repository-Registry",
+          "commit": "ec20db6085b67aec22221b0943e55e756d172348",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "run_id": 53026098727,
+          "repository": "State-Machine-and-Heuristics-Rules-Engine",
+          "commit": "5a44134d7c273be4cdf366f78ba4feda0ecabcb2",
+          "status": "completed",
+          "conclusion": "success",
+          "scope": "Knowledge graph build and validation only"
+        }
+      ],
+      "notes": "Pending Registry CI is not passed. State Machine workflow success does not establish executable-core conformance."
     }
   ]
 }
