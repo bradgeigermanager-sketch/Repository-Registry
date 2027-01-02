@@ -761,6 +761,31 @@
       "validation": "Exact documentation path fetched and blob SHA verified; CI pending.",
       "commit_sha": "4dcd0ceb5dd77ea99450aa79eee46e334da9e6e5",
       "pr_url": null
+    },
+    {
+      "entry_id": "CHG-REG-2027-01-01-001",
+      "occurred_at": "2027-01-01T17:44:02-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/daily-review-2026-12-25",
+      "status": "committed_not_merged",
+      "change_type": "review_bundle_and_ledger_records_appended",
+      "summary": "Persisted the 2027-01-01 structured review bundle and appended this cycle's four required ledger records on the existing daily-review workspace branch; no other repository implementation changes were made.",
+      "paths": [
+        "registry/reviews/RUN-REG-2027-01-01-001/run.json",
+        "registry/reviews/RUN-REG-2027-01-01-001/evidence.json",
+        "registry/reviews/RUN-REG-2027-01-01-001/findings.json",
+        "registry/reviews/RUN-REG-2027-01-01-001/coverage.json",
+        "registry/reviews/RUN-REG-2027-01-01-001/validations.json",
+        "registry/reviews/RUN-REG-2027-01-01-001/recommendations.json",
+        "registry/logs/changelog.json",
+        "registry/logs/recommendations.json",
+        "registry/logs/ideas.json",
+        "registry/logs/runs.json"
+      ],
+      "validation": "Remote file creation/update operations returned commit SHAs; readback and schema/CI verification pending.",
+      "commit_sha": "26170606c7a35068499d41380dcd91bf4d516ef2",
+      "pr_url": null
     }
   ],
   "legacy_duplicate_id_disclosures": [
