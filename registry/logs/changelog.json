@@ -786,6 +786,23 @@
       "validation": "Remote file creation/update operations returned commit SHAs; readback and schema/CI verification pending.",
       "commit_sha": "26170606c7a35068499d41380dcd91bf4d516ef2",
       "pr_url": null
+    },
+    {
+      "entry_id": "CHG-REG-2027-01-01-002",
+      "occurred_at": "2027-01-01T17:44:02-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/daily-review-2026-12-25",
+      "status": "committed_not_merged",
+      "change_type": "validation_observation_appended",
+      "summary": "Appended observed CI state for the Registry bundle commit and State Machine PR #36 knowledge-graph workflow; Registry CI remained in progress.",
+      "paths": [
+        "registry/reviews/RUN-REG-2027-01-01-001/evidence.json",
+        "registry/reviews/RUN-REG-2027-01-01-001/validations.json"
+      ],
+      "validation": "GitHub Actions run 53225061275 pending; State Machine run 53026098727 completed successfully for its knowledge-graph workflow only.",
+      "commit_sha": "03513de5700221b0d2ae4d23cb048791b8f6c8be",
+      "pr_url": null
     }
   ],
   "legacy_duplicate_id_disclosures": [
