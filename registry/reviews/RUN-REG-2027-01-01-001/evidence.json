@@ -1,0 +1,337 @@
+[
+  {
+    "evidence_id": "EV-REG-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "README.md",
+      "locator": "bradgeigermanager-sketch/Repository-Registry/README.md",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/blob/main/README.md",
+      "revision": "ef640f5e1af209995dc24af289fd355b085b5662",
+      "blob_sha": "5411e8841b17ae43c4b9996b07729b587df5ff6f"
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Registry README documents 191 public repositories in the default-branch registry and labels initial inventory partial; Research-Papers 293 tracked artifacts are inventoried, not content-reviewed.",
+    "limitations": [
+      "README reflects default branch; newer workspace branch changes are separate."
+    ]
+  },
+  {
+    "evidence_id": "EV-REG-2027-01-01-002",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "workflows/daily-review.workflow.json",
+      "locator": "bradgeigermanager-sketch/Repository-Registry/workflows/daily-review.workflow.json@workspace/daily-review-2026-12-25",
+      "revision": null,
+      "blob_sha": "2eb1f6ba8dde6372f26761336091bbc75986e48a"
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Daily review workflow schema/workflow describes A–G lanes; run schema enum is A–G only. Workstream H is not directly representable as a named lane.",
+    "limitations": [
+      "Workspace branch head SHA not resolved by available branch search response."
+    ]
+  },
+  {
+    "evidence_id": "EV-INV-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "inventory_page",
+    "source": {
+      "source_type": "tool_result",
+      "repository_id": null,
+      "repository_full_name": null,
+      "path": null,
+      "locator": "GitHub list_repositories(owner=bradgeigermanager-sketch,page_size=250,page_offset=0) and list_repositories_by_affiliation(owner,page_size=100,offset=0/100); collaborator and organization_member queries",
+      "url": null,
+      "revision": null,
+      "blob_sha": null
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "mutable_live_observation"
+    },
+    "excerpt": "Owner-filtered list returned 206 unique repositories, all public and owner-matched; owner-affiliation listing returned 100 at offset 0 and 0 at offset 100; collaborator and organization_member queries returned 0. Compared with default-branch registry 191 IDs: 15 additional IDs, zero registry IDs missing from live result.",
+    "limitations": [
+      "No total_count, Link header, or pagination cursor from list_repositories; cannot verify complete API pagination or private scope."
+    ]
+  },
+  {
+    "evidence_id": "EV-ULOP-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1480034543",
+      "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+      "path": "README.md",
+      "locator": "universal-llm-operating-principles/README.md",
+      "url": "https://github.com/bradgeigermanager-sketch/universal-llm-operating-principles/blob/main/README.md",
+      "revision": "154a473f199055ca74e3a4b8d8cc1093f6054919",
+      "blob_sha": "b12c24219c018ab5eaa4e8b235257bc43c1e9577"
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "README states exact canonical principles 1–100 source text is awaiting import; no principle text has been invented; proposals remain unaccepted.",
+    "limitations": [
+      "Canonical data/principles.json not fetched in this run; earlier run records state array empty."
+    ]
+  },
+  {
+    "evidence_id": "EV-MEM-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1485325778",
+      "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+      "path": "README.md",
+      "locator": "Memory-City/README.md",
+      "url": "https://github.com/bradgeigermanager-sketch/Memory-City/blob/main/README.md",
+      "revision": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843",
+      "blob_sha": "19922aeb4ebbb3fae0096c6be6ccf0233be7c52e"
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Default-branch README currently contains only the repository title; no v3.2 technical content is exposed by that file.",
+    "limitations": [
+      "No recursive tree or service/schema/test source review in this run."
+    ]
+  },
+  {
+    "evidence_id": "EV-SM-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "pull_request",
+    "source": {
+      "source_type": "github_pull_request",
+      "repository_id": "github:1500192889",
+      "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+      "path": null,
+      "locator": "PR #36 draft/outcome-responsive-repetition-v1",
+      "url": "https://github.com/bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine/pull/36",
+      "revision": "5a44134d7c273be4cdf366f78ba4feda0ecabcb2",
+      "blob_sha": null
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Draft PR #36 adds outcome-aware retry/repetition states, distinguishes success, partial progress, no progress, failure, blockage, inconclusive and unobserved outcomes, and proposes bounded review of repeated failure.",
+    "limitations": [
+      "PR diff/README reviewed; executable-core conformance and tests not run."
+    ]
+  },
+  {
+    "evidence_id": "EV-RP-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1253860515",
+      "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+      "path": "3rd_part_deauthentication_attacks.txt",
+      "locator": "Research-Papers/3rd_part_deauthentication_attacks.txt",
+      "url": "https://github.com/bradgeigermanager-sketch/Research-Papers/blob/main/3rd_part_deauthentication_attacks.txt",
+      "revision": "a4e1c5a700477efe60a1cf1742c874eaf58ccabf",
+      "blob_sha": "308de68b10e799646a2a8d2080dbb2060f883323"
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Two-line conceptual note describes a third-party deauthentication service and a hypothesized fraud mechanism involving false communications; it supplies no cited evidence or validation.",
+    "limitations": [
+      "User-authored/conceptual text; not an externally validated factual account."
+    ]
+  },
+  {
+    "evidence_id": "EV-RP-2027-01-01-002",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1253860515",
+      "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+      "path": "ASTA-TP_Formal_Specification_Standard.txt",
+      "locator": "Research-Papers/ASTA-TP_Formal_Specification_Standard.txt",
+      "url": "https://github.com/bradgeigermanager-sketch/Research-Papers/blob/main/ASTA-TP_Formal_Specification_Standard.txt",
+      "revision": "a4e1c5a700477efe60a1cf1742c874eaf58ccabf",
+      "blob_sha": "6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a"
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Text presents an ASTA-TP formal specification standard dated 2026-06-10 and defines authentication-state and telepresence system scope; only opening section sampled.",
+    "limitations": [
+      "Partial review; full formal definitions, proofs, standards references and implementation correspondence not checked."
+    ]
+  },
+  {
+    "evidence_id": "EV-LAW-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506569821",
+      "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+      "path": "cases.md",
+      "locator": "law-films-syllabus/cases.md",
+      "url": "https://github.com/bradgeigermanager-sketch/law-films-syllabus/blob/main/cases.md",
+      "revision": "93ce820db6fc74e99833953f72a1551d0d5b6122",
+      "blob_sha": "939d05a61768499633ee06af6a1e0ad099b0b017"
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "cases.md states citation graph source and says links were checked Dec 21, 2026; it directs readers to sources.md for full links.",
+    "limitations": [
+      "Primary authority not independently checked."
+    ]
+  },
+  {
+    "evidence_id": "EV-LAW-2027-01-01-002",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506569821",
+      "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+      "path": "streaming.md",
+      "locator": "law-films-syllabus/streaming.md",
+      "url": "https://github.com/bradgeigermanager-sketch/law-films-syllabus/blob/main/streaming.md",
+      "revision": "93ce820db6fc74e99833953f72a1551d0d5b6122",
+      "blob_sha": "31fe7fe1588f7fe3835fb359ce8619a95cc4db84"
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Streaming/access claims are dated Dec 21, 2026 and explicitly say availability varies by library/region and should be rechecked via JustWatch.",
+    "limitations": [
+      "No live title-by-title availability verification."
+    ]
+  },
+  {
+    "evidence_id": "EV-LSO-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1506583559",
+      "repository_full_name": "bradgeigermanager-sketch/legal-skills-open",
+      "path": "README.md",
+      "locator": "legal-skills-open/README.md",
+      "url": "https://github.com/bradgeigermanager-sketch/legal-skills-open/blob/main/README.md",
+      "revision": "43e01b0ac42df84e550a3e54219fb33106bdc246",
+      "blob_sha": "c447bfb4dd6c0ce89972299806f7bff8476d1bdb"
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "source_claim",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "README describes an Apache-2.0 SKILL.md library organized by jurisdiction and practice area, with YAML frontmatter including author, license, version, jurisdiction, practice and output contract.",
+    "limitations": [
+      "README counts and skill claims not independently sampled; individual skills and their upstream licenses not checked."
+    ]
+  },
+  {
+    "evidence_id": "EV-SENT-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "pull_request",
+    "source": {
+      "source_type": "github_pull_request",
+      "repository_id": "github:1517740900",
+      "repository_full_name": "bradgeigermanager-sketch/SENTINEL",
+      "path": null,
+      "locator": "PR #1 review/initial-assessment-2026-12-30",
+      "url": "https://github.com/bradgeigermanager-sketch/SENTINEL/pull/1",
+      "revision": "3edba94b65cb9dd22bbc4401927b4523a7f40ace",
+      "blob_sha": null
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Draft PR proposes typed missing-value states, inconclusive fairness outcomes, strict confusion-matrix validation, audit metadata and tests; PR body explicitly says tests and integration remain unverified/incomplete.",
+    "limitations": [
+      "Draft only; no CI/test result verified."
+    ]
+  },
+  {
+    "evidence_id": "EV-SENT-2027-01-01-002",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1517740900",
+      "repository_full_name": "bradgeigermanager-sketch/SENTINEL",
+      "path": "shared/compliance/bias_gate.py",
+      "locator": "SENTINEL/shared/compliance/bias_gate.py@review/initial-assessment-2026-12-30",
+      "url": "https://github.com/bradgeigermanager-sketch/SENTINEL/blob/review/initial-assessment-2026-12-30/shared/compliance/bias_gate.py",
+      "revision": "3edba94b65cb9dd22bbc4401927b4523a7f40ace",
+      "blob_sha": "1cdf9f19ef44025d9110496be1709fdf081620c2"
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Bias gate computes FPR/FNR as None on zero denominators, checks confusion-matrix totals, and distinguishes passed/failed/inconclusive outcomes.",
+    "limitations": [
+      "No runtime test execution; end-to-end downstream adoption not inspected."
+    ]
+  },
+  {
+    "evidence_id": "EV-SENT-2027-01-01-003",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "file_content",
+    "source": {
+      "source_type": "github_file",
+      "repository_id": "github:1517740900",
+      "repository_full_name": "bradgeigermanager-sketch/SENTINEL",
+      "path": "shared/schemas/value_state.py",
+      "locator": "SENTINEL/shared/schemas/value_state.py@review/initial-assessment-2026-12-30",
+      "url": "https://github.com/bradgeigermanager-sketch/SENTINEL/blob/review/initial-assessment-2026-12-30/shared/schemas/value_state.py",
+      "revision": "3edba94b65cb9dd22bbc4401927b4523a7f40ace",
+      "blob_sha": "ab8543a6349d15daca21567c9db61ec4bbbaed5f"
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Typed value-state schema distinguishes known/explicit zero/false/empty from not-applicable, not-observed, not-collected, unavailable, undefined, unknown, invalid, stale, suppressed, pending, failed and not-reported.",
+    "limitations": [
+      "Schema is proposed in draft branch; integration across all producers/consumers is not demonstrated."
+    ]
+  }
+]
