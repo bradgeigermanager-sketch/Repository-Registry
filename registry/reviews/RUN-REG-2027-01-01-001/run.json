@@ -102,7 +102,8 @@
     "EV-SENT-2027-01-01-003",
     "EV-REG-CI-2027-01-01-001",
     "EV-SM-CI-2027-01-01-001",
-    "EV-REG-CI-2027-01-01-002"
+    "EV-REG-CI-2027-01-01-002",
+    "EV-REG-CI-2027-01-01-003"
   ],
   "finding_refs": [
     "FND-A-2027-01-01-001",
@@ -113,14 +114,16 @@
     "FND-F-2027-01-01-001",
     "FND-G-2027-01-01-001",
     "FND-H-2027-01-01-001",
-    "FND-E-2027-01-01-002"
+    "FND-E-2027-01-01-002",
+    "FND-E-2027-01-01-003"
   ],
   "recommendation_refs": [
     "REC-REG-2027-01-01-001",
     "REC-INV-2027-01-01-001",
     "REC-LAW-2027-01-01-001",
     "REC-SENT-2027-01-01-001",
-    "REC-REG-2027-01-01-002"
+    "REC-REG-2027-01-01-002",
+    "REC-REG-2027-01-01-003"
   ],
   "change_refs": [
     "CHG-REG-2027-01-01-001",
@@ -138,7 +141,8 @@
     "VAL-REG-2027-01-01-008",
     "VAL-REG-2027-01-01-009",
     "VAL-SM-2027-01-01-001",
-    "VAL-REG-2027-01-01-010"
+    "VAL-REG-2027-01-01-010",
+    "VAL-REG-2027-01-01-011"
   ],
   "ledger_persistence": {
     "changelog": "persisted_verified",
@@ -146,11 +150,12 @@
     "ideas_scratchpad": "persisted_verified",
     "review_runs": "persisted_verified",
     "readback_verified": true,
-    "commit_sha": "f0b16b0dfddfe34df5e4c96ec304c3949a4e1167",
+    "commit_sha": "1011652fa775603e4dd3407e33d15be3655c5948",
     "limitations": [
       "Four ledger files remotely read back; IDs and entry counts verified. The run schema currently only names A–G; H is separately declared in coverage.json as COV-H-2027-01-01-001 with workstream cross_project, so schema support for a named H lane remains a recommendation.",
       "A CI addendum was appended: Registry validation run 53225061275 was in progress; State Machine knowledge-graph workflow 53026098727 completed successfully, but it is not executable-core conformance.",
-      "A legacy duplicate-ID disclosure was appended; Registry CI run 53225061275 failed before downstream checks on the earlier commit. No post-correction workflow run was returned, so the correction remains unvalidated."
+      "A legacy duplicate-ID disclosure was appended; Registry CI run 53225061275 failed before downstream checks on the earlier commit. No post-correction workflow run was returned, so the correction remains unvalidated.",
+      "Post-correction CI run 53225241424 passed registry/relationship/graph checks but failed review evidence validation; pytest and index/report generation were skipped. The four ledger files remain remotely persisted."
     ]
   },
   "blockers": [
@@ -161,7 +166,8 @@
     "Registry validators, pytest, review index/report, relationship validator, graph builder/validator and CI not executed/observed.",
     "Run schema currently enumerates A–G; H is represented as cross_project pending schema version update.",
     "Registry workspace branch head SHA not resolved.",
-    "Registry validation workflow 53225061275 failed on commit ec20db6 because of an undisclosed historical duplicate changelog ID; correction CHG-REG-2027-01-01-003 was appended on 35bb5e8 but no rerun has been observed."
+    "Registry validation workflow 53225061275 failed on commit ec20db6 because of an undisclosed historical duplicate changelog ID; correction CHG-REG-2027-01-01-003 was appended on 35bb5e8 but no rerun has been observed.",
+    "Review evidence validator fails on legacy records with old enum/field values and current run recommendation records with unsupported fields; no pytest/index/report completion."
   ],
-  "notes": "Comparison baseline: RUN-REG-2026-12-25-002 and its append-only persistence/CI/evidence addenda. All repository changes remain unmerged draft PRs; no implementation changes made outside Registry review records. H/SENTINEL is separately represented by exactly one cross_project coverage record COV-H-2027-01-01-001 because the current run schema only allows A–G in lane_coverage; do not interpret this as full schema conformance. Registry CI run 53225061275 was observed in_progress on the review commit; State Machine knowledge-graph workflow 53026098727 completed successfully on PR #36 head, limited to that workflow. The legacy duplicate changelog ID was corrected additively; CI on the pre-correction commit failed at scripts/validate_registry.py, and no post-correction workflow run was returned. The correction is not yet validated."
+  "notes": "Comparison baseline: RUN-REG-2026-12-25-002 and its append-only persistence/CI/evidence addenda. All repository changes remain unmerged draft PRs; no implementation changes made outside Registry review records. H/SENTINEL is separately represented by exactly one cross_project coverage record COV-H-2027-01-01-001 because the current run schema only allows A–G in lane_coverage; do not interpret this as full schema conformance. Registry CI run 53225061275 was observed in_progress on the review commit; State Machine knowledge-graph workflow 53026098727 completed successfully on PR #36 head, limited to that workflow. The legacy duplicate changelog ID was corrected additively; CI on the pre-correction commit failed at scripts/validate_registry.py, and no post-correction workflow run was returned. The correction is not yet validated. Post-correction CI run 53225241424: Registry validation, relationship validation and knowledge graph checks passed; review evidence validation failed; pytest and review index/report steps were skipped. No post-fix run after evidence-schema compatibility changes was attempted."
 }
