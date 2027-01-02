@@ -99,7 +99,9 @@
     "EV-LSO-2027-01-01-001",
     "EV-SENT-2027-01-01-001",
     "EV-SENT-2027-01-01-002",
-    "EV-SENT-2027-01-01-003"
+    "EV-SENT-2027-01-01-003",
+    "EV-REG-CI-2027-01-01-001",
+    "EV-SM-CI-2027-01-01-001"
   ],
   "finding_refs": [
     "FND-A-2027-01-01-001",
@@ -118,7 +120,8 @@
     "REC-SENT-2027-01-01-001"
   ],
   "change_refs": [
-    "CHG-REG-2027-01-01-001"
+    "CHG-REG-2027-01-01-001",
+    "CHG-REG-2027-01-01-002"
   ],
   "validation_refs": [
     "VAL-REG-2027-01-01-001",
@@ -128,7 +131,9 @@
     "VAL-REG-2027-01-01-005",
     "VAL-REG-2027-01-01-006",
     "VAL-REG-2027-01-01-007",
-    "VAL-REG-2027-01-01-008"
+    "VAL-REG-2027-01-01-008",
+    "VAL-REG-2027-01-01-009",
+    "VAL-SM-2027-01-01-001"
   ],
   "ledger_persistence": {
     "changelog": "persisted_verified",
@@ -136,9 +141,10 @@
     "ideas_scratchpad": "persisted_verified",
     "review_runs": "persisted_verified",
     "readback_verified": true,
-    "commit_sha": "0beca61ba8e8c8543d855725354cabd364e714d0",
+    "commit_sha": "bbe36b57f5dbf38b03f815c86fc86ed7e2409651",
     "limitations": [
-      "Four ledger files remotely read back; IDs and entry counts verified. The run schema currently only names A–G; H is separately declared in coverage.json as COV-H-2027-01-01-001 with workstream cross_project, so schema support for a named H lane remains a recommendation."
+      "Four ledger files remotely read back; IDs and entry counts verified. The run schema currently only names A–G; H is separately declared in coverage.json as COV-H-2027-01-01-001 with workstream cross_project, so schema support for a named H lane remains a recommendation.",
+      "A CI addendum was appended: Registry validation run 53225061275 was in progress; State Machine knowledge-graph workflow 53026098727 completed successfully, but it is not executable-core conformance."
     ]
   },
   "blockers": [
@@ -150,5 +156,5 @@
     "Run schema currently enumerates A–G; H is represented as cross_project pending schema version update.",
     "Registry workspace branch head SHA not resolved."
   ],
-  "notes": "Comparison baseline: RUN-REG-2026-12-25-002 and its append-only persistence/CI/evidence addenda. All repository changes remain unmerged draft PRs; no implementation changes made outside Registry review records. H/SENTINEL is separately represented by exactly one cross_project coverage record COV-H-2027-01-01-001 because the current run schema only allows A–G in lane_coverage; do not interpret this as full schema conformance."
+  "notes": "Comparison baseline: RUN-REG-2026-12-25-002 and its append-only persistence/CI/evidence addenda. All repository changes remain unmerged draft PRs; no implementation changes made outside Registry review records. H/SENTINEL is separately represented by exactly one cross_project coverage record COV-H-2027-01-01-001 because the current run schema only allows A–G in lane_coverage; do not interpret this as full schema conformance. Registry CI run 53225061275 was observed in_progress on the review commit; State Machine knowledge-graph workflow 53026098727 completed successfully on PR #36 head, limited to that workflow."
 }
