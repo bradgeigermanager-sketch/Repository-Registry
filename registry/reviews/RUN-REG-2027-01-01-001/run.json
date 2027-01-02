@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "RUN-REG-2027-01-01-001",
+  "trigger": "scheduled_automation",
+  "scheduled_at": "2027-01-01T17:17:00-07:00",
+  "started_at": "2027-01-01T17:44:02-07:00",
+  "completed_at": null,
+  "timezone": "America/Denver",
+  "overall_outcome": "partial",
+  "lane_coverage": [
+    {
+      "workstream": "A",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-A-2027-01-01-001"
+      ],
+      "summary": "Canonical text import blocker confirmed; README reviewed."
+    },
+    {
+      "workstream": "B",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-B-2027-01-01-001"
+      ],
+      "summary": "README and inventory PR metadata reviewed; v3.2 implementation not inspected."
+    },
+    {
+      "workstream": "C",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-C-2027-01-01-001"
+      ],
+      "summary": "PR #36 draft reviewed; executable-core conformance not inspected."
+    },
+    {
+      "workstream": "D",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-D-2027-01-01-001"
+      ],
+      "summary": "293-item inventory and three text artifacts reviewed; PDFs and most corpus remain unreviewed."
+    },
+    {
+      "workstream": "E",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-E-2027-01-01-001"
+      ],
+      "summary": "Registry evidence workflow and schemas inspected; validators/builders not run; H schema gap found."
+    },
+    {
+      "workstream": "F",
+      "coverage_state": "inventory_only",
+      "coverage_refs": [
+        "COV-F-2027-01-01-001"
+      ],
+      "summary": "206 public owner repositories returned; completeness and pagination unverified."
+    },
+    {
+      "workstream": "G",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-G-2027-01-01-001"
+      ],
+      "summary": "Syllabus files and Legal Skills Open README reviewed; source path and primary authority checks incomplete."
+    },
+    {
+      "workstream": "cross_project",
+      "coverage_state": "partially_inspected",
+      "coverage_refs": [
+        "COV-H-2027-01-01-001"
+      ],
+      "summary": "H — SENTINEL: PR #1 source/test files inspected; full integration and CI not validated."
+    }
+  ],
+  "inventory_coverage": {
+    "scope": "Connected GitHub account, owner-filtered bradgeigermanager-sketch public repository listing; separate owner/collaborator/organization_member affiliation calls",
+    "completeness": "partial",
+    "pages_attempted": 3,
+    "pagination_exhausted": false,
+    "repository_count": 206,
+    "counts_by_affiliation": {
+      "owner_filtered_list": 206,
+      "owner_affiliation_offset_0": 100,
+      "owner_affiliation_offset_100": 0,
+      "collaborator": 0,
+      "organization_member": 0
+    },
+    "limitations": [
+      "list_repositories returned 206 unique public owner records but no total_count/Link/cursor metadata.",
+      "owner affiliation endpoint returned 100 at offset 0 and 0 at offset 100; pagination exhaustion cannot be established.",
+      "Private repository visibility and organization-member scope are not proven complete."
+    ],
+    "snapshot_ref": null
+  },
+  "evidence_refs": [
+    "EV-REG-2027-01-01-001",
+    "EV-REG-2027-01-01-002",
+    "EV-INV-2027-01-01-001",
+    "EV-ULOP-2027-01-01-001",
+    "EV-MEM-2027-01-01-001",
+    "EV-SM-2027-01-01-001",
+    "EV-RP-2027-01-01-001",
+    "EV-RP-2027-01-01-002",
+    "EV-LAW-2027-01-01-001",
+    "EV-LAW-2027-01-01-002",
+    "EV-LSO-2027-01-01-001",
+    "EV-SENT-2027-01-01-001",
+    "EV-SENT-2027-01-01-002",
+    "EV-SENT-2027-01-01-003"
+  ],
+  "finding_refs": [
+    "FND-A-2027-01-01-001",
+    "FND-B-2027-01-01-001",
+    "FND-C-2027-01-01-001",
+    "FND-D-2027-01-01-001",
+    "FND-E-2027-01-01-001",
+    "FND-F-2027-01-01-001",
+    "FND-G-2027-01-01-001",
+    "FND-H-2027-01-01-001"
+  ],
+  "recommendation_refs": [
+    "REC-REG-2027-01-01-001",
+    "REC-INV-2027-01-01-001",
+    "REC-LAW-2027-01-01-001",
+    "REC-SENT-2027-01-01-001"
+  ],
+  "change_refs": [
+    "CHG-REG-2027-01-01-001"
+  ],
+  "validation_refs": [
+    "VAL-REG-2027-01-01-001",
+    "VAL-REG-2027-01-01-002",
+    "VAL-REG-2027-01-01-003",
+    "VAL-REG-2027-01-01-004",
+    "VAL-REG-2027-01-01-005",
+    "VAL-REG-2027-01-01-006",
+    "VAL-REG-2027-01-01-007",
+    "VAL-REG-2027-01-01-008"
+  ],
+  "ledger_persistence": {
+    "changelog": "not_attempted",
+    "recommendations": "not_attempted",
+    "ideas_scratchpad": "not_attempted",
+    "review_runs": "not_attempted",
+    "readback_verified": false,
+    "commit_sha": null,
+    "limitations": [
+      "Ledger append and remote readback not yet performed."
+    ]
+  },
+  "blockers": [
+    "Owner-wide authenticated pagination and visibility scope not verified.",
+    "Canonical principles 1–100 exact text unavailable.",
+    "Memory City v3.2 and State Machine executable core not substantively inspected this run.",
+    "Research-Papers PDF/TeX/Python deep review and external corroboration incomplete.",
+    "Registry validators, pytest, review index/report, relationship validator, graph builder/validator and CI not executed/observed.",
+    "Run schema currently enumerates A–G; H is represented as cross_project pending schema version update.",
+    "Registry workspace branch head SHA not resolved."
+  ],
+  "notes": "Comparison baseline: RUN-REG-2026-12-25-002 and its append-only persistence/CI/evidence addenda. All repository changes remain unmerged draft PRs; no implementation changes made outside Registry review records."
+}
