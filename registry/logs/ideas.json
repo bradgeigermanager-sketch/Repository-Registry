@@ -383,6 +383,30 @@
       ],
       "status": "scratchpad_only",
       "speculative": true
+    },
+    {
+      "idea_id": "IDEA-REG-2027-01-01-001",
+      "created_at": "2027-01-01T17:44:02-07:00",
+      "origin": "Research-Papers/ASTA-TP_Formal_Specification_Standard.txt and ASTA-TP_Attack_Flow_&_Risk_Heatmap_Diagram.txt at main a4e1c5a700477efe60a1cf1742c874eaf58ccabf",
+      "source_refs": [
+        "EV-RP-2027-01-01-002"
+      ],
+      "affected_projects": [
+        "Research-Papers",
+        "State-Machine-and-Heuristics-Rules-Engine",
+        "Repository-Registry"
+      ],
+      "idea": "Speculative: compare the ASTA-TP transition and audit concepts against the State Machine executable-core/event-sourcing model to identify a possible conformance-test pattern. Shared terminology is not evidence of technical compatibility or correctness.",
+      "confidence": "low",
+      "maturity": "hypothesis",
+      "validation_needed": [
+        "Review the complete ASTA-TP document and source references",
+        "Inspect executable-core implementation and tests",
+        "Map state/event semantics and identify incompatibilities",
+        "Obtain technical validation before proposing a typed relationship"
+      ],
+      "status": "scratchpad_only",
+      "speculative": true
     }
   ]
 }
