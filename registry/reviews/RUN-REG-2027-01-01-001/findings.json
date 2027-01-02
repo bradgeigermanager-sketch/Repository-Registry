@@ -174,5 +174,24 @@
       "Correction pushed to workspace branch; post-correction CI run not yet observed."
     ],
     "disposition": "open"
+  },
+  {
+    "finding_id": "FND-E-2027-01-01-003",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "inconsistency",
+    "statement": "After the duplicate changelog disclosure, Registry CI run 53225241424 passed registry, relationship and knowledge-graph checks but failed validate_review_evidence.py. The validator rejects legacy records from earlier runs (method/category enum differences and legacy recommendation fields/priority/effort values) and also rejects this run's recommendation bundle's source/source_revision/target_repository fields. pytest, index generation and report rendering were skipped.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-CI-2027-01-01-003"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "Evidence validation remains blocking; downstream test and reporting checks do not execute. Historical records must remain preserved while a version-aware compatibility path is added.",
+    "scope_limitations": [
+      "The current run's own recommendation records need to conform to the active recommendation-evidence schema; historical bundles need explicit legacy-version handling."
+    ],
+    "disposition": "open"
   }
 ]
