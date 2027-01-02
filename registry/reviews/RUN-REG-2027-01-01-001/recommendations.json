@@ -141,5 +141,34 @@
     "evidence_refs": [
       "EV-REG-CI-2027-01-01-002"
     ]
+  },
+  {
+    "recommendation_id": "REC-REG-2027-01-01-003",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "created_at": "2027-01-01T17:44:02-07:00",
+    "workstream": "E",
+    "title": "Add version-aware validation for legacy review records and align current recommendation bundles with the active schema",
+    "rationale": "CI run 53225241424 shows historical evidence bundles fail current enums/fields, while this run's recommendation objects include fields disallowed by recommendation-evidence.schema.json. Preserve historical records and add an explicit legacy schema/validator path rather than weakening the current schema; make new records strictly conformant.",
+    "evidence_refs": [
+      "EV-REG-CI-2027-01-01-003"
+    ],
+    "target_repository_ids": [
+      "github:1501606606"
+    ],
+    "priority": "P1",
+    "impact": "Allows old and new review evidence to be validated without silently rewriting history or relaxing the current record contract.",
+    "effort": "L",
+    "dependencies": [
+      "Define explicit legacy record versions or migration adapters",
+      "Add schema fixtures for legacy and current bundles",
+      "Correct current run's recommendation record shape via a traceable correction",
+      "Re-run evidence validator, pytest, index and report CI"
+    ],
+    "risks": [
+      "A permissive catch-all would conceal real defects; legacy acceptance must be narrowly versioned and tested."
+    ],
+    "status": "new",
+    "disposition_rationale": null,
+    "implementation_refs": []
   }
 ]
