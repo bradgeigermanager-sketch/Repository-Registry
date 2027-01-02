@@ -803,6 +803,24 @@
       "validation": "GitHub Actions run 53225061275 pending; State Machine run 53026098727 completed successfully for its knowledge-graph workflow only.",
       "commit_sha": "03513de5700221b0d2ae4d23cb048791b8f6c8be",
       "pr_url": null
+    },
+    {
+      "entry_id": "CHG-REG-2027-01-01-003",
+      "occurred_at": "2027-01-01T17:44:02-07:00",
+      "workstream": "E",
+      "repository_id": "github:1501606606",
+      "branch": "workspace/daily-review-2026-12-25",
+      "status": "committed_not_merged",
+      "change_type": "legacy_duplicate_id_disclosure_added",
+      "summary": "Added an append-only correction disclosure for the two historical CHG-REG-2026-12-22-003 occurrences; neither historical entry was rewritten or deleted.",
+      "paths": [
+        "registry/logs/changelog.json"
+      ],
+      "validation": "Correction record explicitly supersedes the ambiguous legacy ID; Registry CI rerun required.",
+      "commit_sha": null,
+      "pr_url": null,
+      "supersedes": "CHG-REG-2026-12-22-003",
+      "correction_reason": "Two distinct historical changelog entries reused CHG-REG-2026-12-22-003. This correction gives the second historical occurrence an explicit disclosure and stable correction reference while preserving both originals."
     }
   ],
   "legacy_duplicate_id_disclosures": [
@@ -811,6 +829,12 @@
       "occurrences": 2,
       "correction_entry_id": "CHG-REG-2026-12-21-001",
       "reason": "Two prior append operations reused the same stable ID. Historical entries are preserved; this correction uniquely identifies the second occurrence without rewriting either record."
+    },
+    {
+      "entry_id": "CHG-REG-2026-12-22-003",
+      "occurrences": 2,
+      "correction_entry_id": "CHG-REG-2027-01-01-003",
+      "reason": "Two distinct historical changelog entries reused this ID. Both original records are preserved; this append-only correction identifies the ambiguity without rewriting history."
     }
   ]
 }
