@@ -1,0 +1,159 @@
+[
+  {
+    "finding_id": "FND-A-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "A",
+    "repository_id": "github:1480034543",
+    "category": "blocker",
+    "statement": "Canonical principles 1–100 remain unavailable as exact source text; README explicitly says import is pending. No semantic review or reconstructed text was attempted.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-ULOP-2027-01-01-001"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "Prevents valid assessment of duplication, ambiguity, contradiction and coverage.",
+    "scope_limitations": [
+      "No data/principles.json or proposal bodies fetched this run."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-B-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "B",
+    "repository_id": "github:1485325778",
+    "category": "coverage",
+    "statement": "Memory City default README is title-only; this run did not inspect v3.2 implementation files. The repository has a draft inventory-entry PR #3, not evidence of runtime validation.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-MEM-2027-01-01-001"
+    ],
+    "severity": "medium",
+    "confidence": 1,
+    "impact": "Service-layer invariants, migration, persistence and retrieval correctness remain unassessed.",
+    "scope_limitations": [
+      "No tree, schema, tests, FSRS or adapters inspected."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-C-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "C",
+    "repository_id": "github:1500192889",
+    "category": "risk",
+    "statement": "PR #36 is a draft conceptual extension for outcome-responsive repetition; it is not evidence that executable-core transition, event replay, determinism, idempotency or cycle termination conformance has passed.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-SM-2027-01-01-001"
+    ],
+    "severity": "high",
+    "confidence": 0.98,
+    "impact": "Treating draft ontology/policy material as production-ready could cause retry loops or unjustified continuation after failure.",
+    "scope_limitations": [
+      "No executable-core source or tests fetched this run."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-D-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "D",
+    "repository_id": "github:1253860515",
+    "category": "coverage",
+    "statement": "Research-Papers index remains an inventory of 293 artifacts (176 TXT, 86 PDF, 13 TEX, 9 PY, 1 BIB, 2 MD, 2 PNG, 3 no extension); three TXT artifacts were content-reviewed in a bounded sample. The sampled deauthentication note and ASTA-TP specification make claims without independent corroboration in this pass.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-RP-2027-01-01-001",
+      "EV-RP-2027-01-01-002"
+    ],
+    "severity": "medium",
+    "confidence": 1,
+    "impact": "Research claims must not be promoted as established facts; most corpus content and all PDFs remain unreviewed.",
+    "scope_limitations": [
+      "Only opening portions of one formal spec and three text files reviewed; no PDFs, code execution or external corroboration."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-E-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "category": "inconsistency",
+    "statement": "The structured review workflow and run/coverage schemas on the daily-review workspace branch define lanes A–G only; H/SENTINEL is not representable as a named workstream. The undefined-value policy document path requested by the user was not found in the Registry branch; policy content is present in the SENTINEL PR diff instead.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-REG-2027-01-01-002",
+      "EV-SENT-2027-01-01-001"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "A run may omit or misclassify Sentinel coverage in machine-readable reports unless the contract is versioned to include H.",
+    "scope_limitations": [
+      "No registry edits made; current branch head SHA unresolved; policy path searched only in Registry workspace branch."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-F-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "F",
+    "repository_id": "github:1501606606",
+    "category": "coverage",
+    "statement": "Connected owner-filtered listing returned 206 unique public repositories, compared with 191 repository IDs in Registry main (15 additions, zero missing). The affiliation endpoint returned 100 at offset 0 and zero at offset 100 without pagination metadata; complete authenticated pagination and private/collaborator/org-member scope are not verified.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-INV-2027-01-01-001"
+    ],
+    "severity": "high",
+    "confidence": 1,
+    "impact": "The 15 new repositories need stable-ID reconciliation; a partial listing must not be treated as full account scope.",
+    "scope_limitations": [
+      "Only public owner repositories observed; affiliation API pagination behavior inconsistent; no private repo proof."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-G-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "category": "inconsistency",
+    "statement": "The syllabus README and cases.md refer readers to sources.md, but a direct fetch of law-films-syllabus/sources.md returned 404. This is a broken-reference candidate pending a case-sensitive tree check. Streaming and book price data are dated Dec 21, 2026 and require revalidation before use.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-LAW-2027-01-01-001",
+      "EV-LAW-2027-01-01-002"
+    ],
+    "severity": "medium",
+    "confidence": 0.9,
+    "impact": "Learners may be unable to reach cited primary sources; access and price claims may be stale.",
+    "scope_limitations": [
+      "No primary legal authority validation or live streaming check; 404 may reflect path casing or renamed file."
+    ],
+    "disposition": "open"
+  },
+  {
+    "finding_id": "FND-H-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "cross_project",
+    "repository_id": "github:1517740900",
+    "category": "strength",
+    "statement": "SENTINEL PR #1 contains a coherent proposed fix for undefined fairness metrics: zero denominators yield None, counts must match totals, and the gate distinguishes passed/failed/inconclusive. Typed value states and focused tests are present on the draft branch, but PR body says repository-level tests and end-to-end propagation remain unverified/incomplete.",
+    "epistemic_status": "observed",
+    "evidence_refs": [
+      "EV-SENT-2027-01-01-001",
+      "EV-SENT-2027-01-01-002",
+      "EV-SENT-2027-01-01-003"
+    ],
+    "severity": "medium",
+    "confidence": 0.97,
+    "impact": "Promising local safeguards could be undermined if ingestion/scoring/compliance/report consumers continue coercing missing values.",
+    "scope_limitations": [
+      "No test suite or CI run executed; no production deployment/merge."
+    ],
+    "disposition": "open"
+  }
+]
