@@ -63,14 +63,6 @@
         "COV-G-2027-01-01-001"
       ],
       "summary": "Syllabus files and Legal Skills Open README reviewed; source path and primary authority checks incomplete."
-    },
-    {
-      "workstream": "cross_project",
-      "coverage_state": "partially_inspected",
-      "coverage_refs": [
-        "COV-H-2027-01-01-001"
-      ],
-      "summary": "H — SENTINEL: PR #1 source/test files inspected; full integration and CI not validated."
     }
   ],
   "inventory_coverage": {
@@ -139,14 +131,14 @@
     "VAL-REG-2027-01-01-008"
   ],
   "ledger_persistence": {
-    "changelog": "not_attempted",
-    "recommendations": "not_attempted",
-    "ideas_scratchpad": "not_attempted",
-    "review_runs": "not_attempted",
-    "readback_verified": false,
-    "commit_sha": null,
+    "changelog": "persisted_verified",
+    "recommendations": "persisted_verified",
+    "ideas_scratchpad": "persisted_verified",
+    "review_runs": "persisted_verified",
+    "readback_verified": true,
+    "commit_sha": "0beca61ba8e8c8543d855725354cabd364e714d0",
     "limitations": [
-      "Ledger append and remote readback not yet performed."
+      "Four ledger files remotely read back; IDs and entry counts verified. The run schema currently only names A–G; H is separately declared in coverage.json as COV-H-2027-01-01-001 with workstream cross_project, so schema support for a named H lane remains a recommendation."
     ]
   },
   "blockers": [
@@ -158,5 +150,5 @@
     "Run schema currently enumerates A–G; H is represented as cross_project pending schema version update.",
     "Registry workspace branch head SHA not resolved."
   ],
-  "notes": "Comparison baseline: RUN-REG-2026-12-25-002 and its append-only persistence/CI/evidence addenda. All repository changes remain unmerged draft PRs; no implementation changes made outside Registry review records."
+  "notes": "Comparison baseline: RUN-REG-2026-12-25-002 and its append-only persistence/CI/evidence addenda. All repository changes remain unmerged draft PRs; no implementation changes made outside Registry review records. H/SENTINEL is separately represented by exactly one cross_project coverage record COV-H-2027-01-01-001 because the current run schema only allows A–G in lane_coverage; do not interpret this as full schema conformance."
 }
