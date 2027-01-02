@@ -1,0 +1,466 @@
+[
+  {
+    "coverage_id": "COV-A-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "A",
+    "repository_id": "github:1480034543",
+    "repository_full_name": "bradgeigermanager-sketch/universal-llm-operating-principles",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "154a473f199055ca74e3a4b8d8cc1093f6054919"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "b12c24219c018ab5eaa4e8b235257bc43c1e9577",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "canonical content import",
+          "current governance snapshot"
+        ],
+        "limitations": [
+          "Exact principles 1–100 not present."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "principles 1–100 exact text",
+      "proposal/revision text",
+      "schema and change-register review"
+    ],
+    "blockers": [
+      "Exact source import remains required."
+    ],
+    "next_action": "Import canonical text exactly, then assess proposals without changing canonical status."
+  },
+  {
+    "coverage_id": "COV-B-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "B",
+    "repository_id": "github:1485325778",
+    "repository_full_name": "bradgeigermanager-sketch/Memory-City",
+    "coverage_state": "partially_inspected",
+    "review_depth": "metadata_only",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "578ae7dc64034cd45f7ea653db77f0bcbd8d1843"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "19922aeb4ebbb3fae0096c6be6ccf0233be7c52e",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "entire README"
+        ],
+        "limitations": [
+          "README contains title only."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "v3.2 source, schemas, tests, CI, docs, PR feedback, migration"
+    ],
+    "blockers": [
+      "No technical content review this cycle."
+    ],
+    "next_action": "Inspect v3.2 branch and PRs, then test persistence/schema/migration invariants."
+  },
+  {
+    "coverage_id": "COV-C-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "C",
+    "repository_id": "github:1500192889",
+    "repository_full_name": "bradgeigermanager-sketch/State-Machine-and-Heuristics-Rules-Engine",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "f552cea47b35777475a4f7889c4d1da71fcb4cf1"
+      },
+      {
+        "ref": "draft/outcome-responsive-repetition-v1",
+        "commit_sha": "5a44134d7c273be4cdf366f78ba4feda0ecabcb2"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "75daeeee2fed3b2c3341daf9fdc6251a2d43f948",
+        "review_state": "content_reviewed",
+        "limitations": [
+          "Title only."
+        ]
+      },
+      {
+        "path": "PR #36 diff",
+        "blob_sha": null,
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "outcome-responsive repetition and adaptation"
+        ],
+        "limitations": [
+          "Draft diff only; no runtime evidence."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "executable-core branch and PR feedback",
+      "event sourcing and replay tests",
+      "determinism/idempotency/concurrency/security validation"
+    ],
+    "blockers": [
+      "Executable-core source review and CI state not obtained."
+    ],
+    "next_action": "Inspect executable-core PR branch, test vectors and workflow outcomes; run conformance suite."
+  },
+  {
+    "coverage_id": "COV-D-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "D",
+    "repository_id": "github:1253860515",
+    "repository_full_name": "bradgeigermanager-sketch/Research-Papers",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "a4e1c5a700477efe60a1cf1742c874eaf58ccabf"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "registry/artifacts/research-papers-index.json",
+        "blob_sha": "b6d554e4190f571cdeaa2a9bf46b1b63534d24b3",
+        "review_state": "metadata_reviewed",
+        "reviewed_sections": [
+          "format counts",
+          "artifact paths and blob SHAs"
+        ],
+        "limitations": [
+          "Inventory only, not content review."
+        ]
+      },
+      {
+        "path": "3rd_part_deauthentication_attacks.txt",
+        "blob_sha": "308de68b10e799646a2a8d2080dbb2060f883323",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "entire 2-line file"
+        ],
+        "limitations": [
+          "No external evidence."
+        ]
+      },
+      {
+        "path": "ASTA-TP_Attack_Flow_&_Risk_Heatmap_Diagram.txt",
+        "blob_sha": "0cc47b1a672d51e6cd0c8a599e86d5ec447f05bd",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "diagram description and Mermaid flow"
+        ],
+        "limitations": [
+          "Diagram is a proposed model, not a verified attack analysis."
+        ]
+      },
+      {
+        "path": "ASTA-TP_Formal_Specification_Standard.txt",
+        "blob_sha": "6d5fdc5dea9ef6e5e71ae663ca7a37995439ec7a",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "opening scope and definitions"
+        ],
+        "limitations": [
+          "Partial file review; later sections not inspected."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "all 86 PDFs",
+      "all TeX/BibTeX/Python artifacts",
+      "full remaining text corpus",
+      "external corroboration",
+      "reproducibility"
+    ],
+    "blockers": [
+      "No PDF binary/page-image extraction or code execution available in this pass."
+    ],
+    "next_action": "Rotate to PDF + TeX + Python batch and record full/partial section boundaries."
+  },
+  {
+    "coverage_id": "COV-E-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "E",
+    "repository_id": "github:1501606606",
+    "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "ef640f5e1af209995dc24af289fd355b085b5662"
+      },
+      {
+        "ref": "workspace/daily-review-2026-12-25",
+        "commit_sha": "unresolved",
+        "role": "branch head not returned; blob revisions individually recorded"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "5411e8841b17ae43c4b9996b07729b587df5ff6f",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "structure",
+          "validation",
+          "review cadence",
+          "inventory method"
+        ]
+      },
+      {
+        "path": "workflows/daily-review.workflow.json",
+        "blob_sha": "2eb1f6ba8dde6372f26761336091bbc75986e48a",
+        "review_state": "content_reviewed",
+        "limitations": [
+          "Workflow steps 1–7 only; A–G lanes."
+        ]
+      },
+      {
+        "path": "schemas/review-run.schema.json",
+        "blob_sha": "0c18c8464a07d58f0b0cf4187d4fcd4d1395b5f5",
+        "review_state": "content_reviewed",
+        "limitations": [
+          "workstream enum A–G."
+        ]
+      },
+      {
+        "path": "registry/logs/runs.json",
+        "blob_sha": "ebbde6faf86c988ba9d6b5847df08b81e5e5859f",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "prior run baseline and corrections"
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "local validators/pytest",
+      "review index/report build",
+      "relationship and knowledge graph validation",
+      "full log schema checks"
+    ],
+    "blockers": [
+      "Registry branch head unresolved; required validators not executable in this tool context."
+    ],
+    "next_action": "Resolve branch head, adapt versioned schemas/workflow to H, validate all source records and derived projections."
+  },
+  {
+    "coverage_id": "COV-F-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "F",
+    "repository_id": null,
+    "repository_full_name": "bradgeigermanager-sketch (owner scope)",
+    "coverage_state": "inventory_only",
+    "review_depth": "metadata_only",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "inspected_revisions": [],
+    "artifacts": [
+      {
+        "path": "GitHub owner-filtered repository listing",
+        "blob_sha": null,
+        "review_state": "metadata_reviewed",
+        "limitations": [
+          "206 unique public owner repos; no API pagination metadata."
+        ]
+      },
+      {
+        "path": "GitHub affiliation listing owner offset 0/100",
+        "blob_sha": null,
+        "review_state": "metadata_reviewed",
+        "limitations": [
+          "100 returned at offset 0; 0 at offset 100."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "private visibility",
+      "complete /user/repos pagination",
+      "branches/PRs/issues/CI enrichment across all 206"
+    ],
+    "blockers": [
+      "Pagination and visibility scope not verified."
+    ],
+    "next_action": "Obtain authenticated REST /user/repos pagination with Link headers and reconcile 206 stable IDs."
+  },
+  {
+    "coverage_id": "COV-G-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "G",
+    "repository_id": "github:1506569821",
+    "repository_full_name": "bradgeigermanager-sketch/law-films-syllabus",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "93ce820db6fc74e99833953f72a1551d0d5b6122"
+      },
+      {
+        "ref": "main (Legal Skills Open reference)",
+        "commit_sha": "43e01b0ac42df84e550a3e54219fb33106bdc246"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "94927861829cce294a412d09e36f7336b5707bdb",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "20-week syllabus and citation graph summary"
+        ]
+      },
+      {
+        "path": "cases.md",
+        "blob_sha": "939d05a61768499633ee06af6a1e0ad099b0b017",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "week-to-case index and source-link instructions"
+        ]
+      },
+      {
+        "path": "books.md",
+        "blob_sha": "845fd350b1b4b3f6dddc61fc97c5be0e37cc08f9",
+        "review_state": "content_reviewed",
+        "limitations": [
+          "Prices dated Dec 21, 2026."
+        ]
+      },
+      {
+        "path": "streaming.md",
+        "blob_sha": "31fe7fe1588f7fe3835fb359ce8619a95cc4db84",
+        "review_state": "content_reviewed",
+        "limitations": [
+          "Availability dated Dec 21, 2026."
+        ]
+      },
+      {
+        "path": "syllabus.csv",
+        "blob_sha": "1362f19492a1cc9da498f9c31d20e0bd07ef29df",
+        "review_state": "content_reviewed",
+        "limitations": [
+          "Only opening rows sampled."
+        ]
+      },
+      {
+        "path": "sources.md",
+        "blob_sha": null,
+        "review_state": "not_reviewed",
+        "limitations": [
+          "Fetch returned 404; case-sensitive tree verification not performed."
+        ]
+      },
+      {
+        "path": "Legal Skills Open README.md",
+        "blob_sha": "c447bfb4dd6c0ce89972299806f7bff8476d1bdb",
+        "review_state": "content_reviewed",
+        "limitations": [
+          "Individual skills, schema, license and upstream provenance not inspected this run."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "primary law and pinpoint citations",
+      "full CSV/JSON parity",
+      "streaming currentness and link health",
+      "film factual framing",
+      "individual skill mapping/licensing"
+    ],
+    "blockers": [
+      "sources.md reference unresolved."
+    ],
+    "next_action": "Resolve source-file path, validate case citations against primary sources, then map selected skills with jurisdiction/licensing provenance."
+  },
+  {
+    "coverage_id": "COV-H-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "workstream": "cross_project",
+    "repository_id": "github:1517740900",
+    "repository_full_name": "bradgeigermanager-sketch/SENTINEL",
+    "coverage_state": "partially_inspected",
+    "review_depth": "targeted_content",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "inspected_revisions": [
+      {
+        "ref": "main",
+        "commit_sha": "f3f0724541ab7502a71ecde458902f6c76ed6b6f"
+      },
+      {
+        "ref": "review/initial-assessment-2026-12-30",
+        "commit_sha": "3edba94b65cb9dd22bbc4401927b4523a7f40ace"
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "README.md",
+        "blob_sha": "6cbafb427914e849f6f5849601ccb2d9114219d2",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "repository purpose and architecture claims"
+        ],
+        "limitations": [
+          "README claims not independently corroborated."
+        ]
+      },
+      {
+        "path": "shared/compliance/bias_gate.py",
+        "blob_sha": "1cdf9f19ef44025d9110496be1709fdf081620c2",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "GroupRates, FPR/FNR, gate status"
+        ]
+      },
+      {
+        "path": "shared/schemas/value_state.py",
+        "blob_sha": "ab8543a6349d15daca21567c9db61ec4bbbaed5f",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "ValueState enum and ValueStateRecord validation"
+        ]
+      },
+      {
+        "path": "tests/unit/shared/compliance/test_bias_gate.py",
+        "blob_sha": "c772a7075b26253d67ffef9133f2ca7919fe444f",
+        "review_state": "content_reviewed",
+        "reviewed_sections": [
+          "zero denominator and count-consistency tests"
+        ],
+        "limitations": [
+          "Tests inspected, not executed."
+        ]
+      }
+    ],
+    "excluded_scope": [
+      "full repo architecture/services",
+      "ingestion and scoring consumers",
+      "all fairness cohorts and production data",
+      "full test suite and CI"
+    ],
+    "blockers": [
+      "Draft PR; integration and tests unverified."
+    ],
+    "next_action": "Run full tests/CI and trace value-state propagation through all downstream services before any deployment or validated status."
+  }
+]
