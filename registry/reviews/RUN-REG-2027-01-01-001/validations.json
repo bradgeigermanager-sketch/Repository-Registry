@@ -1,0 +1,191 @@
+[
+  {
+    "validation_id": "VAL-REG-2027-01-01-001",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/daily-review-2026-12-25 (head unresolved)"
+    },
+    "method": {
+      "kind": "schema",
+      "name": "scripts/validate_registry.py",
+      "command": "python scripts/validate_registry.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "finished_at": null,
+    "result_summary": "Not executed: repository checkout/local execution environment unavailable in this pass.",
+    "evidence_refs": [
+      "EV-REG-2027-01-01-002"
+    ],
+    "limitations": [
+      "No pass or failure can be inferred."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2027-01-01-002",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/daily-review-2026-12-25 (head unresolved)"
+    },
+    "method": {
+      "kind": "test",
+      "name": "pytest",
+      "command": "pytest"
+    },
+    "status": "unavailable",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "finished_at": null,
+    "result_summary": "Not executed in this pass.",
+    "evidence_refs": [],
+    "limitations": [
+      "No local execution environment."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2027-01-01-003",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/daily-review-2026-12-25 (head unresolved)"
+    },
+    "method": {
+      "kind": "schema",
+      "name": "scripts/validate_review_evidence.py",
+      "command": "python scripts/validate_review_evidence.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "finished_at": null,
+    "result_summary": "Not executed in this pass.",
+    "evidence_refs": [
+      "EV-REG-2027-01-01-002"
+    ],
+    "limitations": [
+      "H lane representation mismatch is known; full cross-reference validation not run."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2027-01-01-004",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/daily-review-2026-12-25 (head unresolved)"
+    },
+    "method": {
+      "kind": "schema",
+      "name": "scripts/validate_relationships.py",
+      "command": "python scripts/validate_relationships.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "finished_at": null,
+    "result_summary": "Not executed in this pass.",
+    "evidence_refs": [
+      "EV-REG-2027-01-01-002"
+    ],
+    "limitations": [
+      "No repository checkout."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2027-01-01-005",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/daily-review-2026-12-25 (head unresolved)"
+    },
+    "method": {
+      "kind": "build",
+      "name": "knowledge graph build and validation",
+      "command": "python scripts/build_knowledge_graph.py && python scripts/validate_knowledge_graph.py"
+    },
+    "status": "unavailable",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "finished_at": null,
+    "result_summary": "Not executed in this pass.",
+    "evidence_refs": [
+      "EV-REG-2027-01-01-002"
+    ],
+    "limitations": [
+      "Graph projection not rebuilt; dashboard not refreshed."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2027-01-01-006",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "target": {
+      "kind": "repository",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "workspace/daily-review-2026-12-25 (head unresolved)"
+    },
+    "method": {
+      "kind": "build",
+      "name": "review reporting index and report",
+      "command": "python scripts/review_reporting.py index && python scripts/review_reporting.py report RUN-REG-2027-01-01-001"
+    },
+    "status": "unavailable",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "finished_at": null,
+    "result_summary": "Not executed in this pass.",
+    "evidence_refs": [
+      "EV-REG-2027-01-01-002"
+    ],
+    "limitations": [
+      "Derived index/report not regenerated."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2027-01-01-007",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "target": {
+      "kind": "pull_request",
+      "identifier": "SENTINEL#1",
+      "revision": "3edba94b65cb9dd22bbc4401927b4523a7f40ace"
+    },
+    "method": {
+      "kind": "manual_review",
+      "name": "source and focused test inspection"
+    },
+    "status": "skipped",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "finished_at": null,
+    "result_summary": "Source and test files inspected; execution skipped.",
+    "evidence_refs": [
+      "EV-SENT-2027-01-01-002",
+      "EV-SENT-2027-01-01-003"
+    ],
+    "limitations": [
+      "No test runner or CI result observed."
+    ]
+  },
+  {
+    "validation_id": "VAL-REG-2027-01-01-008",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "target": {
+      "kind": "inventory_snapshot",
+      "identifier": "owner repository list",
+      "revision": "2027-01-01 API observation"
+    },
+    "method": {
+      "kind": "api_check",
+      "name": "owner-filtered listing and stable-ID reconciliation"
+    },
+    "status": "passed",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "finished_at": "2027-01-01T17:44:02-07:00",
+    "result_summary": "206 unique public owner repositories returned; 15 IDs absent from Registry main's 191; zero prior IDs missing from live response.",
+    "evidence_refs": [
+      "EV-INV-2027-01-01-001"
+    ],
+    "limitations": [
+      "Pagination exhaustion and private/collaborator/org-member scope not verified; this validates the returned result only, not completeness."
+    ]
+  }
+]
