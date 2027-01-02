@@ -235,5 +235,29 @@
     "limitations": [
       "Narrow workflow result only; not executable-core conformance or full tests."
     ]
+  },
+  {
+    "validation_id": "VAL-REG-2027-01-01-010",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "target": {
+      "kind": "commit",
+      "identifier": "bradgeigermanager-sketch/Repository-Registry",
+      "revision": "ec20db6085b67aec22221b0943e55e756d172348"
+    },
+    "method": {
+      "kind": "ci_workflow",
+      "name": "Registry validation",
+      "command": "GitHub Actions run 53225061275, job 164824586512"
+    },
+    "status": "failed",
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "finished_at": "2027-01-01T17:44:02-07:00",
+    "result_summary": "python scripts/validate_registry.py exited 1: snapshot 2026-12-18-public-search-1815.json retained as superseded; review-log:changelog duplicate IDs lack exact legacy disclosure. All later CI checks skipped.",
+    "evidence_refs": [
+      "EV-REG-CI-2027-01-01-002"
+    ],
+    "limitations": [
+      "A corrective disclosure was appended at commit 35bb5e829f9d460d35b43c106462f15542dfe587; no subsequent workflow run was returned."
+    ]
   }
 ]
