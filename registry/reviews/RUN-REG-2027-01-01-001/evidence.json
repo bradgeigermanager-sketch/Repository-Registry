@@ -405,5 +405,29 @@
     "limitations": [
       "A corrective disclosure was appended at 35bb5e8; no post-correction workflow run was returned at recheck."
     ]
+  },
+  {
+    "evidence_id": "EV-REG-CI-2027-01-01-003",
+    "run_id": "RUN-REG-2027-01-01-001",
+    "evidence_type": "workflow_run",
+    "source": {
+      "source_type": "github_workflow",
+      "repository_id": "github:1501606606",
+      "repository_full_name": "bradgeigermanager-sketch/Repository-Registry",
+      "path": "scripts/validate_review_evidence.py",
+      "locator": "GitHub Actions run 53225241424 job 164825190843",
+      "url": "https://github.com/bradgeigermanager-sketch/Repository-Registry/actions/runs/53225241424",
+      "revision": "5c936eb7454759788a38878bb160a73301355e22",
+      "blob_sha": null
+    },
+    "observed_at": "2027-01-01T17:44:02-07:00",
+    "epistemic_status": "observed",
+    "content_identity": {
+      "identity_status": "immutable_revision"
+    },
+    "excerpt": "Registry validation, relationship validation, derived graph build, graph validation and committed graph snapshot validation passed. Review evidence validation failed: historical bundles use legacy validation method/category values and legacy recommendation fields/enums; this run's recommendations also contain source/source_revision/target_repository properties not allowed by recommendation-evidence schema. pytest, index build and report rendering were skipped.",
+    "limitations": [
+      "Workflow run failed at evidence validator; no pytest or derived index/report result."
+    ]
   }
 ]
